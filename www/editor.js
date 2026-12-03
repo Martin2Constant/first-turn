@@ -99,7 +99,6 @@ const renderEditor = (() => {
       return () => [...readers.values()].map(read => read());
     };
     const meta = section(form, t('Le jeu', 'Game details'), true);
-    const gameName = field(meta,t('Nom du jeu','Game name'),game.fr?.name);
     const publisher = field(meta, t('Éditeur', 'Publisher'), game.publisher);
     const source = field(meta, t('Lien vers la règle officielle', 'Link to the official rules'), game.source);
     const players = field(meta, t('Joueurs (ex. 2, 3, 4 ou 3+)', 'Players (e.g. 2, 3, 4 or 3+)'),
@@ -116,32 +115,39 @@ const renderEditor = (() => {
       return () => [first.value.trim(), ...(topic ? lines(rest.value) : [rest.value.trim()])];
     });
     const optionalEnglish = el(form, 'label');
-    const english = el(optionalEnglish, 'input'); english.type = 'checkbox'; english.checked = Boolean(game.en);
+    const english = el(optionalEnglish, 'input'); english.type = 'checkbox'; english.checked = Boolean(game.en) || (!editing && !saved.game && lang === 'en');
     optionalEnglish.append(t(' Inclure la traduction anglaise', ' Include English translation'));
+    const languages = lang === 'en' ? ['en','fr'] : ['fr','en'];
+    const firstLanguage = english.checked ? lang : 'fr';
     function languageFields(code) {
       const data = game[code] || {};
-      const part = section(form, code === 'fr' ? 'Français' : 'English', code === 'fr');
+      const part = section(form, code === 'fr' ? 'Français' : 'English', code === firstLanguage);
       const inputs = {};
       for (const [k,caption,multi] of [
         ['name',t('Nom du jeu','Game name')], ['type',t('Type de jeu','Genre')], ['pitch',t('Présentation courte','Short description')],
         ['goal',labels().sections[0],true], ['setup',labels().sections[1]+t(' (une étape par ligne)',' (one step per line)'),true],
         ['flow',labels().sections[2],true], ['turn',labels().sections[3]+t(' (une étape par ligne)',' (one step per line)'),true], ['end',labels().sections[4],true]
-      ]) inputs[k] = k==='name' && code==='fr' ? gameName : field(part, caption, Array.isArray(data[k]) ? data[k].join('\n') : data[k], multi);
+      ]) inputs[k] = field(part, caption, Array.isArray(data[k]) ? data[k].join('\n') : data[k], multi);
       const faq = pairs(part, 'FAQ', data.faq ?? [['','']], false);
       const reference = pairs(part, t('Règles détaillées','Rules in detail'),data.reference,true);
+      const specialRules = pairs(part, t('Règles spéciales','Special rules'),data.specialRules,true);
       return {part, inputs, read() {
         const result = {...data, faq:faq()};
         for (const [k,input] of Object.entries(inputs)) result[k] = ['turn','setup'].includes(k) ? lines(input.value) : input.value.trim();
         const topics = reference();
         if (topics.length) result.reference = topics; else delete result.reference;
+        const special = specialRules();
+        if (special.length) result.specialRules = special; else delete result.specialRules;
         return result;
       }};
     }
-    const french = languageFields('fr'), translation = languageFields('en');
+    const fields = Object.fromEntries(languages.map(code => [code,languageFields(code)]));
+    const {fr:french, en:translation} = fields;
     translation.part.hidden = !english.checked;
     english.onchange = () => {
       translation.part.hidden = !english.checked;
       if (english.checked) translation.part.open = true;
+      else french.part.open = true;
       form.querySelectorAll('[data-translation]').forEach(node=>{node.hidden=!english.checked;});
     };
     function placement(parent,title,current,forImage,fields) {
@@ -165,8 +171,8 @@ const renderEditor = (() => {
     const details = section(form, t('Illustrations et extensions', 'Illustrations and expansions'));
     const figures = repeated(details, t('Illustrations','Illustrations'),game.illustrations || [], (row, i = {}) => {
       const file = imageChoice(row,t('Image à montrer','Image to show'),i.file);
-      const at = placement(row,t('Où montrer cette image ?','Where should this image appear?'),i.at,true,french.inputs);
-      const fr = field(row,t('Légende FR','French caption'),i.fr,true), en = field(row,t('Légende EN','English caption'),i.en,true);
+      const at = placement(row,t('Où montrer cette image ?','Where should this image appear?'),i.at,true,fields[firstLanguage].inputs);
+      const {fr,en} = Object.fromEntries(languages.map(code => [code,field(row,code==='fr'?t('Légende FR','French caption'):t('Légende EN','English caption'),i[code],true)]));
       en.parentElement.dataset.translation=''; en.parentElement.hidden=!english.checked;
       return () => ({at:at.value,file:file(),fr:fr.value.trim(),...(en.value.trim()?{en:en.value.trim()}:{})});
     });
@@ -174,7 +180,7 @@ const renderEditor = (() => {
       const url = field(row,t('Lien vers la règle de l’extension','Link to the expansion rules'),e.source);
       const extra = field(row,t('Effectifs supplémentaires (ex. 7, 8)','Extra player counts (e.g. 7, 8)'),e.extraPlayers?.join(', '));
       function changes(code) {
-        const patch = e[code] || {}, box = section(row,code === 'fr'?'Français':'English',code === 'fr');
+        const patch = e[code] || {}, box = section(row,code === 'fr'?'Français':'English',code === firstLanguage);
         if(code==='en'){box.dataset.translation='';box.hidden=!english.checked;}
         const name = field(box,t('Nom','Name'),patch.name);
         const setup = field(box,t('Mise en place supplémentaire, une étape par ligne','Extra setup, one step per line'),patch.setup?.join('\n'),true);
@@ -193,7 +199,7 @@ const renderEditor = (() => {
           return result;
         };
       }
-      const fr=changes('fr'),en=changes('en');
+      const {fr,en}=Object.fromEntries(languages.map(code => [code,changes(code)]));
       return () => {
         const main = fr();
         return {id:e.id || identifier(main.name),source:ruleLink(url.value),...(extra.value.trim()?{extraPlayers:extra.value.split(',').map(Number)}:{}),fr:main,...(english.checked?{en:en()}:{})};
@@ -221,7 +227,6 @@ const renderEditor = (() => {
     const repoLink=el(output,'a',t('Contribuer sur GitHub','Contribute on GitHub')); repoLink.href=repo+'#readme'; repoLink.target='_blank'; repoLink.rel='noopener noreferrer';
     function validated() {
         const data=read();
-        if(!data.fr.name) {gameName.focus(); throw Error(t('Quel est le nom du jeu ?','What is the name of the game?'));}
         const filename=editing?id:identifier(data.fr.name);
         if(!editing && games.some(g=>g.id===filename)) throw Error(t('Ce jeu existe déjà. Utilisez « Modifier une fiche ».','This game exists. Use Edit a guide.'));
         if(!data.publisher) throw Error(t('Indiquez le nom de l’éditeur, souvent imprimé sur la boîte.','Enter the publisher’s name, usually printed on the box.'));
@@ -229,7 +234,7 @@ const renderEditor = (() => {
         if(!validLink(data.source)) throw Error(t('Copiez le lien de la règle depuis le site de l’éditeur.','Copy the rules link from the publisher’s website.'));
         if(!Number.isSafeInteger(data.minutes)||data.minutes<1) throw Error(t('Indiquez la durée en minutes, par exemple 30.','Enter the play time in minutes, for example 30.'));
         if(![data.players].flat().every(n=>Number.isSafeInteger(n)&&n>0)) throw Error(t('Indiquez les nombres de joueurs possibles, par exemple 2, 3, 4.','Enter the possible player counts, for example 2, 3, 4.'));
-        for(const language of ['fr','en']) {
+        for(const language of languages) {
           const part=data[language]; if(!part)continue;
           const inputs=language==='fr'?french.inputs:translation.inputs;
           for(const [key,input] of Object.entries(inputs)) if(!part[key].length) {
@@ -242,6 +247,7 @@ const renderEditor = (() => {
         try { validateGameData(data); } catch(error) {
           if(/image|illustr|caption|step/i.test(error.message)) throw Error(t('Vérifiez chaque image, sa légende et l’étape où elle apparaît.','Check each image, its caption and the step where it appears.'));
           if(/reference/.test(error.message)) throw Error(t('Pour chaque règle détaillée, ajoutez un titre et une explication.','Give each detailed rule a title and an explanation.'));
+          if(/specialRules/.test(error.message)) throw Error(t('Pour chaque règle spéciale, ajoutez un titre et une explication.','Give each special rule a title and an explanation.'));
           throw Error(t('Vérifiez que chaque extension a un nom distinct et au moins une règle complète dans les langues choisies.','Give each expansion a distinct name and at least one complete rule in each selected language.'));
         }
         return {filename,data};

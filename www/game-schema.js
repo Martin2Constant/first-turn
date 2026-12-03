@@ -74,6 +74,7 @@ const validateGameData = (() => {
     for (const lang of game.en === undefined ? ['fr'] : ['fr', 'en']) {
       const t = game[lang];
       if (t?.reference !== undefined) assert(validReference(t.reference), lang + '.reference');
+      if (t?.specialRules !== undefined) assert(validReference(t.specialRules), lang + '.specialRules');
       for (const key of ['name', 'type', 'pitch', 'goal', 'flow', 'end']) {
         assert(nonempty(t?.[key]), lang + '.' + key + ' is required');
       }

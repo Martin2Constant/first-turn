@@ -169,9 +169,14 @@ function guide(game) {
     headings.splice(4, 0, lang === 'fr' ? 'Règles détaillées' : 'Rules in detail');
     bodies.splice(4, 0, panels(g.reference));
   }
+  if (g.specialRules?.length) {
+    headings.splice(-1, 0, lang === 'fr' ? 'Règles spéciales' : 'Special rules');
+    bodies.splice(-1, 0, panels(g.specialRules));
+  }
   app.innerHTML = `<a class="back" href="#">${icon('back')}${t.back}</a>
     <div class="guide-title">${game.icon ? gameIcon(game) : ''}<div class="genre" lang="${code}">${escapeText(g.type)}</div>
-    <h1 tabindex="-1" lang="${code}">${title(game)}</h1>${gameMeta(game)}</div>
+    <h1 tabindex="-1" lang="${code}">${title(game)}</h1>${gameMeta(game)}
+    <div><a class="cta" href="#/edit/${game.id}">${lang==='fr'?'Modifier cette fiche':'Edit this guide'}</a></div></div>
     ${code !== lang ? para(t.fallback) : ''}
     ${picker}
     <div class="guide-layout"><nav class="contents" aria-label="${t.menu}"><strong>${t.menu}</strong>
@@ -179,7 +184,7 @@ function guide(game) {
     <div class="rules">${bodies.map((html,i) => `<section><h2 tabindex="-1" id="part-${i}">${headings[i]}</h2><div lang="${code}">${html}</div></section>`).join('')}
     <div class="sources"><a class="source" href="${escapeText(game.source)}" target="_blank" rel="noopener noreferrer">${icon('book')}${t.source} · ${escapeText(game.publisher)} ${icon('link')}</a>
     ${expansions.filter(e => selected.has(e.id)).map(e => `<a class="source" href="${escapeText(e.source)}" target="_blank" rel="noopener noreferrer">${icon('book')}${expansionName(e)} ${icon('link')}</a>`).join('')}</div>
-    <a href="#/edit/${game.id}">${lang==='fr'?'Modifier cette fiche':'Edit this guide'}</a></div></div>`;
+    </div></div>`;
   app.querySelector('.expansions')?.addEventListener('change', event => {
     const box = event.target;
     if (box.checked) selected.add(box.value); else selected.delete(box.value);
