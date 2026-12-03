@@ -406,14 +406,24 @@
       "fr": {
         "name": "Consul Dirigens",
         "setup": [
-          "Avant la distribution, triez les cartes des paquets cochés par dos : savoir-faire et aménagements mineurs. Écartez les savoir-faire qui demandent plus de joueurs que vous. Mélangez chaque type avec les cartes correspondantes pour former les mains."
-        ]
+          "Avant la distribution, triez les cartes des paquets cochés par dos : savoir-faire et aménagements mineurs. Écartez les savoir-faire qui demandent plus de joueurs que vous. Mélangez chaque type avec les cartes correspondantes pour former les mains.",
+          "Mélangez séparément les cartes Mère et Père. Distribuez deux de chaque par personne. Une fois les mains de savoir-faire et d’aménagements constituées, chacun garde une Mère et un Père, les révèle et écarte les deux autres. Placez le bien indiqué par votre Mère sur la case du tour prévu."
+        ],
+        "turn": [
+          "Au début du tour indiqué sur la Mère, prenez son bien. Logez ou cuisinez un animal, ou renoncez-y. Placez un champ ou une étable sur une case autorisée. Le Père offre une seule récompense. Réclamez le palier atteint et retournez sa carte, ou attendez de remplir un palier supérieur."
+        ],
+        "scoring": "Ajoutez à votre total la fraction de point imprimée sur votre Mère avant de comparer les scores."
       },
       "en": {
         "name": "Consul Dirigens",
         "setup": [
-          "Before dealing, sort the selected card packs by back: occupations and minor improvements. Set aside occupations requiring a higher player count. Shuffle each type into its matching deck to form starting hands."
-        ]
+          "Before dealing, sort the selected card packs by back: occupations and minor improvements. Set aside occupations requiring a higher player count. Shuffle each type into its matching deck to form starting hands.",
+          "Shuffle the Mother and Father decks separately. Deal two of each per player. After choosing your starting occupations and minor improvements, keep and reveal one Mother and one Father. Discard the other two. Place the good shown on your Mother on the indicated round space."
+        ],
+        "turn": [
+          "At the start of the round shown on your Mother, collect her good. House, cook or release an animal. Place a field or stable on a legal space. Your Father pays out once. Claim a reward whose requirement you meet and turn him over, or wait for a higher tier."
+        ],
+        "scoring": "Add the fractional score printed on your Mother before comparing final totals."
       }
     },
     {

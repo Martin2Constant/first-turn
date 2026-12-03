@@ -116,9 +116,10 @@
     "pitch": "Quel spécialiste envoyer, et où placer votre submersible pour qu’il puisse agir ?",
     "goal": "Vous dirigez un institut océanographique pendant six manches. Envoyez vos submersibles sur les sites où vous voulez plonger, publier des recherches ou protéger les fonds marins. Recruter des spécialistes vous donne de nouvelles actions, mais il faut encore des disques disponibles pour les activer. En compétition, choisissez vos expéditions selon les objectifs de la mission pour finir avec le plus de points.",
     "setup": [
-      "Pour une première partie, prenez L’Appel de l’océan (mission 1). Reproduisez le plan imprimé sur la fiche et préparez L’Étoile des Mers comme zone de lancement. Triez les tuiles par profondeur. Les quantités de jetons, les quatre revues de départ et le casier de spécialistes sont détaillés dans « Préparer la première mission ».",
-      "Chacun place ses cinq cubes à zéro et un disque sur son chef d’équipe. Séparez la réserve de disques de la zone de transit : seuls les disques en transit sont disponibles.",
-      "Attribuez la Vague au premier joueur. Placez le submersible de chacun au départ indiqué par la mission et prenez le bonus d’arrivée correspondant."
+      "Pour une première partie, prenez L’Appel de l’océan (mission 1). Reproduisez le plan imprimé sur la fiche et préparez L’Étoile des Mers comme zone de lancement. Triez les tuiles par profondeur.",
+      "Chacun prend son plateau, un chef d’équipe, 30 disques, 5 cubes, 20 pions Impact et 3 submersibles de sa couleur. Placez les cinq cubes sur les cases 0 et un disque sur le chef. Gardez les autres disques en réserve, à distance de la zone de transit. Seuls les disques du transit sont disponibles.",
+      "Tirez le premier joueur au sort et donnez-lui la Vague. Placez un submersible par joueur dans la zone de lancement indiquée. Sur L’Étoile des Mers, chacun déplace aussitôt un disque de sa réserve vers son transit. Gardez les deux autres submersibles près du plateau individuel.",
+      "Pour la mission 1, mettez quatre jetons Plongée face cachée sur L’Étoile des Mers. Exposez quatre revues de départ et rangez les autres revues de départ. Les revues standard forment la pioche. Dans le casier, empilez les spécialistes identiques des rangs 1 à 4 côté Junior visible. Garnissez chaque emplacement du rang 5 de trois tuiles tirées au hasard, côté Junior visible."
     ],
     "flow": "En compétition, jouez six manches. À la préparation, recrutez un spécialiste accessible par votre réputation, gagnez les disques indiqués par votre inspiration, puis récupérez depuis vos spécialistes les disques permis par votre coordination. Viennent ensuite les tours d’activation en sens horaire.",
     "turn": [
@@ -192,9 +193,10 @@
     "pitch": "Which specialist can work here, and where does your vessel need to be?",
     "goal": "Run an ocean research institute over six rounds. Send submersibles to the sites where you want to dive, publish research or conserve marine habitats. Recruiting specialists gives you new actions, but you still need available discs to activate them. In competitive play, choose expeditions that fit the mission objectives and finish with the most points.",
     "setup": [
-      "For your first game take Mission 1. Copy the map on its sheet and use The Sea Star as the launch zone. Sort tiles by depth. For dive tokens, the four starting journals and the specialist tray, see ‘Setting up Mission 1’.",
-      "Start all five cubes at zero. Put one disc on your Team Leader. Keep your supply apart from your staging area: only staged discs are available to spend.",
-      "Give the Wave to the first player. Place each player’s first submersible at the scenario’s starting location and collect its arrival bonus."
+      "For your first game take Mission 1. Copy the map on its sheet and use The Sea Star as the launch zone. Sort tiles by depth.",
+      "Each player takes a board, a Team Leader, 30 discs, 5 cubes, 20 Impact markers and 3 vessels in their colour. Put the five cubes on the zero spaces and one disc on the leader. Keep the remaining discs in supply, separate from staging. Only staged discs are available to spend.",
+      "Choose the first player at random and give them the Wave. Launch one vessel per player in the scenario’s starting zone. On The Sea Star, each player immediately moves one disc from supply to staging. Keep the other two vessels beside your board.",
+      "For Mission 1, put four face-down dive tokens on The Sea Star. Display four starter journals and return the other starters to the box. Use regular journals as the draw pile. In the tray, stack matching tier 1–4 specialists junior side up. Fill each tier-5 slot with three random tiles, also junior side up."
     ],
     "flow": "Play six competitive rounds. During preparation, recruit within your Reputation limit, gain discs according to Inspiration, then use Coordination to reclaim discs from specialists. Follow with clockwise activation turns.",
     "turn": [
@@ -313,7 +315,7 @@
           "Mélangez la tuile de réintroduction aux tuiles de profondeur 1 et préparez les cinq orques."
         ],
         "turn": [
-          "À sa découverte, posez les cinq orques dans l’enclos de la tuile. Utilisez les sites indiqués pour les relâcher."
+          "À la découverte du centre, placez les cinq orques dans son enclos. Un submersible qui arrive au centre peut prendre un orque. Plus tard, lors d’une conservation dans une zone sans orque, relâchez-y cet orque pour ramener le coût en recherche à zéro. Posez quand même le disque sur le site."
         ],
         "reference": [
           [
@@ -328,7 +330,7 @@
           "Shuffle Orca Reintroduction into the depth-1 stack and set the five orcas aside."
         ],
         "turn": [
-          "When discovered, place the five orcas in the rehab pen. Use the indicated sites to release them."
+          "When the centre is discovered, put the five orcas in its pen. A vessel arriving there may take one orca. Later, when conserving in a zone without an orca, release yours there to reduce that action’s research cost to zero. You still place a disc on the site."
         ],
         "reference": [
           [
@@ -347,7 +349,7 @@
           "Ajoutez l’Académie à la pile de profondeur 2 et préparez cinq badges."
         ],
         "turn": [
-          "Quand elle est découverte, posez les cinq badges côté bleu visible sur la nouvelle zone. Suivez les indications de formation de sa tuile."
+          "À la découverte de l’académie, placez-y les cinq badges bleus. À votre arrivée, vous pouvez attribuer un badge à un spécialiste de rang 1 ou 2 qui n’en a pas. Bleu, il permet de remplacer une action du spécialiste. Posez un disque sur un site de l’académie ou prenez-y un jeton Plongée pour retourner un de vos badges sur sa face rouge. Il donne alors une action supplémentaire."
         ],
         "reference": [
           [
@@ -362,7 +364,7 @@
           "Shuffle Underwave Academy into the depth-2 stack and set five training badges aside."
         ],
         "turn": [
-          "When discovered, put all five badges blue side up in the new zone. Follow the training instructions on its board."
+          "When the Academy is discovered, put all five badges there, blue side up. On arrival you may give one to a tier 1 or 2 specialist without a badge. A blue badge can replace one of their actions. Place a disc on an Academy site or take a dive token there to flip one of your blue badges to red. Its action is now additional."
         ],
         "reference": [
           [
@@ -381,7 +383,7 @@
           "Ajoutez le dock du robot aux tuiles de profondeur 3. Gardez le robot et ses quatre cubes à proximité."
         ],
         "turn": [
-          "À sa découverte, posez les cubes dans les cases non attribuées. La personne qui a découvert le dock place le robot dans une case Voyage accessible aux submersibles."
+          "À sa découverte, posez les cubes dans les cases non attribuées. La personne qui a découvert le dock place le robot dans une case Voyage accessible aux submersibles. Tant que votre submersible est au dock, vous pouvez effectuer un sonar, une plongée, une conservation ou une publication dans la zone du robot. Le bonus d’arrivée du dock permet de déplacer le robot d’une zone et de gagner son bonus d’arrivée."
         ],
         "reference": [
           [
@@ -397,7 +399,7 @@
           "Shuffle Wanderer Dock into the depth-3 stack. Keep the robot and its four cubes nearby."
         ],
         "turn": [
-          "When discovered, put the cubes in the unassigned slots. The discoverer places the Wanderer in the Travel box of a zone that allows vessels."
+          "When discovered, put the cubes in the unassigned slots. The discoverer places the Wanderer in the Travel box of a zone that allows vessels. While your vessel is at the dock, you can sonar, dive, conserve or publish in the robot’s zone. The dock’s arrival bonus lets you move the robot one zone and collect the destination’s arrival bonus."
         ],
         "reference": [
           [

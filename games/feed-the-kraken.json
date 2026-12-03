@@ -280,7 +280,7 @@
     "pitch": "Le capitaine promet de mettre le cap à l’est. Mais qui choisira vraiment la carte de navigation ?",
     "goal": "Tout l’équipage voyage sur le même navire, mais les destinations souhaitées sont secrètes. Les marins veulent atteindre le port bleu à l’est et les pirates le port rouge à l’ouest. Surveillez le cap choisi et les officiers qui l’ont fixé avant de leur confier à nouveau la barre. Le culte gagne si le navire atteint le Kraken au nord ou si son chef est sacrifié au monstre.",
     "setup": [
-      "Placez le navire au sud. À 5–6, utilisez la traversée courte et ses 19 cartes Navigation (retirez une jaune, une bleue Ivresse et les deux rouges qui donnent un pistolet). À partir de 7, jouez la longue traversée avec les 23 cartes. Posez les jetons d’action sur les cases correspondantes.",
+      "Placez le navire au sud. À 5–6, utilisez la traversée courte et ses 19 cartes Navigation (retirez une jaune, une bleue Ivresse et les deux rouges qui donnent un pistolet). À partir de 7, choisissez la traversée courte avec ces mêmes 19 cartes ou la longue avec les 23. Posez les jetons d’action sur les cases correspondantes.",
       "Disposez les cinq rituels mélangés face cachée. Chacun prend trois jetons Pistolet. À l’aide de la carte Équipage de votre effectif, distribuez en secret une faction par personne. À cinq, préparez trois marins et deux pirates, retirez-en un sans le regarder, puis ajoutez le chef du culte avant de distribuer.",
       "Fermez les yeux. Seuls les pirates regardent qui sont leurs alliés, puis tout le monde rouvre les yeux. Préparez autant de cartes Personnage que de joueurs en incluant Capitaine. Distribuez-les au hasard. La personne qui révèle Capitaine reçoit le livre de bord et pioche un nouveau personnage secret."
     ],
@@ -292,7 +292,7 @@
       "Suivez la flèche de la couleur révélée sur la case de départ. Résolvez d’abord le symbole de la case d’arrivée, puis celui de la carte Navigation. Une carte jaune déclenche un rituel tiré au hasard. Si le navire franchit la ligne de ravitaillement, les joueurs qui ont moins de trois jetons Pistolet complètent leur réserve jusqu’à trois.",
       "Remplacez les marqueurs de repos après la navigation. À 5–6, le navigateur se repose. À 7–8, le lieutenant aussi. À 9–11, les trois officiers se reposent. Le marqueur empêche d’être nommé lieutenant ou navigateur au prochain départ. Chacun peut révéler son personnage pour son pouvoir au moment indiqué sur la carte."
     ],
-    "end": "Dès que le navire arrive à une destination finale, son camp gagne, y compris ses membres déjà éliminés. Sur une case de sacrifice, le capitaine choisit une autre personne. Si c’est le chef du culte, le culte gagne immédiatement. Sinon, la personne quitte le jeu sans révéler sa faction et garde le silence.",
+    "end": "Le port bleu à l’est fait gagner les marins, le port rouge à l’ouest les pirates, et le Kraken au nord le culte. Les membres du camp gagnant partagent la victoire, même éliminés. Sur une case de sacrifice, le capitaine choisit une autre personne. Si c’est le chef du culte, le culte gagne immédiatement. Sinon, la victime quitte le jeu en silence sans révéler sa faction.",
     "faq": [
       [
         "Que se passe-t-il à égalité lors d’une mutinerie ?",
@@ -331,7 +331,7 @@
     "pitch": "The captain promised to head east. Who actually gets to choose the course?",
     "goal": "You share a ship, but your preferred destinations are secret. Sailors want the blue port to the east and Pirates want the red port to the west. Watch the course the ship takes and remember who set it before trusting them with the helm again. The Cult wins if the ship reaches the Kraken in the north or its leader is fed to the monster.",
     "setup": [
-      "Start the ship in the south. At 5–6 use the short map and 19 navigation cards: remove one yellow, one blue Drunk and both red Armed cards. At 7–11 use the long map and all 23 cards. Put the action tokens on their matching spaces.",
+      "Start the ship in the south. At 5–6 use the short map and 19 navigation cards: remove one yellow, one blue Drunk and both red Armed cards. At 7–11 choose either the short map with those same 19 cards or the long map with all 23. Put the action tokens on their matching spaces.",
       "Shuffle the five rituals face down. Give everyone three gun tokens. Use the Crew card for your count to deal secret factions. At five, prepare three Sailors and two Pirates, remove one unseen, then add the Cult Leader and deal.",
       "Everyone closes their eyes. Only Pirates look to identify each other, then everyone opens their eyes again. Prepare one character per player including the Captain card. Shuffle and deal. Whoever reveals Captain takes the logbook and draws a new secret character."
     ],
@@ -343,7 +343,7 @@
       "Follow the matching coloured arrow from the current space. Resolve the arrival space first and the navigation card’s symbol second. A yellow card triggers a random ritual. Crossing the supply line tops up anyone below three gun tokens to three.",
       "Replace the off-duty signs after navigation. At 5–6 the navigator rests, at 7–8 both lieutenant and navigator rest, and at 9–11 all three rest. A resting player cannot be appointed lieutenant or navigator for the next departure. Players may reveal their character to use its power at the time printed on the card."
     ],
-    "end": "Arriving at a final destination wins for its faction, including eliminated members. On a Feed the Kraken space, the captain must choose another player. Feeding the Cult Leader to the Kraken wins immediately for the Cult. Any other victim leaves play silently without revealing their faction.",
+    "end": "The blue port in the east wins for the Sailors, the red port in the west for the Pirates, and the Kraken in the north for the Cult. Eliminated members share their faction’s victory. On a sacrifice space, the Captain chooses someone else. Feeding the Cult Leader to the Kraken wins immediately for the Cult. Any other victim leaves play silently without revealing their faction.",
     "faq": [
       [
         "Who becomes captain if a successful mutiny is tied?",

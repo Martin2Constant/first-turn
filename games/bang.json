@@ -86,6 +86,15 @@
         "fr": "Un shérif, 3 hors-la-loi, deux renégats et 2 adjoints. Distribuez au hasard. Seul le shérif se révèle.",
         "en": "One sheriff, 3 outlaws, two renegades and 2 deputies. Deal at random. Only the sheriff reveals their role.",
         "expansion": "dodge-city"
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "end",
+        "expansion": "dodge-city",
+        "fr": "L’adjoint doit éliminer le renégat, le renégat le hors-la-loi, et le hors-la-loi l’adjoint. Porter soi-même le coup fatal à sa cible donne la victoire immédiate. Si quelqu’un élimine l’autre adversaire, les deux survivants continuent en duel. Le dernier en vie gagne.",
+        "en": "The Deputy targets the Renegade, the Renegade targets the Outlaw, and the Outlaw targets the Deputy. Deal the final hit to your target to win immediately. If someone eliminates the wrong opponent, the two survivors play on. The last one alive wins."
       }
     ]
   },

@@ -9,6 +9,12 @@ function rootSetup(game, code, owned, count, selected, draft) {
   };
   add('Installez la carte choisie, couvrez ses quatre emplacements R avec les ruines et posez les deux dés près du plateau. Préparez la réserve des objets à fabriquer sur les silhouettes imprimées.',
     'Set out the chosen map, cover its four R spaces with ruins and place both dice nearby. Fill the printed spaces for craftable items.');
+  if (draft) add('Sur une carte autre qu’Automne, mélangez les douze marqueurs de couleur face cachée, puis retournez-en un par clairière, même sur un symbole imprimé.',
+    'On a map other than autumn, shuffle the twelve suit markers face down and reveal one per clearing, covering any printed suit.');
+  else add('Sur la carte Hiver, mélangez les douze marqueurs de couleur face cachée et retournez-en un dans chaque clairière.',
+    'On the winter map, shuffle the twelve clearing suit markers face down, then reveal one in each clearing.');
+  if (owned.has('monde-souterrain')) add('Sur la carte Lac, placez le bac dans la clairière de coin qui borde le lac. Sur la carte Montagne, couvrez les six chemins sombres de marqueurs Chemin fermé et placez la tour dans la clairière centrale aux deux tours.',
+    'On the lake map, put the ferry in the corner clearing on the shore. On the mountain map, cover the six dark paths with closed path markers and put the tower in the central clearing showing two towers.');
   if (owned.has('exiles-partisans') || owned.has('squires-disciples')) addPack(owned.has('exiles-partisans')?'exiles-partisans':'squires-disciples');
   for (const id of ['mecanique','mecanique-2']) addPack(id);
   add('Tirez au sort le premier joueur et les places autour de la table. Chacun prend son plateau de faction et les pièces de sa couleur.',

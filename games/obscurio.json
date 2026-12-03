@@ -19,8 +19,8 @@
           8
         ],
         "at": "end",
-        "fr": "Les magiciens loyaux et le Grimoire gagnent si un magicien loyal franchit la sixième porte avec de la cohésion restante. Le traître gagne si la cohésion tombe à zéro.",
-        "en": "The loyal wizards and the Grimoire win if a loyal wizard passes the sixth door with cohesion remaining. The traitor wins if cohesion reaches zero."
+        "fr": "Dans la sixième salle, un seul pion sur la sortie suffit pour faire gagner les magiciens loyaux et le Grimoire, tant qu’il reste de la cohésion. Si la dernière cohésion est perdue avant de franchir cette porte, le traître gagne.",
+        "en": "In the sixth room, any one character chip on the exit wins for the loyal Wizards and the Grimoire while cohesion remains. If the last cohesion is lost before the group escapes, the Traitor wins."
       },
       {
         "players": [
@@ -36,64 +36,64 @@
           2
         ],
         "at": "turn.2",
-        "fr": "Dès la première porte posée, lancez le sablier. Le magicien place son pion et son compagnon, ensemble ou séparément. Retirez deux cohésions si le magicien se trompe et une si le compagnon se trompe. Une bonne réponse suffit pour avancer.",
-        "en": "Start the timer when the first door is placed. The wizard places their own token and the companion together or separately. Lose two cohesion for an incorrect wizard token and one for an incorrect companion. One correct choice advances the group."
+        "fr": "Dès la première porte posée, lancez le sablier. Le magicien place son pion et son compagnon, ensemble ou séparément. Retirez deux cohésions si le magicien se trompe et une si le compagnon se trompe. Une bonne réponse suffit pour avancer. Dans la sixième salle, le Veilleur impose le silence. Choisissez les deux portes en secret et placez les pions ensemble.",
+        "en": "Start the timer when the first door is placed. The wizard places their own token and the companion together or separately. Lose two cohesion for an incorrect wizard token and one for an incorrect companion. One correct choice advances the group. In the sixth room the Watcher requires silence. Decide on both doors privately and place the two chips together."
       },
       {
         "players": [
           2
         ],
         "at": "setup.2",
-        "fr": "Prenez 8 jetons de cohésion. Gardez-les ensemble dans la première zone.",
-        "en": "Take 8 cohesion tokens. Keep them together in the first area."
+        "fr": "Au niveau Grimoire expert, prenez 8 jetons de cohésion. Gardez-les ensemble dans la première zone.",
+        "en": "On Expert Grimoire difficulty, take 8 cohesion tokens. Keep them together in the first area."
       },
       {
         "players": [
           3
         ],
         "at": "setup.2",
-        "fr": "Prenez 7 jetons de cohésion. Gardez-les ensemble dans la première zone.",
-        "en": "Take 7 cohesion tokens. Keep them together in the first area."
+        "fr": "Au niveau Grimoire expert, prenez 7 jetons de cohésion. Gardez-les ensemble dans la première zone.",
+        "en": "On Expert Grimoire difficulty, take 7 cohesion tokens. Keep them together in the first area."
       },
       {
         "players": [
           4
         ],
         "at": "setup.2",
-        "fr": "Prenez 10 jetons de cohésion. Placez-en 5 dans la zone sombre et 5 dans la première zone.",
-        "en": "Take 10 cohesion tokens. Put 5 in the dark area and 5 in the first area."
+        "fr": "Au niveau Grimoire expert, prenez 10 jetons de cohésion. Placez-en 5 dans la zone sombre et 5 dans la première zone.",
+        "en": "On Expert Grimoire difficulty, take 10 cohesion tokens. Put 5 in the dark area and 5 in the first area."
       },
       {
         "players": [
           5
         ],
         "at": "setup.2",
-        "fr": "Prenez 12 jetons de cohésion. Placez-en 5 dans la zone sombre et 7 dans la première zone.",
-        "en": "Take 12 cohesion tokens. Put 5 in the dark area and 7 in the first area."
+        "fr": "Au niveau Grimoire expert, prenez 12 jetons de cohésion. Placez-en 5 dans la zone sombre et 7 dans la première zone.",
+        "en": "On Expert Grimoire difficulty, take 12 cohesion tokens. Put 5 in the dark area and 7 in the first area."
       },
       {
         "players": [
           6
         ],
         "at": "setup.2",
-        "fr": "Prenez 15 jetons de cohésion. Placez-en 7 dans la zone sombre et 8 dans la première zone.",
-        "en": "Take 15 cohesion tokens. Put 7 in the dark area and 8 in the first area."
+        "fr": "Au niveau Grimoire expert, prenez 15 jetons de cohésion. Placez-en 7 dans la zone sombre et 8 dans la première zone.",
+        "en": "On Expert Grimoire difficulty, take 15 cohesion tokens. Put 7 in the dark area and 8 in the first area."
       },
       {
         "players": [
           7
         ],
         "at": "setup.2",
-        "fr": "Prenez 18 jetons de cohésion. Placez-en 7 dans la zone sombre et 11 dans la première zone.",
-        "en": "Take 18 cohesion tokens. Put 7 in the dark area and 11 in the first area."
+        "fr": "Au niveau Grimoire expert, prenez 18 jetons de cohésion. Placez-en 7 dans la zone sombre et 11 dans la première zone.",
+        "en": "On Expert Grimoire difficulty, take 18 cohesion tokens. Put 7 in the dark area and 11 in the first area."
       },
       {
         "players": [
           8
         ],
         "at": "setup.2",
-        "fr": "Prenez 22 jetons de cohésion. Placez-en 7 dans la zone sombre et 15 dans la première zone.",
-        "en": "Take 22 cohesion tokens. Put 7 in the dark area and 15 in the first area."
+        "fr": "Au niveau Grimoire expert, prenez 22 jetons de cohésion. Placez-en 7 dans la zone sombre et 15 dans la première zone.",
+        "en": "On Expert Grimoire difficulty, take 22 cohesion tokens. Put 7 in the dark area and 15 in the first area."
       },
       {
         "players": [
@@ -154,7 +154,7 @@
     "setup": [
       "Désignez le Grimoire. Donnez-lui le pupitre, les papillons, le sablier, les illusions mélangées et le porte-cartes. Les magiciens placent leur pion au centre et le marqueur de progression au départ.",
       "À partir de quatre, mélangez une carte Traître avec assez de cartes Loyauté pour en distribuer une face cachée à chaque magicien. Le Grimoire remplit à l’abri des regards les huit cases du porte-cartes. À deux ou trois, laissez ces cases vides et écartez les pièges violets. Placez les pièges utilisés dans le sac.",
-      "Prenez 8, 7, 10, 12, 15, 18 ou 22 jetons de cohésion pour 2, 3, 4, 5, 6, 7 ou 8 joueurs respectivement. À 4–5, réservez-en 5 dans la zone sombre. À 6–8, réservez-en 7. Placez le reste dans la première zone."
+      "Au niveau Grimoire expert, prenez 8, 7, 10, 12, 15, 18 ou 22 jetons de cohésion pour 2, 3, 4, 5, 6, 7 ou 8 joueurs respectivement. À 4–5, réservez-en 5 dans la zone sombre. À 6–8, réservez-en 7. Placez le reste dans la première zone."
     ],
     "flow": "Chaque tour représente une tentative pour franchir une salle. Au moins un pion sur la bonne porte suffit pour avancer ; se répartir entre plusieurs portes augmente aussi le risque de perdre de la cohésion.",
     "turn": [
@@ -217,7 +217,7 @@
     "setup": [
       "Choose a Grimoire and give them the desk, butterflies, timer, shuffled illusions and holder. Wizards start with their pawns in the centre. Put progress on the starting space.",
       "With four or more, shuffle one Traitor card with enough Loyal cards to deal one secret role per Wizard. The Grimoire secretly fills the eight holder slots. With two or three, leave those slots empty and remove the purple traps. Put the traps being used in the bag.",
-      "For 2, 3, 4, 5, 6, 7 or 8 players, take 8, 7, 10, 12, 15, 18 or 22 cohesion tokens respectively. With 4–5, reserve 5 in the dark area. With 6–8, reserve 7. Put the rest in the first area."
+      "For Expert Grimoire difficulty, for 2, 3, 4, 5, 6, 7 or 8 players, take 8, 7, 10, 12, 15, 18 or 22 cohesion tokens respectively. With 4–5, reserve 5 in the dark area. With 6–8, reserve 7. Put the rest in the first area."
     ],
     "flow": "Each turn is an attempt to cross a room. One correct pawn advances the group. Spreading out improves the chance of advancing but risks cohesion.",
     "turn": [

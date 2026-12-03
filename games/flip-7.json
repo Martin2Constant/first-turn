@@ -37,13 +37,17 @@
       [
         "Exemple avec le multiplicateur ?",
         "Avec 3, 8, ×2 et +4, vous marquez (3 + 8) × 2 + 4 = 26."
+      ],
+      [
+        "Je suis la dernière personne encore en jeu. À qui donner un Stop ou un Trois à la suite ?",
+        "Vous devez vous l’attribuer. Un Stop conserve vos points et termine la manche. Avec Trois à la suite, retournez vos cartes une par une et arrêtez-vous dès un doublon non sauvé ou un Flip 7."
       ]
     ],
     "reference": [
       [
         "Distribution et joueurs actifs",
         "Distribuez la première carte de chacun face visible dans l’ordre, y compris au donneur. Une action s’applique avant de continuer la distribution. Une personne déjà sortie par un Stop imposé est ignorée. Une fois le premier passage terminé, chaque personne encore active décide à son tour : une carte de plus ou s’arrêter. Une carte Bonus seule suffit pour avoir le droit de s’arrêter.",
-        "Un doublon non sauvé annule tout votre score de la manche, bonus compris. Les cartes visibles d’une personne sortie restent devant elle. Si la pioche se vide, mélangez seulement les cartes des manches précédentes, en laissant sur table celles de la manche en cours."
+        "Un doublon non sauvé annule tout votre score de la manche, bonus compris. Après un doublon non sauvé, retournez vos cartes face cachée devant vous. Elles rejoindront la défausse à la fin de la manche. Si la pioche se vide, mélangez seulement les cartes des manches précédentes, en laissant sur table celles de la manche en cours."
       ],
       [
         "Trois à la suite, Seconde chance et septième numéro",
@@ -76,13 +80,17 @@
       [
         "How does the multiplier work?",
         "With 3, 8, ×2 and +4, score (3 + 8) × 2 + 4 = 26."
+      ],
+      [
+        "I am the last active player. Who gets my Freeze or Flip Three?",
+        "You must play it on yourself. Freeze banks your points and ends the round. With Flip Three, draw one at a time and stop immediately on an unprotected duplicate or a Flip 7."
       ]
     ],
     "reference": [
       [
         "Dealing and active players",
         "Deal the opening card face up in order, including to the dealer. Resolve an action before continuing the deal. Skip anyone already removed by a Freeze. After the first pass each active player takes one card or stays when their turn comes. A modifier alone is enough to allow staying.",
-        "An unsaved duplicate wipes out all your round points including modifiers. Leave an inactive player’s cards visible. If the deck empties, reshuffle previous-round discards, keeping all cards from the current round on the table."
+        "An unsaved duplicate wipes out all your round points including modifiers. After a bust, turn your cards face down in front of you. They go to the discard pile at the end of the round. If the deck empties, reshuffle previous-round discards, keeping all cards from the current round on the table."
       ],
       [
         "Flip Three, Second Chance and the seventh number",

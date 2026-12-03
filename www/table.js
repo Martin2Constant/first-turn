@@ -22,12 +22,9 @@ function tableRules(game, code, owned, count, option) {
     const patch = e[code] || e.fr;
     return {...e, [code]:{...patch, replace:{...patch.replace,...changes}}};
   });
-  for (const [index,counts] of Object.entries(game.table?.turnPlayers || {})) {
-    if (!counts.includes(count)) base.turn[Number(index)] = null;
-  }
-  const rules = selectedRules({...game,[code]:base,expansions}, code, owned);
-  rules.turn = rules.turn.filter(Boolean);
-  return rules;
+  const excluded = Object.entries(game.table?.turnPlayers || {})
+    .filter(([,counts])=>!counts.includes(count)).map(([index])=>Number(index));
+  return selectedRules({...game,[code]:base,expansions}, code, owned, excluded);
 }
 
 function renderTable(game, params) {
@@ -156,7 +153,7 @@ function renderTable(game, params) {
       const guide = rootSetup(game,code,ownedHere,count,selected,draft);
       setup = guide.shared;
       if (count>=3) {
-        rules.end = tr('La première faction à atteindre 30 points gagne immédiatement. Dès 10 points, une faction qui contrôle des clairières peut activer une Domination pendant son Jour. Elle gagne en remplissant son objectif au début de son Aurore.','The first faction to reach 30 points wins immediately. From 10 points, a faction that rules clearings may activate dominance during Daylight. It wins by meeting the card’s condition at the start of its Birdsong.');
+        rules.end = tr('La première faction à atteindre 30 points gagne immédiatement. Dès 10 points, vous pouvez jouer une Domination de votre main pendant votre Jour et retirer votre marqueur de score. Pour gagner ainsi, contrôlez trois clairières de la couleur indiquée, ou deux coins opposés pour la carte Oiseau, au début de votre Aurore.','The first faction to reach 30 points wins immediately. At 10 or more points, you may play a dominance card from your hand during Daylight and remove your score marker. To win this way, rule three clearings of the printed suit, or two opposite corners for bird dominance, at the start of your Birdsong.');
         if (chosen.has('vagabond')) rules.end += count===3 ? tr(' À trois, le Vagabond vise les 30 points.',' With three players, the Vagabond plays to 30 points.') : tr(' Dès 10 points, le Vagabond peut utiliser une Domination pour former une coalition avec une faction éligible au score le plus bas. Il gagne alors si elle gagne.',' From 10 points, the Vagabond may use dominance to form a coalition with an eligible faction tied for the lowest score. The Vagabond then wins if that faction wins.');
       }
       factionHelp = section(tr('Installation des factions','Faction setup'),'<p>'+escapeText(guide.order)+'</p>'+guide.factions.map(({name,steps},i)=>'<h3>'+(i+1)+'. '+escapeText(name)+'</h3>'+list(steps)).join('')+'<p>'+escapeText(guide.finish)+'</p>');

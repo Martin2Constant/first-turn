@@ -1,4 +1,4 @@
-function selectedRules(game, language, selected) {
+function selectedRules(game, language, selected, excludedTurnSteps = []) {
   const base = game[language] || game.fr;
   const rules = { ...base, setup: [...base.setup], turn: [...base.turn], faq: [...base.faq] };
   const active = (game.expansions || []).filter(e => selected.has(e.id));
@@ -19,7 +19,7 @@ function selectedRules(game, language, selected) {
   rules.end = [rules.end, ...new Set(scoring)].join(' ');
   // Several card packs can introduce the same instruction.
   rules.setup = [...new Set([...setup, ...rules.setup])];
-  rules.turn = [...new Set(rules.turn)];
+  rules.turn = [...new Set(rules.turn.filter((_,i)=>!excludedTurnSteps.includes(i)))];
   return rules;
 }
 

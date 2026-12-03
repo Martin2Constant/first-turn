@@ -40,6 +40,14 @@
         "at": "flow",
         "fr": "Les deux espions alternent leurs indices. La personne qui devine joue pour l’équipe active et essaie de trouver ses agents.",
         "en": "The two spymasters alternate clues. The guesser plays for the active side and tries to find its agents."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.1",
+        "fr": "Seul l’espion regarde la clé. Gardez l’orientation de la grille et prenez la couleur des lumières sur le bord. Vous avez huit images à trouver. Disposez sept agents adverses, quatre neutres et l’assassin.",
+        "en": "Only the spymaster looks at the key. Match its orientation to the grid and take the colour shown by its edge lights. You have eight pictures to find. Set out seven opposing agents, four bystanders and the assassin."
       }
     ]
   },
