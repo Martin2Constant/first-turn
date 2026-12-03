@@ -5,6 +5,46 @@
         "players": [
           3
         ],
+        "at": "turn.0",
+        "fr": "Le conteur choisit une image, donne son indice et pose sa carte face cachée. Chaque autre joueur lui remet deux images de sa main, face cachée.",
+        "en": "The storyteller gives a clue and plays their chosen card face down. Each other player hands over two cards face down from their hand."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "turn.3",
+        "fr": "Défaussez les images jouées. Le conteur repioche une image et les deux autres joueurs en repiochent deux chacun. Si nécessaire, mélangez la défausse pour reformer la pioche. Le voisin de gauche devient conteur.",
+        "en": "Discard the played images. The storyteller draws one card. Each of the other two players draws two. If needed, shuffle the discard pile to refill the deck. The next player clockwise becomes storyteller."
+      },
+      {
+        "players": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "at": "turn.0",
+        "fr": "Le conteur choisit une image, donne son indice et pose sa carte face cachée. Chaque autre joueur lui remet une image de sa main, face cachée.",
+        "en": "The storyteller gives a clue and plays their chosen card face down. Each other player hands over one card face down from their hand."
+      },
+      {
+        "players": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "at": "turn.3",
+        "fr": "Défaussez les images jouées. Chacun repioche une image. Si nécessaire, mélangez la défausse pour reformer la pioche. Le voisin de gauche devient conteur.",
+        "en": "Discard the played images. Each player draws one card. If needed, shuffle the discard pile to refill the deck. The next player clockwise becomes storyteller."
+      },
+      {
+        "players": [
+          3
+        ],
         "at": "setup.0",
         "fr": "Choisissez vos lapins et vos cadrans. Placez les lapins sur 0 et distribuez 7 images à chacun. Gardez le reste en pioche.",
         "en": "Choose your rabbits and voting dials. Start at zero and deal 7 images to each player. Set the rest aside as the draw pile."

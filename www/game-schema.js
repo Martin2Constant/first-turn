@@ -63,6 +63,10 @@ const validateGameData = (() => {
       }
     }
     if (table.changes!==undefined) validateChanges(table.changes);
+    if (table.turnPlayers!==undefined) {
+      assert(table.turnPlayers && typeof table.turnPlayers==='object' && !Array.isArray(table.turnPlayers) &&
+        Object.entries(table.turnPlayers).every(([i,ns])=>/^(0|[1-9]\d*)$/.test(i) && langs.every(l=>Number(i)<game[l].turn.length) && counts(ns)), 'Invalid player-specific turn step');
+    }
     if (table.choice!==undefined) {
       const c = table.choice;
       assert(c && counts(c.players) && uniqueIds(c.options) && langs.every(l=>nonempty(c[l])),'Invalid table choice');
@@ -72,11 +76,21 @@ const validateGameData = (() => {
       assert(!table.setupCards || packs.some(e=>e.id===table.setupCards),'Unknown setup-card expansion');
       assert(uniqueIds(table.factions),'Invalid table factions');
       const ids = new Set(table.factions.map(f=>f.id));
+      if (table.setupCardPacks) assert(Array.isArray(table.setupCardPacks) && table.setupCardPacks.every(id=>packs.some(e=>e.id===id)),'Unknown setup-card pack');
+      const ordered = new Set();
       for (const f of table.factions) {
         const source = f.expansion ? packs.find(e=>e.id===f.expansion) : game;
         assert(source && Number.isInteger(f.turn) && f.turn>=0 && langs.every(l=>
           nonempty((source[l]||source.fr).turn?.[f.turn]) && Array.isArray(f[l]) && [2,3].includes(f[l].length) && f[l].every(nonempty)), 'Invalid faction help');
         assert((!f.requires || ids.has(f.requires)) && (!f.excludes || (Array.isArray(f.excludes) && f.excludes.every(id=>ids.has(id)))), 'Invalid faction pairing');
+        if (f.steps!==undefined) {
+          assert(f.turnReference===undefined || (Number.isInteger(f.turnReference) && langs.every(l=>(source[l]||source.fr).reference?.[f.turnReference])), 'Invalid faction reference');
+          assert(Number.isInteger(f.order) && f.order>0 && !ordered.has(f.order),'Invalid faction setup order');
+          ordered.add(f.order);
+          assert(Array.isArray(f.steps) && f.steps.length && f.steps.every(s=>s && langs.every(l=>nonempty(s[l])) &&
+            (s.mode===undefined || ['standard','draft'].includes(s.mode)) && (!s.with || ids.has(s.with)) &&
+            (!s.without || ids.has(s.without)) && (!s.players || counts(s.players))), 'Invalid faction setup steps');
+        }
       }
     }
     if (table.specialCards!==undefined) {

@@ -22,7 +22,12 @@ function tableRules(game, code, owned, count, option) {
     const patch = e[code] || e.fr;
     return {...e, [code]:{...patch, replace:{...patch.replace,...changes}}};
   });
-  return selectedRules({...game,[code]:base,expansions}, code, owned);
+  for (const [index,counts] of Object.entries(game.table?.turnPlayers || {})) {
+    if (!counts.includes(count)) base.turn[Number(index)] = null;
+  }
+  const rules = selectedRules({...game,[code]:base,expansions}, code, owned);
+  rules.turn = rules.turn.filter(Boolean);
+  return rules;
 }
 
 function renderTable(game, params) {
@@ -39,9 +44,14 @@ function renderTable(game, params) {
   const askChoice = choice?.players.includes(count);
   const option = askChoice ? choice.options.find(item=>item.id===params.get('option')) : null;
   const chosen = new Set(params.getAll('faction'));
-  const selected = factions.filter(f => chosen.has(f.id));
+  const canDraft = Boolean(table.setupCardPacks?.some(id=>ownedHere.has(id)) && count>1);
+  const draft = canDraft && params.get('method')==='draft';
+  const detailed = game.id==='root' && factions.length>0 && factions.every(f=>f.steps?.length);
+  let selected = factions.filter(f => chosen.has(f.id));
+  if (detailed) selected.sort((a,b)=>a.order-b.order);
+  if (draft) selected = [...chosen].map(id=>factions.find(f=>f.id===id)).filter(Boolean);
   const validCount = !askCount || (Array.isArray(counts) ? counts.includes(count) : Number.isSafeInteger(count) && count >= counts);
-  const badPair = selected.some(f => f.excludes?.some(id => chosen.has(id)) || (f.requires && !chosen.has(f.requires)));
+  const badPair = selected.some(f => f.excludes?.some(id => chosen.has(id)) || (f.requires && !chosen.has(f.requires)) || (draft && count===2 && !f.militant));
   const ready = validCount && (!askChoice || option) && (!factions.length || (selected.length === count && !badPair));
   const playing = !hasQuestions || (params.get('play') === '1' && ready);
   const url = '#/table/'+game.id;
@@ -57,10 +67,31 @@ function renderTable(game, params) {
       : '<input required id="table-count" name="players" type="number" min="'+counts+'" value="'+(validCount?count:'')+'">';
     shell('<form class="table-form">'+(askCount?'<div><label for="table-count">'+countLabel+'</label>'+countField+'</div>':'')+
       (choice?'<div id="table-choice"><label for="table-option">'+escapeText(choice[code]||choice.fr)+'</label><select id="table-option" name="option"><option value="">'+tr('Choisir','Choose')+'</option>'+choice.options.map(item=>'<option value="'+escapeText(item.id)+'" '+(option===item?'selected':'')+'>'+escapeText(item[code]||item.fr)+'</option>').join('')+'</select></div>':'')+
-      (factions.length?'<fieldset><legend>'+tr('Quelles factions jouez-vous ? Une par joueur.','Which factions are you playing? Choose one per player.')+'</legend>'+factions.map(f=>check('faction',f.id,(f[code]||f.fr)[0],chosen.has(f.id))).join('')+'</fieldset>':'')+
+      (table.setupCardPacks?.some(id=>ownedHere.has(id))?'<label id="method-label">'+tr('Comment installez-vous les factions ?','How are you setting up factions?')+'<select name="method"><option value="standard">'+tr('Ordre des lettres des plateaux','Board letter order')+'</option><option value="draft" '+(draft?'selected':'')+'>'+tr('Cartes Installation','Advanced setup cards')+'</option></select></label>':'')+
+      (factions.length?'<fieldset id="table-factions"><legend>'+tr('Quelles factions jouez-vous ? Une par joueur.','Which factions are you playing? Choose one per player.')+'</legend>'+factions.map(f=>check('faction',f.id,(f[code]||f.fr)[0],chosen.has(f.id))).join('')+'</fieldset>':'')+
       (cards.length?'<fieldset><legend>'+escapeText(table.specialCards[code][0])+'</legend><p>'+tr('Pour une partie classique, laissez toutes les cases vides.','For a standard game, leave all boxes empty.')+'</p>'+cards.map(([name],i)=>check('card',String(i),name,params.getAll('card').includes(String(i)))).join('')+'</fieldset>':'')+
       '<p role="alert"></p><button class="cta" type="submit">'+tr('Afficher l’aide de partie','Show game aid')+'</button></form>');
     const form = app.querySelector('form');
+    if (form.elements.method) {
+      const box = form.querySelector('#table-factions');
+      const updateSeats = () => {
+        const n = Number(form.elements.players.value);
+        const ids = [...new FormData(form).getAll('faction')];
+        form.elements.method.disabled = n<2;
+        form.querySelector('#method-label').hidden = n<2;
+        let html;
+        if (n>=2 && form.elements.method.value==='draft') {
+          const options = factions.filter(f=>n!==2 || f.militant);
+          html = '<legend>'+tr('Factions dans l’ordre du choix','Factions in draft order')+'</legend><p>'+tr('Commencez par la dernière personne dans l’ordre du tour et remontez jusqu’à la première.','Start with the last player in turn order and work back to the first.')+'</p>';
+          for (let i=0;i<n;i++) html += '<label>'+tr('Choix ','Pick ')+(i+1)+'<select required name="faction"><option value="">'+tr('Choisir','Choose')+'</option>'+options.map(f=>'<option value="'+escapeText(f.id)+'" '+(ids[i]===f.id?'selected':'')+'>'+escapeText(f[code][0])+'</option>').join('')+'</select></label>';
+        } else html = '<legend>'+tr('Quelles factions jouez-vous ? Une par joueur.','Which factions are you playing? Choose one per player.')+'</legend>'+factions.map(f=>check('faction',f.id,f[code][0],ids.includes(f.id))).join('');
+        box.innerHTML=html;
+      };
+      updateSeats();
+      if (draft) [...box.querySelectorAll('select')].forEach((input,i)=>{input.value=selected[i]?.id||'';});
+      form.elements.players.addEventListener('change',updateSeats);
+      form.elements.method.addEventListener('change',updateSeats);
+    }
     if (choice) {
       const update = () => {
         const show = choice.players.includes(Number(form.elements.players.value));
@@ -81,7 +112,7 @@ function renderTable(game, params) {
       const answers = new URLSearchParams(new FormData(form));
       const ids = answers.getAll('faction');
       let message = '';
-      if (factions.length && ids.length !== Number(answers.get('players'))) message = tr('Sélectionnez une faction par joueur.','Select one faction per player.');
+      if (factions.length && new Set(ids).size !== Number(answers.get('players'))) message = tr('Sélectionnez une faction par joueur.','Select one faction per player.');
       else if (factions.some(f=>ids.includes(f.id) && (f.excludes?.some(id=>ids.includes(id)) || (f.requires && !ids.includes(f.requires))))) message = tr('Les Brigands et les Vagabonds s’excluent. Le second Vagabond nécessite le premier.','Knaves cannot play with Vagabonds. The second Vagabond needs the first.');
       if (message) { form.querySelector('[role=alert]').textContent=message; return; }
       answers.set('play','1');
@@ -98,7 +129,9 @@ function renderTable(game, params) {
   const settings = [askCount?count+' '+(count===1?labels().player:labels().players):'',option?.[code]||option?.fr, ...selected.map(f=>(f[code]||f.fr)[0]),...extras].filter(Boolean);
   if (settings.length) parts.push('<p>'+settings.map(escapeText).join(' · ')+'</p>');
   if (hasQuestions) { const edit = new URLSearchParams(params); edit.delete('play'); parts.push('<a href="'+url+'?'+escapeText(edit.toString())+'">'+tr('Modifier les choix','Change choices')+'</a>'); }
-  const setup = [...rules.setup];
+  let setup = [...rules.setup];
+  let factionHelp = '';
+  let factionTurns = '';
   let turns = [...rules.turn];
   if (selected.length) {
     const covered = new Set();
@@ -107,11 +140,26 @@ function renderTable(game, params) {
       covered.add((source[code]||source.fr).turn[f.turn]);
     }
     turns = turns.filter(text=>!covered.has(text));
-    for (const f of selected) {
+    for (const f of (draft ? [...selected].reverse() : selected)) {
       const [name, placement, turn] = f[code]||f.fr;
       const source = f.expansion ? game.expansions.find(e=>e.id===f.expansion) : game;
-      if (!table.setupCards || !ownedHere.has(table.setupCards)) setup.push(name+' · '+placement);
-      turns.push(turn ? name+' · '+turn : (source[code]||source.fr).turn[f.turn]);
+      if (!detailed && (!table.setupCards || !ownedHere.has(table.setupCards))) setup.push(name+' · '+placement);
+      const action = turn || (source[code]||source.fr).turn[f.turn];
+      if (detailed) {
+        const topic = (source[code]||source.fr).reference?.[f.turnReference];
+        factionTurns += '<h3>'+escapeText(name)+'</h3><p>'+escapeText(action)+'</p>';
+        if (topic) factionTurns += '<details><summary>'+escapeText(topic[0])+'</summary>'+topic.slice(1).map(p=>'<p>'+escapeText(p)+'</p>').join('')+'</details>';
+      }
+      else turns.push(turn ? name+' · '+turn : action);
+    }
+    if (detailed) {
+      const guide = rootSetup(game,code,ownedHere,count,selected,draft);
+      setup = guide.shared;
+      if (count>=3) {
+        rules.end = tr('La première faction à atteindre 30 points gagne immédiatement. Dès 10 points, une faction qui contrôle des clairières peut activer une Domination pendant son Jour. Elle gagne en remplissant son objectif au début de son Aurore.','The first faction to reach 30 points wins immediately. From 10 points, a faction that rules clearings may activate dominance during Daylight. It wins by meeting the card’s condition at the start of its Birdsong.');
+        if (chosen.has('vagabond')) rules.end += count===3 ? tr(' À trois, le Vagabond vise les 30 points.',' With three players, the Vagabond plays to 30 points.') : tr(' Dès 10 points, le Vagabond peut utiliser une Domination pour former une coalition avec une faction éligible au score le plus bas. Il gagne alors si elle gagne.',' From 10 points, the Vagabond may use dominance to form a coalition with an eligible faction tied for the lowest score. The Vagabond then wins if that faction wins.');
+      }
+      factionHelp = section(tr('Installation des factions','Faction setup'),'<p>'+escapeText(guide.order)+'</p>'+guide.factions.map(({name,steps},i)=>'<h3>'+(i+1)+'. '+escapeText(name)+'</h3>'+list(steps)).join('')+'<p>'+escapeText(guide.finish)+'</p>');
     }
   }
   const activeCards = cards.filter((_,i)=>params.getAll('card').includes(String(i)));
@@ -120,7 +168,8 @@ function renderTable(game, params) {
     if (step !== -1) setup[step] = table.specialCards[code][1];
   }
   parts.push(section(labelsHere[1],list(setup)));
+  if (factionHelp) parts.push(factionHelp);
   if (activeCards.length) parts.push(section(tr('Règles spéciales en jeu','Special rules in play'),activeCards.map(([name,...text])=>'<h3>'+escapeText(name)+'</h3>'+text.map(s=>'<p>'+escapeText(s)+'</p>').join('')).join('')));
-  parts.push(section(labelsHere[3],'<p>'+escapeText(rules.flow)+'</p>'+list(turns)),section(labelsHere[4],'<p>'+escapeText(rules.end)+'</p>'));
+  parts.push(section(labelsHere[3],'<p>'+escapeText(rules.flow)+'</p>'+(turns.length?list(turns):'')+factionTurns),section(labelsHere[4],'<p>'+escapeText(rules.end)+'</p>'));
   shell(parts.join(''));
 }

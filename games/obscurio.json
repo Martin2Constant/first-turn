@@ -6,6 +6,27 @@
           2,
           3
         ],
+        "at": "end",
+        "fr": "Toute la table gagne si au moins un magicien trouve la sixième porte et qu’il reste de la cohésion. À zéro cohésion, toute la table perd.",
+        "en": "Everyone wins if at least one wizard finds the sixth door with cohesion remaining. If cohesion runs out, everyone loses."
+      },
+      {
+        "players": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "at": "end",
+        "fr": "Les magiciens loyaux et le Grimoire gagnent si un magicien loyal franchit la sixième porte avec de la cohésion restante. Le traître gagne si la cohésion tombe à zéro.",
+        "en": "The loyal wizards and the Grimoire win if a loyal wizard passes the sixth door with cohesion remaining. The traitor wins if cohesion reaches zero."
+      },
+      {
+        "players": [
+          2,
+          3
+        ],
         "at": "turn.1",
         "fr": "Après les indices, le Grimoire complète la sortie avec des illusions de la pioche jusqu’à avoir six portes, puis les mélange. Passez directement au choix des portes.",
         "en": "After the clues, the Grimoire adds illusions from the deck to the exit until there are six doors, then shuffles them. Go straight to choosing doors."

@@ -5,6 +5,14 @@
         "players": [
           2
         ],
+        "at": "end",
+        "fr": "Vous gagnez ensemble si vous trouvez tous vos agents en premier. Comptez les agents adverses encore à poser pour votre score. Si tous les agents adverses sont recouverts ou si vous désignez l’assassin, vous perdez ensemble.",
+        "en": "Win together by finding all your agents first. Score one point per opposing agent tile still unused. You both lose if all opposing agents are covered or if you pick the assassin."
+      },
+      {
+        "players": [
+          2
+        ],
         "at": "setup.0",
         "fr": "L’un donne les indices et l’autre devine. Vous jouez ensemble contre le jeu. Disposez 25 mots en carré de 5 × 5.",
         "en": "One player gives clues and the other guesses. You play together against the game. Lay out 25 words in a 5 × 5 grid."

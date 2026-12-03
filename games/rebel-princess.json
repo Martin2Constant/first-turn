@@ -3,6 +3,26 @@
     "changes": [
       {
         "players": [
+          4,
+          6
+        ],
+        "at": "end",
+        "fr": "Après chaque manche, additionnez les demandes des deux partenaires. Au terme des cinq manches, le binôme ayant le plus petit total gagne.",
+        "en": "After each round, add both partners’ proposals together. The team with the lowest total after five rounds wins.",
+        "expansion": "rebel-princess-2"
+      },
+      {
+        "players": [
+          3,
+          5
+        ],
+        "at": "end",
+        "fr": "Après cinq manches, comparez les scores individuels. Le plus petit total de demandes gagne. Départagez les ex æquo au nombre de manches à zéro demande, puis partagez la victoire si nécessaire.",
+        "en": "After five rounds, compare individual scores. Fewest proposals wins. Break ties by most zero-proposal rounds, then share victory if still tied.",
+        "expansion": "rebel-princess-2"
+      },
+      {
+        "players": [
           3,
           5
         ],

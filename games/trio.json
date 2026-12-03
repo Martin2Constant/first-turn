@@ -3,6 +3,60 @@
     "changes": [
       {
         "players": [
+          3,
+          5
+        ],
+        "at": "turn.2",
+        "fr": "Si les trois numéros sont identiques, gardez le trio face visible devant vous. Sinon remettez les cartes à leur place. C’est ensuite au voisin de gauche.",
+        "en": "Keep three matching numbers face up in front of you. If they do not match, return the cards to their places. Play passes to your left."
+      },
+      {
+        "players": [
+          3,
+          5
+        ],
+        "at": "flow",
+        "fr": "Jouez dans le sens horaire. À votre tour, essayez de révéler trois exemplaires du même numéro en utilisant les mains et les cartes du centre.",
+        "en": "Take turns clockwise. Try to reveal three cards of the same number using players’ hands and the cards in the centre."
+      },
+      {
+        "players": [
+          4,
+          6
+        ],
+        "at": "turn.0",
+        "fr": "Pour révéler une carte, demandez à quelqu’un sa plus petite ou sa plus grande carte, ou montrez une de ces deux cartes de votre propre main. Posez-la face visible.",
+        "en": "Ask another player to show their smallest or largest card, or reveal either end of your own hand. Lay the card face up."
+      },
+      {
+        "players": [
+          4,
+          6
+        ],
+        "at": "turn.1",
+        "fr": "Cherchez deux autres exemplaires du premier numéro. Vous pouvez changer de personne ou redemander la même extrémité. Dès qu’un numéro diffère, rendez toutes les cartes révélées à leurs propriétaires.",
+        "en": "Find two more copies of the first number. You may ask different people or ask for the same end again. As soon as the numbers differ, return all revealed cards to their owners."
+      },
+      {
+        "players": [
+          3,
+          5
+        ],
+        "at": "end",
+        "fr": "Une personne gagne immédiatement avec le trio de 7 ou avec deux trios dont les numéros sont liés sur les cartes.",
+        "en": "A player wins immediately with the trio of sevens or with two trios whose numbers are linked on the cards."
+      },
+      {
+        "players": [
+          4,
+          6
+        ],
+        "at": "end",
+        "fr": "Un binôme gagne immédiatement avec le trio de 7 ou avec deux trios dont les numéros sont liés sur les cartes.",
+        "en": "A team wins immediately with the trio of sevens or with two trios whose numbers are linked on the cards."
+      },
+      {
+        "players": [
           3
         ],
         "at": "setup.0",

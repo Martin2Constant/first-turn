@@ -5,6 +5,42 @@
         "players": [
           1
         ],
+        "at": "turn.2",
+        "fr": "À la récolte, prenez un produit par champ semé. Payez trois nourritures par adulte et une pour chaque nouveau-né de ce tour. Prenez une carte Mendicité (−3 points) par nourriture manquante. Chaque espèce dont vous possédez au moins deux animaux donne un petit si vous pouvez le loger.",
+        "en": "At harvest, take one crop from each sown field. Pay three food per adult and one per newborn from this round. Take a begging card (−3 points) per missing food. Each species with at least two animals produces one offspring if you can house it."
+      },
+      {
+        "players": [
+          1
+        ],
+        "at": "setup.2",
+        "fr": "Piochez sept savoir-faire pour un joueur et sept aménagements mineurs. Gardez ces cartes pour votre partie et préparez les réserves de ressources et d’animaux.",
+        "en": "Draw seven occupations eligible for solo play and seven minor improvements. Keep these as your hand and prepare the resource and animal supplies."
+      },
+      {
+        "players": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "at": "setup.2",
+        "fr": "Distribuez sept savoir-faire adaptés à votre effectif à chacun. Gardez une carte, passez les autres à gauche et répétez jusqu’à en avoir choisi sept. Recommencez avec les aménagements mineurs. Préparez ressources et animaux.",
+        "en": "Deal seven occupations eligible for your player count to each player. Keep one and pass the remainder left until everyone has chosen seven. Repeat with minor improvements and prepare the resource and animal supplies."
+      },
+      {
+        "players": [
+          1
+        ],
+        "at": "end",
+        "fr": "Après la dernière récolte, notez votre score de ferme sur la feuille. Comptez champs, pâturages, cultures, animaux, bâtiments, famille et cartes. Déduisez les cases inutilisées et la mendicité.",
+        "en": "After the final harvest, record your farm score. Count fields, pastures, crops, animals, buildings, family and cards, then deduct unused spaces and begging penalties."
+      },
+      {
+        "players": [
+          1
+        ],
         "at": "setup.0",
         "fr": "Préparez le plateau pour deux. Installez deux adultes dans les pièces de votre ferme et commencez sans nourriture. En solo, la forêt reçoit deux bois par tour et chaque adulte demande trois nourritures à la récolte.",
         "en": "Use the two-player board. Place two adults in your farmhouse and start with no food. In solo play the forest gains two wood each round and each adult needs three food at harvest."

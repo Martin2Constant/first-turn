@@ -103,6 +103,38 @@ test('My game adapts to the group and opens fixed games without questions', asyn
   assert.equal(await page.locator('.table-form').count(),0);
 });
 
+test('Root orders only chosen factions and keeps advanced draft order on reload', async t => {
+  const page = await library(t);
+  await page.addInitScript(()=>{
+    for (const id of ['maraude','riviere','homeland']) localStorage.setItem('expansion/root/'+id,'1');
+  });
+  const setup = () => page.locator('section').filter({has:page.getByRole('heading',{name:'Installation des factions',exact:true})});
+  await page.goto('https://library.test/#/table/root?players=4&faction=vagabond&faction=alliance&faction=eyrie&faction=cats&play=1');
+  assert.deepEqual(await setup().locator('h3').allTextContents(),['1. Marquise de Chat','2. Dynasties de la Canopée','3. Alliance de la Forêt','4. Vagabond']);
+  assert.match(await setup().innerText(),/coin diagonalement opposé au donjon/);
+  assert.match(await setup().innerText(),/objet marqué R par ruine/);
+  await page.locator('[data-lang="en"]').click();
+  await page.getByText(/three supporters.*face down/i).waitFor();
+  await page.locator('[data-lang="fr"]').click();
+  await page.goto('https://library.test/#/table/root?players=3&faction=company&faction=cult&faction=eyrie&play=1');
+  assert.deepEqual(await setup().locator('h3').allTextContents(),['1. Dynasties de la Canopée','2. Culte des Lézards','3. Compagnie de la Rivière']);
+  assert.match(await setup().innerText(),/Canopée s’installe en premier/);
+  assert.doesNotMatch(await page.locator('.table-view').innerText(),/donjon|Vagabond|cartes Grenouille/i);
+  await page.getByRole('link',{name:'Modifier les choix'}).click();
+  await page.getByLabel('Comment installez-vous les factions ?').selectOption('draft');
+  for (const [i,id] of ['company','eyrie','cult'].entries()) await page.getByRole('combobox',{name:'Choix '+(i+1),exact:true}).selectOption(id);
+  await page.getByRole('button',{name:'Afficher l’aide de partie'}).click();
+  await setup().getByText(/deux clairières intermédiaires/).waitFor();
+  await page.reload();
+  assert.deepEqual(await setup().locator('h3').allTextContents(),['1. Compagnie de la Rivière','2. Dynasties de la Canopée','3. Culte des Lézards']);
+  await page.getByRole('link',{name:'Modifier les choix'}).click();
+  assert.equal(await page.getByRole('combobox',{name:'Choix 1',exact:true}).inputValue(),'company');
+  await page.getByLabel('Combien de joueurs ?').selectOption('2');
+  assert.equal(await page.locator('select[name=faction] option[value=company]').count(),0);
+  await page.goto('https://library.test/#/table/trio?players=3&play=1');
+  assert.doesNotMatch(await page.locator('.table-view').innerText(),/partenaire|équipe adverse|binôme/i);
+});
+
 test('Create a complete French guide and export its JSON', async t => {
   const page=await library(t);
   await page.goto('https://library.test/#/create');

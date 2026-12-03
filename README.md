@@ -30,6 +30,8 @@ Make your changes on a new branch and open a pull request against `main`. Includ
 
 Include new images in `www/art/` in the same pull request. Use your own artwork or an image licensed for redistribution and include any required attribution. The [Skull King guide](games/skull-king.json) shows how to illustrate tricks. The [Faraway guide](games/faraway.json) shows how to add expansion rules.
 
+For a turn step that only applies at certain player counts, use `table.turnPlayers` as in Jungle Speed. Root lists each faction’s standard setup position in `order`. Its bilingual `steps` can depend on setup method, player count or the presence of another faction. Advanced setup follows the order in which players pick their factions.
+
 ## Check your contribution
 
 Run these commands from the repository root with Node.js 22 or later.
