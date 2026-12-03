@@ -5,7 +5,17 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { readCatalog } from '../tools/catalog.mjs';
 import expansions from '../www/expansions.js';
+import schema from '../www/game-schema.js';
 const { selectedRules, playersWithExpansions } = expansions;
+
+test('Every table configuration validates and broken faction steps are rejected', async () => {
+  const games = await readCatalog('games','www/art');
+  const root = structuredClone(games.find(g=>g.id==='root'));
+  root.table.factions[0].turn = 99;
+  assert.throws(()=>schema.validateGameData(root),/faction/);
+  const princess = games.find(g=>g.id==='rebel-princess');
+  assert.deepEqual(princess.table.changes.filter(r=>r.at==='setup.0').flatMap(r=>r.players), princess.players);
+});
 
 test('Filters combine supported player counts, duration and complexity, including expansions', async () => {
   const games = await readCatalog('games', 'www/art');

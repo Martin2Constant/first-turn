@@ -1,4 +1,85 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.0",
+        "fr": "Déroulez la table de la reine et mélangez les courtisans. Écartez 30 cartes au hasard, sans les regarder.",
+        "en": "Lay out the queen’s table and shuffle the courtiers. Set aside 30 random cards unseen."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.0",
+        "fr": "Déroulez la table de la reine et mélangez les courtisans. Écartez 18 cartes au hasard, sans les regarder.",
+        "en": "Lay out the queen’s table and shuffle the courtiers. Set aside 18 random cards unseen."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.0",
+        "fr": "Déroulez la table de la reine et mélangez les courtisans. Écartez 6 cartes au hasard, sans les regarder.",
+        "en": "Lay out the queen’s table and shuffle the courtiers. Set aside 6 random cards unseen."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.0",
+        "fr": "Déroulez la table de la reine et mélangez les courtisans. Utilisez tout le paquet.",
+        "en": "Lay out the queen’s table and shuffle the courtiers. Use the full deck."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.0",
+        "fr": "Ajoutez les diplomates et les confidents au paquet. Écartez 36 cartes au hasard.",
+        "en": "Shuffle in the diplomats and confidants. Set aside 36 random cards.",
+        "expansion": "diplomates-confidents"
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.0",
+        "fr": "Ajoutez les diplomates et les confidents au paquet. Écartez 18 cartes au hasard.",
+        "en": "Shuffle in the diplomats and confidants. Set aside 18 random cards.",
+        "expansion": "diplomates-confidents"
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.0",
+        "fr": "Ajoutez les diplomates et les confidents au paquet. Écartez 12 cartes au hasard. Les partenaires s’assoient face à face.",
+        "en": "Shuffle in the diplomats and confidants. Set aside 12 random cards. Partners sit opposite each other.",
+        "expansion": "diplomates-confidents"
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.0",
+        "fr": "Ajoutez les diplomates et les confidents au paquet. Écartez 3 cartes au hasard.",
+        "en": "Shuffle in the diplomats and confidants. Set aside 3 random cards.",
+        "expansion": "diplomates-confidents"
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.0",
+        "fr": "Ajoutez les diplomates et les confidents au paquet. Gardez toutes les cartes. Les partenaires s’assoient face à face.",
+        "en": "Shuffle in the diplomats and confidants. Use the full deck. Partners sit opposite each other.",
+        "expansion": "diplomates-confidents"
+      }
+    ]
+  },
   "icon": "courtisans-icon.webp",
   "illustrations": [
     {
@@ -31,7 +112,7 @@
     "goal": "À la table de la reine, vous décidez quelles familles seront en faveur ou en disgrâce. Dans les domaines personnels, ce sont les membres de ces familles qui feront gagner ou perdre des points. À chaque tour, placez donc vos trois cartes en pensant à la fois à la cour, à votre domaine et à celui d’un adversaire. Les deux missions secrètes peuvent faire basculer le score final.",
     "setup": [
       "Déroulez la table de la reine. Mélangez les courtisans. À 2, 3 ou 4 joueurs, retirez respectivement 30, 18 ou 6 cartes au hasard sans les voir. À 5, gardez tout.",
-      "Distribuez trois courtisans et une mission de chaque couleur à chacun. Gardez ces cartes secrètes. Désignez un premier joueur."
+      "Distribuez trois courtisans et deux missions secrètes à chacun, une bleue et une blanche. Tirez le premier joueur au sort, puis jouez dans le sens horaire."
     ],
     "flow": "À tour de rôle, jouez toute votre main, puis piochez trois nouvelles cartes. Chaque pose change soit l’opinion de la reine, soit le domaine personnel qui marquera des points.",
     "turn": [
@@ -70,7 +151,7 @@
     "goal": "At the Queen’s table you influence which families will end up in favour or in disgrace. In each player’s domain, members of those same families will be worth positive or negative points. Each turn, use your three cards to shape the court, your own domain and an opponent’s. Your two secret missions can tip the final score in your favour.",
     "setup": [
       "Lay out the Queen’s table. Shuffle the courtiers. With 2, 3 or 4 players remove 30, 18 or 6 unseen cards respectively. With 5, use all of them.",
-      "Deal everyone three courtiers and one secret mission of each colour. Choose a starting player."
+      "Deal each player three courtiers and two secret missions, one blue and one white. Choose the first player at random, then play clockwise."
     ],
     "flow": "Take turns playing your whole hand and drawing three more. Each placement changes the Queen’s opinion or the collection someone will score.",
     "turn": [

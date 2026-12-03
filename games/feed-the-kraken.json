@@ -1,4 +1,257 @@
 {
+  "table": {
+    "choice": {
+      "fr": "Quelle traversée jouez-vous ?",
+      "en": "Which journey are you playing?",
+      "players": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "options": [
+        {
+          "id": "short",
+          "fr": "Traversée courte · conseillée pour débuter",
+          "en": "Quick journey · recommended for a first game",
+          "changes": [
+            {
+              "players": [
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "at": "setup.0",
+              "fr": "Prenez la carte courte. Placez le navire au sud, trois fouilles de cabine et deux sacrifices sur leurs emplacements. Préparez 19 cartes Navigation en retirant une jaune, une bleue Ivresse et les deux rouges qui donnent un pistolet.",
+              "en": "Use the quick map. Place the ship in the south and mark the three cabin searches and two Kraken spaces. Prepare 19 navigation cards by removing one yellow, one blue Drunk and both red Armed cards."
+            }
+          ]
+        },
+        {
+          "id": "long",
+          "fr": "Traversée longue",
+          "en": "Long journey",
+          "changes": []
+        }
+      ]
+    },
+    "changes": [
+      {
+        "players": [
+          5,
+          6,
+          7
+        ],
+        "at": "turn.0",
+        "fr": "Le capitaine désigne un lieutenant et un navigateur disponibles. Les autres joueurs choisissent secrètement combien de jetons Pistolet miser. Ouvrez les poings ensemble : avec 3 jetons ou plus, la mutinerie réussit.",
+        "en": "The captain appoints an eligible lieutenant and navigator. Everyone except the captain secretly commits gun tokens. Reveal together: the mutiny succeeds with at least 3 tokens."
+      },
+      {
+        "players": [
+          8,
+          9
+        ],
+        "at": "turn.0",
+        "fr": "Le capitaine désigne un lieutenant et un navigateur disponibles. Les autres joueurs choisissent secrètement combien de jetons Pistolet miser. Ouvrez les poings ensemble : avec 4 jetons ou plus, la mutinerie réussit.",
+        "en": "The captain appoints an eligible lieutenant and navigator. Everyone except the captain secretly commits gun tokens. Reveal together: the mutiny succeeds with at least 4 tokens."
+      },
+      {
+        "players": [
+          10,
+          11
+        ],
+        "at": "turn.0",
+        "fr": "Le capitaine désigne un lieutenant et un navigateur disponibles. Les autres joueurs choisissent secrètement combien de jetons Pistolet miser. Ouvrez les poings ensemble : avec 5 jetons ou plus, la mutinerie réussit.",
+        "en": "The captain appoints an eligible lieutenant and navigator. Everyone except the captain secretly commits gun tokens. Reveal together: the mutiny succeeds with at least 5 tokens."
+      },
+      {
+        "players": [
+          5,
+          6
+        ],
+        "at": "turn.4",
+        "fr": "Après une navigation, donnez le repos aux personnes suivantes : le navigateur. Libérez les précédentes. Un officier au repos ne peut pas être nommé lieutenant ou navigateur au prochain départ. Les pouvoirs de personnage se jouent au moment indiqué sur la carte.",
+        "en": "After navigation, give off-duty signs to the navigator. Release the previous holders. Anyone off duty cannot be nominated for lieutenant or navigator on the next departure. Character cards state when their powers can be used."
+      },
+      {
+        "players": [
+          7,
+          8
+        ],
+        "at": "turn.4",
+        "fr": "Après une navigation, donnez le repos aux personnes suivantes : le navigateur et le lieutenant. Libérez les précédentes. Un officier au repos ne peut pas être nommé lieutenant ou navigateur au prochain départ. Les pouvoirs de personnage se jouent au moment indiqué sur la carte.",
+        "en": "After navigation, give off-duty signs to the navigator and the lieutenant. Release the previous holders. Anyone off duty cannot be nominated for lieutenant or navigator on the next departure. Character cards state when their powers can be used."
+      },
+      {
+        "players": [
+          9,
+          10,
+          11
+        ],
+        "at": "turn.4",
+        "fr": "Après une navigation, donnez le repos aux personnes suivantes : les trois officiers. Libérez les précédentes. Un officier au repos ne peut pas être nommé lieutenant ou navigateur au prochain départ. Les pouvoirs de personnage se jouent au moment indiqué sur la carte.",
+        "en": "After navigation, give off-duty signs to all three officers. Release the previous holders. Anyone off duty cannot be nominated for lieutenant or navigator on the next departure. Character cards state when their powers can be used."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.1",
+        "fr": "Mélangez les cinq rituels et étalez-les face cachée. Mélangez trois marins et deux pirates. Retirez un rôle sans le regarder, puis ajoutez le chef du culte. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Shuffle the five rituals and lay them face down. Mix three sailors and two pirates. Set one role aside unseen, then add the cult leader. Deal roles secretly and give each player three gun tokens."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.1",
+        "fr": "Mélangez trois marins et deux pirates. Retirez un rôle sans le regarder, puis ajoutez le chef du culte. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Mix three sailors and two pirates. Set one role aside unseen, then add the cult leader. Deal roles secretly and give each player three gun tokens.",
+        "expansion": "sea-of-shadows"
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.1",
+        "fr": "Mélangez les cinq rituels et étalez-les face cachée. Préparez 3 marins, 2 pirates et un chef du culte. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Shuffle the five rituals and lay them face down. Prepare 3 sailors, 2 pirates and one cult leader. Deal roles secretly and give each player three gun tokens."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.1",
+        "fr": "Préparez 3 marins, 2 pirates et un chef du culte. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Prepare 3 sailors, 2 pirates and one cult leader. Deal roles secretly and give each player three gun tokens.",
+        "expansion": "sea-of-shadows"
+      },
+      {
+        "players": [
+          7
+        ],
+        "at": "setup.1",
+        "fr": "Mélangez les cinq rituels et étalez-les face cachée. Préparez 4 marins, 2 pirates et un chef du culte. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Shuffle the five rituals and lay them face down. Prepare 4 sailors, 2 pirates and one cult leader. Deal roles secretly and give each player three gun tokens."
+      },
+      {
+        "players": [
+          7
+        ],
+        "at": "setup.1",
+        "fr": "Préparez 4 marins, 2 pirates et un chef du culte. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Prepare 4 sailors, 2 pirates and one cult leader. Deal roles secretly and give each player three gun tokens.",
+        "expansion": "sea-of-shadows"
+      },
+      {
+        "players": [
+          8
+        ],
+        "at": "setup.1",
+        "fr": "Mélangez les cinq rituels et étalez-les face cachée. Préparez 4 marins, 3 pirates et un chef du culte. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Shuffle the five rituals and lay them face down. Prepare 4 sailors, 3 pirates and one cult leader. Deal roles secretly and give each player three gun tokens."
+      },
+      {
+        "players": [
+          8
+        ],
+        "at": "setup.1",
+        "fr": "Préparez 4 marins, 3 pirates et un chef du culte. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Prepare 4 sailors, 3 pirates and one cult leader. Deal roles secretly and give each player three gun tokens.",
+        "expansion": "sea-of-shadows"
+      },
+      {
+        "players": [
+          9
+        ],
+        "at": "setup.1",
+        "fr": "Mélangez les cinq rituels et étalez-les face cachée. Préparez 5 marins, 3 pirates et un chef du culte. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Shuffle the five rituals and lay them face down. Prepare 5 sailors, 3 pirates and one cult leader. Deal roles secretly and give each player three gun tokens."
+      },
+      {
+        "players": [
+          9
+        ],
+        "at": "setup.1",
+        "fr": "Préparez 5 marins, 3 pirates et un chef du culte. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Prepare 5 sailors, 3 pirates and one cult leader. Deal roles secretly and give each player three gun tokens.",
+        "expansion": "sea-of-shadows"
+      },
+      {
+        "players": [
+          10
+        ],
+        "at": "setup.1",
+        "fr": "Mélangez les cinq rituels et étalez-les face cachée. Préparez 5 marins, 4 pirates et un chef du culte. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Shuffle the five rituals and lay them face down. Prepare 5 sailors, 4 pirates and one cult leader. Deal roles secretly and give each player three gun tokens."
+      },
+      {
+        "players": [
+          10
+        ],
+        "at": "setup.1",
+        "fr": "Préparez 5 marins, 4 pirates et un chef du culte. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Prepare 5 sailors, 4 pirates and one cult leader. Deal roles secretly and give each player three gun tokens.",
+        "expansion": "sea-of-shadows"
+      },
+      {
+        "players": [
+          11
+        ],
+        "at": "setup.1",
+        "fr": "Mélangez les cinq rituels et étalez-les face cachée. Préparez 5 marins, 4 pirates et un chef du culte ainsi qu’un cultiste. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Shuffle the five rituals and lay them face down. Prepare 5 sailors, 4 pirates and one cult leader plus one cultist. Deal roles secretly and give each player three gun tokens."
+      },
+      {
+        "players": [
+          11
+        ],
+        "at": "setup.1",
+        "fr": "Préparez 5 marins, 4 pirates et un chef du culte ainsi qu’un cultiste. Distribuez les rôles en secret et donnez trois jetons Pistolet par personne.",
+        "en": "Prepare 5 sailors, 4 pirates and one cult leader plus one cultist. Deal roles secretly and give each player three gun tokens.",
+        "expansion": "sea-of-shadows"
+      },
+      {
+        "players": [
+          5,
+          6
+        ],
+        "at": "setup.0",
+        "fr": "Prenez la traversée courte. Placez le navire au sud et les jetons sur les cases indiquées. Préparez une carte de repos et 19 cartes Navigation. Retirez une jaune, une bleue Ivresse et les deux rouges qui donnent un pistolet.",
+        "en": "Use the short journey. Put the ship in the south and tokens on the marked spaces. Prepare one off-duty sign and 19 navigation cards. Remove one yellow, one blue Drunk and both red Armed cards."
+      },
+      {
+        "players": [
+          7,
+          8
+        ],
+        "at": "setup.0",
+        "fr": "Pour la traversée longue, placez le navire au sud et les jetons sur leurs cases. Mélangez les 23 cartes Navigation et préparez 2 cartes de repos.",
+        "en": "For the long journey, place the ship in the south and the tokens on their spaces. Shuffle all 23 navigation cards and set out 2 off-duty signs."
+      },
+      {
+        "players": [
+          9,
+          10,
+          11
+        ],
+        "at": "setup.0",
+        "fr": "Pour la traversée longue, placez le navire au sud et les jetons sur leurs cases. Mélangez les 23 cartes Navigation et préparez 3 cartes de repos.",
+        "en": "For the long journey, place the ship in the south and the tokens on their spaces. Shuffle all 23 navigation cards and set out 3 off-duty signs."
+      },
+      {
+        "players": [
+          11
+        ],
+        "at": "setup.2",
+        "fr": "À lire à voix haute. « Tout le monde ferme les yeux. Pirates, ouvrez les yeux et repérez vos alliés. Refermez les yeux. Tout le monde peut regarder. » Le cultiste et son chef commencent sans se connaître. Mélangez onze personnages, Capitaine inclus. Distribuez-les. Le Capitaine se révèle, prend le livre de bord et pioche un nouveau personnage secret.",
+        "en": "Read aloud. “Everyone close your eyes. Pirates, open your eyes and find your allies. Close your eyes again. Everyone may look.” The cultist and leader start without knowing each other. Deal eleven character cards including the Captain. The Captain reveals that card, takes the logbook and draws a new secret character."
+      }
+    ]
+  },
   "icon": "feed-the-kraken-icon.webp",
   "illustrations": [
     {
@@ -27,7 +280,7 @@
     "pitch": "Le capitaine promet de mettre le cap à l’est. Mais qui choisira vraiment la carte de navigation ?",
     "goal": "Tout l’équipage voyage sur le même navire, mais les destinations souhaitées sont secrètes. Les marins veulent atteindre le port bleu à l’est et les pirates le port rouge à l’ouest. Surveillez le cap choisi et les officiers qui l’ont fixé avant de leur confier à nouveau la barre. Le culte gagne si le navire atteint le Kraken au nord ou si son chef est sacrifié au monstre.",
     "setup": [
-      "Placez le navire au sud. À 5–6, utilisez la traversée courte et ses 19 cartes Navigation (retirez une jaune, une bleue Ivresse et les deux rouges qui donnent un pistolet). À partir de 7, jouez la longue traversée avec les 23 cartes. Posez les jetons d’action sur les cases correspondantes.",
+      "Placez le navire au sud. À 5–6, utilisez la traversée courte et ses 19 cartes Navigation (retirez une jaune, une bleue Ivresse et les deux rouges qui donnent un pistolet). À partir de 7, choisissez la traversée courte avec ces mêmes 19 cartes ou la longue avec les 23. Posez les jetons d’action sur les cases correspondantes.",
       "Disposez les cinq rituels mélangés face cachée. Chacun prend trois jetons Pistolet. À l’aide de la carte Équipage de votre effectif, distribuez en secret une faction par personne. À cinq, préparez trois marins et deux pirates, retirez-en un sans le regarder, puis ajoutez le chef du culte avant de distribuer.",
       "Fermez les yeux. Seuls les pirates regardent qui sont leurs alliés, puis tout le monde rouvre les yeux. Préparez autant de cartes Personnage que de joueurs en incluant Capitaine. Distribuez-les au hasard. La personne qui révèle Capitaine reçoit le livre de bord et pioche un nouveau personnage secret."
     ],
@@ -39,7 +292,7 @@
       "Suivez la flèche de la couleur révélée sur la case de départ. Résolvez d’abord le symbole de la case d’arrivée, puis celui de la carte Navigation. Une carte jaune déclenche un rituel tiré au hasard. Si le navire franchit la ligne de ravitaillement, les joueurs qui ont moins de trois jetons Pistolet complètent leur réserve jusqu’à trois.",
       "Remplacez les marqueurs de repos après la navigation. À 5–6, le navigateur se repose. À 7–8, le lieutenant aussi. À 9–11, les trois officiers se reposent. Le marqueur empêche d’être nommé lieutenant ou navigateur au prochain départ. Chacun peut révéler son personnage pour son pouvoir au moment indiqué sur la carte."
     ],
-    "end": "Dès que le navire arrive à une destination finale, son camp gagne, y compris ses membres déjà éliminés. Sur une case de sacrifice, le capitaine choisit une autre personne. Si c’est le chef du culte, le culte gagne immédiatement. Sinon, la personne quitte le jeu sans révéler sa faction et garde le silence.",
+    "end": "Le port bleu à l’est fait gagner les marins, le port rouge à l’ouest les pirates, et le Kraken au nord le culte. Les membres du camp gagnant partagent la victoire, même éliminés. Sur une case de sacrifice, le capitaine choisit une autre personne. Si c’est le chef du culte, le culte gagne immédiatement. Sinon, la victime quitte le jeu en silence sans révéler sa faction.",
     "faq": [
       [
         "Que se passe-t-il à égalité lors d’une mutinerie ?",
@@ -78,7 +331,7 @@
     "pitch": "The captain promised to head east. Who actually gets to choose the course?",
     "goal": "You share a ship, but your preferred destinations are secret. Sailors want the blue port to the east and Pirates want the red port to the west. Watch the course the ship takes and remember who set it before trusting them with the helm again. The Cult wins if the ship reaches the Kraken in the north or its leader is fed to the monster.",
     "setup": [
-      "Start the ship in the south. At 5–6 use the short map and 19 navigation cards: remove one yellow, one blue Drunk and both red Armed cards. At 7–11 use the long map and all 23 cards. Put the action tokens on their matching spaces.",
+      "Start the ship in the south. At 5–6 use the short map and 19 navigation cards: remove one yellow, one blue Drunk and both red Armed cards. At 7–11 choose either the short map with those same 19 cards or the long map with all 23. Put the action tokens on their matching spaces.",
       "Shuffle the five rituals face down. Give everyone three gun tokens. Use the Crew card for your count to deal secret factions. At five, prepare three Sailors and two Pirates, remove one unseen, then add the Cult Leader and deal.",
       "Everyone closes their eyes. Only Pirates look to identify each other, then everyone opens their eyes again. Prepare one character per player including the Captain card. Shuffle and deal. Whoever reveals Captain takes the logbook and draws a new secret character."
     ],
@@ -90,7 +343,7 @@
       "Follow the matching coloured arrow from the current space. Resolve the arrival space first and the navigation card’s symbol second. A yellow card triggers a random ritual. Crossing the supply line tops up anyone below three gun tokens to three.",
       "Replace the off-duty signs after navigation. At 5–6 the navigator rests, at 7–8 both lieutenant and navigator rest, and at 9–11 all three rest. A resting player cannot be appointed lieutenant or navigator for the next departure. Players may reveal their character to use its power at the time printed on the card."
     ],
-    "end": "Arriving at a final destination wins for its faction, including eliminated members. On a Feed the Kraken space, the captain must choose another player. Feeding the Cult Leader to the Kraken wins immediately for the Cult. Any other victim leaves play silently without revealing their faction.",
+    "end": "The blue port in the east wins for the Sailors, the red port in the west for the Pirates, and the Kraken in the north for the Cult. Eliminated members share their faction’s victory. On a sacrifice space, the Captain chooses someone else. Feeding the Cult Leader to the Kraken wins immediately for the Cult. Any other victim leaves play silently without revealing their faction.",
     "faq": [
       [
         "Who becomes captain if a successful mutiny is tied?",

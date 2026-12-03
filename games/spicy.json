@@ -1,4 +1,11 @@
 {
+  "table": {
+    "specialCards": {
+      "step": 1,
+      "fr": ["Quelles cartes Assaisonnement sont en jeu ?", "Exposez les trois trophées et les cartes Assaisonnement choisies près de la pioche. La dernière personne à avoir mangé épicé commence."],
+      "en": ["Which Spice It Up cards are in play?", "Place the three trophies and the chosen Spice It Up cards beside the deck. Whoever last ate spicy food starts."]
+    }
+  },
   "icon": "spicy-icon.webp",
   "illustrations": [
     {
@@ -43,6 +50,10 @@
       [
         "Que vaut un joker ?",
         "Un joker Épice valide toute épice mais aucune valeur. Un joker Puissance valide toute valeur mais aucune épice."
+      ],
+      [
+        "Que se passe-t-il si mon annonce est interdite, par exemple 6 après 7 ?",
+        "Reprenez votre carte et passez votre tour, ce qui vous fait piocher une carte. La pile et l’annonce précédente restent en place. Vous pouvez mentir sur une carte, mais votre annonce doit respecter la progression en cours."
       ]
     ],
     "reference": [
@@ -111,6 +122,10 @@
       [
         "How does a wild work?",
         "A spice wild matches any spice but no number. A number wild matches any number but no spice."
+      ],
+      [
+        "What if my announcement is illegal, such as calling 6 after 7?",
+        "Take the card back and pass, drawing one card. The pile and its previous claim stay in place. You can bluff about the card you put down, but your spoken claim must follow the current progression."
       ]
     ],
     "reference": [

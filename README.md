@@ -26,8 +26,11 @@ Make your changes on a new branch and open a pull request against `main`. Includ
 | `fr.specialRules`, `en.specialRules` | Optional rules with their conditions of use. Each entry contains a heading followed by one or more paragraphs. See Spicy for an example. |
 | `illustrations` | For each image, supply its filename, a caption in each available language and its position. For example, `turn.0` places an illustration after the first step of a turn. |
 | `expansions` | For each expansion, supply its ID, rules source and the instructions to add or replace when a player selects it. |
+| `table` | Optional setup questions for **My game**. Every guide gets a play aid. Add `changes` for instructions that depend on player count. Each entry specifies `players`, the step in `at` (for example `setup.0`), and the replacement in each guide language. See Rebel Princess for deals, Feed the Kraken for journey choices and Root for factions unlocked by expansions. |
 
 Include new images in `www/art/` in the same pull request. Use your own artwork or an image licensed for redistribution and include any required attribution. The [Skull King guide](games/skull-king.json) shows how to illustrate tricks. The [Faraway guide](games/faraway.json) shows how to add expansion rules.
+
+For a turn step that only applies at certain player counts, use `table.turnPlayers` as in Jungle Speed. Root lists each faction’s standard setup position in `order`. Its bilingual `steps` can depend on setup method, player count or the presence of another faction. Advanced setup follows the order in which players pick their factions.
 
 ## Check your contribution
 

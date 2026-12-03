@@ -64,6 +64,153 @@ test('Spicy separates optional cards and its edit button opens the current langu
   }
 });
 
+test('My game adapts to the group and opens fixed games without questions', async t => {
+  const page = await library(t);
+  async function configure(id, count) {
+    await page.goto('https://library.test/#'+id);
+    await page.getByRole('link',{name:'Préparer ma partie',exact:true}).click();
+    await page.getByLabel('Combien de joueurs ?').selectOption(String(count));
+  }
+  const start = () => page.getByRole('button',{name:'Afficher l’aide de partie'}).click();
+  await configure('rebel-princess',5);
+  await start();
+  await page.getByText(/distribuez-en 8 par personne/).waitFor();
+  await page.getByText(/15 demandes avant les effets de manche/).waitFor();
+  await page.reload();
+  await page.getByText(/distribuez-en 8 par personne/).waitFor();
+  await page.getByRole('link',{name:'Modifier les choix'}).click();
+  assert.equal(await page.getByLabel('Combien de joueurs ?').inputValue(),'5');
+  await page.getByLabel('Combien de joueurs ?').selectOption('3');
+  await start();
+  await page.getByText(/14 demandes avant les effets de manche/).waitFor();
+  await configure('root',2);
+  await page.getByLabel('Marquise de Chat').check();
+  await start();
+  await page.getByRole('alert').getByText(/une faction par joueur/).waitFor();
+  await page.getByLabel('Dynasties de la Canopée').check();
+  await start();
+  await page.getByText(/Posez le donjon dans un coin/).waitFor();
+  assert.doesNotMatch(await page.locator('.table-view').innerText(),/Vagabond|partisans de la bonne couleur/);
+  await configure('secret-hitler',8);
+  await start();
+  await page.getByText(/5 enveloppes libérales, 2 pour les fascistes/).waitFor();
+  await configure('feed-the-kraken',11);
+  await page.getByLabel('Quelle traversée jouez-vous ?').selectOption('short');
+  await start();
+  await page.getByText(/5 marins, 4 pirates et un chef du culte ainsi qu’un cultiste/).waitFor();
+  await page.getByText(/19 cartes Navigation/).waitFor();
+  await page.locator('[data-lang="en"]').click();
+  await page.getByText(/5 sailors, 4 pirates and one cult leader plus one cultist/).waitFor();
+  await page.goto('https://library.test/#puissance-4');
+  await page.getByRole('link',{name:'Set up my game',exact:true}).click();
+  await page.getByRole('heading',{name:'On your turn'}).waitFor();
+  assert.equal(await page.locator('.table-form').count(),0);
+});
+
+test('Agricola shows the board for each count and resolves both expansions at six', async t => {
+  const page = await library(t);
+  await page.addInitScript(()=>localStorage.setItem('expansion/agricola/cinq-six-joueurs','1'));
+  for (const [i,board] of [/bande de score étroite/,/bande de score étroite/,/ajoute quatre cases/,/ses six cases/,/cinquième ferme/,/face 6 visible/].entries()) {
+    await page.goto('https://library.test/#/table/agricola?players='+(i+1)+'&play=1');
+    await page.getByText(board).waitFor();
+  }
+  await page.locator('[data-lang="en"]').click();
+  await page.getByText(/under the 3-clay Fireplace/).waitFor();
+  await page.getByText(/4, 3, 2, 2, 2 and 1 cards/).waitFor();
+  await page.evaluate(()=>localStorage.setItem('expansion/agricola/fermiers-de-la-lande','1'));
+  await page.reload();
+  await page.getByText(/12 stacks of two/).waitFor();
+  await page.getByText(/other 13 cards/).waitFor();
+  assert.doesNotMatch(await page.locator('.table-view').innerText(),/under the 3-clay Fireplace|4, 3, 2, 2, 2 and 1 cards/);
+});
+
+test('Every published guide and game aid renders in both languages with the supported player counts', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/');
+  let total = 0;
+  for (const code of ['fr','en']) {
+    await page.locator('[data-lang="'+code+'"]').click();
+    total += await page.evaluate(async () => {
+      let checked = 0;
+      for (const game of games) {
+        const ids = (game.expansions || []).map(e=>e.id);
+        const packs = [[], ...ids.map(id=>[id])];
+        if (ids.length > 1) packs.push(ids);
+        for (const selection of packs) {
+          const active = new Set(selection);
+          owned.set(game.id,active);
+          guide(game);
+          const label = [game.id,lang,...selection].join('/');
+          if (!selection.length) await Promise.all([...app.querySelectorAll('img')].map(img=>img.decode()));
+          if (app.querySelectorAll('.rules section').length < 6 ||
+              app.querySelectorAll('.source').length !== selection.length+1) throw Error(label);
+          const counts = playersWithExpansions(game,active);
+          const table = game.table || {};
+          for (const n of Array.isArray(counts) ? counts : [counts,counts+1,counts+2,12]) {
+            const choices = table.choice?.players.includes(n) ? table.choice.options : [null];
+            for (const choice of choices) {
+              const params = new URLSearchParams({play:'1',players:String(n)});
+              if (choice) params.set('option',choice.id);
+              const factions = (table.factions || []).filter(f=>!f.expansion || active.has(f.expansion));
+              for (const f of factions.slice(0,n)) params.append('faction',f.id);
+              renderTable(game,params);
+              if (app.querySelectorAll('.table-view section').length < 3 ||
+                  /\bundefined\b|\[object Object\]/.test(app.textContent)) throw Error(label+' '+params);
+              checked++;
+            }
+          }
+        }
+      }
+      return checked;
+    });
+  }
+  t.diagnostic(total+' localized game aids checked');
+});
+
+test('Root orders only chosen factions and keeps advanced draft order on reload', async t => {
+  const page = await library(t);
+  await page.addInitScript(()=>{
+    for (const id of ['maraude','riviere','homeland']) localStorage.setItem('expansion/root/'+id,'1');
+  });
+  const setup = () => page.locator('section').filter({has:page.getByRole('heading',{name:'Installation des factions',exact:true})});
+  await page.goto('https://library.test/#/table/root?players=4&faction=vagabond&faction=alliance&faction=eyrie&faction=cats&play=1');
+  assert.deepEqual(await setup().locator('h3').allTextContents(),['1. Marquise de Chat','2. Dynasties de la Canopée','3. Alliance de la Forêt','4. Vagabond']);
+  assert.match(await setup().innerText(),/coin diagonalement opposé au donjon/);
+  assert.match(await setup().innerText(),/objet marqué R par ruine/);
+  await page.locator('[data-lang="en"]').click();
+  await page.getByText(/three supporters.*face down/i).waitFor();
+  await page.locator('[data-lang="fr"]').click();
+  await page.goto('https://library.test/#/table/root?players=3&faction=company&faction=cult&faction=eyrie&play=1');
+  assert.deepEqual(await setup().locator('h3').allTextContents(),['1. Dynasties de la Canopée','2. Culte des Lézards','3. Compagnie de la Rivière']);
+  assert.match(await setup().innerText(),/Canopée s’installe en premier/);
+  assert.doesNotMatch(await page.locator('.table-view').innerText(),/donjon|Vagabond|cartes Grenouille/i);
+  await page.getByRole('link',{name:'Modifier les choix'}).click();
+  await page.getByLabel('Comment installez-vous les factions ?').selectOption('draft');
+  for (const [i,id] of ['company','eyrie','cult'].entries()) await page.getByRole('combobox',{name:'Choix '+(i+1),exact:true}).selectOption(id);
+  await page.getByRole('button',{name:'Afficher l’aide de partie'}).click();
+  await setup().getByText(/deux clairières intermédiaires/).waitFor();
+  await page.reload();
+  assert.deepEqual(await setup().locator('h3').allTextContents(),['1. Compagnie de la Rivière','2. Dynasties de la Canopée','3. Culte des Lézards']);
+  await page.getByRole('link',{name:'Modifier les choix'}).click();
+  assert.equal(await page.getByRole('combobox',{name:'Choix 1',exact:true}).inputValue(),'company');
+  await page.getByLabel('Combien de joueurs ?').selectOption('2');
+  assert.equal(await page.locator('select[name=faction] option[value=company]').count(),0);
+  await page.goto('https://library.test/#/table/trio?players=3&play=1');
+  assert.doesNotMatch(await page.locator('.table-view').innerText(),/partenaire|équipe adverse|binôme/i);
+});
+
+test('The Jungle Speed expansion keeps two-hand scoring and only shows colour duels from four players', async t => {
+  const page = await library(t);
+  await page.addInitScript(()=>localStorage.setItem('expansion/jungle-speed/extension-80-cartes','1'));
+  await page.goto('https://library.test/#/table/jungle-speed?players=2&play=1');
+  await page.locator('[data-lang="en"]').click();
+  const aid = page.locator('.table-view');
+  assert.match(await aid.innerText(), /each player has emptied one hand/);
+  assert.doesNotMatch(await aid.innerText(), /match colours regardless of shape/);
+  await page.goto('https://library.test/#/table/jungle-speed?players=4&play=1');
+  await aid.getByText(/match colours regardless of shape/).waitFor();
+});
+
 test('Create a complete French guide and export its JSON', async t => {
   const page=await library(t);
   await page.goto('https://library.test/#/create');

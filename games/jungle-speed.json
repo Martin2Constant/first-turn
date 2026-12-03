@@ -1,4 +1,62 @@
 {
+  "table": {
+    "turnPlayers": {"3": [3], "4": [4, 5, 6, 7, 8, 9, 10]},
+    "changes": [
+      {
+        "players": [2],
+        "at": "end",
+        "expansion": "extension-80-cartes",
+        "fr": "Pour une main qui retourne sa dernière carte Flèches vers l’intérieur, saisissez le totem pour vider sa défausse. En cas d’échec, ou pour toute autre dernière carte Flèches, ramassez toutes les cartes visibles. Arrêtez la partie quand chacun a vidé une main ou quand un joueur a vidé les deux. Le moins de cartes restantes l’emporte.",
+        "en": "If a hand’s last card is Inward Arrows, grab the totem to clear that hand’s discard. If you miss, or its last card is any other Arrow, take all face-up cards. Stop when each player has emptied one hand or one player has emptied both. The player with fewer cards left wins."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.0",
+        "fr": "Retirez les flèches de couleur. Préparez quatre réserves, une par main. Placez le totem au centre.",
+        "en": "Remove the coloured arrows. Make four draw piles, one per hand. Put the totem in the centre."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "flow",
+        "fr": "Jouez dans l’ordre droite A, droite B, gauche A, gauche B. Seules les mains en duel peuvent saisir le totem. Les deux mains d’une même personne ne s’affrontent pas.",
+        "en": "Play right hand A, right hand B, left hand A, left hand B. Only the hands involved in a duel may grab the totem. Your own hands never duel each other."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "end",
+        "fr": "Arrêtez dès que chacun a vidé une main ou qu’une personne a vidé les deux. Comptez les cartes restantes : le plus petit total gagne.",
+        "en": "Stop once each player has emptied one hand or one player has emptied both. Whoever has fewer cards left wins."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.0",
+        "fr": "Retirez les flèches de couleur. Placez le totem au centre et distribuez les cartes en trois réserves face cachée.",
+        "en": "Remove the coloured arrows. Put the totem in the centre and deal three face-down piles."
+      },
+      {
+        "players": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "at": "setup.0",
+        "fr": "Gardez les cartes Flèches de couleur dans le paquet. Placez le totem au centre et distribuez les cartes aussi équitablement que possible.",
+        "en": "Keep the coloured arrows in the deck. Place the totem in the centre and deal as evenly as possible."
+      }
+    ]
+  },
   "icon": "jungle-speed-icon.webp",
   "illustrations": [
     {
@@ -30,7 +88,7 @@
     "goal": "Débarrassez-vous de toutes vos cartes, réserve cachée et défausse visible comprises. Dès que votre dessin correspond à celui d’un adversaire, attrapez le totem avant lui pour lui donner votre défausse. Les symboles se ressemblent et les flèches de couleur changent ce qu’il faut comparer. Une main trop rapide peut vous faire ramasser les cartes de toute la table.",
     "setup": [
       "Posez le totem à portée de tous. À deux ou trois, retirez les flèches de couleur. Mélangez et distribuez les cartes face cachée aussi équitablement que possible.",
-      "Chacun garde sa réserve devant soi et laisse un espace pour sa défausse. Les cartes placées sous le totem forment le pot."
+      "Gardez chacun une pioche de même taille, face cachée. Glissez les cartes excédentaires sous le totem pour former le pot de départ. Laissez devant chaque pioche une place pour sa défausse face visible."
     ],
     "flow": "Dans le sens horaire, chacun retourne une carte sur sa propre défausse. Toutes les cartes du dessus restent actives, même si elles ont été révélées plusieurs tours auparavant.",
     "turn": [
@@ -71,7 +129,7 @@
     "goal": "Be the first to empty both your face-down supply and your face-up pile. When your symbol matches an opponent’s, grab the totem first to give them your pile. The symbols look deceptively similar, and the coloured arrows change what counts as a match. A mistaken grab can leave you holding everyone’s cards.",
     "setup": [
       "Put the totem within everyone’s reach. At two or three, remove coloured arrows. Shuffle and deal the cards face down as evenly as possible.",
-      "Keep your own supply and leave space for your face-up pile. Cards under the totem form the pot."
+      "Give each draw pile the same number of face-down cards. Put any leftover cards under the totem to start the pot. Leave room for a face-up discard pile in front of each draw pile."
     ],
     "flow": "Take turns clockwise flipping one card onto your own pile. All top cards remain live, even if they appeared several turns earlier.",
     "turn": [

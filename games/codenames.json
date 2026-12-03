@@ -1,4 +1,56 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          2
+        ],
+        "at": "end",
+        "fr": "Vous gagnez ensemble si vous trouvez tous vos agents en premier. Comptez les agents adverses encore à poser pour votre score. Si tous les agents adverses sont recouverts ou si vous désignez l’assassin, vous perdez ensemble.",
+        "en": "Win together by finding all your agents first. Score one point per opposing agent tile still unused. You both lose if all opposing agents are covered or if you pick the assassin."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.0",
+        "fr": "L’un donne les indices et l’autre devine. Vous jouez ensemble contre le jeu. Disposez 25 mots en carré de 5 × 5.",
+        "en": "One player gives clues and the other guesses. You play together against the game. Lay out 25 words in a 5 × 5 grid."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.0",
+        "fr": "Choisissez deux espions adverses. La troisième personne devine à tour de rôle pour les deux camps. Disposez 25 mots en carré de 5 × 5.",
+        "en": "Choose two opposing spymasters. The third player guesses for each side in turn. Lay out 25 words in a 5 × 5 grid."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "flow",
+        "fr": "Choisissez la couleur qui commence sur la clé. Après chaque tour de votre équipe, l’espion couvre un agent adverse encore visible de son choix. Trouvez vos agents avant que toutes les cases adverses soient couvertes.",
+        "en": "Take the starting colour on the key. After each of your turns the spymaster covers one remaining opposing agent of their choice. Find all your agents before all opposing agents are covered."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "flow",
+        "fr": "Les deux espions alternent leurs indices. La personne qui devine joue pour l’équipe active et essaie de trouver ses agents.",
+        "en": "The two spymasters alternate clues. The guesser plays for the active side and tries to find its agents."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.1",
+        "fr": "Seul l’espion regarde la clé sur son support. Votre équipe prend la couleur des lumières sur le bord et la tuile Agent double de cette couleur. Cachez la clé au joueur qui devine. Vous avez neuf mots à trouver. Disposez aussi huit agents adverses, sept neutres et l’assassin.",
+        "en": "Only the spymaster looks at the key. Take the colour of its edge lights and turn the double agent to that side. Keep the key hidden from the guesser. You have nine words to find. Also set out eight opposing agents, seven bystanders and the assassin."
+      }
+    ]
+  },
   "icon": "codenames-icon.webp",
   "illustrations": [
     {

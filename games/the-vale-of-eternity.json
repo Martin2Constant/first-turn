@@ -1,4 +1,32 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          2
+        ],
+        "at": "flow",
+        "fr": "À chaque manche, révélez 4 créatures pour la chasse. Réservez-en une chacun dans le sens horaire, puis une dans l’ordre inverse. Enchaînez les phases d’actions et de résolution.",
+        "en": "Reveal 4 creatures for each hunt. Each player reserves one clockwise and another in reverse order. Continue with actions and resolution."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "flow",
+        "fr": "À chaque manche, révélez 6 créatures pour la chasse. Réservez-en une chacun dans le sens horaire, puis une dans l’ordre inverse. Enchaînez les phases d’actions et de résolution.",
+        "en": "Reveal 6 creatures for each hunt. Each player reserves one clockwise and another in reverse order. Continue with actions and resolution."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "flow",
+        "fr": "À chaque manche, révélez 8 créatures pour la chasse. Réservez-en une chacun dans le sens horaire, puis une dans l’ordre inverse. Enchaînez les phases d’actions et de résolution.",
+        "en": "Reveal 8 creatures for each hunt. Each player reserves one clockwise and another in reverse order. Continue with actions and resolution."
+      }
+    ]
+  },
   "icon": "the-vale-of-eternity-icon.webp",
   "illustrations": [
     {
@@ -47,6 +75,10 @@
       [
         "Puis-je garder une carte apprivoisée pour plus tard ?",
         "Oui. Votre main est sans limite. Seules les créatures déjà invoquées occupent vos emplacements."
+      ],
+      [
+        "Puis-je invoquer une créature si je peux payer mais que son effet immédiat est impossible ?",
+        "Vous devez pouvoir résoudre tout son effet immédiat. Par exemple, si la carte impose de défausser une créature Eau en jeu et que personne n’en possède, gardez la carte en main. Un effet qui « rappelle » une créature la rend à la main de son propriétaire. Si aucune cible n’est précisée, la créature se rappelle elle-même."
       ]
     ],
     "reference": [
@@ -86,6 +118,10 @@
       [
         "Can I keep a tamed creature for later?",
         "Yes. Your hand has no limit. Only summoned creatures occupy slots."
+      ],
+      [
+        "May I summon a creature if I can pay for it but cannot resolve its instant effect?",
+        "You must be able to resolve the entire instant effect. For example, if it requires a summoned Water creature to be discarded and nobody has one, keep the card in hand. An effect that says “recover” returns a summoned creature to its owner’s hand. If no target is named, the creature recovers itself."
       ]
     ],
     "reference": [

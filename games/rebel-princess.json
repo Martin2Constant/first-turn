@@ -1,4 +1,105 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          4,
+          6
+        ],
+        "at": "end",
+        "fr": "Après chaque manche, additionnez les demandes des deux partenaires. Au terme des cinq manches, le binôme ayant le plus petit total gagne. À égalité entre équipes, celle qui a fini le plus de manches avec le plus petit total de demandes gagne. Si l’égalité persiste, partagez la victoire.",
+        "en": "After each round, add both partners’ proposals together. The team with the lowest total after five rounds wins. Tied teams compare how many rounds each finished with the fewest proposals. If still tied, they share victory.",
+        "expansion": "rebel-princess-2"
+      },
+      {
+        "players": [
+          3,
+          5
+        ],
+        "at": "end",
+        "fr": "Après cinq manches, comparez les scores individuels. Le plus petit total de demandes gagne. Départagez les ex æquo au nombre de manches à zéro demande, puis partagez la victoire si nécessaire.",
+        "en": "After five rounds, compare individual scores. Fewest proposals wins. Break ties by most zero-proposal rounds, then share victory if still tied.",
+        "expansion": "rebel-princess-2"
+      },
+      {
+        "players": [
+          3,
+          5
+        ],
+        "expansion": "rebel-princess-2",
+        "at": "setup.1",
+        "fr": "Écartez les cartes réservées aux équipes. Mélangez les nouvelles princesses et journées avec les anciennes. Donnez deux personnages à chacun et gardez-en un. Préparez cinq journées et suivez leurs échanges.",
+        "en": "Set aside team-only cards. Combine the old and new princesses and rounds. Deal two characters to each person and keep one. Prepare five rounds and follow their exchange instructions."
+      },
+      {
+        "players": [
+          4,
+          6
+        ],
+        "expansion": "rebel-princess-2",
+        "at": "setup.1",
+        "fr": "Formez des binômes en alternant les équipes autour de la table. Mélangez les nouvelles princesses et journées avec les anciennes. Donnez deux personnages à chacun et gardez-en un. Préparez cinq journées et suivez leurs échanges.",
+        "en": "Form pairs and alternate teams around the table. Combine the old and new princesses and rounds. Deal two characters to each person and keep one. Prepare five rounds and follow their exchange instructions."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.0",
+        "fr": "Retirez les 1, 11 et 12 dans chaque famille (2–10). Mélangez les 36 cartes et distribuez-en 12 par personne.",
+        "en": "Remove the 1s, 11s and 12s in each suit (2–10). Shuffle the 36 cards and deal 12 to each player."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.0",
+        "fr": "Retirez les 11 et 12 dans chaque famille (1–10). Mélangez les 40 cartes et distribuez-en 10 par personne.",
+        "en": "Remove the 11s and 12s in each suit (1–10). Shuffle the 40 cards and deal 10 to each player."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.0",
+        "fr": "Retirez les 11 et 12 dans chaque famille (1–10). Mélangez les 40 cartes et distribuez-en 8 par personne.",
+        "en": "Remove the 11s and 12s in each suit (1–10). Shuffle the 40 cards and deal 8 to each player."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.0",
+        "fr": "Gardez toutes les cartes dans chaque famille (1–12). Mélangez les 48 cartes et distribuez-en 8 par personne.",
+        "en": "Use all the cards in each suit (1–12). Shuffle the 48 cards and deal 8 to each player."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "turn.2",
+        "fr": "Comptez une demande par Prince ramassé et cinq pour la Grenouille (8 des Animaux). Votre paquet contient 9 Princes. Avec la Grenouille, cela fait 14 demandes avant les effets de manche. Si votre boîte indique la règle « Rebel of the Ball », ramasser personnellement tous les Princes et la Grenouille vous donne −10 pour la manche, même si la carte Manche modifie les points.",
+        "en": "Score one proposal per Prince you took and five for the Frog (8 of Pets). Your deck has 9 Princes. With the Frog, that makes 14 proposals before round effects. If your edition includes Rebel of the Ball, personally taking every Prince and the Frog scores −10 for the round, even if the round card changes scoring."
+      },
+      {
+        "players": [
+          4,
+          5
+        ],
+        "at": "turn.2",
+        "fr": "Comptez une demande par Prince ramassé et cinq pour la Grenouille (8 des Animaux). Votre paquet contient 10 Princes. Avec la Grenouille, cela fait 15 demandes avant les effets de manche. Si votre boîte indique la règle « Rebel of the Ball », ramasser personnellement tous les Princes et la Grenouille vous donne −10 pour la manche, même si la carte Manche modifie les points.",
+        "en": "Score one proposal per Prince you took and five for the Frog (8 of Pets). Your deck has 10 Princes. With the Frog, that makes 15 proposals before round effects. If your edition includes Rebel of the Ball, personally taking every Prince and the Frog scores −10 for the round, even if the round card changes scoring."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "turn.2",
+        "fr": "Comptez une demande par Prince ramassé et cinq pour la Grenouille (8 des Animaux). Votre paquet contient 12 Princes. Avec la Grenouille, cela fait 17 demandes avant les effets de manche. Si votre boîte indique la règle « Rebel of the Ball », ramasser personnellement tous les Princes et la Grenouille vous donne −10 pour la manche, même si la carte Manche modifie les points.",
+        "en": "Score one proposal per Prince you took and five for the Frog (8 of Pets). Your deck has 12 Princes. With the Frog, that makes 17 proposals before round effects. If your edition includes Rebel of the Ball, personally taking every Prince and the Frog scores −10 for the round, even if the round card changes scoring."
+      }
+    ]
+  },
     "icon": "rebel-princess-icon.webp",
     "illustrations": [
         {
@@ -29,9 +130,9 @@
         ],
         "flow": "Au début de chaque manche, lisez sa règle spéciale : elle prime sur la règle habituelle. Échangez simultanément les cartes indiquées avant de regarder ce que vous recevez. Votre pouvoir de princesse est disponible une fois par manche.",
         "turn": [
-            "La personne qui ouvre joue une carte. Dans le sens horaire, fournissez la famille demandée si possible ; sinon, défaussez n’importe quelle autre famille.",
+            "Ouvrez le pli avec une carte. Vous ne pouvez ouvrir avec un Prince que si un Prince a déjà été défaussé faute de pouvoir fournir dans cette manche, ou s’il ne vous reste que des Princes. La Grenouille ne débloque pas les Princes. Dans le sens horaire, fournissez la famille demandée si possible, sinon jouez une carte de votre choix.",
             "La plus forte valeur dans la famille demandée ramasse le pli et ouvre le suivant. Un Prince défaussé sur une autre famille peut donc vous donner un point sans remporter le pli.",
-            "À la fin de la main, chaque Prince ramassé vaut une demande. Le 8 des Animaux (la Grenouille) en vaut cinq. La somme totale vaut 17 (6 joueurs) ou 15 (moins de 6 joueurs). Si un joueur récolte tous les princes ET la Grenouille, il obtient -10 points au lieu de 17/15 points.",
+            "Comptez une demande par Prince ramassé et cinq pour la Grenouille (8 des Animaux). Avant les effets de manche, cela représente 14 demandes à trois, 15 à quatre ou cinq, et 17 à six. Si votre boîte indique la règle « Rebel of the Ball », ramasser personnellement tous les Princes et la Grenouille vous donne −10 pour la manche, même si la carte Manche modifie les points.",
             "Notez les totaux, redistribuez les cartes et réactivez les princesses.",
             "Le gagnant du dernier pli ouvre la manche suivante."
         ],
@@ -81,9 +182,9 @@
         ],
         "flow": "Reveal the round rule before playing. It overrides the usual rules. Pass the indicated cards simultaneously before looking at incoming cards. You may use your princess power once per round.",
         "turn": [
-            "Lead one card. Continuing clockwise, follow the led suit if able. Otherwise discard any suit.",
+            "Lead one card. You may lead a Prince only after someone has discarded a Prince because they could not follow suit this round, or when your hand contains only Princes. The Frog does not unlock Princes. Going clockwise, follow the led suit if possible. Otherwise play any card.",
             "Highest card in the led suit takes the trick and leads next. A Prince discarded onto a different suit can give someone a point without winning the trick.",
-            "At hand end, count one proposal per Prince taken and five for the Frog, the 8 of Pets. The total sum across player should be 17 (6 players) or 15 (less than 6 players). If someone has all the princes AND the Frog, they are the Rebel of the Ball and get -10 points instead of 17/15 points.",
+            "Score one proposal per Prince you took and five for the Frog (8 of Pets). Before round effects, the total is 14 at three players, 15 at four or five and 17 at six. If your edition includes Rebel of the Ball, personally taking every Prince and the Frog scores −10 for the round, even if the round card changes scoring.",
             "Record scores, shuffle, redeal and refresh powers.",
             "The winner of the last trick opens the next round."
         ],
@@ -133,7 +234,7 @@
                 ],
                 "replace": {
                     "setup.1": "Mélangez les nouvelles princesses et journées avec les anciennes. À quatre ou six, formez des binômes en alternant les équipes autour de la table. Aux autres effectifs, écartez les cartes réservées aux équipes. Donnez deux personnages à chacun, gardez-en un. Préparez cinq journées et suivez leurs échanges.",
-                    "end": "À quatre ou six, additionnez les demandes des deux partenaires à chaque manche. Après cinq manches, le plus petit total d’équipe gagne. Aux autres effectifs, comparez les totaux individuels : le plus petit gagne. À égalité individuelle, départagez par le nombre de manches à zéro, puis partagez la victoire."
+                    "end": "À quatre ou six, additionnez les demandes des deux partenaires à chaque manche. Après cinq manches, le plus petit total d’équipe gagne. À égalité entre équipes, celle qui a fini le plus de manches avec le plus petit total de demandes gagne. Si l’égalité persiste, partagez la victoire. Aux autres effectifs, comparez les totaux individuels : le plus petit gagne. À égalité individuelle, départagez par le nombre de manches à zéro, puis partagez la victoire."
                 }
             },
             "en": {
@@ -143,7 +244,7 @@
                 ],
                 "replace": {
                     "setup.1": "Mix the new princesses and round cards with the original ones. At four or six, form pairs and alternate teams around the table. At other counts, set team-only cards aside. Deal two characters each and keep one. Prepare five round cards and follow their exchange instructions.",
-                    "end": "At four or six, add the two partners’ proposals each round. After five rounds the team with the lowest total wins. At other counts compare individual totals: lowest wins. Break individual ties by most zero-proposal rounds, then share victory."
+                    "end": "At four or six, add the two partners’ proposals each round. After five rounds the team with the lowest total wins. Tied teams compare how many rounds each finished with the fewest proposals. If still tied, they share victory. At other counts compare individual totals: lowest wins. Break individual ties by most zero-proposal rounds, then share victory."
                 }
             }
         }

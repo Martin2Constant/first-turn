@@ -1,4 +1,56 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.1",
+        "fr": "Révélez 3 régions au centre. Prévoyez une rangée de huit cartes par joueur.",
+        "en": "Reveal 3 regions in the centre. Leave room for eight cards in front of each player."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.1",
+        "fr": "Révélez 4 régions au centre. Prévoyez une rangée de huit cartes par joueur.",
+        "en": "Reveal 4 regions in the centre. Leave room for eight cards in front of each player."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.1",
+        "fr": "Révélez 5 régions au centre. Prévoyez une rangée de huit cartes par joueur.",
+        "en": "Reveal 5 regions in the centre. Leave room for eight cards in front of each player."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.1",
+        "fr": "Révélez 6 régions au centre. Prévoyez une rangée de huit cartes par joueur.",
+        "en": "Reveal 6 regions in the centre. Leave room for eight cards in front of each player."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.1",
+        "fr": "Révélez 7 régions au centre. Prévoyez une rangée de huit cartes par joueur.",
+        "en": "Reveal 7 regions in the centre. Leave room for eight cards in front of each player."
+      },
+      {
+        "players": [
+          7
+        ],
+        "at": "setup.1",
+        "fr": "Révélez 8 régions au centre. Prévoyez une rangée de huit cartes par joueur.",
+        "en": "Reveal 8 regions in the centre. Leave room for eight cards in front of each player."
+      }
+    ]
+  },
   "icon": "faraway-icon.webp",
   "illustrations": [
     {
@@ -37,7 +89,7 @@
     "flow": "Pendant huit tours, tout le monde ajoute simultanément une région à droite de son parcours. Son numéro détermine à la fois l’accès à un sanctuaire et la priorité pour choisir la prochaine carte.",
     "turn": [
       "Choisissez une région de votre main face cachée, puis révélez ensemble. Dès la deuxième pose, si son numéro dépasse celui de votre région précédente, piochez un sanctuaire plus un par indice visible chez vous, nouvelle région comprise.",
-      "Du plus petit numéro joué au plus grand, prenez une région du centre, puis gardez un seul des sanctuaires proposés. Remettez les autres sous leur pioche. Renouvelez toute l’offre pour le prochain tour. Au huitième, gardez encore votre sanctuaire éventuel mais ne reprenez pas de région."
+      "Du plus petit numéro joué au plus grand, prenez une région du centre, puis gardez un seul des sanctuaires proposés. Remettez les autres sous leur pioche. Quand tout le monde a choisi, écartez du jeu la région restée au centre. Pour la prochaine offre, révélez une région de plus que le nombre de joueurs. Au huitième, gardez encore votre sanctuaire éventuel mais ne reprenez pas de région."
     ],
     "end": "Cachez les huit régions, laissez les sanctuaires visibles et retournez les régions une à une depuis la droite. À chaque quête, comptez seulement les cartes déjà visibles, région en cours comprise. Terminez par les sanctuaires. À égalité de renommée, la plus petite région des personnes à égalité départage.",
     "faq": [
@@ -75,7 +127,7 @@
     "flow": "For eight rounds everyone adds a region to the right of their row. Its number controls both sanctuary access and priority for the next draft.",
     "turn": [
       "Choose a region from hand face down and reveal together. From the second placement onwards, if your new number exceeds your previous one, draw one sanctuary plus one per visible clue you own, including on the new region.",
-      "In ascending order of numbers just played, take one region from the common offer, then keep one of the sanctuaries you drew. Put the others under their deck. Refresh the entire offer for the next round. In round eight you may still keep a sanctuary but take no new region."
+      "In ascending order of numbers just played, take one region from the common offer, then keep one of the sanctuaries you drew. Put the others under their deck. After everyone has chosen, remove the leftover region from the game. Reveal one region per player plus one for the next offer. In round eight you may still keep a sanctuary but take no new region."
     ],
     "end": "Turn your eight regions face down and leave sanctuaries visible. Reveal regions one at a time from the right. Score each using only visible cards, including itself. Score sanctuaries last. Tied for most fame? The tied player with the lowest-numbered region wins.",
     "faq": [

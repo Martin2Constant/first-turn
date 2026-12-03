@@ -1,4 +1,529 @@
 {
+  "table": {
+    "setupCards": "maraude",
+    "changes": [
+      {
+        "players": [
+          2
+        ],
+        "at": "end",
+        "fr": "À deux factions, la première à atteindre 30 points gagne immédiatement.",
+        "en": "With two factions, the first to reach 30 points wins immediately."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.0",
+        "fr": "À deux joueurs sans automate, retirez les quatre cartes Domination. Marquise et Canopée forment une paire conseillée avec la boîte de base. Sur la carte Hiver, attribuez les couleurs de clairière au hasard.",
+        "en": "With two players and no bots, remove the four dominance cards. Cats and Eyrie make a good base-box pairing. On the winter map, assign clearing suits at random."
+      },
+      {
+        "players": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "at": "setup.0",
+        "fr": "Gardez les cartes Domination dans le paquet commun. Sur la carte Hiver, attribuez les couleurs de clairière au hasard.",
+        "en": "Leave the dominance cards in the shared deck. On the winter map, assign clearing suits at random."
+      },
+      {
+        "players": [
+          1
+        ],
+        "at": "setup.0",
+        "fr": "Installez aussi au moins un automate adverse selon sa fiche. Cochez uniquement votre faction humaine. Sur la carte Hiver, attribuez les couleurs de clairière au hasard.",
+        "en": "Set up at least one opposing bot using its board. Select only your human faction. On the winter map, assign clearing suits at random."
+      }
+    ],
+    "factions": [
+      {
+        "id": "cats",
+        "turnReference": 2,
+        "turn": 0,
+        "fr": [
+          "Marquise de Chat",
+          "Posez le donjon dans un coin. Placez un guerrier partout sauf dans le coin opposé. Répartissez scierie, atelier et recruteur dans la clairière du donjon ou ses voisines."
+        ],
+        "en": [
+          "Marquise de Cat",
+          "Place the keep in a corner and one warrior in every clearing except the opposite corner. Place one sawmill, workshop and recruiter in the keep clearing or its neighbours."
+        ],
+        "order": 1,
+        "steps": [
+          {
+            "mode": "standard",
+            "fr": "Préparez 25 guerriers et 8 jetons Bois. Posez le donjon dans un coin de votre choix.",
+            "en": "Set aside 25 warriors and eight wood tokens. Place the keep in a corner you choose."
+          },
+          {
+            "mode": "standard",
+            "fr": "Posez un guerrier dans chaque clairière sauf le coin diagonalement opposé au donjon. Répartissez une scierie, un atelier et un recruteur sur des emplacements libres du donjon ou des clairières qui le touchent.",
+            "en": "Put one warrior in each clearing except the diagonally opposite corner. Place a sawmill, workshop and recruiter in free building slots in the keep clearing or its neighbours."
+          },
+          {
+            "mode": "draft",
+            "fr": "Choisissez trois foyers formant un groupe relié. Posez deux guerriers dans chacun et un dans chaque autre clairière où le placement est permis.",
+            "en": "Choose three connected homelands. Place two warriors in each and one in every other clearing where placement is allowed."
+          },
+          {
+            "mode": "draft",
+            "fr": "Posez le donjon dans un de ces foyers, si possible loin du contact d’un foyer ennemi. Répartissez scierie, atelier et recruteur à raison d’un bâtiment par foyer.",
+            "en": "Put the keep in one of these homelands, avoiding adjacency to enemy homelands if possible. Place a sawmill, workshop and recruiter, one per homeland."
+          },
+          {
+            "fr": "Remplissez vos trois pistes avec les bâtiments restants, en laissant la première case de chaque piste visible. Le bois reste dans votre réserve jusqu’à l’Aurore.",
+            "en": "Fill the three tracks with your remaining buildings, leaving the first space of each exposed. Your wood stays in supply until Birdsong."
+          }
+        ],
+        "militant": true
+      },
+      {
+        "id": "eyrie",
+        "turnReference": 3,
+        "turn": 1,
+        "fr": [
+          "Dynasties de la Canopée",
+          "Placez six guerriers et un perchoir dans le coin opposé au donjon, ou dans un coin de votre choix sans Marquise. Choisissez un dirigeant et installez ses deux vizirs."
+        ],
+        "en": [
+          "Eyrie Dynasties",
+          "Put six warriors and a roost opposite the keep, or in any corner if the cats are absent. Choose a leader and place the two viziers in the indicated columns."
+        ],
+        "order": 2,
+        "steps": [
+          {
+            "mode": "standard",
+            "with": "cats",
+            "fr": "Choisissez le coin diagonalement opposé au donjon. Installez-y un perchoir et six guerriers. Gardez le reste de vos vingt guerriers en réserve.",
+            "en": "Choose the corner diagonally opposite the keep. Place one roost and six warriors there. Keep the rest of your twenty warriors in supply."
+          },
+          {
+            "mode": "standard",
+            "without": "cats",
+            "fr": "La Canopée s’installe en premier. Choisissez un coin et placez-y un perchoir et six guerriers. Gardez les autres guerriers en réserve.",
+            "en": "The Eyrie sets up first. Choose a corner and place one roost and six warriors there. Keep the remaining warriors in supply."
+          },
+          {
+            "mode": "draft",
+            "fr": "Choisissez un foyer en bord de carte avec, si possible, au moins deux clairières intermédiaires jusqu’aux foyers ennemis. Posez-y six guerriers et un perchoir.",
+            "en": "Choose an edge homeland with at least two clearings between it and enemy homelands if possible. Place six warriors and one roost there."
+          },
+          {
+            "fr": "Choisissez un dirigeant parmi les quatre. Glissez les deux Vizirs loyaux dans les colonnes du Décret indiquées par ce dirigeant, symbole Oiseau visible. Gardez les trois autres dirigeants à côté du plateau.",
+            "en": "Choose one of the four leaders. Tuck the two Loyal Viziers into the Decree columns shown on that leader, with the bird symbols visible. Keep the other leaders nearby."
+          },
+          {
+            "fr": "Rangez les six perchoirs restants de droite à gauche sur la piste. La case de gauche reste visible pour le premier décompte.",
+            "en": "Fill the roost track from right to left with the six remaining roosts. Leave the leftmost space exposed for scoring."
+          }
+        ],
+        "militant": true
+      },
+      {
+        "id": "alliance",
+        "turnReference": 4,
+        "turn": 2,
+        "fr": [
+          "Alliance de la Forêt",
+          "Commencez sans pièce sur la carte. Piochez trois partisans et gardez-les à part de votre main."
+        ],
+        "en": [
+          "Woodland Alliance",
+          "Start with no pieces on the map. Draw three supporters and keep them separate from your hand."
+        ],
+        "order": 3,
+        "steps": [
+          {
+            "fr": "Laissez la carte vide de pièces de l’Alliance. Gardez les dix guerriers en réserve. Sur votre plateau, placez chaque base sur la case de sa couleur et remplissez la piste avec les dix jetons Sympathie.",
+            "en": "Start with no Alliance pieces on the map and ten warriors in supply. Put each base on its matching space and fill the sympathy track with all ten tokens."
+          },
+          {
+            "fr": "Piochez trois cartes pour la pile des partisans. Gardez-les face cachée sur votre plateau, séparément de votre main. Vous les utiliserez notamment pour poser votre première sympathie.",
+            "en": "Draw three supporters. Keep them face down on the board, separate from your hand. You can spend them to spread your first sympathy."
+          }
+        ]
+      },
+      {
+        "id": "vagabond",
+        "turnReference": 5,
+        "turn": 3,
+        "fr": [
+          "Vagabond",
+          "Choisissez un personnage et ses objets de départ. Placez votre pion dans une forêt et exposez trois quêtes."
+        ],
+        "en": [
+          "Vagabond",
+          "Choose a character and its starting items. Put your pawn in a forest and reveal three quests."
+        ],
+        "order": 4,
+        "steps": [
+          {
+            "mode": "standard",
+            "fr": "Choisissez un personnage et placez le pion Vagabond dans une forêt.",
+            "en": "Choose a character and place your pawn in a forest."
+          },
+          {
+            "mode": "draft",
+            "fr": "Prenez le personnage associé à votre carte Installation. Posez son pion dans une forêt.",
+            "en": "Take the character paired with your setup card and put its pawn in a forest."
+          },
+          {
+            "fr": "Prenez les objets marqués S indiqués par votre personnage. Posez thé, pièces et sacs sur leurs pistes, les autres objets dans la sacoche, tous face visible. Placez sur Indifférent le marqueur de chaque faction adverse autre qu’un Vagabond.",
+            "en": "Collect the S items shown on your character. Place tea, coins and bags on their tracks and other items in your satchel, all face up. Set each non-Vagabond opponent’s relationship to Indifferent."
+          },
+          {
+            "without": "vagabond-2",
+            "fr": "Mélangez les quêtes et exposez-en trois. Cachez au hasard sous les quatre ruines un objet marqué R par ruine : sac, botte, marteau et épée. Si ces objets y sont déjà, laissez-les en place.",
+            "en": "Shuffle the quests and reveal three. Randomly hide the R bag, boot, hammer and sword, one under each ruin. Leave them in place if already set up."
+          },
+          {
+            "with": "vagabond-2",
+            "fr": "Pour les deux Vagabonds ensemble, exposez trois quêtes communes. Mélangez les deux séries d’objets R face cachée et cachez deux objets au hasard sous chaque ruine. Faites cette préparation une seule fois.",
+            "en": "For both Vagabonds together, reveal three shared quests. Mix both sets of R items face down and hide two at random under each ruin. Do this shared setup once."
+          }
+        ]
+      },
+      {
+        "id": "company",
+        "turnReference": 0,
+        "turn": 0,
+        "fr": [
+          "Compagnie de la Rivière",
+          "Préparez les comptoirs. Placez vos guerriers de départ dans les clairières de rivière et fixez les prix des trois services sur votre plateau."
+        ],
+        "en": [
+          "Riverfolk Company",
+          "Prepare the trade posts. Place your starting warriors in river clearings and set the prices for all three services."
+        ],
+        "expansion": "riviere",
+        "order": 7,
+        "steps": [
+          {
+            "fr": "Répartissez quatre guerriers dans les clairières qui touchent la rivière. Déposez trois autres guerriers dans la case Paiements. Ils constitueront vos premiers fonds.",
+            "en": "Distribute four warriors among clearings on the river. Put three more warriors in Payments for your starting funds."
+          },
+          {
+            "fr": "Placez les neuf comptoirs sur les pistes de leur couleur. Choisissez un prix initial pour chacun de vos trois services et placez les marqueurs correspondants.",
+            "en": "Put all nine trade posts on their matching tracks. Set a starting price for each of the three services with its marker."
+          }
+        ]
+      },
+      {
+        "id": "cult",
+        "turnReference": 1,
+        "turn": 1,
+        "fr": [
+          "Culte des Lézards",
+          "Installez votre jardin de départ et le marqueur des Parias. Gardez une zone pour les Âmes perdues."
+        ],
+        "en": [
+          "Lizard Cult",
+          "Set up your starting garden and outcast marker. Keep a separate pile for lost souls."
+        ],
+        "expansion": "riviere",
+        "order": 6,
+        "steps": [
+          {
+            "mode": "standard",
+            "fr": "Prenez un coin libre, en diagonale d’un autre coin de départ si possible. Placez quatre guerriers et un jardin de la couleur imprimée, puis un guerrier dans chacune des clairières voisines.",
+            "en": "Choose a free corner, diagonally opposite another starting corner if possible. Place four warriors and a garden matching the printed suit there, then one warrior in each neighbouring clearing."
+          },
+          {
+            "mode": "draft",
+            "fr": "Choisissez si possible un foyer non adjacent aux foyers ennemis. Posez-y quatre guerriers et le jardin de la couleur correspondante. Répartissez trois guerriers aussi également que possible entre les clairières voisines et placez deux guerriers dans la case Acolytes.",
+            "en": "Choose a homeland away from enemy homelands if possible. Place four warriors and a matching garden there. Spread three warriors as evenly as possible among adjacent clearings and put two in Acolytes."
+          },
+          {
+            "fr": "Choisissez la couleur initiale des Parias. Placez le marqueur côté Parias. Remplissez les pistes avec les quatorze jardins restants en laissant visible la case du jardin déjà posé.",
+            "en": "Choose the initial outcast suit and place the marker outcast side up. Fill the tracks with the other fourteen gardens, leaving the placed garden’s space exposed."
+          }
+        ]
+      },
+      {
+        "id": "vagabond-2",
+        "turn": 0,
+        "fr": [
+          "Second Vagabond",
+          "Prenez un autre personnage et un plateau personnel. Préparez les objets de ruines pour deux Vagabonds.",
+          "Utilisez vos propres objets pour agir et suivez vos propres relations."
+        ],
+        "en": [
+          "Second Vagabond",
+          "Take a different character and a separate board. Prepare ruin items for two Vagabonds.",
+          "Use your own items for actions and keep your own relationship tracks."
+        ],
+        "expansion": "riviere",
+        "requires": "vagabond",
+        "order": 5,
+        "steps": [
+          {
+            "mode": "standard",
+            "fr": "Choisissez un personnage différent de celui de l’autre Vagabond. Installez votre propre pion dans une forêt.",
+            "en": "Choose a different character from the other Vagabond and place your pawn in a forest."
+          },
+          {
+            "mode": "draft",
+            "fr": "Prenez le personnage associé à votre carte Installation. Posez son pion dans une forêt.",
+            "en": "Take the character paired with your setup card and put its pawn in a forest."
+          },
+          {
+            "fr": "Prenez les objets marqués S indiqués par votre personnage. Posez thé, pièces et sacs sur leurs pistes, les autres objets dans la sacoche, tous face visible. Placez sur Indifférent le marqueur de chaque faction adverse autre qu’un Vagabond.",
+            "en": "Collect the S items shown on your character. Place tea, coins and bags on their tracks and other items in your satchel, all face up. Set each non-Vagabond opponent’s relationship to Indifferent."
+          }
+        ]
+      },
+      {
+        "id": "duchy",
+        "turnReference": 0,
+        "turn": 0,
+        "fr": [
+          "Duché souterrain",
+          "Posez le Terrier à côté de la carte. Préparez votre tunnel de départ et vos ministres."
+        ],
+        "en": [
+          "Underground Duchy",
+          "Place the Burrow beside the map. Prepare your starting tunnel and minister cards."
+        ],
+        "expansion": "monde-souterrain",
+        "order": 8,
+        "steps": [
+          {
+            "mode": "standard",
+            "fr": "Choisissez un coin libre, si possible en diagonale d’un autre coin de départ. Posez-y deux guerriers et un tunnel. Placez deux guerriers dans chaque clairière adjacente sur la carte.",
+            "en": "Choose a free corner, diagonally opposite another starting corner if possible. Place two warriors and a tunnel there, then two warriors in each adjacent clearing on the map."
+          },
+          {
+            "mode": "draft",
+            "fr": "Choisissez un foyer si possible non adjacent aux foyers ennemis. Posez-y deux guerriers et un tunnel, puis répartissez cinq guerriers aussi également que possible entre les clairières voisines.",
+            "en": "Choose a homeland that avoids enemy homelands’ neighbours if possible. Place two warriors and a tunnel there and split five warriors as evenly as possible among adjacent clearings."
+          },
+          {
+            "fr": "Placez le Terrier près de la carte. Rangez trois marchés et trois citadelles sur leurs pistes, exposez les neuf ministres à rallier et couvrez les cases de points avec les neuf couronnes.",
+            "en": "Set the Burrow beside the map. Fill the tracks with three markets and three citadels, lay out nine unswayed ministers and cover the point spaces with nine crowns."
+          }
+        ],
+        "militant": true
+      },
+      {
+        "id": "corvids",
+        "turnReference": 1,
+        "turn": 1,
+        "fr": [
+          "Conspiration des Corvidés",
+          "Séparez vos complots face cachée et préparez vos guerriers dans les trois couleurs de clairière."
+        ],
+        "en": [
+          "Corvid Conspiracy",
+          "Keep your plot tokens face down and prepare starting warriors in all three clearing suits."
+        ],
+        "expansion": "monde-souterrain",
+        "order": 9,
+        "steps": [
+          {
+            "mode": "standard",
+            "fr": "Préparez quinze guerriers et huit complots face cachée. Posez trois guerriers au total, un dans une clairière de chacune des trois couleurs imprimées.",
+            "en": "Set aside fifteen warriors and eight face-down plots. Place three warriors on the map, one in a clearing of each of the three printed suits."
+          },
+          {
+            "mode": "draft",
+            "fr": "Choisissez un foyer et placez-y un guerrier et un complot secret de votre choix. Ajoutez un guerrier dans une clairière de chaque couleur imprimée, soit quatre guerriers en tout.",
+            "en": "Choose a homeland and place a warrior and a secret plot of your choice there. Add one warrior in a clearing of each printed suit, for four warriors in total."
+          }
+        ]
+      },
+      {
+        "id": "hundreds",
+        "turnReference": 0,
+        "turn": 1,
+        "fr": [
+          "Seigneur des Centaines",
+          "Préparez votre seigneur de guerre, votre forteresse, vos humeurs et votre trésor. Suivez votre carte Installation pour la clairière de départ."
+        ],
+        "en": [
+          "Lord of the Hundreds",
+          "Prepare your warlord, stronghold, moods and hoard. Use your setup card to choose the starting clearing."
+        ],
+        "expansion": "maraude",
+        "order": 10,
+        "steps": [
+          {
+            "mode": "standard",
+            "fr": "Choisissez un coin libre, si possible en diagonale d’un autre coin de départ. Posez-y le seigneur de guerre, quatre guerriers et une forteresse.",
+            "en": "Choose a free corner, diagonally opposite another starting corner if possible. Place the warlord, four warriors and one stronghold there."
+          },
+          {
+            "mode": "draft",
+            "fr": "Installez le seigneur de guerre avec quatre guerriers et une forteresse dans un foyer en bord de carte. Laissez si possible au moins deux clairières entre ce foyer et les foyers ennemis.",
+            "en": "Place the warlord with four warriors and one stronghold in an edge homeland. Leave at least two intervening clearings to enemy homelands if possible."
+          },
+          {
+            "fr": "Prenez l’humeur Obstiné (Stubborn). Si les quatre objets R ne sont pas encore cachés, répartissez-les au hasard sous les quatre ruines, un par ruine.",
+            "en": "Start with the Stubborn mood. If the four R items have not already been hidden, put one at random under each ruin."
+          }
+        ],
+        "militant": true
+      },
+      {
+        "id": "keepers",
+        "turnReference": 1,
+        "turn": 2,
+        "fr": [
+          "Gardiens de Fer",
+          "Préparez les reliques et les relais. Placez vos guerriers et vos fidèles serviteurs selon la carte Installation."
+        ],
+        "en": [
+          "Keepers in Iron",
+          "Prepare relics and waystations. Set up your warriors and faithful retainers as shown on the setup card."
+        ],
+        "expansion": "maraude",
+        "order": 11,
+        "steps": [
+          {
+            "fr": "Mélangez les douze reliques face cachée et posez-en une par forêt sans regarder sa valeur.",
+            "en": "Mix the twelve relics face down and place one in each forest without checking the value."
+          },
+          {
+            "mode": "standard",
+            "fr": "Placez quatre guerriers dans un coin libre, en diagonale d’un autre coin de départ si possible. Placez-en quatre autres dans une clairière voisine située en bord de carte.",
+            "en": "Place four warriors in a free corner, diagonally opposite another starting corner if possible. Put four more in an adjacent edge clearing."
+          },
+          {
+            "mode": "draft",
+            "fr": "Choisissez deux foyers voisins en bord de carte, si possible séparés des foyers ennemis par au moins deux clairières. Installez quatre guerriers dans chacun.",
+            "en": "Choose two adjacent edge homelands, with at least two intervening clearings to enemy homelands if possible. Place four warriors in each."
+          },
+          {
+            "fr": "Répartissez au hasard les reliques restantes aussi également que possible dans les forêts qui ne touchent aucun de vos guerriers. Glissez un fidèle serviteur dans chaque colonne du cortège et rangez les trois relais sur votre plateau.",
+            "en": "Distribute the remaining relics randomly and evenly among forests that do not touch your warriors. Tuck one Faithful Retainer into each retinue column and place the three waystations on your board."
+          }
+        ],
+        "militant": true
+      },
+      {
+        "id": "diaspora",
+        "turnReference": 0,
+        "turn": 0,
+        "fr": [
+          "Diaspora des nénuphars",
+          "Préparez les enclaves et les cartes Grenouille.",
+          "Établissez des enclaves et utilisez les clairières pacifiques pour marquer."
+        ],
+        "en": [
+          "Lilypad Diaspora",
+          "Prepare the enclaves and frog cards.",
+          "Establish enclaves and use peaceful clearings to score."
+        ],
+        "expansion": "homeland",
+        "order": 12,
+        "steps": [
+          {
+            "mode": "standard",
+            "fr": "Placez cinq guerriers et une enclave face pacifique dans une clairière de rivière.",
+            "en": "Put five warriors and one peaceful enclave in a river clearing."
+          },
+          {
+            "mode": "draft",
+            "fr": "Choisissez un foyer sur la rivière ou, si c’est impossible, adjacent à la rivière. Installez-y cinq guerriers et une enclave face pacifique.",
+            "en": "Choose a river homeland, or one adjacent to the river if necessary. Put five warriors and one peaceful enclave there."
+          },
+          {
+            "players": [
+              2
+            ],
+            "fr": "Écartez la Domination Grenouille et mélangez les treize autres cartes Grenouille au paquet commun. Placez la mare à côté.",
+            "en": "Remove frog dominance and shuffle the thirteen other frog cards into the shared deck. Put the Pond beside it."
+          },
+          {
+            "players": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "fr": "Mélangez les quatorze cartes Grenouille au paquet commun et posez la mare à côté.",
+            "en": "Shuffle all fourteen frog cards into the shared deck and set the Pond beside it."
+          }
+        ],
+        "militant": true
+      },
+      {
+        "id": "council",
+        "turn": 0,
+        "fr": [
+          "Conseil du crépuscule",
+          "Préparez les assemblées et suivez votre carte Installation.",
+          "Tenez des assemblées et gouvernez leurs clairières pour marquer."
+        ],
+        "en": [
+          "Twilight Council",
+          "Prepare the assemblies and follow your setup card.",
+          "Hold assemblies and rule their clearings to score."
+        ],
+        "expansion": "homeland",
+        "order": 13,
+        "steps": [
+          {
+            "mode": "standard",
+            "fr": "Placez quatre guerriers dans un coin, puis deux dans une autre clairière.",
+            "en": "Put four warriors in a corner, then two in a different clearing."
+          },
+          {
+            "mode": "draft",
+            "fr": "Placez quatre guerriers dans votre foyer, puis deux dans une autre clairière.",
+            "en": "Put four warriors in your chosen homeland, then two in a different clearing."
+          },
+          {
+            "fr": "Remplissez la piste des assemblées avec les six jetons face fermée.",
+            "en": "Fill the assemblies track with all six assemblies, closed side up."
+          }
+        ]
+      },
+      {
+        "id": "knaves",
+        "turn": 0,
+        "fr": [
+          "Brigands des bois profonds",
+          "Préparez vos capitaines et leurs équipages selon votre carte Installation.",
+          "Résolvez les actions du capitaine actif et gérez le butin et les prisonniers."
+        ],
+        "en": [
+          "Knaves of the Deepwood",
+          "Prepare your captains and crews according to your setup card.",
+          "Use the active captain’s actions and manage your loot and prisoners."
+        ],
+        "expansion": "homeland",
+        "excludes": [
+          "vagabond",
+          "vagabond-2"
+        ],
+        "order": 14,
+        "steps": [
+          {
+            "mode": "standard",
+            "fr": "Choisissez trois capitaines et prenez leurs pions.",
+            "en": "Choose three captains and take their pawns."
+          },
+          {
+            "mode": "draft",
+            "fr": "Choisissez trois des quatre capitaines révélés avec votre carte Installation. Prenez leurs pions et rangez la quatrième carte.",
+            "en": "Choose three of the four captains dealt alongside your setup card. Take their pawns and put the unused card away."
+          },
+          {
+            "fr": "Choisissez trois forêts différentes. Dans chacune, placez un capitaine et un guerrier Mouffette. Exposez dans votre réserve les six objets indiqués par vos capitaines et placez deux jetons de renommée sur chaque case correspondante.",
+            "en": "In each of three different forests place one captain and one skunk warrior. Put the six items shown on your captains face up in the stash and place two acclaim tokens on each acclaim space."
+          }
+        ]
+      }
+    ],
+    "setupCardPacks": [
+      "maraude",
+      "homeland"
+    ]
+  },
   "icon": "root-icon.webp",
   "illustrations": [
     {
