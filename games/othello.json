@@ -1,0 +1,98 @@
+{
+  "icon": "othello-icon.webp",
+  "illustrations": [
+    {
+      "at": "setup",
+      "file": "othello.png",
+      "fr": "Au départ, Noir peut jouer juste à gauche du pion blanc de la ligne du haut. Ce pion blanc se retourne.",
+      "en": "Black can open immediately to the left of the white disc in the top row of the starting four. That white disc flips."
+    },
+    {
+      "at": "turn.1",
+      "file": "othello-diagram.svg",
+      "fr": "Avant le coup, le pion blanc est entre une case libre et un pion noir. Noir joue sur cette case (1). La ligne est encadrée : retournez le pion blanc, qui devient noir (2). Les disques restent sur leurs cases.",
+      "en": "Before the move, a white disc sits between an empty square and a black disc. Black plays on that square (1). The line is now bracketed, so flip the white disc to black (2). The discs stay on their squares."
+    }
+  ],
+  "minutes": 30,
+  "complexity": 1,
+  "players": [
+    2
+  ],
+  "source": "https://worldothello.org/about/about-othello/othello-rules/official-rules/english",
+  "publisher": "World Othello Federation",
+  "fr": {
+    "name": "Othello",
+    "type": "Capture",
+    "pitch": "Encadrez les pions adverses pour les retourner à votre couleur.",
+    "goal": "Finissez avec plus de pions de votre couleur quand plus personne ne peut jouer. Pour poser un pion, prenez en sandwich une ligne continue de pions adverses entre ce nouveau pion et l’un des vôtres, puis retournez-la. Une avance peut ainsi disparaître en un coup. Un coin, une fois conquis, garde votre couleur jusqu’au bout.",
+    "setup": [
+      "Choisissez votre couleur. Sur le plateau de 8 × 8, placez quatre pions au centre.",
+      "Dans ce carré central, mettez les blancs en haut à gauche et en bas à droite, et les noirs sur l’autre diagonale."
+    ],
+    "flow": "Noir commence. Alternez les poses. Si aucun coup ne vous permet de retourner un pion, passez. Votre adversaire rejoue s’il le peut.",
+    "turn": [
+      "Choisissez une case vide qui encadre au moins une série continue de pions adverses entre votre nouveau pion et un de vos pions déjà en place.",
+      "Posez votre pion, puis retournez tous les pions ainsi encadrés, dans chaque direction valable, diagonales comprises."
+    ],
+    "end": "Quand aucun des deux joueurs ne peut poser, comptez les faces visibles. Le total le plus élevé gagne ; deux totaux identiques donnent une égalité.",
+    "faq": [
+      [
+        "Puis-je choisir de passer ?",
+        "Seulement si aucun coup légal n’existe pour votre couleur."
+      ],
+      [
+        "Les pions retournés peuvent-ils déclencher une cascade ?",
+        "Non. Vérifiez uniquement les lignes qui partent du pion que vous venez de poser."
+      ]
+    ],
+    "reference": [
+      [
+        "Essayer un premier coup avec les coordonnées",
+        "Nommez les colonnes A à H de gauche à droite et les lignes 1 à 8 de haut en bas. Blanc commence avec D4 et E5, Noir avec E4 et D5. Noir joue en premier. Ses quatre poses possibles sont C4, D3, E6 et F5. Par exemple, en C4, la ligne C4–D4–E4 enferme le blanc D4. Retournez D4 : il y a quatre noirs et un blanc, puis Blanc joue."
+      ],
+      [
+        "Vérifier les huit directions et la fin",
+        "Depuis la case que vous venez de choisir, examinez séparément les deux directions horizontales, deux verticales et quatre diagonales. Il faut au moins un adversaire juste après votre pose puis, sans vide ni interruption, un de vos anciens pions. Si deux lignes sont fermées, retournez-les toutes les deux. Un bord seul ne ferme jamais une ligne.",
+        "Si vous n’avez aucun coup, annoncez que vous passez et laissez rejouer l’autre. Si l’autre ne peut pas jouer non plus, la partie s’arrête même avec des cases vides. Chacun compte alors uniquement les pions de sa couleur."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Othello",
+    "type": "Capture",
+    "pitch": "Trap your opponent’s discs between yours to flip them to your colour.",
+    "goal": "Finish with more discs of your colour when neither player can move. Place a disc so it traps an unbroken line of opposing discs between itself and one of yours, then flip the trapped discs. A lead can disappear in a single move. A corner, once yours, keeps its colour for the rest of the game.",
+    "setup": [
+      "Choose colours. Place four discs in the middle of the 8 × 8 board.",
+      "In that central square, put white at top left and bottom right. Put black in the other two spaces."
+    ],
+    "flow": "Black opens. Take turns placing discs. If you cannot flip any discs, pass. Your opponent plays again if they can.",
+    "turn": [
+      "Find an empty square where your new disc and an existing friendly disc would enclose an uninterrupted line of opposing discs.",
+      "Place your disc and flip every disc you enclosed in every valid direction, including diagonals."
+    ],
+    "end": "When both players are unable to move, count visible discs. The larger count wins. Equal counts mean a draw.",
+    "faq": [
+      [
+        "Can I choose to pass?",
+        "Only if your colour has no legal move."
+      ],
+      [
+        "Can a flipped disc start a chain reaction?",
+        "No. Only check lines starting at the disc you just placed."
+      ]
+    ],
+    "reference": [
+      [
+        "Trying an opening move by coordinates",
+        "Label columns A–H from left to right and rows 1–8 from top to bottom. White starts on D4 and E5, Black on E4 and D5. Black plays first, with four legal moves: C4, D3, E6 and F5. For example C4 brackets white D4 against black E4. Flip D4: four discs are now black and one white. White plays next."
+      ],
+      [
+        "Checking all eight directions and the finish",
+        "From the proposed square check two horizontal, two vertical and four diagonal directions independently. There must be an opposing disc immediately next to the placement, then an unbroken run ending in one of your old discs. Flip every bracketed line. A board edge alone never closes one.",
+        "If you have no move, pass and let the opponent play again. If neither can play, the game ends even with empty squares remaining. Count only the discs showing each player’s colour."
+      ]
+    ]
+  }
+}

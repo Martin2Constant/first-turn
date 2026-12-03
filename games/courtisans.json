@@ -1,0 +1,136 @@
+{
+  "icon": "courtisans-icon.webp",
+  "illustrations": [
+    {
+      "at": "end",
+      "file": "courtisans-diagram.svg",
+      "fr": "En fin de partie, comparez les cartes de chaque famille à la table de la reine. Ici, deux cartes ordinaires au-dessus et une au-dessous mettent la famille étoilée en faveur. Chaque courtisan ordinaire de cette famille dans votre domaine vaut alors +1.",
+      "en": "At game end, compare each family’s cards at the Queen’s table. Here two ordinary cards above and one below put the star family in favour. Each ordinary courtier of that family in your domain is now worth +1."
+    },
+    {
+      "at": "turn.0",
+      "file": "courtisans-destinations.svg",
+      "fr": "Un tour ordinaire, trois destinations. Posez une carte à la table de la reine (1), une dans votre domaine A (2) et une dans le domaine B d’un autre joueur (3). Vous choisissez l’ordre des trois poses.",
+      "en": "A regular turn has three destinations. Play one card to the Queen’s table (1), one to your own domain A (2), and one to another player’s domain B (3). Choose the order of the three plays."
+    }
+  ],
+  "minutes": 20,
+  "complexity": 1,
+  "players": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "publisher": "Catch Up Games",
+  "source": "https://catchupgames.com/nos-jeux/courtisans/",
+  "fr": {
+    "name": "Courtisans",
+    "type": "Influence",
+    "pitch": "Qui sera encore dans les bonnes grâces de la reine à la fin du banquet ?",
+    "goal": "À la table de la reine, vous décidez quelles familles seront en faveur ou en disgrâce. Dans les domaines personnels, ce sont les membres de ces familles qui feront gagner ou perdre des points. À chaque tour, placez donc vos trois cartes en pensant à la fois à la cour, à votre domaine et à celui d’un adversaire. Les deux missions secrètes peuvent faire basculer le score final.",
+    "setup": [
+      "Déroulez la table de la reine. Mélangez les courtisans. À 2, 3 ou 4 joueurs, retirez respectivement 30, 18 ou 6 cartes au hasard sans les voir. À 5, gardez tout.",
+      "Distribuez trois courtisans et une mission de chaque couleur à chacun. Gardez ces cartes secrètes. Désignez un premier joueur."
+    ],
+    "flow": "À tour de rôle, jouez toute votre main, puis piochez trois nouvelles cartes. Chaque pose change soit l’opinion de la reine, soit le domaine personnel qui marquera des points.",
+    "turn": [
+      "Placez exactement une carte à la table, une devant vous et une devant un adversaire, dans l’ordre de votre choix.",
+      "À la table, alignez la carte avec sa famille, au-dessus pour la favoriser ou au-dessous pour la discréditer. Dans un domaine, regroupez simplement les cartes par famille.",
+      "Un noble compte double. Un espion se pose face cachée, à la table dans la colonne de la reine du côté choisi. Un assassin peut éliminer un autre courtisan de sa zone de pose. Un garde est protégé."
+    ],
+    "end": "Quand toutes les mains sont vides et la pioche épuisée, révélez les espions. Pour chaque famille, comparez le haut et le bas de la table. Chaque membre dans votre domaine vaut +1 si le haut l’emporte, −1 si le bas l’emporte, zéro à égalité. Comptez les nobles deux fois. Ajoutez 3 par mission réussie. Le meilleur total gagne, à égalité la victoire est partagée.",
+    "faq": [
+      [
+        "Un assassin placé chez moi peut-il agir à la table ?",
+        "Non. Il agit uniquement dans le domaine où vous le posez. À la table, en revanche, les deux côtés font partie de la même zone."
+      ],
+      [
+        "Un espion éliminé est-il révélé ?",
+        "Non. Défaussez-le face cachée."
+      ]
+    ],
+    "reference": [
+      [
+        "Une main de trois, trois destinations",
+        "Prenez un instant pour distinguer la table commune des domaines personnels. Exemple : posez un noble Cerf au-dessus de la table, un autre Cerf devant vous et une carte d’une famille en disgrâce chez un adversaire. Seul le noble à la table influence la faveur. Les deux autres cartes rapporteront ou coûteront des points à leurs propriétaires selon la faveur finale.",
+        "On résout le rôle de chaque carte dès sa pose quand il a un effet immédiat. Un assassin joué en dernier peut donc éliminer une carte tout juste posée dans la même zone. Il ne peut pas supprimer un garde. Un garde protège uniquement sa propre carte."
+      ],
+      [
+        "Espions, nobles et exemple de décompte",
+        "Personne ne reconsulte un espion posé, même son propriétaire. À la table, glissez-le dans la colonne centrale du côté choisi. À la fin, révélez-le et rattachez-le à sa famille sur ce même côté. Un espion éliminé reste caché et ne revient pas.",
+        "Exemple : deux courtisans ordinaires sont au-dessus et un noble en dessous. La famille est neutre (2 contre 2). Si un espion de cette famille est révélé au-dessus, elle devient estimée. Un noble de cette famille dans votre domaine vaut alors +2. Face à une famille tombée en disgrâce, il aurait valu −2."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Courtisans",
+    "type": "Influence",
+    "pitch": "Which families will still enjoy the Queen’s favour when the banquet ends?",
+    "goal": "At the Queen’s table you influence which families will end up in favour or in disgrace. In each player’s domain, members of those same families will be worth positive or negative points. Each turn, use your three cards to shape the court, your own domain and an opponent’s. Your two secret missions can tip the final score in your favour.",
+    "setup": [
+      "Lay out the Queen’s table. Shuffle the courtiers. With 2, 3 or 4 players remove 30, 18 or 6 unseen cards respectively. With 5, use all of them.",
+      "Deal everyone three courtiers and one secret mission of each colour. Choose a starting player."
+    ],
+    "flow": "Take turns playing your whole hand and drawing three more. Each placement changes the Queen’s opinion or the collection someone will score.",
+    "turn": [
+      "Place one card at the table, one in your domain and one in an opponent’s domain, in any order.",
+      "At the table, put a card in its family column, above to favour it or below to undermine it. In a domain simply group cards by family.",
+      "A noble counts twice. Play a spy face down, in the Queen’s column on your chosen side if at the table. An assassin may remove another courtier in the area it enters. Guards are immune."
+    ],
+    "end": "Once the deck and hands are empty, reveal spies. Compare each family above and below the table. In your domain each member scores +1 if above wins, −1 if below wins and zero on a tie. Count nobles twice. Add 3 per completed mission. Highest score wins, with tied winners sharing victory.",
+    "faq": [
+      [
+        "Can an assassin played in my domain strike at the table?",
+        "No. It can strike only within its destination. Both sides of the Queen’s table count as one area."
+      ],
+      [
+        "Do we reveal an assassinated spy?",
+        "No. Discard it face down."
+      ]
+    ],
+    "reference": [
+      [
+        "One hand, three destinations",
+        "Distinguish the shared table from personal domains. For example, place a Stag noble above the table, a second Stag in front of you, and a member of a disgraced family in an opponent’s domain. Only the table noble influences favour. The other two cards gain or lose points for their owners based on the final favour.",
+        "Resolve each immediate ability on placement. An assassin played last can remove a card just placed in its area. It cannot remove a guard. A guard protects only its own card."
+      ],
+      [
+        "Spies, nobles and worked scoring",
+        "Nobody may recheck a played spy, even its owner. At the table put it in the central column on the chosen side. At the end reveal it and move it to its family without changing sides. An eliminated spy remains hidden and out.",
+        "Two ordinary courtiers above versus a noble below is a neutral 2–2. A spy of that family revealed above makes it esteemed. A noble of that family in your domain now scores +2. Had the family fallen from grace it would instead cost you 2."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "diplomates-confidents",
+      "source": "https://media.play-in.com/pdf/rules_games/courtisans_-_extension_diplomates_et_confidents_fr.pdf",
+      "extraPlayers": [
+        6
+      ],
+      "fr": {
+        "name": "Diplomates & Confidents",
+        "replace": {
+          "setup.0": "Déroulez la table. Mélangez les 12 diplomates et les 6 confidents aux autres courtisans. À 2, 3, 4, 5 ou 6 joueurs, retirez respectivement 36, 18, 12, 3 ou 0 cartes au hasard. À quatre ou six, formez des binômes et asseyez les partenaires face à face.",
+          "turn.0": "Jouez vos trois cartes. Répartissez-les entre table, domaine personnel et domaine d’une autre personne (partenaire compris), sauf si vous utilisez un confident.",
+          "end": "Quand toutes les mains sont vides et la pioche épuisée, révélez les espions. Pour chaque famille, comparez le haut et le bas de la table. Chaque membre dans votre domaine vaut +1 si le haut l’emporte, −1 si le bas l’emporte, zéro à égalité. Comptez les nobles deux fois. Ajoutez 3 par mission réussie. À deux, trois ou cinq, le meilleur total individuel gagne, avec victoire partagée à égalité. En binômes, calculez le total individuel de chacun. Le plus petit total du binôme devient son score d’équipe. Le plus grand score d’équipe gagne. À égalité, comparez les autres partenaires, puis partagez la victoire."
+        },
+        "turn": [
+          "Un confident permet de poser immédiatement une autre carte de votre main dans la même zone. Un second confident permet d’y poser aussi la troisième. Un diplomate joué à la table ou chez quelqu’un peut prendre un autre courtisan de cette zone pour votre domaine. Un garde reste protégé et un espion volé reste caché."
+        ]
+      },
+      "en": {
+        "name": "Diplomats & Confidants",
+        "replace": {
+          "setup.0": "Lay out the Queen’s table. Shuffle the 12 Diplomats and 6 Confidants into the Courtier deck. At 2, 3, 4, 5 or 6 players, randomly remove 36, 18, 12, 3 or 0 cards respectively. At four or six, form pairs and seat partners opposite each other.",
+          "turn.0": "Play your three cards. Divide them between the table, your domain and another player’s domain (your partner can be chosen), unless you use a Confidant.",
+          "end": "Once the deck and hands are empty, reveal spies. Compare each family above and below the table. In your domain each member scores +1 if above wins, −1 if below wins and zero on a tie. Count nobles twice. Add 3 per completed mission. At two, three or five, highest individual score wins and tied winners share victory. In pairs, calculate individual scores. The lower score in each pair is its team score. Highest team score wins. Break ties by comparing the other partners, then share victory."
+        },
+        "turn": [
+          "A Confidant lets you immediately play another hand card in the same area. A second Confidant lets you play the third there too. A Diplomat played at the table or in someone else’s domain can take another Courtier from that area into yours. Guards are protected and a stolen Spy stays hidden."
+        ]
+      }
+    }
+  ]
+}

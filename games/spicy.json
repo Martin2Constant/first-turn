@@ -1,0 +1,104 @@
+{
+  "icon": "spicy-icon.webp",
+  "illustrations": [
+    {
+      "at": "turn.1",
+      "file": "spicy-diagram.svg",
+      "fr": "Vous annoncez « 7 piment », mais vous avez posé un 7 d’une autre épice. Contester l’épice (1) vous fait perdre la pile. Contester le nombre (2) vous la fait gagner : seul l’élément contesté est vérifié.",
+      "en": "You announce “7 chilli” but play a 7 of another spice. If challenged on spice (1), you lose the pile. If challenged on number (2), you win it. Only the named part of the claim is checked."
+    }
+  ],
+  "minutes": 15,
+  "complexity": 1,
+  "players": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "publisher": "IELLO",
+  "source": "https://iello.fr/wp-content/uploads/2021/06/Spicy_Rulebook.pdf",
+  "fr": {
+    "name": "Spicy",
+    "type": "Bluff",
+    "pitch": "« Sept, piment ! » Pour contester, il faut dire précisément ce qui est faux.",
+    "goal": "Posez vos cartes face cachée en annonçant une épice et une valeur. Vous pouvez bluffer, mais si quelqu’un vous conteste, il doit préciser sur quoi vous mentez. Une contestation bien jugée vous rapporte toute la pile, et vider votre main vous vaut un trophée. Deux trophées donnent la victoire immédiate. Sinon, les cartes gagnées et les trophées font votre score, et les cartes en main le diminuent.",
+    "setup": [
+      "Distribuez six cartes Épice à chacun. Dans la pioche restante, insérez Fin du monde à la hauteur indiquée pour votre nombre de joueurs.",
+      "Exposez les trois trophées et les six cartes Assaisonnement près de la pioche. La dernière personne à avoir mangé épicé commence."
+    ],
+    "flow": "Jouez dans le sens horaire. Commencez une pile avec un 1, 2 ou 3 et une épice. Ensuite, augmentez la valeur en conservant l’épice. Après un 8, un 9 ou un 10, vous pouvez repartir à 1, 2 ou 3. Sur une annonce de 1 à 3, vous pouvez passer au piment : il devient l’épice à suivre.",
+    "turn": [
+      "Posez une carte cachée en annonçant sa valeur et son épice, ou passez en piochant une carte. Vous pouvez mentir sur l’un, l’autre ou les deux.",
+      "Tant que la carte est au sommet, un autre joueur peut couvrir la pile et contester soit l’épice, soit la valeur. Révélez la carte et ne vérifiez que le critère contesté. Le gagnant prend toute la pile en points. Le perdant pioche deux cartes et entame une nouvelle pile.",
+      "Avant d’annoncer votre dernière carte, dites que c’est la dernière. Si personne ne conteste ou si vous gagnez la contestation, prenez un trophée et, si la partie continue, refaites une main de six.",
+      "Sur un 4, posez la main sur la pile. Sans contestation, prenez-la dès la prochaine carte jouée, qui commence une nouvelle pile. Sur un 5, glissez jusqu’à deux cartes de votre main sous la carte annoncée, puis piochez le même nombre.",
+      "Un 6 peut être annoncé comme un 9 et inversement. Pour copier une annonce, posez une carte et répétez exactement l’annonce précédente, même hors tour. Le voisin de gauche du copieur continue. Pour défier une copie, dites « Faux ! » : un seul élément erroné suffit."
+    ],
+    "end": "Deux trophées gagnent immédiatement. Sinon, arrêtez-vous au troisième trophée distribué ou dès que Fin du monde apparaît. Comptez 10 par trophée, +1 par carte remportée et −1 par carte en main. Les ex æquo partagent la victoire.",
+    "faq": [
+      [
+        "J’annonce « 7 piment » avec un 7 poivre. Quel défi réussit ?",
+        "Contester le piment réussit. Contester le 7 échoue, même si tout le monde constate ensuite le mensonge sur l’épice."
+      ],
+      [
+        "Que vaut un joker ?",
+        "Un joker Épice valide toute épice mais aucune valeur. Un joker Puissance valide toute valeur mais aucune épice."
+      ]
+    ],
+    "reference": [
+      [
+        "Annonce légale, mensonge et délai pour contester",
+        "Le mensonge porte sur la carte posée. L’annonce prononcée doit suivre l’épice et la progression autorisées. Exemple : après « 3 poivre », annoncez « 7 poivre » même si vous posez en réalité du wasabi. Dire « 2 wasabi » à ce moment n’est pas une annonce légale. Passer fait piocher une carte et laisse l’annonce en vigueur pour le joueur suivant.",
+        "Dès la pose d’une nouvelle carte, la précédente n’est plus contestable. N’importe quel autre joueur peut contester la plus récente. Le premier à couvrir la pile précise le seul élément qu’il accuse. Un joker Épice valide toute épice mais perd un défi sur la valeur ; le joker Puissance fait l’inverse. Gardez vos cartes gagnées à part de votre main."
+      ],
+      [
+        "Fin du monde, dernière carte et copie",
+        "Pour placer Fin du monde, tenez-la debout à côté de la pioche posée à plat. Glissez-la horizontalement à la hauteur de la flèche de votre effectif. Si elle apparaît au sommet pendant une pioche multiple, arrêtez immédiatement la partie. Une dernière carte non annoncée doit revenir en main, avec une carte supplémentaire de pénalité.",
+        "Une copie doit reprendre exactement épice et puissance de l’annonce précédente. Une contestation de copie examine les deux éléments. Exemple : après « 6 piment », copier avec un vrai 6 poivre échoue si quelqu’un dit « Faux ! ». Sans contestation, c’est au voisin de gauche de la personne qui a copié de continuer."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Spicy",
+    "type": "Bluffing",
+    "pitch": "“Seven chilli!” To challenge, name exactly what you think is wrong.",
+    "goal": "Play cards face down and announce a spice and a number. You can bluff, but a challenger must say which part they doubt. Winning a challenge earns you the whole pile, and shedding your hand earns a trophy. Two trophies win immediately. Otherwise, won cards and trophies add to your score, and cards still in hand count against you.",
+    "setup": [
+      "Deal six spice cards each. Insert the end-of-game card in the remaining deck at the height marked for your player count.",
+      "Lay out the three trophies and all six Spice It Up cards by the deck. Whoever last ate spicy food starts."
+    ],
+    "flow": "Play clockwise. Open a pile with a 1, 2 or 3 and a spice. Then call a higher value in the same spice. After 8, 9 or 10 you can restart at 1, 2 or 3. Whenever you call 1–3, you may switch to chilli, which becomes the required spice.",
+    "turn": [
+      "Play one card face down and announce its value and spice, or pass and draw a card. Either or both parts of an announcement may be false.",
+      "While that card is on top, another player may cover the pile and challenge either spice or value. Reveal the card and judge only the challenged part. The winner takes the pile for scoring. The loser draws two and starts a new pile.",
+      "Before announcing your last card, say it is your last. If nobody challenges or you win the challenge, take a trophy and draw a fresh hand of six if play continues.",
+      "On a 4, cover the pile with your hand. If unchallenged, collect it as soon as the next card is played, leaving that card to start the new pile. On a 5, tuck up to two hand cards underneath and draw as many replacements.",
+      "A 6 can be claimed as a 9 and vice versa. You may copy someone’s last claim by playing a card and repeating their exact announcement, even out of turn. Play continues to your left. Challenge a copy by calling “Wrong!”: either part being false is enough."
+    ],
+    "end": "Two trophies win immediately. Otherwise stop when the third trophy is taken or the end card appears. Score 10 per trophy, +1 per card won and −1 per card in hand. Tied leaders share victory.",
+    "faq": [
+      [
+        "I call seven chilli on a seven pepper. Which challenge wins?",
+        "Challenging chilli succeeds. Challenging seven fails even though the spice was false."
+      ],
+      [
+        "How does a wild work?",
+        "A spice wild matches any spice but no number. A number wild matches any number but no spice."
+      ]
+    ],
+    "reference": [
+      [
+        "Legal announcements, lying and the challenge window",
+        "You may lie about the card, but the spoken claim must follow the legal spice and number progression. After ‘3 pepper’ you can claim ‘7 pepper’ on a wasabi card. Saying ‘2 wasabi’ here is not a legal announcement. Passing draws one and leaves the standing claim for the next player.",
+        "Once a new card lands, the previous one cannot be challenged. Any other player may challenge the newest card. The first to cover the pile identifies the single feature challenged. A spice wild validates any spice but loses a value challenge; a number wild does the reverse. Keep won piles separate from your hand."
+      ],
+      [
+        "End card, last card and copying",
+        "Stand the End card beside the flat draw pile. Insert it horizontally at the height of the arrow for your player count. If it appears on top during a multiple draw, stop the game immediately. An unannounced last card is taken back into hand with an additional penalty card.",
+        "A copy repeats the previous claim’s exact spice and strength. Challenging a copy checks both elements. For example, copying ‘6 chilli’ with a real 6 pepper loses if anyone calls it false. Without a challenge the player on the copier’s left continues."
+      ]
+    ]
+  }
+}

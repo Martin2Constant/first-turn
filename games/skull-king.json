@@ -1,0 +1,179 @@
+{
+  "icon": "skull-king-icon.webp",
+  "illustrations": [
+    {
+      "at": "turn.0",
+      "file": "skull-king-suivre.svg",
+      "fr": "A ouvre avec le 4 vert. B fournit le 9 vert. C n’a pas de vert et défausse le 13 jaune. Le 9 de B gagne : parmi ces trois numéros, seuls ceux de la couleur demandée peuvent prendre le pli.",
+      "en": "A leads the green 4. B follows with the green 9. C has no green and discards the yellow 13. B’s 9 wins: of these three number cards, only the ones in the led suit can take the trick."
+    },
+    {
+      "at": "turn.1",
+      "file": "skull-king-atout.svg",
+      "fr": "A ouvre avec le 12 jaune. B n’a pas de jaune et coupe avec le 2 noir. C fournit le 14 jaune. B prend le pli : même le plus petit des atouts joués bat tous les numéros des autres couleurs.",
+      "en": "A leads the yellow 12. B has no yellow and trumps with the black 2. C follows with the yellow 14. B takes the trick: even a low black trump beats every number in the other suits."
+    },
+    {
+      "at": "turn.2",
+      "file": "skull-king-pirate.svg",
+      "fr": "A joue le 8 vert. B n’a pas de vert et coupe avec le 3 noir. C peut choisir un pirate même avec du vert en main. Le pirate de C bat les deux numéros, atout compris, et C entame le pli suivant.",
+      "en": "A plays the green 8. B has no green and trumps with the black 3. C may play a Pirate even with green in hand. C’s Pirate beats both number cards, including the trump, so C leads the next trick."
+    },
+    {
+      "at": "end",
+      "file": "skull-king-pari.svg",
+      "fr": "Vous avez annoncé deux plis. Sans bonus, en gagner exactement deux rapporte 40 points. En gagner trois en fait perdre 10 : c’est l’écart d’un pli qui compte.",
+      "en": "You bid two tricks. Before bonuses, taking exactly two earns 40 points. Taking three instead loses 10 because you missed your bid by one."
+    }
+  ],
+  "minutes": 35,
+  "complexity": 2,
+  "players": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "publisher": "Grandpa Beck’s Games",
+  "source": "https://cdnm.heyzine.com/flip-book/pdf/90f025f27256224a4b83d1b75b4a40b902dc0fb9.pdf",
+  "fr": {
+    "name": "Skull King",
+    "type": "Plis et paris",
+    "pitch": "Combien de plis gagnerez-vous avec cette main ?",
+    "goal": "Au début de chaque manche, regardez votre main et pariez sur le nombre exact de plis que vous allez gagner. Un pli réunit une carte de chaque personne. Si vous avez promis deux plis et les avez déjà gagnés, il faut maintenant éviter le troisième, même avec un pirate en main. Un pari réussi peut aussi rapporter des bonus de capture. Le meilleur total après dix manches gagne.",
+    "setup": [
+      "Mélangez les quatre couleurs, les personnages, les fuites, le Kraken, la Baleine blanche et les deux Butins. À deux, retirez les Butins. Gardez de quoi noter paris, plis et bonus.",
+      "Distribuez une carte par personne à la première manche, puis une de plus à chaque manche. À huit, distribuez huit cartes lors des trois dernières manches."
+    ],
+    "flow": "Jouez dix manches. Regardez votre main, puis annoncez vos paris simultanément. La personne à gauche du donneur entame. Le gagnant de chaque pli entame le suivant. Changez de donneur à chaque manche.",
+    "turn": [
+      "Si vous jouez un numéro, fournissez la couleur demandée si possible. Vous pouvez toujours jouer une carte spéciale. Une fuite en ouverture laisse la carte suivante fixer la couleur ; un personnage en ouverture libère le choix de couleur.",
+      "Si des cartes numérotées noires ont été jouées, le plus grand numéro noir bat tous les numéros des autres couleurs. Sans atout noir, retenez le plus grand numéro de la couleur demandée.",
+      "Un pirate bat tous les numéros, même noirs. Une sirène bat aussi les numéros, un pirate bat une sirène et le Skull King bat les pirates. Une sirène prend le Skull King. À rang égal, la première carte jouée gagne.",
+      "Annoncez si Tigresse est un pirate ou une fuite. Une fuite perd, sauf si tout le monde fuit : la première gagne.",
+      "Un monstre libère les joueurs suivants de la couleur demandée. Le Kraken annule le pli : personne ne le prend, et la personne qui aurait gagné entame. La Baleine blanche neutralise les cartes spéciales et les couleurs : le plus haut numéro gagne, le premier à égalité. Sans numéro, le pli est annulé. Entre deux monstres, appliquez le dernier joué. Si la Baleine annule le pli, la personne qui l’aurait remporté entame aussi le suivant.",
+      "Un Butin se joue comme une fuite. Si une autre personne gagne le pli, vous formez une alliance : vous gagnez chacun 20 points si vous réussissez tous les deux votre pari. Si vous ouvrez avec un Butin et que tous les autres fuient, vous prenez le pli sans former d’alliance.",
+      "Si votre pirate gagne, appliquez aussitôt son pouvoir. Rosie choisit qui entame. Will pioche deux cartes non distribuées puis en défausse deux. Juanita regarde le talon. Rascal le Flambeur mise 0, 10 ou 20 points sur la réussite de son propre pari, à gagner ou à perdre. Harry peut ajuster son pari d’un pli dans un sens ou l’autre. Seul Harry peut agir après le dernier pli."
+    ],
+    "end": "Pour un pari positif exact, comptez 20 points par pli ; sinon, perdez 10 points par pli d’écart. Pour un pari zéro, gagnez ou perdez 10 fois la taille de votre main de départ. Le meilleur total après dix manches gagne. Sur pari exact, ajoutez les bonus de capture : chaque 14 ordinaire vaut 10 (20 pour le noir), un pirate gagne 20 par sirène, le Skull King gagne 30 par pirate, et une sirène gagne 40 pour le Skull King. À égalité en tête, jouez une manche supplémentaire pour départager.",
+    "faq": [
+      [
+        "J’ai parié deux plis et capturé le 14 noir. Combien de points ?",
+        "Si vous prenez exactement deux plis, gagnez 40 pour le pari et 20 pour le 14 noir, soit 60. Si vous en prenez trois, perdez 10 pour l’écart d’un pli et ne comptez aucun bonus de capture."
+      ],
+      [
+        "Comment jouer à deux ?",
+        "Distribuez une troisième main cachée à Barbe Grise. Il retourne sa carte du dessus sans fournir et joue entre vous deux, sauf s’il a gagné le pli précédent : il entame alors. Alternez le premier joueur de la manche. Sa Tigresse fuit."
+      ],
+      [
+        "Qui prend le pli avec un 2 noir, un pirate, un 14 jaune et la Baleine blanche ?",
+        "La personne qui a joué le 14 jaune. La Baleine efface les couleurs et les personnages. Si le Kraken est joué après elle dans le même pli, personne ne prend ce pli."
+      ],
+      [
+        "Qui gagne si un pirate, une sirène et le Skull King sont dans le même pli ?",
+        "Sans monstre qui modifie le pli, la sirène gagne quand le Skull King est présent, même si un pirate a aussi été joué. Sans le Skull King, le pirate battrait la sirène."
+      ]
+    ],
+    "reference": [
+      [
+        "Parier et identifier la couleur demandée",
+        "Une fois votre main regardée, posez le poing pour signaler que votre pari est prêt. Au troisième temps, montrez vos doigts (poing fermé pour zéro) ou annoncez un pari supérieur à cinq. Notez les paris avant de jouer ; ils n’ont pas besoin de totaliser le nombre de plis disponibles.",
+        "Une fuite suivie d’une autre fuite laisse encore la couleur ouverte. Si le premier numéro est un 4 vert, les joueurs suivants doivent fournir vert s’ils jouent un numéro et en ont. Un pirate peut toujours être joué à la place. Si vous n’avez pas de vert, vous pouvez couper en noir ou vous défausser. Empilez séparément vos plis gagnés pour vérifier le pari."
+      ],
+      [
+        "Attribuer un pli et noter son score",
+        "Si plusieurs atouts sont joués, comparez leurs numéros. Avec un 13 jaune, un 1 noir et un 4 noir, le 4 noir gagne. Pour un bonus de capture, regardez quelle carte a effectivement remporté le pli, puis vérifiez que le gagnant a réussi son pari.",
+        "En manche 5, un pari de zéro réussi vaut +50 ; un seul pli pris le fait passer à −50. Avec un pari de deux, un seul pli pris donne −10, même si le pli contenait des 14. Deux plis exactement valent 40 avant bonus. Pour une alliance de Butin, vérifiez les deux paris avant d’ajouter 20 à chacun."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Skull King",
+    "type": "Trick-taking",
+    "pitch": "How many tricks can this hand actually win?",
+    "goal": "Look at your hand at the start of each round and bid exactly how many tricks you will win. Each trick consists of one card from every player. If you bid two and have already won both, your next challenge is to lose, even with a Pirate in hand. An exact bid can also earn capture bonuses. Highest score after ten rounds wins.",
+    "setup": [
+      "Shuffle the four suits, characters, Escapes, Kraken, White Whale and both Loot cards together. Remove Loot when playing with two. Track bids, tricks and bonuses on a score sheet.",
+      "Deal one card each in round one, two in round two, and so on. With eight players deal eight cards each in rounds eight, nine and ten."
+    ],
+    "flow": "Play ten rounds. Look at your hand and bid simultaneously. The player to the dealer’s left leads. Each trick winner leads next. Rotate the deal each round.",
+    "turn": [
+      "When playing a number, follow the led suit if you can. You may always play a special. A leading Escape lets the next card establish the suit. A leading character allows any suit.",
+      "If any black number cards were played, the highest black number beats every number in the other suits. Without a black trump, compare only the numbers in the led suit.",
+      "A Pirate beats all number cards, even black trumps. A Mermaid also beats numbers, a Pirate beats a Mermaid, and the Skull King beats Pirates. A Mermaid captures the Skull King. For cards of equal rank, the one played first wins.",
+      "Declare Tigress as Pirate or Escape when played. Escapes lose unless everyone escapes, in which case the first wins.",
+      "Once a sea monster appears, later players may ignore suit. Kraken cancels the trick: nobody takes it and the would-be winner leads. White Whale blanks special cards and suits: highest number wins, earliest on a tie. Without numbers the trick is cancelled. If both monsters appear, use the last one played. When White Whale cancels a trick, the would-be winner also leads next.",
+      "Loot plays like an Escape. If someone else takes the trick, the two of you form an alliance: you each earn 20 bonus points if both bids are exact. If you lead Loot and everyone else escapes, you take the trick without an alliance.",
+      "Immediately after winning with a named Pirate, use its power. Rosie chooses the next leader. Bandit Will draws two undealt cards and discards two. Juanita looks through the undealt cards. Rascal the Gambler stakes 0, 10 or 20 points, gained if his bid is exact or lost otherwise. Harry may adjust his bid up or down by one. Only Harry can act after the final trick."
+    ],
+    "end": "An exact positive bid earns 20 per trick. Miss it and lose 10 per trick off. A zero bid wins or loses ten times the starting hand size. Highest cumulative score after ten rounds wins. On an exact bid, add capture bonuses: each ordinary 14 is worth 10 (20 for black), a Pirate earns 20 per Mermaid, the Skull King earns 30 per Pirate, and a Mermaid earns 40 for the Skull King. Play an extra round to break a tie for first.",
+    "faq": [
+      [
+        "I bid two and captured the black 14. What do I score?",
+        "If you take exactly two tricks, score 40 for the bid and 20 for the black 14, a total of 60. If you take three tricks, lose 10 for missing by one and score no capture bonus."
+      ],
+      [
+        "How does the two-player game work?",
+        "Deal a third face-down hand for Graybeard. Flip his top card regardless of suit. He plays between you unless he won the previous trick and leads. Alternate which human starts each round. His Tigress escapes."
+      ],
+      [
+        "Who takes a trick with a black 2, a Pirate, a yellow 14 and White Whale?",
+        "The player with the yellow 14. White Whale cancels suits and characters. If Kraken follows the Whale in the same trick, nobody takes it."
+      ],
+      [
+        "Who wins if a Pirate, a Mermaid and the Skull King are in the same trick?",
+        "Without a sea monster changing the trick, the Mermaid wins when the Skull King is present, even if a Pirate was played as well. Without the Skull King, the Pirate would beat the Mermaid."
+      ]
+    ],
+    "reference": [
+      [
+        "Bidding and identifying the lead suit",
+        "After looking at your hand, put down a fist when your bid is ready. On the third beat show fingers (closed fist for zero) or call out a bid above five. Record bids before play. They need not add up to the tricks available.",
+        "An Escape followed by another Escape still leaves the suit open. If the first number is green 4, anyone playing a number must follow green if able. A Pirate is always an alternative. Without green you can trump in black or discard. Keep your won tricks in separate piles so the bid can be checked."
+      ],
+      [
+        "Awarding a trick and recording points",
+        "When several trumps are played, compare their numbers. A yellow 13, a black 1 and a black 4 give the trick to the black 4. For capture bonuses, check which card actually won the trick, then check whether its owner made their bid.",
+        "In round five an exact zero is +50 and taking even one trick turns it into −50. With a bid of two, taking only one gives −10 even if it contained 14s. An exact two gives 40 before bonuses. For a Loot alliance check both bids before giving each player 20."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "extension-skull-king",
+      "source": "https://cdn.blackrockgames.fr/items/GRA004SK/FR.pdf",
+      "extraPlayers": [
+        9
+      ],
+      "fr": {
+        "name": "Skull King – L’Extension",
+        "replace": {
+          "setup.1": "Ajoutez toutes les cartes de l’extension, sauf les cartes vierges et les aides. Distribuez une carte à chacun en manche 1, puis une de plus par manche jusqu’à dix, même à huit ou neuf joueurs."
+        },
+        "turn": [
+          "Annoncez immédiatement la valeur du 0/14 : aucun bonus pour cette carte. Le 15 joker suit la couleur demandée si elle est jaune, verte ou violette. En ouverture, choisissez l’une de ces trois couleurs. Il ne devient jamais noir.",
+          "Mary Throne, après sa victoire, désigne au hasard une carte de la main adverse qui devra être jouée au pli suivant. Le Second bat les pirates et peut utiliser leurs pouvoirs sans bonus de capture. Une sirène ou le Skull King qui capture le Second marque 30 points sur pari réussi.",
+          "La Raie tachetée fait gagner la plus petite valeur, la première à égalité. Parmi Raie, Kraken et Baleine, le dernier joué impose son effet. Le Casier de Davy Jones les détruit tous et rapporte 20 par monstre détruit à son propriétaire. Résolvez ensuite le pli sans eux.",
+          "Avec le Supplice de la planche, retirez un pirate du pli s’il y en a un, avant de déterminer le gagnant. Après une Dernière salve, rejouez une carte à la fin du pli et sautez le dernier pli de la manche."
+        ],
+        "scoring": "Sur un pari exact, comptez −5 pour chaque nouveau 7 marqué et +5 pour chaque nouveau 8 marqué que vous avez capturé."
+      },
+      "en": {
+        "name": "Skull King Expansion",
+        "replace": {
+          "setup.1": "Shuffle in all expansion cards except blanks and reference cards. Deal one card each in round one and one more each round up to ten, including at eight or nine players."
+        },
+        "turn": [
+          "Declare the 0/14 immediately; it grants no capture bonus. The wild 15 matches the led suit if yellow, green or purple. Choose one of those three when establishing suit. It is never black.",
+          "After Mary Throne wins, pick a random card from another hand for its owner to play next trick. The First Mate beats Pirates and may use the powers of captured Pirates without capture bonuses. A Mermaid or the Skull King earns 30 for capturing the Mate on an exact bid.",
+          "Stingray makes the lowest value win, earliest on a tie. Of Stingray, Kraken and White Whale, only the last takes effect. Davy Jones’ Locker destroys them all, earning its owner 20 per monster destroyed. Resolve the remaining cards normally.",
+          "Walk the Plank removes one Pirate of your choice if present before deciding the trick. With Last Volley, play another card after everyone has played and sit out the round’s final trick."
+        ],
+        "scoring": "On an exact bid, count −5 for each marked new 7 you captured and +5 for each marked new 8."
+      }
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "icon": "dixit-icon.webp",
+  "illustrations": [
+    {
+      "at": "turn.2",
+      "file": "dixit-diagram.svg",
+      "fr": "Le conteur a posé la lune (carte 2). Dans cet exemple à quatre, deux votes sur trois la retrouvent : le conteur et ces deux votants marquent chacun 3 points. Le troisième vote rapporte aussi 1 point au propriétaire de la carte 4.",
+      "en": "The storyteller played the moon (card 2). In this four-player example, two of the three voters find it. They and the storyteller each score 3 points. The third vote also earns the owner of card 4 one point."
+    },
+    {
+      "at": "flow",
+      "file": "dixit-indice.svg",
+      "fr": "À quatre joueurs, le conteur choisit secrètement la lune et dit « Bonne nuit ». Les trois autres lui donnent chacun une image qui pourrait convenir. Il mélange les quatre cartes et les révèle. Ce sont les trois autres qui votent pour retrouver la sienne.",
+      "en": "With four players, the storyteller secretly picks the moon and says “Good night”. Each other player hands over a picture that might fit. The storyteller shuffles and reveals all four. The other three players vote to find the storyteller’s picture."
+    }
+  ],
+  "players": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "minutes": 30,
+  "complexity": 1,
+  "publisher": "Libellud",
+  "source": "https://www.libellud.com/fr/game/dixit/",
+  "fr": {
+    "name": "Dixit",
+    "type": "Images et imagination",
+    "pitch": "Quel indice ferait penser à votre image à une personne autour de la table, mais pas à toutes ?",
+    "goal": "À votre tour de raconter, faites deviner une illustration de votre main avec un indice. Les autres glissent une de leurs images parmi les réponses possibles. Votre indice doit mettre au moins une personne sur la piste sans convaincre tout le monde. Quand vous écoutez, vous marquez en retrouvant la carte du conteur et en attirant des votes sur la vôtre. Le plus haut score gagne.",
+    "setup": [
+      "Chacun prend un lapin et le cadran de vote de sa couleur. Placez les lapins sur 0. Mélangez les 84 images et distribuez-en six par personne, sept à trois joueurs. Gardez la pioche face cachée.",
+      "Regardez vos images en secret. La première personne qui trouve un indice devient conteur."
+    ],
+    "flow": "Le conteur propose un indice. Les autres cherchent une image de leur main qui pourrait aussi convenir. Toutes les images choisies sont mélangées, puis on vote pour retrouver celle du conteur.",
+    "turn": [
+      "Choisissez une image en secret, donnez un indice (un mot, une phrase, une chanson ou un mime) et posez-la face cachée. Les autres vous remettent chacun une image face cachée. À trois joueurs, chacun des deux autres en remet deux.",
+      "Mélangez les images reçues avec la vôtre et exposez-les sur les emplacements numérotés. Sauf le conteur, chacun règle secrètement son cadran sur une image autre que la sienne. Révélez les votes ensemble.",
+      "Si certains votants seulement ont trouvé, le conteur et chaque bon votant gagnent 3 points. Si tous ou aucun ont trouvé, le conteur marque 0 et chaque autre joueur marque 2. Dans les deux cas, chacun hors conteur gagne aussi 1 point par vote reçu sur ses propres cartes.",
+      "Défaussez les images jouées et complétez les mains. À trois, le conteur repioche une image et chacun des deux autres en repioche deux. Si la pioche est insuffisante, mélangez le reste avec la défausse. Le voisin de gauche devient conteur."
+    ],
+    "end": "À la fin du tour où un lapin atteint ou dépasse 30, le plus haut score gagne. En cas d’égalité en tête, la victoire est partagée.",
+    "faq": [
+      [
+        "À quatre, une seule personne devine mon image. Qui marque ?",
+        "Vous marquez 3 et cette personne marque 3. Si les deux autres ont voté pour la même image leurre, son propriétaire ajoute 2 points."
+      ],
+      [
+        "À trois, puis-je voter pour ma deuxième carte ?",
+        "Non. Les deux cartes que vous avez proposées sont exclues de votre vote."
+      ]
+    ],
+    "reference": [
+      [
+        "Choisir un indice et organiser un vote secret",
+        "Le conteur choisit sa carte avant de donner l’indice. Il peut évoquer une impression plutôt que nommer ce qui est dessiné. Exemple : « Trop tard » peut faire penser à une horloge arrêtée. Chacun des autres choisit une image que le même indice pourrait décrire et la donne uniquement au conteur, face cachée. Le conteur mélange toutes les propositions avant de les numéroter.",
+        "Quand on vote, gardez le réglage de votre cadran secret jusqu’à ce que tous soient prêts. Chacun émet un seul vote, même à trois joueurs quand on a proposé deux images. Le conteur ne vote pas. Ne déplacez aucune image entre l’annonce des numéros et le décompte."
+      ],
+      [
+        "Décompte complet, y compris les leurres",
+        "À cinq, Alice raconte. Benoît et Chloé trouvent sa carte, David et Emma votent pour celle de Chloé. Alice et Benoît gagnent chacun 3. Chloé gagne 5 (3 pour avoir trouvé et 2 pour son leurre). David et Emma marquent 0. Si personne n’avait trouvé, chacun hors Alice aurait marqué 2, plus ses votes de leurre.",
+        "Appliquez tous les points du tour avant de vérifier 30. Un lapin qui atteint 30 ne bloque pas le décompte des autres. Rangez ensuite les cartes jouées ensemble dans la défausse pour qu’aucune ne revienne immédiatement dans une main tant qu’il reste assez de pioche."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Dixit",
+    "type": "Images and imagination",
+    "pitch": "What clue would point one player towards your picture without giving it away to everyone?",
+    "goal": "As storyteller, give a clue for one picture in your hand. The other players slip their own pictures in among the possible answers. Aim for a clue that someone will recognise but that won’t give your card away to everyone. When guessing, score by finding the storyteller’s picture and by drawing votes to your own decoy. Highest score wins.",
+    "setup": [
+      "Take a rabbit and voting dial of the same colour and start at 0. Shuffle the 84 pictures. Deal six each, or seven with three players. Leave the deck face down.",
+      "Look at your hand in secret. The first player with a clue becomes the storyteller."
+    ],
+    "flow": "The storyteller gives a clue. Everyone else contributes a picture that could fit it. Shuffle the pictures, then vote to identify the storyteller’s original choice.",
+    "turn": [
+      "Secretly select a picture, give a clue (a word, phrase, song or mime) and place it face down. Each other player submits one picture face down. With three players, both other players submit two each.",
+      "Shuffle all submissions with yours and reveal them in numbered spaces. Everyone except the storyteller secretly dials the number of a picture they did not submit. Reveal votes together.",
+      "If some but not all voters find the storyteller’s picture, the storyteller and every correct voter earn 3. If all or none find it, the storyteller earns 0 and everyone else earns 2. In either case, each non-storyteller also gets 1 per vote on their own pictures.",
+      "Discard the played pictures and refill hands. At three, the storyteller draws one and the others draw two each. If the deck runs short, shuffle the remaining cards with the discards. The player to the left tells the next story."
+    ],
+    "end": "Finish scoring the turn when a rabbit reaches or passes 30. Highest score wins, with a shared victory for tied leaders.",
+    "faq": [
+      [
+        "With four players, only one person finds my picture. Who scores?",
+        "You and the correct voter each get 3. If both other voters chose the same decoy, its owner adds 2."
+      ],
+      [
+        "At three, can I vote for my second submission?",
+        "No. Neither picture you submitted is eligible for your vote."
+      ]
+    ],
+    "reference": [
+      [
+        "Choosing a clue and conducting a secret vote",
+        "The storyteller chooses their card before announcing the clue. An impression can work better than naming a depicted object. For example, ‘Too late’ might suggest a stopped clock. Everyone else selects a picture that could fit the same clue and passes it face down only to the storyteller. The storyteller shuffles all entries before numbering them.",
+        "Keep each dial hidden until all voters are ready. Each person gets one vote, including at three players when they entered two pictures. The storyteller does not vote. Leave pictures in place between assigning numbers and scoring."
+      ],
+      [
+        "A full scoring example including decoys",
+        "With five players Alice tells the story. Ben and Chloe find her card; Dan and Emma vote for Chloe’s. Alice and Ben each get 3. Chloe gets 5 (3 for finding it and 2 for her decoy). Dan and Emma get 0. If nobody had found it, everyone except Alice would get 2 plus their decoy votes.",
+        "Award all points before checking 30. One rabbit reaching 30 does not stop the others from scoring. Set all played cards together in the discards, where none returns immediately to a hand while the deck can still supply a refill."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "quest",
+      "source": "https://www.libellud.com/en/our-games/dixit-expansions/",
+      "fr": {
+        "name": "Dixit Quest",
+        "setup": [
+          "Avant de distribuer, mélangez les images des extensions cochées avec celles de votre boîte pour former une pioche commune."
+        ]
+      },
+      "en": {
+        "name": "Dixit Quest",
+        "setup": [
+          "Before dealing, shuffle the pictures from the selected expansions into the base pictures to make a shared deck."
+        ]
+      }
+    },
+    {
+      "id": "journey",
+      "source": "https://www.libellud.com/en/our-games/dixit-expansions/",
+      "fr": {
+        "name": "Dixit Journey",
+        "setup": [
+          "Avant de distribuer, mélangez les images des extensions cochées avec celles de votre boîte pour former une pioche commune."
+        ]
+      },
+      "en": {
+        "name": "Dixit Journey",
+        "setup": [
+          "Before dealing, shuffle the pictures from the selected expansions into the base pictures to make a shared deck."
+        ]
+      }
+    },
+    {
+      "id": "origins",
+      "source": "https://www.libellud.com/en/our-games/dixit-expansions/",
+      "fr": {
+        "name": "Dixit Origins",
+        "setup": [
+          "Avant de distribuer, mélangez les images des extensions cochées avec celles de votre boîte pour former une pioche commune."
+        ]
+      },
+      "en": {
+        "name": "Dixit Origins",
+        "setup": [
+          "Before dealing, shuffle the pictures from the selected expansions into the base pictures to make a shared deck."
+        ]
+      }
+    },
+    {
+      "id": "daydreams",
+      "source": "https://www.libellud.com/en/our-games/dixit-expansions/",
+      "fr": {
+        "name": "Dixit Daydreams",
+        "setup": [
+          "Avant de distribuer, mélangez les images des extensions cochées avec celles de votre boîte pour former une pioche commune."
+        ]
+      },
+      "en": {
+        "name": "Dixit Daydreams",
+        "setup": [
+          "Before dealing, shuffle the pictures from the selected expansions into the base pictures to make a shared deck."
+        ]
+      }
+    },
+    {
+      "id": "memories",
+      "source": "https://www.libellud.com/en/our-games/dixit-expansions/",
+      "fr": {
+        "name": "Dixit Memories",
+        "setup": [
+          "Avant de distribuer, mélangez les images des extensions cochées avec celles de votre boîte pour former une pioche commune."
+        ]
+      },
+      "en": {
+        "name": "Dixit Memories",
+        "setup": [
+          "Before dealing, shuffle the pictures from the selected expansions into the base pictures to make a shared deck."
+        ]
+      }
+    },
+    {
+      "id": "revelations",
+      "source": "https://www.libellud.com/en/our-games/dixit-expansions/",
+      "fr": {
+        "name": "Dixit Revelations",
+        "setup": [
+          "Avant de distribuer, mélangez les images des extensions cochées avec celles de votre boîte pour former une pioche commune."
+        ]
+      },
+      "en": {
+        "name": "Dixit Revelations",
+        "setup": [
+          "Before dealing, shuffle the pictures from the selected expansions into the base pictures to make a shared deck."
+        ]
+      }
+    },
+    {
+      "id": "harmonies",
+      "source": "https://www.libellud.com/en/our-games/dixit-expansions/",
+      "fr": {
+        "name": "Dixit Harmonies",
+        "setup": [
+          "Avant de distribuer, mélangez les images des extensions cochées avec celles de votre boîte pour former une pioche commune."
+        ]
+      },
+      "en": {
+        "name": "Dixit Harmonies",
+        "setup": [
+          "Before dealing, shuffle the pictures from the selected expansions into the base pictures to make a shared deck."
+        ]
+      }
+    },
+    {
+      "id": "anniversary",
+      "source": "https://www.libellud.com/en/our-games/dixit-expansions/",
+      "fr": {
+        "name": "Dixit Anniversary",
+        "setup": [
+          "Avant de distribuer, mélangez les images des extensions cochées avec celles de votre boîte pour former une pioche commune."
+        ]
+      },
+      "en": {
+        "name": "Dixit Anniversary",
+        "setup": [
+          "Before dealing, shuffle the pictures from the selected expansions into the base pictures to make a shared deck."
+        ]
+      }
+    },
+    {
+      "id": "mirrors",
+      "source": "https://www.libellud.com/en/our-games/dixit-expansions/",
+      "fr": {
+        "name": "Dixit Mirrors",
+        "setup": [
+          "Avant de distribuer, mélangez les images des extensions cochées avec celles de votre boîte pour former une pioche commune."
+        ]
+      },
+      "en": {
+        "name": "Dixit Mirrors",
+        "setup": [
+          "Before dealing, shuffle the pictures from the selected expansions into the base pictures to make a shared deck."
+        ]
+      }
+    }
+  ]
+}

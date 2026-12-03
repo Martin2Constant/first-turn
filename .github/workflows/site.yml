@@ -1,0 +1,62 @@
+name: Ludothèque
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: library-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - run: npm run web
+      - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: web
+          path: |
+            dist/first-turn.html
+            dist/catalog-v1.json
+          if-no-files-found: error
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v4
+        with:
+          name: web
+          path: ${{ runner.temp }}/generated
+      - name: Publier les fichiers sur la branche site
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/publication"
+          if [[ -n "$(git ls-remote --heads origin refs/heads/site)" ]]; then
+            git fetch --depth=1 origin refs/heads/site
+            git worktree add --detach "$target" FETCH_HEAD
+          else
+            git worktree add --orphan -b site "$target"
+          fi
+          cp "$RUNNER_TEMP/generated/"{first-turn.html,catalog-v1.json} "$target/"
+          git -C "$target" add -- first-turn.html catalog-v1.json
+          if ! git -C "$target" diff --cached --quiet; then
+            git -C "$target" -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Catalogue ${GITHUB_SHA:0:12}"
+            git push origin "$(git -C "$target" rev-parse HEAD):refs/heads/site"
+          fi

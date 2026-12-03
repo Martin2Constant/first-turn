@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="202" viewBox="0 0 440 202">
+<rect width="440" height="202" fill="#f2eddf"/>
+<circle cx="118" cy="98" r="74" fill="#cbdfc6" stroke="#233f37" stroke-width="2"/>
+<circle cx="80" cy="76" r="12" fill="#c57857" stroke="#233f37" stroke-width="2"/>
+<circle cx="114" cy="76" r="12" fill="#c57857" stroke="#233f37" stroke-width="2"/>
+<path d="M134 78V65L146 52L160 65V78Z" fill="#c57857" stroke="#233f37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="89" y="117" width="22" height="22" rx="3" fill="#81a8bb" stroke="#233f37" stroke-width="2"/>
+<rect x="125" y="117" width="22" height="22" rx="3" fill="#81a8bb" stroke="#233f37" stroke-width="2"/>
+<path d="M203 98L243 98" fill="none" stroke="#316354" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M234 103L243 98L234 93" fill="none" stroke="#316354" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="271" cy="68" r="10" fill="#c57857" stroke="#233f37" stroke-width="2"/>
+<text x="312" y="68" text-anchor="middle" dominant-baseline="central" fill="#233f37" font-family="Arial,sans-serif" font-weight="bold" font-size="27">3</text>
+<rect x="261" y="125" width="20" height="20" rx="3" fill="#81a8bb" stroke="#233f37" stroke-width="2"/>
+<text x="312" y="135" text-anchor="middle" dominant-baseline="central" fill="#233f37" font-family="Arial,sans-serif" font-weight="bold" font-size="27">2</text>
+<text x="365" y="68" text-anchor="middle" dominant-baseline="central" fill="#316354" font-family="Arial,sans-serif" font-weight="bold" font-size="25">✓</text>
+</svg>

@@ -1,0 +1,107 @@
+{
+  "icon": "trio-icon.webp",
+  "illustrations": [
+    {
+      "at": "turn.0",
+      "file": "trio-diagram.svg",
+      "fr": "Dans cette main triée, demander la plus petite carte révèle un 2. En redemandant la plus petite à la même personne, vous révélez le second 2. Il vous reste à trouver le troisième ailleurs. Le 6 était inaccessible tant que les deux 2 le précédaient.",
+      "en": "In this sorted hand, asking for the lowest card reveals a 2. Ask the same player for their lowest again to reveal the second 2. You must still find the third elsewhere. The 6 could not be requested while both 2s were in front of it."
+    }
+  ],
+  "minutes": 15,
+  "complexity": 1,
+  "players": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "publisher": "Cocktail Games",
+  "source": "https://www.cocktailgames.com/wp-content/uploads/2022/11/trio_regles_BD.pdf",
+  "fr": {
+    "name": "Trio",
+    "type": "Mémoire et déduction",
+    "pitch": "Vous savez où se cachent deux 5. Comment faire apparaître le troisième ?",
+    "goal": "Retrouvez trois cartes de même numéro en mémorisant ce que chacun révèle. Les mains sont triées et vous ne pouvez en demander que le plus petit ou le plus grand numéro. Un 7 inaccessible aujourd’hui peut donc apparaître quand une autre carte quitte la main. Gagnez avec le trio de 7 ou deux trios liés, comme les 2 et les 9. Les petits chiffres indiquent ces liens.",
+    "setup": [
+      "Mélangez les 36 cartes, numérotées de 1 à 12 en trois exemplaires. À trois, donnez neuf cartes à chacun et étalez les neuf autres face cachée au centre. À cinq, donnez-en six à chacun et étalez les six restantes.",
+      "À quatre ou six, formez des équipes de deux. Asseyez-vous face à votre partenaire et distribuez toutes les cartes. Chacun en reçoit neuf à quatre joueurs, six à six joueurs. Le centre reste vide.",
+      "Classez votre main du plus petit au plus grand, à l’abri des regards. Les partenaires peuvent alors choisir une carte chacun et se les échanger simultanément face cachée. Rangez la carte reçue sans montrer sa position. La dernière personne à avoir mangé de l’avocat commence."
+    ],
+    "flow": "Jouez dans le sens horaire. Chaque personne tente de découvrir un trio, carte après carte. Retenez les numéros révélés, leur emplacement et ce qui a quitté chaque main. En équipe, mettez vos trios en commun.",
+    "turn": [
+      "Pour révéler une carte, retournez une carte cachée du centre s’il y en a, ou demandez à une personne de montrer la plus petite ou la plus grande carte de sa main. Vous pouvez aussi montrer l’une des deux extrémités de votre propre main. Posez la carte face visible.",
+      "Cherchez deux autres exemplaires du premier numéro. Vous pouvez changer de source ou redemander la même extrémité de la même main. Dès qu’un numéro diffère, arrêtez : remettez les cartes centrales face cachée à leur place et rendez les autres à leurs propriétaires.",
+      "Si les trois numéros sont identiques, gardez le trio face visible. Si la partie continue, chaque équipe adverse peut alors faire un échange secret entre partenaires. Dans tous les cas, c’est ensuite au voisin de gauche."
+    ],
+    "end": "Arrêtez immédiatement dès qu’une personne ou une équipe possède le trio de 7 ou deux trios dont les numéros sont liés. Même plusieurs trios accumulés ne suffisent pas tant qu’aucune de ces conditions n’est remplie.",
+    "faq": [
+      [
+        "J’ai gagné les trois 2. Comment viser la victoire ?",
+        "Regardez les petits numéros au bas d’un 2 : un trio de 5 ou un trio de 9 complète votre paire gagnante. Un seul 5 ou 9 ne suffit pas."
+      ],
+      [
+        "Je sais qu’un 8 est au milieu de ma main. Puis-je le sortir ?",
+        "Non. Il faut d’abord que le 8 devienne le plus petit ou le plus grand numéro encore en main. Chaque carte déjà révélée ce tour est sur la table et ne bloque plus la suivante."
+      ],
+      [
+        "Puis-je jouer avec une main vide ?",
+        "Oui. Utilisez les mains des autres et les cartes cachées du centre s’il en reste. En équipe, les échanges de cartes sont le seul moyen de communiquer. Un partenaire sans carte ne peut pas faire d’échange."
+      ]
+    ],
+    "reference": [
+      [
+        "Demander deux fois à la même personne",
+        "Lina a, dans l’ordre, 2, 2, 6 et 11. Vous demandez sa plus petite carte : elle pose un 2. Vous redemandez la plus petite : le deuxième 2 est maintenant accessible. Pour la troisième carte, vous pouvez changer de personne, retourner une carte centrale si la table en comporte, ou tenter une extrémité de votre main. Vous ne pouvez pas exiger « montre-moi un 2 »."
+      ],
+      [
+        "Échec, échange et victoire liée",
+        "Si la troisième carte de cet exemple est un 6, personne ne garde les deux 2. Remettez chaque carte en main ou face cachée à sa place au centre. En équipe, un essai raté ne déclenche aucun échange. Après un trio adverse, chaque équipe autorisée peut échanger une seule carte par partenaire, simultanément et sans en discuter.",
+        "Pour vérifier la victoire, comparez les petits numéros imprimés sur un trio déjà gagné au grand numéro d’un autre trio de votre équipe. Les cartes simplement vues ou encore en main ne comptent pas. Les trois 7 mettent fin immédiatement à la partie."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Trio",
+    "type": "Memory and deduction",
+    "pitch": "You know where two 5s are hiding. How can you reveal the third?",
+    "goal": "Find three copies of a number by remembering what everyone reveals. Hands are sorted, and you can ask only for the lowest or highest number. A 7 you cannot reach now might become available once another card leaves that hand. Win with the trio of 7s or two linked trios, such as the 2s and 9s. The small printed numbers show the links.",
+    "setup": [
+      "Shuffle all 36 cards, three copies of each number from 1 to 12. With three players, deal nine each and lay the remaining nine face down in the middle. With five, deal six each and lay out the remaining six.",
+      "With four or six, form teams of two and sit opposite your partner. Deal all the cards: nine each with four players or six each with six. Leave the middle empty.",
+      "Sort your hand from lowest to highest without showing anyone. Partners may now secretly choose one card each and exchange them simultaneously face down. Keep the new card’s position hidden. Whoever last ate avocado goes first."
+    ],
+    "flow": "Play clockwise. Each player tries to uncover one trio, a card at a time. Remember which numbers appeared, where they were and which cards have left each hand. Partners share the trios they win.",
+    "turn": [
+      "Reveal one face-down card from the middle if available, or ask someone to show the lowest or highest card in their hand. You may also show either end of your own hand. Place the revealed card face up on the table.",
+      "Look for two more copies of the first number. You may switch sources or ask for the same end of the same hand again. As soon as a number differs, stop. Turn central cards face down in their original spots and return hand cards to their owners.",
+      "If all three numbers match, keep the trio face up. If play continues, each opposing team may now make a secret exchange between partners. Whether you succeeded or missed, the player on your left goes next."
+    ],
+    "end": "Stop as soon as a player or team owns the trio of 7s or two trios with linked numbers. Collecting several trios without a link does not trigger victory.",
+    "faq": [
+      [
+        "I claimed the 2s. What should I look for next?",
+        "The small numbers on a 2 point to 5 and 9. A complete trio of either wins you the game. A single 5 or 9 is not enough."
+      ],
+      [
+        "I know there is an 8 in the middle of my hand. Can I show it?",
+        "Only once it becomes your lowest or highest remaining card. Cards already shown this turn are on the table, so they no longer block the next card."
+      ],
+      [
+        "Can I play with an empty hand?",
+        "Yes. Use other players’ hands and any hidden cards left in the middle. In teams, card exchanges are the only communication allowed between partners. A partner with no cards cannot exchange."
+      ]
+    ],
+    "reference": [
+      [
+        "Asking the same player twice",
+        "Lina holds 2, 2, 6 and 11 in order. Ask for her lowest card and she reveals a 2. Ask for her lowest again and the second 2 is now accessible. For your third reveal you may switch players, flip a central card if present, or try an end of your own hand. You cannot demand ‘show me a 2’."
+      ],
+      [
+        "Misses, exchanges and linked victory",
+        "If the third card above is a 6, nobody keeps the two 2s. Return every card to its hand or face down to its original central spot. In teams, a miss triggers no exchange. After an opposing trio, each eligible pair may exchange one card per partner simultaneously without discussion.",
+        "To check a win, compare the small numbers on a claimed trio to the large number of another trio your side has already claimed. Cards merely revealed or still in hand do not count. Three 7s end play immediately."
+      ]
+    ]
+  }
+}

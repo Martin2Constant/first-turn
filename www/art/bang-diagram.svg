@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="202" viewBox="0 0 440 202">
+<rect width="440" height="202" fill="#f2eddf"/>
+<path d="M91 101Q110 44 220 41Q330 45 350 101Q327 163 220 165Q110 161 91 101Z" fill="#cbdfc6" stroke="#233f37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="90" cy="102" r="22" fill="#e4ad50" stroke="#233f37" stroke-width="2"/><text x="90" y="102" text-anchor="middle" dominant-baseline="central" fill="#233f37" font-family="Arial,sans-serif" font-weight="bold" font-size="22">A</text>
+<circle cx="220" cy="43" r="22" fill="#fffaf0" stroke="#233f37" stroke-width="2"/><text x="220" y="43" text-anchor="middle" dominant-baseline="central" fill="#233f37" font-family="Arial,sans-serif" font-weight="bold" font-size="22">B</text>
+<circle cx="350" cy="102" r="22" fill="#fffaf0" stroke="#233f37" stroke-width="2"/><text x="350" y="102" text-anchor="middle" dominant-baseline="central" fill="#233f37" font-family="Arial,sans-serif" font-weight="bold" font-size="22">C</text>
+<circle cx="220" cy="162" r="22" fill="#fffaf0" stroke="#233f37" stroke-width="2"/><text x="220" y="162" text-anchor="middle" dominant-baseline="central" fill="#233f37" font-family="Arial,sans-serif" font-weight="bold" font-size="22">D</text>
+<path d="M111 84L185 50" fill="none" stroke="#316354" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M178.90940926208373 58.30088576377297L185 50L174.73440754657662 49.214117324139835" fill="none" stroke="#316354" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M249 48L328 85" fill="none" stroke="#316354" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M317.7289301840433 85.710721348872L328 85L321.9703317821504 76.65475577453515" fill="none" stroke="#316354" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="145" y="51" text-anchor="middle" dominant-baseline="central" fill="#233f37" font-family="Arial,sans-serif" font-weight="bold" font-size="17">1</text>
+<text x="299" y="51" text-anchor="middle" dominant-baseline="central" fill="#233f37" font-family="Arial,sans-serif" font-weight="bold" font-size="17">2</text>
+</svg>

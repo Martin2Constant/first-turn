@@ -1,0 +1,164 @@
+{
+  "icon": "the-vale-of-eternity-icon.webp",
+  "illustrations": [
+    {
+      "at": "flow",
+      "file": "the-vale-of-eternity-diagram.svg",
+      "fr": "Chasse à trois. A, B puis C réservent chacun une créature. C choisit aussitôt sa seconde, puis B, puis A. Les six cartes restent au centre avec leur marqueur jusqu’à la phase d’actions.",
+      "en": "Hunting with three players. A, B and C reserve one creature each. C immediately picks again, followed by B and then A. All six cards stay in the display with their markers until the action phase."
+    },
+    {
+      "at": "turn.0",
+      "file": "vale-choix.svg",
+      "fr": "Une créature réservée offre deux choix. Vendez-la pour obtenir les pierres de sa famille, ou apprivoisez-la pour la prendre en main. Pour mettre en jeu la créature apprivoisée, il faut ensuite payer son coût et disposer d’une place libre.",
+      "en": "A reserved creature gives you two choices. Sell it for its family’s stones, or tame it and take it into your hand. To put the tamed creature into play, you must then pay its cost and have an open slot."
+    }
+  ],
+  "minutes": 40,
+  "complexity": 2,
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "publisher": "Renegade Game Studios",
+  "source": "https://renegadegamestudios.com/content/File%20Storage%20for%20site/Rulebooks/Vale%20of%20Eternity/VoE_Rulebook_WEB.pdf",
+  "fr": {
+    "name": "The Vale of Eternity",
+    "type": "Combinaisons de cartes",
+    "pitch": "Vendre une créature aujourd’hui peut financer celle que vous invoquerez demain.",
+    "goal": "Composez un groupe de créatures dont les pouvoirs se complètent pour marquer le plus de points. À chaque manche, vous réservez deux créatures. Vendre l’une peut financer l’invocation de l’autre, tandis que la garder en main prépare une combinaison future. Vos places sont limitées : regardez quels effets pourront se déclencher ensemble avant d’invoquer.",
+    "setup": [
+      "Mélangez les créatures, préparez les pierres et placez le marqueur de manche sur 1. Chacun prend deux marqueurs de sa couleur.",
+      "La dernière personne à avoir vu un reptile commence. Dans l’ordre horaire, démarrez à 1, 2, 3 ou 4 points selon votre place. Commencez sans créature ni pierre avant de résoudre les effets de départ."
+    ],
+    "flow": "Chaque manche comprend chasse, actions puis résolution. À la chasse, révélez deux créatures par joueur et groupez-les par famille. Réservez-en une chacun dans l’ordre horaire, puis une deuxième dans l’ordre inverse. La dernière personne choisit donc deux fois de suite.",
+    "turn": [
+      "Pendant votre tour d’actions, jouez aussi longtemps que souhaité, dans l’ordre de votre choix. Pour chaque créature réservée, vendez-la contre les pierres indiquées pour sa famille ou apprivoisez-la en la prenant en main. Vos deux marqueurs doivent être récupérés avant de passer.",
+      "Pour invoquer, payez le coût d’une carte de votre main puis posez-la devant vous. Vous disposez d’un emplacement par numéro de manche. Pour libérer une place, vous pouvez retirer une de vos créatures en payant le numéro de la manche.",
+      "Appliquez les effets instantanés à l’invocation et les permanents tant que la carte est en jeu. Quand tous les tours d’actions sont finis, chacun résout une fois chaque effet actif disponible (sablier) dans l’ordre de son choix. Passez le marqueur de premier joueur à gauche."
+    ],
+    "end": "Terminez la manche où quelqu’un atteint 60 points, au plus tard la dixième. Le meilleur score gagne. À égalité, le plus de créatures invoquées encore en jeu l’emporte, puis la victoire est partagée.",
+    "faq": [
+      [
+        "Je dois payer 4 et n’ai qu’une pierre de 6. On me rend 2 ?",
+        "Non. Vous pouvez surpayer mais vous perdez la différence. Vous pouvez garder quatre pierres au maximum, quelles que soient leurs valeurs."
+      ],
+      [
+        "Puis-je garder une carte apprivoisée pour plus tard ?",
+        "Oui. Votre main est sans limite. Seules les créatures déjà invoquées occupent vos emplacements."
+      ]
+    ],
+    "reference": [
+      [
+        "Chasser, vendre et lire la valeur des pierres",
+        "À trois, révélez six créatures. Les marqueurs se posent dans l’ordre A, B, C, C, B, A. Ce sont des réservations : la carte reste au centre jusqu’au tour d’actions de son propriétaire. Ce dernier vend ou apprivoise chacune des deux, indépendamment.",
+        "La vente dépend de la famille. Feu donne trois rouges, Eau une bleue, Terre quatre rouges, Vent une rouge et une bleue, Dragon une violette. Une rouge vaut 1, une bleue 3, une violette 6. Après chaque gain, si vous dépassez quatre pierres physiques, choisissez immédiatement lesquelles rendre pour en garder quatre. Aucun change libre."
+      ],
+      [
+        "Une première invocation de bout en bout",
+        "Supposons que vous ayez réservé une créature Eau et une créature de coût 2. Vendez l’Eau pour une bleue. Apprivoisez l’autre en la prenant en main. Vous pouvez aussitôt payer la bleue, invoquer cette carte et résoudre son éclair. Le point payé en trop est perdu. Votre unique emplacement de manche 1 est désormais occupé. Vous pouviez aussi la garder en main gratuitement.",
+        "Les effets permanents agissent dès que leur carte est en jeu. Un sablier attend la résolution, même pour une créature invoquée cette manche. Choisissez l’ordre de vos sabliers et appliquez chacun une fois si possible. Une créature retirée quitte votre zone et cesse de fournir ses effets. La main n’a pas de limite."
+      ]
+    ]
+  },
+  "en": {
+    "name": "The Vale of Eternity",
+    "type": "Card combos",
+    "pitch": "Selling one creature now can pay for the one you summon next.",
+    "goal": "Build a group of creatures whose powers work together to earn the most points. Each round you reserve two creatures. Selling one can pay to summon the other, while keeping it in hand can set up a later combination. Space is limited, so look for effects that can work together before committing a creature to a slot.",
+    "setup": [
+      "Shuffle the creatures, prepare the stones and put the round marker on 1. Take two selection markers each.",
+      "Whoever most recently saw a reptile starts. Clockwise from that player, start with 1, 2, 3 or 4 points according to seating order. Start without creatures or stones before resolving setup effects."
+    ],
+    "flow": "Each round has hunting, actions and resolution. For hunting, reveal two creatures per player and group them by family. Claim one each clockwise, then one each in reverse. The last player chooses twice in a row.",
+    "turn": [
+      "On your action turn, take as many actions as you like in any order. Sell each claimed creature for its family’s printed stones or tame it into your hand. Retrieve both selection markers before ending your turn.",
+      "To summon from hand, pay the printed cost and place the creature in front of you. You have as many slots as the round number. To free a slot, you may remove one of your creatures by paying the current round number.",
+      "Instant effects occur on summoning; permanent effects apply while in play. After everyone’s action turn, each player resolves every available active (hourglass) effect once in any order. Pass the first-player marker left."
+    ],
+    "end": "Finish the round in which anyone reaches 60, or round ten at the latest. Highest score wins. Ties go to the player with more creatures still summoned, then are shared.",
+    "faq": [
+      [
+        "I owe 4 but only have a 6 stone. Do I get change?",
+        "No. You may overpay but lose the difference. You may keep at most four stones, whatever their values."
+      ],
+      [
+        "Can I keep a tamed creature for later?",
+        "Yes. Your hand has no limit. Only summoned creatures occupy slots."
+      ]
+    ],
+    "reference": [
+      [
+        "Hunting, selling and reading stone values",
+        "With three players reveal six creatures. Markers go down in A, B, C, C, B, A order. These are reservations: leave the cards in the display until their owner’s action turn. Each of the two can be sold or tamed independently.",
+        "Sale proceeds follow the family. Fire gives three red, Water one blue, Earth four red, Wind one red and one blue, Dragon one purple. Red is worth 1, blue 3, purple 6. After each gain, if you exceed four physical stones, immediately choose which to return until four remain. There is no free exchange."
+      ],
+      [
+        "A complete first summon",
+        "Suppose you reserved a Water creature and a creature costing 2. Sell Water for a blue stone. Tame the other card into your hand. Immediately spend the blue to summon it and resolve its lightning effect. The extra value is lost. Your single round-one slot is now occupied. You could instead have kept the card in hand for free.",
+        "Continuous effects apply as soon as their card enters play. An hourglass waits for resolution even when summoned this round. Choose your hourglasses’ order and resolve each once if available. A removed creature leaves your area and its effects stop. Hand size is unlimited."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "artefacts",
+      "source": "https://renegadegamestudios.com/content/File%20Storage%20for%20site/Rulebooks/Vale%20of%20Eternity/VoE_ArtifactsExp_Rulebook_WEB.pdf",
+      "fr": {
+        "name": "Artifacts",
+        "setup": [
+          "Mélangez les nouvelles créatures au paquet. Installez les artefacts de base prévus pour votre effectif et trois artefacts avancés tirés au hasard. Prenez le marqueur d’artefact et le refuge de votre couleur."
+        ],
+        "replace": {
+          "flow": "Révélez deux créatures par personne. Dans l’ordre du tour, choisissez chacun un artefact disponible, différent de celui que vous aviez à la manche précédente. Prenez sa tuile, rendez au besoin le marqueur adverse présent et placez le vôtre dessus et appliquez son effet au moment indiqué. Réservez ensuite une créature chacun dans le sens horaire, puis une en sens inverse. Enchaînez actions et résolution.",
+          "end": "Terminez la manche où une personne atteint 80 points, au plus tard la dixième. Comparez les scores finaux, puis le nombre de créatures invoquées encore en jeu. Si l’égalité persiste, partagez la victoire."
+        },
+        "turn": [
+          "Une carte au refuge est visible, hors de votre main et de votre zone d’invocation. Un effet Récupérer la renvoie en main. Certains artefacts permettent d’acheter un emplacement au prix indiqué : prenez la tuile +1, puis retournez-la sur +2 au second achat.",
+          "Rendez un artefact d’action après utilisation. À la fin de la résolution, remettez dans l’offre les artefacts restants en gardant les marqueurs dessus pour le prochain choix."
+        ]
+      },
+      "en": {
+        "name": "Artifacts",
+        "setup": [
+          "Shuffle the new creatures into the deck. Set out the basic Artifacts marked for your player count plus three random advanced Artifacts. Take the artifact marker and shelter in your colour."
+        ],
+        "replace": {
+          "flow": "Reveal two creatures per player. In turn order, choose an available Artifact different from the one you held in the preceding round. Take its tile, returning any previous owner’s marker, and place your marker on it and use its ability at the indicated time. Then reserve one creature each clockwise and a second each counterclockwise. Continue to actions and resolution.",
+          "end": "Finish the round in which anyone reaches 80 points, or round ten at the latest. Compare final scores, then summoned creatures still in play. Share victory if still tied."
+        },
+        "turn": [
+          "A sheltered card is face up, outside both your hand and your summoned area. Retrieve returns it to your hand. Some Artifacts let you buy an area at the listed price: take the +1 tile, then flip it to +2 on a second purchase.",
+          "Return an action Artifact after using it. At the end of resolution return remaining Artifacts to the display with their markers for the next choice."
+        ]
+      }
+    },
+    {
+      "id": "maledictions",
+      "source": "https://renegadegamestudios.com/the-vale-of-eternity-curse-expansion/",
+      "fr": {
+        "name": "Curse",
+        "setup": [
+          "Mélangez les 28 créatures au paquet. En ordre inverse du tour, choisissez un invocateur. Utilisez sa face de départ, prenez trois sceaux et les ressources indiquées. Kang San demande la présence des artefacts."
+        ],
+        "turn": [
+          "En invoquant une créature maudite, ajoutez les malédictions imprimées. Vous pouvez briser un seul sceau par paiement pour réduire de 2 le coût d’invocation ou de retrait. Un effet de réparation restaure un sceau brisé ou, à défaut, enlève une malédiction de votre invocateur.",
+          "Après la résolution, transférez une malédiction de chacune de vos créatures maudites à votre invocateur. À son dernier jeton, la créature est apaisée : glissez-la sous l’invocateur, libérant sa place. Si une carte maudite retourne en main, transférez ses jetons à l’invocateur. Si elle est défaussée, remettez-les en réserve."
+        ],
+        "scoring": "Avant de comparer les scores, retranchez 2 par malédiction encore sur votre invocateur ou vos créatures, puis ajoutez 1 par créature apaisée et par sceau intact."
+      },
+      "en": {
+        "name": "Curse",
+        "setup": [
+          "Shuffle in the 28 creatures. In reverse turn order, choose a summoner. Use its starting side, take three wards and collect its specified resources. Kang San requires an Artifact display."
+        ],
+        "turn": [
+          "When summoning a cursed creature, add the indicated curses. You may break one ward per payment to reduce a summon or removal cost by 2. A mend effect restores a broken ward or, if none is broken, removes one curse from your summoner.",
+          "After resolution, move one curse from each of your cursed creatures to your summoner. A creature losing its last token is soothed: tuck it under the summoner, freeing its space. If a cursed card goes back to hand, its curses transfer to your summoner. If discarded, its curses return to the supply."
+        ],
+        "scoring": "Before comparing scores, deduct 2 per curse still on your summoner or creatures and add 1 per soothed creature and unbroken ward."
+      }
+    }
+  ]
+}

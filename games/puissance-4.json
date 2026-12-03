@@ -1,0 +1,98 @@
+{
+  "icon": "puissance-4-icon.webp",
+  "illustrations": [
+    {
+      "at": "goal",
+      "file": "puissance-4.png",
+      "fr": "Les quatre jetons rouges du bas forment une ligne horizontale gagnante.",
+      "en": "The four red discs along the bottom form a winning horizontal line."
+    },
+    {
+      "at": "turn.1",
+      "file": "puissance-4-diagram.svg",
+      "fr": "Le jeton rouge tombe dans la quatrième colonne. Trois jetons déjà empilés le soutiennent à la bonne hauteur : il complète la diagonale. Avec seulement deux jetons dessous, il tomberait une case trop bas.",
+      "en": "Red drops a disc into column four. Three discs already stacked there support it at the correct height to complete the diagonal. With only two discs underneath, it would land one square too low."
+    }
+  ],
+  "minutes": 10,
+  "complexity": 1,
+  "players": [
+    2
+  ],
+  "source": "https://www.hasbro.com/common/documents/dad2614d1c4311ddbd0b0800200c9a66/1EF6874419B9F36910222EB9858E8CB8.pdf",
+  "publisher": "Hasbro",
+  "fr": {
+    "name": "Puissance 4",
+    "type": "Alignement",
+    "pitch": "Laissez tomber un jeton et construisez une ligne de quatre.",
+    "goal": "Soyez le premier à former une ligne de quatre jetons de votre couleur, à l’horizontale, à la verticale ou en diagonale. Vous choisissez la colonne, puis le jeton tombe jusqu’à la case libre la plus basse. Avant de préparer votre ligne, regardez aussi si votre jeton va servir de support au quatrième jeton adverse.",
+    "setup": [
+      "Installez la grille debout et fermez la glissière du bas.",
+      "Prenez chacun les 21 jetons d’une couleur. Choisissez qui commence."
+    ],
+    "flow": "Jouez en alternance, un jeton par tour. Les jetons déjà placés servent d’appui aux suivants.",
+    "turn": [
+      "Choisissez une colonne où il reste de la place.",
+      "Lâchez un jeton par le haut. Il s’arrête sur le fond ou sur le jeton précédent.",
+      "Regardez si votre jeton complète une ligne de quatre."
+    ],
+    "end": "Une ligne gagnante met immédiatement fin à la manche. Si la grille est pleine sans alignement, la manche est nulle.",
+    "faq": [
+      [
+        "Puis-je déplacer un jeton déjà posé ?",
+        "Dans le jeu classique, chaque jeton reste à sa place jusqu’à la fin de la manche."
+      ],
+      [
+        "Puis-je laisser une case vide sous mon jeton ?",
+        "Non. Il tombe toujours jusqu’à la première place disponible en partant du bas."
+      ]
+    ],
+    "reference": [
+      [
+        "Reconnaître une diagonale avec la gravité",
+        "Les sept colonnes contiennent chacune six cases. Comptez les rangées en partant du bas. Vos jetons en A1, B2 et C3 vous donnent une menace en D4. Pour atteindre D4 en jouant la colonne D, il faut déjà trois jetons dessous, de n’importe quelle couleur. S’il n’y en a que deux, votre jeton tombe en D3 et la diagonale reste incomplète."
+      ],
+      [
+        "Vérifier le résultat d’une pose",
+        "À partir du nouveau jeton, regardez vers les deux côtés de chaque axe : horizontal, vertical et les deux diagonales. Additionnez les voisins consécutifs de votre couleur plus le jeton posé. Une série d’au moins quatre gagne, même si votre jeton vient combler le milieu. Si la case du sommet est occupée, choisissez une autre colonne. Vérifiez l’alignement du dernier jeton avant de déclarer la grille pleine et la manche nulle."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Connect 4",
+    "type": "Alignment",
+    "pitch": "Drop a disc and build an unbroken line of four.",
+    "goal": "Be the first to line up four of your discs horizontally, vertically or diagonally. You choose the column, then the disc drops into its lowest empty space. Before building your own line, check whether your disc will give your opponent a place to land their winning fourth disc.",
+    "setup": [
+      "Stand the empty grid upright and close the release bar at the bottom.",
+      "Take all 21 discs of one colour each. Agree who starts."
+    ],
+    "flow": "Alternate turns, dropping one disc each time. Discs already in the frame support those played later.",
+    "turn": [
+      "Pick a column with room for another disc.",
+      "Drop one disc in from the top. It lands on the base or on the disc below.",
+      "Look for a line of four through the disc you just dropped."
+    ],
+    "end": "A winning line ends the round immediately. A full grid without one is a draw.",
+    "faq": [
+      [
+        "Can I move a disc after playing it?",
+        "In the classic game, it stays in place until the round ends."
+      ],
+      [
+        "Can I leave a gap under my disc?",
+        "No. It always falls to the lowest available space in its column."
+      ]
+    ],
+    "reference": [
+      [
+        "Recognising a diagonal under gravity",
+        "Each of the seven columns has six spaces. Count rows from the bottom. Your discs at A1, B2 and C3 threaten a win at D4. To reach D4 by dropping into column D, three discs of any colour must already be underneath. With only two there, your disc lands at D3 and the diagonal is incomplete."
+      ],
+      [
+        "Checking the result of a drop",
+        "From the new disc look both ways along each axis: across, up and down, and the two diagonals. Count consecutive neighbours of your colour plus the new disc. Four or more wins, including when your drop filled a gap in the middle. If the top space is occupied, choose another column. Check the final drop for a win before declaring a full-board draw."
+      ]
+    ]
+  }
+}

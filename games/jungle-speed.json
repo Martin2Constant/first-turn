@@ -1,0 +1,142 @@
+{
+  "icon": "jungle-speed-icon.webp",
+  "illustrations": [
+    {
+      "at": "turn.0",
+      "file": "jungle-speed-diagram.svg",
+      "fr": "Hors effet spécial, comparez le dessin. Les cartes 1 et 3 ont deux losanges identiques malgré leurs couleurs différentes : leurs propriétaires se disputent le totem. La carte 2 a un losange de moins.",
+      "en": "Without a special effect, compare the shapes. Cards 1 and 3 show the same double diamond in different colours, so their owners duel for the totem. Card 2 has one fewer diamond."
+    }
+  ],
+  "minutes": 15,
+  "complexity": 1,
+  "players": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "publisher": "Asmodee",
+  "source": "https://www.animation-et-pedagogie.com/IMG/pdf/jungle_speed-regles_officielles.pdf",
+  "fr": {
+    "name": "Jungle Speed",
+    "type": "Observation et réflexes",
+    "pitch": "Même dessin ? Les deux personnes concernées se disputent le totem.",
+    "goal": "Débarrassez-vous de toutes vos cartes, réserve cachée et défausse visible comprises. Dès que votre dessin correspond à celui d’un adversaire, attrapez le totem avant lui pour lui donner votre défausse. Les symboles se ressemblent et les flèches de couleur changent ce qu’il faut comparer. Une main trop rapide peut vous faire ramasser les cartes de toute la table.",
+    "setup": [
+      "Posez le totem à portée de tous. À deux ou trois, retirez les flèches de couleur. Mélangez et distribuez les cartes face cachée aussi équitablement que possible.",
+      "Chacun garde sa réserve devant soi et laisse un espace pour sa défausse. Les cartes placées sous le totem forment le pot."
+    ],
+    "flow": "Dans le sens horaire, chacun retourne une carte sur sa propre défausse. Toutes les cartes du dessus restent actives, même si elles ont été révélées plusieurs tours auparavant.",
+    "turn": [
+      "Avec une seule main, retournez la carte vers les autres. Deux dessins identiques, quelle que soit leur couleur, déclenchent un duel entre leurs propriétaires. Eux seuls essaient de saisir le totem.",
+      "Le perdant place sous sa réserve, face cachée, sa défausse, celle du gagnant et le pot. Puis il relance. Si quelqu’un saisit ou fait tomber le totem à tort, il ramasse toutes les défausses et le pot.",
+      "Flèches vers l’intérieur : tout le monde peut saisir le totem. Le gagnant glisse sa défausse dans le pot et relance. Flèches vers l’extérieur : tous retournent une carte ensemble ; résolvez le duel éventuel. Sans duel, la personne qui avait révélé les flèches relance.",
+      "À trois, dès que les trois défausses montrent des symboles de la même couleur, appliquez les flèches vers l’intérieur : les trois peuvent saisir le totem.",
+      "Flèches de couleur : dès leur apparition, comparez les couleurs au lieu des dessins. Le premier duel, la chute du totem ou une nouvelle carte spéciale met fin à cet effet."
+    ],
+    "end": "Une réserve vide ne suffit pas : votre dernière défausse peut encore provoquer un duel. Si votre dernière carte est une flèche extérieure, vous gagnez. Si c’est une flèche intérieure, attrapez le totem pour gagner ; sinon vous ramassez toutes les défausses et continuez. Si votre dernière carte montre les flèches de couleur, prenez toutes les défausses et continuez.",
+    "faq": [
+      [
+        "Les motifs sont presque identiques. Est-ce un duel ?",
+        "En temps normal, seuls les dessins exactement identiques déclenchent un duel. Sous les flèches de couleur, comparez les couleurs. Deux cartes spéciales identiques ne déclenchent jamais un duel entre elles."
+      ],
+      [
+        "Comment joue-t-on à deux ?",
+        "Formez quatre réserves, une par main. Jouez droite A, droite B, gauche A, gauche B. Seules les mains en duel peuvent saisir ; vos deux mains ne s’affrontent pas. Arrêtez quand chacun a vidé une main ou qu’une personne a vidé ses deux mains. Le moins de cartes restantes gagne."
+      ]
+    ],
+    "reference": [
+      [
+        "Retourner, comparer et reprendre le jeu",
+        "Utilisez la même main pour révéler et saisir le totem. Retournez la carte vers les autres d’un geste rapide, sur votre défausse, en cachant l’ancienne carte du dessus. Seules les cartes actuellement visibles sont comparées. Deux spirales de couleur différente peuvent être identiques. Un détail comme un trait manquant suffit à les distinguer.",
+        "Après un duel ordinaire, placez les cartes ramassées sous la réserve du perdant, faces cachées, replacez le totem et laissez ce joueur retourner la prochaine carte. Un joueur qui ne participe pas à un duel n’essaie pas de saisir simplement parce qu’il a repéré le motif."
+      ],
+      [
+        "Saisies simultanées et effets concurrents",
+        "Si deux mains saisissent ensemble, comparez le nombre de doigts en contact avec le totem. À égalité, la main la plus basse l’emporte. Si plusieurs duels distincts éclatent au même instant, résolvez celui du premier duelliste à saisir et annulez les autres.",
+        "Si des flèches vers l’extérieur font apparaître à la fois un duel et des flèches vers l’intérieur, la première personne qui saisit choisit de résoudre le duel ou l’effet des flèches intérieures. Après avoir appliqué l’effet retenu, remettez le totem au centre avant de retourner une nouvelle carte."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Jungle Speed",
+    "type": "Pattern recognition",
+    "pitch": "Matching symbols? Only their owners race for the totem.",
+    "goal": "Be the first to empty both your face-down supply and your face-up pile. When your symbol matches an opponent’s, grab the totem first to give them your pile. The symbols look deceptively similar, and the coloured arrows change what counts as a match. A mistaken grab can leave you holding everyone’s cards.",
+    "setup": [
+      "Put the totem within everyone’s reach. At two or three, remove coloured arrows. Shuffle and deal the cards face down as evenly as possible.",
+      "Keep your own supply and leave space for your face-up pile. Cards under the totem form the pot."
+    ],
+    "flow": "Take turns clockwise flipping one card onto your own pile. All top cards remain live, even if they appeared several turns earlier.",
+    "turn": [
+      "Use one hand and flip away from yourself. Identical shapes in any colours trigger a duel between their two owners. Only they may grab.",
+      "The loser puts both involved face-up piles and the pot face down under their supply, then restarts play. Anyone grabbing or knocking over the totem by mistake takes everyone’s face-up piles and the pot.",
+      "Inward arrows: everyone may grab. The winner puts their own face-up pile in the pot and restarts. Outward arrows: everyone reveals a card together. Resolve any duel. With none, the player who showed the arrows restarts.",
+      "With three players, if all three discard piles show symbols of the same colour, resolve inward arrows: all three may grab the totem.",
+      "Coloured arrows: immediately match colours instead of shapes. The first duel, the totem falling or another special card ends this effect."
+    ],
+    "end": "An empty supply alone does not win: your last face-up card can still duel. If your last card is outward arrows, you win. On final inward arrows, grab to win; otherwise take all face-up piles and continue. If your last card is coloured arrows, take all face-up piles and continue.",
+    "faq": [
+      [
+        "Do nearly matching shapes count?",
+        "Normally only exact shapes trigger a duel. While coloured arrows are active, match colours instead. Identical special cards never duel with each other."
+      ],
+      [
+        "How do two players play?",
+        "Use four supplies, one per hand. Play A right, B right, A left, B left. Only involved hands may grab; your hands never duel each other. Stop when both players have emptied one hand or someone has emptied both. Fewest remaining cards wins."
+      ]
+    ],
+    "reference": [
+      [
+        "Flipping, comparing and restarting play",
+        "Use the same hand to reveal and grab. Flip the card quickly away from yourself onto your discard pile, covering its previous top. Compare only visible cards. Two differently coloured swirls may be identical, but a single missing stroke can distinguish them.",
+        "After a normal duel, put collected cards face down under the loser’s draw pile, replace the totem and let that player reveal next. Spotting a match between two other players never makes you a participant in their normal duel."
+      ],
+      [
+        "Simultaneous grabs and competing effects",
+        "If hands grab together, compare the number of fingers touching the totem. On a tie the lower hand wins. If several separate duels start simultaneously, resolve the first successful duelist’s duel and cancel the others.",
+        "If an outward-arrows flip reveals a duel and inward arrows at the same time, the first person to grab chooses whether to resolve the duel or the inward-arrow effect. After applying that effect, put the totem back in the centre before revealing again."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "extension-80-cartes",
+      "source": "https://mytoysgroup.scene7.com/is/content/myToysGroup/1942432-02-A-D",
+      "fr": {
+        "name": "Jungle Speed – L’Extension (80 cartes)",
+        "setup": [
+          "Réunissez les 80 cartes de l’extension et les 80 cartes de la boîte correspondante avant de distribuer."
+        ],
+        "replace": {
+          "turn.4": "Flèches de couleur (à partir de quatre) : une même couleur déclenche le duel, quel que soit le dessin. À quatre ou cinq, l’effet dure jusqu’à ce que la carte soit recouverte. Dès six, il cesse dès que le totem est saisi ou tombe. Si plusieurs duels éclatent, seul celui du premier à saisir se résout.",
+          "end": "Pour gagner, débarrassez-vous aussi de votre dernière défausse. Si votre dernière carte est une flèche vers l’intérieur, saisissez le totem pour gagner ou ramassez toutes les défausses. Avec toute autre dernière carte Flèche, ramassez immédiatement toutes les défausses et continuez."
+        },
+        "turn": [
+          "Mains vers l’intérieur : empilez les mains sur le sommet du totem sans le renverser. La main du dessous gagne. Celle du dessus ramasse sa défausse, celle du gagnant et le pot.",
+          "Flèches vers la droite : posez cette carte à côté de votre pile. Chacun joue pour le dessin de son voisin de gauche, avec sa propre défausse en jeu. Une flèche identique décale encore d’une place. Une autre flèche, une saisie du totem ou sa chute annule le décalage."
+        ]
+      },
+      "en": {
+        "name": "Jungle Speed – The Expansion (80 cards)",
+        "setup": [
+          "Combine the expansion’s 80 cards with the matching 80-card base deck before dealing."
+        ],
+        "replace": {
+          "turn.4": "Coloured arrows (four or more players): match colours regardless of shape. At four or five, this lasts until the card is covered. At six or more it ends when the totem is grabbed or falls. If several duels begin, resolve only the one involving the first player to grab.",
+          "end": "To win, get rid of your last discard pile too. If your final card is inward arrows, grab the totem to win or take all face-up piles. On any other final arrow card, immediately take all face-up piles and continue."
+        },
+        "turn": [
+          "Hands In: stack hands on top of the totem without knocking it down. The lowest hand wins. The top hand takes its own discard pile, the winner’s pile and the pot.",
+          "Arrows Right: put this card beside your pile. Play for the shape showing to your left while risking your own pile. Another right arrow shifts the watched shape one seat further. A different arrow, the totem falling or a grab cancels the shift."
+        ]
+      }
+    }
+  ]
+}

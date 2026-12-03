@@ -1,0 +1,606 @@
+{
+  "icon": "root-icon.webp",
+  "illustrations": [
+    {
+      "at": "turn.0",
+      "file": "root-diagram.svg",
+      "fr": "Exemple de déplacement de la Marquise. A est contrôlée par un adversaire, mais B est une clairière voisine contrôlée par la Marquise. Son guerrier peut suivre le chemin A → B. Atteindre C demanderait un second déplacement.",
+      "en": "The Marquise does not rule A, but she does rule the adjacent clearing B. Her warrior can follow the path from A to B. Reaching C would take a second move."
+    },
+    {
+      "at": "flow",
+      "file": "root-controle.svg",
+      "fr": "Dans cette clairière, la Marquise a deux guerriers et un bâtiment (3). La Canopée a deux guerriers (2). La Marquise contrôle la clairière : pour comparer les présences, comptez chaque guerrier et chaque bâtiment.",
+      "en": "In this clearing, the Marquise has two warriors and a building (3). The Eyrie has two warriors (2). The Marquise rules the clearing. Count each warrior and each building when comparing the factions."
+    }
+  ],
+  "minutes": 75,
+  "complexity": 3,
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "publisher": "Leder Games",
+  "source": "https://cdn.shopify.com/s/files/1/0106/0162/7706/files/Root_Base_Law_Oct_2025.pdf?v=1774903756",
+  "fr": {
+    "name": "Root",
+    "type": "Stratégie asymétrique",
+    "pitch": "Quelle clairière contrôler, et pourquoi ? Votre plateau de faction donne à chaque action un but différent.",
+    "goal": "Plusieurs factions se disputent les mêmes clairières, mais chacune a sa façon d’atteindre les 30 points de victoire. La Marquise construit, la Canopée entretient ses perchoirs, l’Alliance étend la sympathie et le Vagabond utilise ses objets pour explorer, aider ou accomplir des quêtes. Regardez ce qui fait marquer la faction en tête pour savoir où intervenir avant son prochain tour.",
+    "setup": [
+      "Choisissez une faction par personne. Avec les seules factions de base, Marquise et Canopée forment une paire jouable à deux. À deux, écartez les quatre cartes Domination. Sur la carte Hiver, attribuez les couleurs de clairière à l’aide des marqueurs mélangés face cachée.",
+      "Tirez le premier joueur au sort. Scores à zéro, trois cartes chacun. Disposez les objets à fabriquer et les ruines. Installez les factions choisies dans l’ordre des lettres de leur plateau."
+    ],
+    "flow": "Dans le sens horaire, chacun joue son tour entier : Aurore, Jour, Crépuscule. Lisez votre plateau de haut en bas. Votre voisin peut avoir d’autres actions, et même marquer à un autre moment du tour.",
+    "turn": [
+      "Marquise : produisez du bois aux scieries. De jour, fabriquez si vous le souhaitez, puis prenez jusqu’à trois actions. Par exemple, construisez dans une clairière que vous contrôlez avec un emplacement libre et du bois relié par vos clairières.",
+      "Canopée : ajoutez une ou deux cartes au Décret, dont au plus un oiseau. De jour, exécutez chaque colonne de gauche à droite, en respectant les couleurs. Une action obligatoire impossible déclenche une crise. Au crépuscule, marquez selon vos perchoirs.",
+      "Alliance : dépensez des partisans de la bonne couleur pour vous révolter ou étendre la sympathie à l’aurore. Exemple de premier tour : posez votre première sympathie, puis mobilisez une carte de votre main de jour pour préparer le prochain tour.",
+      "Vagabond : rafraîchissez des objets, puis vous pouvez vous faufiler. De jour, épuisez les objets appropriés : une botte pour un déplacement ordinaire, une torche pour explorer une ruine. Au crépuscule, suivez la pioche et les limites de votre plateau."
+    ],
+    "end": "Dès qu’une faction atteint 30 points, elle gagne immédiatement. À partir de trois joueurs, une carte Domination peut remplacer cette course à partir de 10 points ; suivez son objectif et le cas particulier du Vagabond.",
+    "faq": [
+      [
+        "Qui contrôle une clairière pour se déplacer ?",
+        "Comptez guerriers et bâtiments, pas les jetons. Il faut être seul en tête ; la Canopée l’emporte à égalité si elle y a au moins une pièce. Pour un déplacement ordinaire, contrôlez le départ ou l’arrivée. Le Vagabond se déplace sans cette contrainte."
+      ],
+      [
+        "Comment se résout un combat ?",
+        "Choisissez un adversaire présent. Résolvez une éventuelle embuscade, puis lancez les deux dés. L’attaquant prend le plus haut, le défenseur le plus bas ; l’Alliance en défense inverse ce choix. Les touches des dés sont limitées par vos guerriers (épées intactes du Vagabond). Appliquez les bonus, dont +1 contre une cible sans défense. Retirez vos propres pertes, guerriers d’abord. Retirer un bâtiment ou jeton adverse rapporte 1 point."
+      ],
+      [
+        "Comment fabriquer un objet ?",
+        "Au moment prévu par votre faction, activez les pièces de fabrication des couleurs demandées par la carte dans votre main. Si l’objet est encore disponible, prenez-le et marquez les points prévus pour votre faction."
+      ]
+    ],
+    "reference": [
+      [
+        "Installer les quatre factions de la boîte",
+        "Marquise : placez le donjon dans un coin et un guerrier dans chaque clairière sauf le coin opposé. Répartissez une scierie, un atelier et un recruteur sur des emplacements libres du donjon ou de clairières adjacentes. Remplissez les pistes avec les autres bâtiments, en laissant visibles les cases de départ.",
+        "Canopée : posez un perchoir et six guerriers dans le coin diagonalement opposé au donjon (sans Marquise, choisissez un coin). Choisissez un dirigeant et glissez les deux vizirs sous les colonnes qu’indique sa carte. Alliance : gardez vos pièces sur le plateau de faction et piochez trois partisans distincts des trois cartes en main.",
+        "Vagabond : commencez dans une forêt, avec les objets S de votre personnage, les relations au niveau Indifférent et trois quêtes visibles. Cachez au hasard un objet R sous chacune des quatre ruines. Si vous utilisez des cartes Installation, leurs instructions de départ priment."
+      ],
+      [
+        "Déplacement, embuscade et pertes",
+        "Déplacez autant de vos guerriers que souhaité d’une clairière vers une seule voisine par un chemin. Contrôlez le départ ou l’arrivée. Exemple : un guerrier peut sortir d’une clairière adverse pour rejoindre une clairière que vous contrôlez. On ne traverse pas une deuxième clairière dans ce même déplacement.",
+        "En combat, la défense peut d’abord défausser une Embuscade de la couleur du lieu (oiseau = joker). L’attaquant peut l’annuler avec une Embuscade correspondante. Sinon il subit deux touches avant les dés. Si l’attaquant n’a plus de guerriers, le combat s’arrête. Les pertes des dés se résolvent simultanément. Après les guerriers, le propriétaire choisit parmi ses bâtiments et jetons. Retirer un guerrier ne rapporte généralement rien."
+      ],
+      [
+        "Marquise · bois, recrutement et actions",
+        "Chaque scierie produit un bois sur sa clairière à l’aurore, dans la limite du stock. De jour, fabriquez avec les ateliers. Dépensez ensuite vos trois actions parmi combattre, marcher (jusqu’à deux déplacements), recruter (un guerrier par recruteur, une seule action Recruter par tour), construire, et surmener (une carte assortie à une scierie y produit un bois). Défausser une carte Oiseau donne une action de plus.",
+        "Pour construire, choisissez le prochain bâtiment de sa piste et une case libre dans une clairière contrôlée. Payez le coût au-dessus de la piste avec du bois acheminable par une chaîne ininterrompue de clairières contrôlées. Marquez la valeur découverte. À l’hôpital de campagne, une carte assortie à la clairière des pertes ramène les guerriers perdus ensemble au donjon, s’il est encore en place."
+      ],
+      [
+        "Canopée · programmer et résoudre le Décret",
+        "Sans carte en main à l’aurore, piochez-en une. Ajoutez obligatoirement une carte, éventuellement deux, dont au plus un oiseau. Chaque carte reste au Décret de manche en manche. Sans perchoir, appliquez le Nouveau perchoir de votre plateau. Fabriquez avec vos perchoirs puis résolvez toutes les cartes de chaque colonne, dans l’ordre de votre choix à l’intérieur de la colonne.",
+        "Recruter exige un perchoir de la couleur demandée. Déplacer exige un départ de cette couleur. Combattre exige un adversaire dans cette couleur. Construire exige une clairière de cette couleur que vous contrôlez, avec place et sans perchoir. Un oiseau autorise toute couleur. En crise, perdez un point par oiseau du Décret (vizirs compris), défaussez tout sauf les vizirs, remplacez le dirigeant, réaffectez ses vizirs et passez au crépuscule : vous marquez encore pour les perchoirs."
+      ],
+      [
+        "Alliance · payer avec les partisans et utiliser les officiers",
+        "À l’aurore, révoltez-vous avant de propager la sympathie. Dépensez deux partisans assortis dans une clairière sympathisante pour y retirer les pièces adverses et placer sa base disponible. Ajoutez autant de guerriers que de clairières sympathisantes de cette couleur et un officier. Pour propager, choisissez une voisine de votre sympathie (où vous voulez si vous n’en avez pas). Payez le coût au-dessus du jeton, plus un partisan assorti si une même faction adverse y a au moins trois guerriers. Marquez les points découverts.",
+        "De jour, fabriquez avec la sympathie, mobilisez une carte de la main en partisan ou dépensez une carte de la couleur d’une base pour former un officier. Le soir, chaque officier donne une opération : déplacer, combattre, recruter à une base, ou remplacer un guerrier par une sympathie et marquer. Un adversaire qui déplace des guerriers sur votre sympathie ou la retire vous doit une carte assortie. S’il n’en a pas, il vous montre sa main et vous ajoutez un partisan de la pioche."
+      ],
+      [
+        "Vagabond · épuiser, réparer et marquer",
+        "À l’aurore, rafraîchissez trois objets, plus deux par thé déjà disponible sur sa piste, puis faufilez-vous gratuitement vers une forêt ou clairière adjacente. De jour, retournez les objets utilisés. Botte : déplacement (deux bottes pour entrer dans une clairière où se trouvent des guerriers hostiles). Épée : combat. Torche : explorez une ruine, prenez son objet et marquez un point. Marteau : réparez un objet ou utilisez-le pour fabriquer dans la couleur de la clairière. Arbalète : retirez un guerrier adverse de la clairière, ou un bâtiment ou jeton de cette faction si elle n’y a aucun guerrier.",
+        "Aide : épuisez un objet et donnez une carte assortie à une faction présente. Vous pouvez prendre un objet fabriqué disponible chez elle. Suivez les seuils de relation sur votre plateau. Quête : dans la bonne couleur, épuisez les deux objets demandés, prenez la quête et choisissez deux cartes ou un point par quête accomplie de cette couleur, celle-ci comprise. Remplacez la quête. Une touche endommage un de vos objets. Le soir en forêt, réparez et rafraîchissez tous les objets endommagés. Piochez puis respectez vos limites de main et de sac."
+      ],
+      [
+        "Domination, couleurs et fin immédiate",
+        "À partir de trois joueurs et de 10 points, vous pouvez activer de votre main une carte Domination pendant le Jour. Retirez votre marqueur de score ; désormais, au début de votre Aurore, gagnez en contrôlant trois clairières de la couleur demandée, ou deux coins opposés pour l’Oiseau. Une Domination défaussée reste disponible : au Jour on peut la prendre contre une carte assortie.",
+        "Le Vagabond ne peut pas contrôler de clairières. À quatre ou plus, il peut utiliser une Domination pour former une coalition avec une autre faction ayant le plus petit score parmi les partenaires éligibles. Il gagne si cette faction gagne. Sans Domination, la victoire à 30 est vérifiée dès que les points sont gagnés, même pendant le tour d’autrui."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Root",
+    "type": "Asymmetric strategy",
+    "pitch": "Which clearing should you rule, and why? Your faction board gives each action a different purpose.",
+    "goal": "Several factions share one woodland, but each has its own route to 30 victory points. The Marquise builds, the Eyrie maintains roosts, the Alliance spreads sympathy, and the Vagabond uses items to explore, aid others or complete quests. Watch what scores points for the leading faction to decide where you can intervene before its next turn.",
+    "setup": [
+      "Pick one faction each. Of the base factions, Marquise and Eyrie make a playable pair at two. Remove all four dominance cards at two. On the winter map, assign clearing suits by shuffling the clearing markers face down.",
+      "Randomly choose the starting player. Begin at zero points with three cards each. Set out the craftable items and ruins. Set up the selected factions in the letter order on their boards."
+    ],
+    "flow": "Going clockwise, take a whole turn each: Birdsong, Daylight, Evening. Read your board from top to bottom. Another faction may have different actions and even score at a different time.",
+    "turn": [
+      "Marquise: produce wood at sawmills. In Daylight you may craft, then take up to three actions. For example, build in an open slot in a clearing you rule using wood connected through clearings you rule.",
+      "Eyrie: add one or two cards to the Decree, at most one bird. In Daylight resolve every column from left to right respecting suits. A mandatory action you cannot perform triggers turmoil. In Evening score for roosts.",
+      "Alliance: spend matching supporters to revolt or spread sympathy in Birdsong. For an opening, place your first sympathy, then mobilise a hand card in Daylight to prepare the next turn.",
+      "Vagabond: refresh items, then you may slip. In Daylight exhaust appropriate items: a boot for an ordinary move, a torch to explore a ruin. In Evening follow the draw and capacity steps on your board."
+    ],
+    "end": "The first faction to reach 30 wins immediately. With three or more players a dominance card may replace this goal once you have 10 points. Follow its condition and the Vagabond’s special coalition rule.",
+    "faq": [
+      [
+        "Who rules a clearing for movement?",
+        "Count warriors and buildings, ignoring tokens. You need an outright lead; the Eyrie wins ties if it has a piece there. For an ordinary move rule the origin or destination. The Vagabond ignores that restriction."
+      ],
+      [
+        "How do battles work?",
+        "Choose an enemy present. Resolve any ambush, then roll both dice. Attacker gets high, defender low; a defending Alliance reverses that. Rolled hits are capped by your warriors (the Vagabond’s undamaged swords). Apply bonuses, including +1 against a defenceless target. Choose your own losses, warriors first. Removing an enemy building or token scores 1 point."
+      ],
+      [
+        "How do I craft an item?",
+        "At your faction’s crafting step, activate crafting pieces matching the suits required by a card in hand. If the item is available, take it and score according to your faction’s rules."
+      ]
+    ],
+    "reference": [
+      [
+        "Setting up the four box factions",
+        "Marquise: put the Keep in a corner and one warrior in every clearing except the opposite corner. Place one sawmill, workshop and recruiter in free slots in the Keep clearing or adjacent clearings. Fill the building tracks, leaving starting spaces exposed.",
+        "Eyrie: place a roost and six warriors in the corner diagonally opposite the Keep (choose a corner if the cats are absent). Pick a leader and tuck the two Viziers into its indicated columns. Alliance: leave pieces on your board and draw three supporters separately from your three hand cards.",
+        "Vagabond: start in a forest with your character’s S items, relationships at Indifferent and three visible quests. Hide one random R item under each of the four ruins. When using faction Setup cards, their starting instructions take precedence."
+      ],
+      [
+        "Movement, ambush and casualties",
+        "Move any number of your warriors from one clearing along a path to one adjacent clearing. Rule either end. For example, a warrior may leave an enemy clearing for one you rule. Moving through a second clearing would take another move.",
+        "In battle the defender may first discard an Ambush matching the clearing (a bird is wild). The attacker can cancel it with a matching Ambush. Otherwise deal two hits to the attacker before rolling. If no attacking warriors remain, stop. Dice hits are simultaneous. After warriors, each owner chooses which of their buildings and tokens to lose. Removing a warrior normally earns no points."
+      ],
+      [
+        "Marquise · wood, recruiting and actions",
+        "Each sawmill makes one wood in its clearing at Birdsong, supply permitting. Craft with workshops in Daylight. Spend three actions on battle, march (up to two moves), recruit (one warrior per recruiter, only one recruit action per turn), build, or overwork (spend a sawmill’s clearing suit for one wood there). Spend a bird card for an extra action.",
+        "To build, choose the next building on a track and an open slot in a ruled clearing. Pay the track cost with wood connected through an unbroken chain of ruled clearings. Score the revealed points. Field Hospitals can spend a matching card to bring warriors lost together in a clearing back to the Keep if it remains."
+      ],
+      [
+        "Eyrie · programming and resolving the Decree",
+        "If empty-handed at Birdsong, draw one. Add one card, optionally two, with at most one bird. Cards stay from round to round. If you lack a roost, use the board’s emergency roost instruction. Craft with roosts, then resolve every card in each column, in any order within that column.",
+        "Recruit needs a roost of the specified suit. Move needs a starting clearing of that suit. Battle needs an opponent in that suit. Build needs a ruled clearing of that suit with room and no roost. Birds allow any suit. In turmoil, lose one point per bird in the Decree including Viziers. Discard all but the Viziers, replace the leader, assign its Viziers and go straight to Evening, still scoring for roosts."
+      ],
+      [
+        "Alliance · paying supporters and using officers",
+        "At Birdsong, revolt before spreading sympathy. Spend two matching supporters in a sympathetic clearing to remove enemy pieces and place the matching available base. Add warriors equal to the number of sympathetic clearings of that suit and gain an officer. To spread, choose a neighbour of existing sympathy (any clearing if you have none). Pay the cost above the token plus one matching supporter if one opponent has at least three warriors there. Score the revealed points.",
+        "In Daylight, craft with sympathy, mobilize a hand card into supporters, or spend a card matching a base to train an officer. At Evening each officer allows one operation: move, battle, recruit at a base, or replace one warrior with sympathy and score. Someone moving warriors into sympathy or removing it owes a matching card. If they have none, they show their hand and you draw one supporter from the deck."
+      ],
+      [
+        "Vagabond · exhausting, repairing and scoring",
+        "At Birdsong refresh three items plus two per tea already available on its track. Slip freely into an adjacent forest or clearing. In Daylight flip items as you use them. Boot: move (two boots to enter a clearing with hostile warriors). Sword: battle. Torch: explore a ruin, take its item and score one. Hammer: repair an item or craft in the clearing’s suit. Crossbow: remove an opposing warrior here, or one of that faction’s buildings or tokens if it has no warriors here.",
+        "Aid: exhaust an item and give a matching card to a faction present. You may take an available crafted item from them. Use the relationship thresholds on your board. Quest: in the right suit exhaust both shown items, claim the quest and choose two cards or one point per completed quest of this suit including this one. Refill the quest. Each hit damages one item. In a forest at Evening repair and refresh all damaged items. Draw and enforce hand and satchel limits."
+      ],
+      [
+        "Dominance, suits and immediate victory",
+        "With at least three players and 10 points you may activate a dominance card from hand in Daylight. Remove your score marker. At the start of your Birdsong, win by ruling three clearings of the indicated suit, or two opposite corners for bird dominance. A discarded dominance card remains available: spend a matching card during Daylight to take it.",
+        "The Vagabond cannot rule clearings. With four or more players they may use dominance to form a coalition with another eligible faction tied for the lowest score. They win if that faction wins. Without dominance, check 30 points immediately, even on someone else’s turn."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "riviere",
+      "source": "https://rules.ledergames.com/?product=root",
+      "extraPlayers": [
+        5,
+        6
+      ],
+      "fr": {
+        "name": "La Rivière",
+        "setup": [
+          "La Compagnie de la Rivière et le Culte des Lézards rejoignent les factions disponibles, avec le matériel pour un deuxième Vagabond. Pour choisir des adversaires capables de se contester la carte, additionnez leurs valeurs de portée selon le tableau de la Loi de Root."
+        ],
+        "turn": [
+          "La Compagnie fixe ses prix au crépuscule. À leur aurore, ses clients peuvent acheter cartes, embarcations ou mercenaires avec des guerriers de leur réserve. À votre tour, vos fonds financent les actions de la compagnie. Établir un comptoir rapporte des points.",
+          "Le Culte révèle des cartes pour recruter, construire ou marquer grâce à ses jardins. Les cartes défaussées alimentent les Âmes perdues : la couleur dominante désigne les Parias et détermine où les acolytes peuvent conspirer."
+        ],
+        "reference": [
+          [
+            "Compagnie · utiliser les guerriers comme monnaie",
+            "Le client paie le prix affiché avec ses guerriers en réserve, qui vont aux Paiements. Une carte achetée vient de la main publique de la Compagnie. Les embarcations ouvrent les rivières comme chemins pour le tour de l’acheteur. Les mercenaires comptent pour son contrôle et ses combats contre une tierce faction pendant le Jour.",
+            "En début de tour, suivez les cases Paiements, Engagements et Fonds du plateau. Engager un fonds pour agir le rend de nouveau disponible au prochain cycle ; dépenser le rend à son propriétaire. Pour établir un comptoir, dépensez deux fonds de la faction qui contrôle la clairière choisie, encore sans comptoir. Posez comptoir et guerrier et marquez les points découverts."
+          ],
+          [
+            "Culte · choisir le Paria et payer une conspiration",
+            "Comptez les couleurs des Âmes perdues en ignorant les oiseaux. La couleur seule en tête devient Paria. Si c’est déjà la couleur en vigueur ou qu’il y a égalité en tête, conservez la couleur actuelle et rendez-la Haïe. Videz les Âmes perdues avant de conspirer. Une croisade coûte deux acolytes : combattez sur place ou partez de la couleur Paria et combattez à destination. Convertir coûte deux pour remplacer un guerrier ennemi ; sanctifier coûte trois pour remplacer un bâtiment ennemi par un jardin. Si le Paria est Haï, chaque coût baisse d’un.",
+            "Pendant le Jour, révélez une carte par rituel. Les cartes révélées ne sont plus disponibles pour un autre rituel de ce tour. Dépenser pour marquer dans une couleur et simplement révéler pour y recruter sont deux opérations distinctes. Le soir, suivez le retour des cartes et la fabrication de votre plateau."
+          ]
+        ]
+      },
+      "en": {
+        "name": "The Riverfolk Expansion",
+        "setup": [
+          "Add the Riverfolk Company and Lizard Cult to faction selection. The set also provides a second Vagabond. When picking opponents, use the Law of Root reach table to ensure the factions can contest the map."
+        ],
+        "turn": [
+          "The Company sets prices at Evening. At Birdsong its customers can buy cards, riverboats or mercenaries using warriors from their supply. On your turn your funds pay for Company actions. Establishing trade posts earns points.",
+          "The Cult reveals cards to recruit, build or score from its gardens. Discarded cards feed Lost Souls: the most common suit sets the Outcast and determines where acolytes can conspire."
+        ],
+        "reference": [
+          [
+            "Riverfolk · using warriors as currency",
+            "A customer pays the displayed price with warriors from supply into Payments. A purchased card comes from the company’s public hand. Riverboats make rivers available as paths for the buyer’s turn. Mercenaries count for their rule and battles against a third faction during Daylight.",
+            "Cycle Payments, Committed and Funds on the faction board at the start of the turn. Committing a fund for an action lets you use it again after the next cycle; spending it returns it to its owner. To establish a trade post in a clearing without one, spend two funds belonging to its ruler. Place a post and warrior and score the uncovered points."
+          ],
+          [
+            "Cult · selecting the Outcast and paying for conspiracies",
+            "Count Lost Souls by suit, ignoring birds. A sole leading suit becomes Outcast. If it was already Outcast or if no suit leads, keep the current suit and make it Hated. Empty Lost Souls before conspiring. Crusade costs two acolytes to battle in an Outcast clearing or move from one and battle at destination. Convert costs two to replace an enemy warrior; Sanctify costs three to replace an enemy building with a garden. Each costs one fewer if Hated.",
+            "In Daylight reveal a card per ritual. A revealed card cannot pay for another ritual this turn. Spending to score a suit and revealing to recruit there are distinct. Follow the board for returning cards and crafting in Evening."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "monde-souterrain",
+      "source": "https://rules.ledergames.com/?product=root",
+      "extraPlayers": [
+        5,
+        6
+      ],
+      "fr": {
+        "name": "Monde souterrain",
+        "setup": [
+          "Ajoutez Duché souterrain et Conspiration des Corvidés aux factions disponibles. Sur la carte du Lac, installez le radeau. Sur la Montagne, préparez le col, les chemins bloqués et la tour comme indiqué sur la carte."
+        ],
+        "turn": [
+          "Le Duché déplace ses taupes depuis le Terrier par les tunnels. Révélez les cartes correspondant aux clairières occupées pour rallier des ministres, gagner des points et débloquer leurs actions. Perdre un bâtiment vous coûte aussi un ministre si vous en avez.",
+          "Les Corvidés placent leurs complots face cachée. À l’aurore, un complot défendu par un de vos guerriers peut être révélé : gagnez des points selon vos complots visibles, puis appliquez son effet. Un adversaire présent peut tenter de deviner un complot en offrant une carte appropriée."
+        ],
+        "reference": [
+          [
+            "Duché · rallier un ministre",
+            "À l’aurore, placez au Terrier un guerrier plus un par icône découverte sur la piste appropriée. Au Jour, prenez jusqu’à deux actions d’Assemblée, puis utilisez vos ministres déjà ralliés. Pour en rallier un nouveau, vérifiez qu’une couronne de son rang est encore disponible. Révélez le nombre de cartes demandé : chaque carte doit pouvoir être affectée à une clairière distincte de la bonne couleur où vous avez une pièce.",
+            "Prenez le ministre, couronnez-le et marquez les points découverts. Au crépuscule, défaussez les oiseaux révélés et reprenez les autres cartes révélées en main. Ainsi, deux cartes Renard exigent votre présence dans deux clairières Renard différentes."
+          ],
+          [
+            "Corvidés · identifier les quatre complots",
+            "Bombe : retirez les pièces ennemies de sa clairière puis la bombe. Piège : tant qu’il est visible, l’ennemi ne peut ni placer de pièce dans cette clairière ni en déplacer une pour en sortir. Extorsion : à la révélation, prenez une carte au hasard à chaque adversaire présent ; tant qu’elle reste visible, elle augmente votre pioche du soir. Raid : si ce jeton est retiré, même caché, placez un guerrier dans chaque clairière voisine, sauf en cas d’exposition réussie.",
+            "Pour exposer un complot, l’adversaire propose une carte assortie et annonce un seul type. Bonne réponse : il garde sa carte et retire le jeton. Mauvaise réponse : il vous donne la carte. Un complot caché n’est pas automatiquement révélé quand quelqu’un entre."
+          ]
+        ]
+      },
+      "en": {
+        "name": "The Underworld Expansion",
+        "setup": [
+          "Add Underground Duchy and Corvid Conspiracy to faction selection. On the Lake map set up the ferry. On the Mountain map prepare the pass, blocked paths and tower as marked."
+        ],
+        "turn": [
+          "The Duchy moves moles from the Burrow through tunnels. Reveal cards matching clearings you occupy to sway ministers, score points and unlock actions. Losing a building also costs you a minister if you have one.",
+          "The Corvids place plots face down. At Birdsong a plot guarded by one of your warriors may flip: score for face-up plots, then resolve its effect. An opponent present may try to expose a plot by offering a matching card and naming its type."
+        ],
+        "reference": [
+          [
+            "Duchy · swaying a minister",
+            "At Birdsong add a warrior to the Burrow plus one per uncovered warrior icon. In Daylight take up to two Assembly actions, then use already swayed ministers. To sway a new one check that a crown of its rank remains. Reveal the required number of cards, each supported by a distinct matching clearing where you have a piece.",
+            "Take and crown the minister and score the exposed points. In Evening discard revealed birds and take back the other revealed cards. Two fox cards therefore require your presence in two different fox clearings."
+          ],
+          [
+            "Corvids · identifying the four plots",
+            "Bomb clears enemy pieces from its clearing, then removes itself. A face-up Snare blocks enemy placement in its clearing and movement out of it. Extortion takes a random hand card from each opponent present when flipped and boosts Evening draw while face up. A removed Raid, even face down, places a warrior in each adjacent clearing except when successfully exposed.",
+            "To expose, an opponent offers a matching card and guesses one type. A correct guess keeps the card and removes the plot. A wrong guess gives you the card. Simply entering does not flip a plot."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "maraude",
+      "source": "https://rules.ledergames.com/?product=root",
+      "extraPlayers": [
+        5,
+        6
+      ],
+      "fr": {
+        "name": "Maraude",
+        "replace": {
+          "setup.1": "Préparez objets et ruines, puis distribuez cinq cartes chacun. Constituez l’offre de cartes Installation (au moins une faction militante, puis autant d’autres cartes que de joueurs). En ordre inverse, choisissez une faction disponible et installez-la immédiatement selon sa carte. Respectez le verrou sur la dernière faction insurgée révélée jusqu’au choix d’une militante. Gardez trois des cinq cartes.",
+          "setup.0": "Choisissez la carte. En Hiver, mélangez les marqueurs de couleurs des clairières face cachée et attribuez-les sur la carte. À deux, retirez les cartes Domination et les cartes Installation des factions insurgées."
+        },
+        "setup": [
+          "Avant de choisir les factions, sélectionnez trois groupes de mercenaires. Écartez les factions qui leur correspondent. À deux, gardez les trois faces promues. À trois, retournez-en une sur sa face dégradée. À quatre, retournez-en deux. Dès cinq, retournez les trois. Placez les repères sur 4, 8 et 12 points.",
+          "Ajoutez Seigneur des Centaines et Gardiens de Fer aux factions disponibles avant de constituer l’offre."
+        ],
+        "turn": [
+          "La première personne à atteindre chaque seuil de mercenaires prend un groupe libre à la fin de son tour. Lancez le dé de contrôle et placez les marqueurs correspondants. À la fin de chacun de vos tours suivants, retirez un marqueur de chaque groupe contrôlé. À zéro, passez le groupe à un adversaire qui relance le dé. La carte du groupe indique quand utiliser son pouvoir.",
+          "Le Seigneur des Centaines agit avec son seigneur de guerre : choisissez son humeur, puis avancez et combattez. Les objets du trésor renforcent ses capacités. Au crépuscule, l’oppression rapporte pour les clairières contrôlées sans pièce ennemie.",
+          "Les Gardiens déplacent leurs reliques grâce au cortège de cartes. Recherchez une relique dans une forêt adjacente, transportez-la et récupérez-la dans un relais du bon type. Les conditions de contrôle déterminent si vous conservez la carte du cortège."
+        ],
+        "reference": [
+          [
+            "Centaines · ordre de la horde",
+            "À l’aurore, chaque émeute ravage sa clairière : retirez bâtiments et jetons adverses et prenez un objet de ruine s’il y en a. Lancez ensuite le dé d’émeute pour propager à une clairière adjacente admissible. Recrutez au seigneur de guerre selon la Prouesse et à chaque forteresse. Rétablissez le seigneur absent puis choisissez une humeur autorisée par votre trésor.",
+            "Au Jour, la piste Commandement détermine vos actions de commandement ; la Prouesse donne les avances du seigneur. Lors d’une avance, vous pouvez déplacer le seigneur et des guerriers avec lui puis combattre dans sa clairière. Au soir, comptez uniquement les clairières que vous contrôlez où personne d’autre n’a de pièce : lisez le total sur la piste Oppression."
+          ],
+          [
+            "Gardiens · fouiller puis ramener une relique",
+            "Au Jour, lisez les colonnes de la suite de gauche à droite : déplacer, combattre puis fouiller, enfin déplacer ou récupérer. Les couleurs indiquent la clairière d’action. Pour fouiller, livrez bataille s’il y a une cible, puis contrôlez la clairière avec au moins un de vos guerriers. Retournez une relique d’une forêt voisine et amenez-la dans la clairière. Si vous contrôlez moins de clairières autour de cette forêt que la valeur de la relique, perdez la carte de suite utilisée.",
+            "Ramenez la relique dans une clairière avec un relais du même type. La récupérer rapporte sa valeur, plus deux si vous complétez une colonne de reliques. Vérifiez alors combien de clairières de la couleur du lieu vous contrôlez : en dessous de la valeur de la relique, défaussez la carte de suite et arrêtez cette récupération."
+          ]
+        ]
+      },
+      "en": {
+        "name": "The Marauder Expansion",
+        "replace": {
+          "setup.1": "Prepare items and ruins and deal five cards each. Build the setup-card pool with one militant faction and as many additional cards as there are players. In reverse order, pick an available faction and set it up immediately from its card. If the last card drawn is insurgent, unlock it only once a militant faction is chosen. Keep three of the five cards.",
+          "setup.0": "Choose the map. On Winter, shuffle the clearing suit markers face down and assign them to the clearings. At two, remove dominance cards and insurgent faction setup cards."
+        },
+        "setup": [
+          "Before choosing factions, select three hirelings. Exclude matching player factions. Use all promoted sides at two players. Randomly demote one at three, two at four and all three at five or more. Mark 4, 8 and 12 on the score track.",
+          "Add Lord of the Hundreds and Keepers in Iron to the available factions before building the draft pool."
+        ],
+        "turn": [
+          "The first player to reach each hireling threshold claims an available hireling at the end of their turn. Roll for control and place the indicated markers. At the end of subsequent turns remove one marker from each hireling you control. At zero, give it to another player, who rolls for control. Its card states when to use its ability.",
+          "The Hundreds act through their warlord: choose its mood, then advance and battle. Hoarded items improve your capacities. At Evening, oppression scores for clearings you rule that contain no enemy pieces.",
+          "The Keepers use their retinue of cards to move and handle relics. Delve in an adjacent forest, carry the relic and recover it at a matching waystation. Rule requirements determine whether you keep the retinue card."
+        ],
+        "reference": [
+          [
+            "Hundreds · resolving the horde",
+            "At Birdsong each mob razes its clearing: remove enemy buildings and tokens and take a ruin item if available. Roll the mob die to spread to an eligible adjacent clearing. Recruit at the warlord according to Prowess and at each stronghold. Restore an absent warlord, then choose a mood legal for your hoard.",
+            "In Daylight Command sets your command actions and Prowess sets warlord advances. An advance can move the warlord and warriors with it, then battle in its clearing. In Evening count only clearings you rule that contain no enemy pieces and read their points on the Oppress track."
+          ],
+          [
+            "Keepers · delving and recovering a relic",
+            "In Daylight read your retinue columns left to right: move, battle then delve, and move or recover. A card’s suit specifies the action clearing. To delve, battle if an enemy can be battled, then rule the clearing with a Keeper warrior. Flip a relic from a neighbouring forest and bring it into the clearing. If you rule fewer clearings around that forest than the relic’s value, discard the retinue card used.",
+            "Bring the relic to a clearing with a matching waystation. Recover it for its value plus two if it completes a relic column. Now count ruled clearings matching the recovery clearing’s suit. Below the relic’s value, discard the retinue card and stop that recovery."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "homeland",
+      "source": "https://rules.ledergames.com/?product=root",
+      "extraPlayers": [
+        5,
+        6
+      ],
+      "fr": {
+        "name": "Homeland",
+        "setup": [
+          "Ajoutez la Diaspora des nénuphars, le Conseil du crépuscule et les Knaves of the Deepwood aux factions disponibles. Les Knaves et le Vagabond s’excluent. Avec la Diaspora, ajoutez les cartes Grenouille au paquet commun et préparez ses enclaves. Préparez la carte retenue selon son schéma."
+        ],
+        "turn": [
+          "La Diaspora établit des enclaves et dépense des cartes pour marquer dans les enclaves pacifiques. Le Conseil des chauves-souris tient des assemblées, y intervient dans les conflits et marque en les gouvernant. Les Knaves alternent entre trois capitaines et utilisent équipage, butin et prisonniers pour gagner des points. Suivez les actions du capitaine actif."
+        ],
+        "reference": [
+          [
+            "Diaspora · enclaves pacifiques et militantes",
+            "Une enclave pacifique ajoute la couleur Grenouille à celle de la clairière. Militante, elle la remplace. À l’aurore, après fabrication, choisissez entre recruter un guerrier par enclave militante et retourner des enclaves militantes vers leur côté pacifique. Dans ce second cas, la faction qui contrôle chaque clairière concernée pioche une carte.",
+            "Au Jour, faites jusqu’à trois actions. S’établir réunit des guerriers voisins puis permet un combat ou la pose d’une enclave pacifique dans une clairière contrôlée sans enclave. Provoquer crée ou retourne une enclave militante selon le plateau, recrute à toutes les militantes puis défausse une carte au hasard. Le soir, bataille obligatoire aux enclaves militantes contre les ennemis présents, puis dépensez au plus une carte pour marquer un point par enclave pacifique de sa couleur. Le vert Grenouille ne peut pas servir à ce décompte."
+          ],
+          [
+            "Conseil et capitaines · que compter au crépuscule ?",
+            "Conseil : les assemblées sont des lieux de décision. Au crépuscule, traitez les cartes récupérées selon leur couleur sur votre plateau, puis fabriquez avec les assemblées ou piochez selon les icônes découvertes. Vous pouvez retirer des assemblées et retournez du côté Gouvernant celles que vous contrôlez. Comptez les assemblées gouvernantes qui partagent leur clairière avec au moins un bâtiment ou jeton adverse : 1/2–3/4/5–6 assemblées donnent respectivement 1/2/3/4 points.",
+            "Knaves : choisissez un capitaine disponible à l’aurore. C’est sa figurine qui peut agir de jour, jusqu’à quatre actions (trois s’il revient en jeu). Ses déplacements peuvent entraîner les mouffettes. Il peut combattre, fabriquer ou dérober une fois, ou retourner des objets pour leurs actions. Un guerrier adverse touché en attaque peut aller comme prisonnier dans une forêt voisine libre de prisonniers. Conservez les jetons de renommée sur la carte pour votre décompte du soir."
+          ]
+        ]
+      },
+      "en": {
+        "name": "The Homeland Expansion",
+        "setup": [
+          "Add the Lilypad Diaspora, Twilight Council and Knaves of the Deepwood to faction selection. Do not pair the Knaves with a Vagabond. With the Diaspora, shuffle its frog cards into the shared deck and prepare its enclaves. Set up the chosen map from its diagram."
+        ],
+        "turn": [
+          "The Diaspora establishes enclaves and spends cards to score from peaceful ones. The bat Council convenes assemblies, intervenes in conflicts there and scores by governing them. The Knaves rotate three captains and use their crew, loot and prisoners to score. Follow the active captain’s actions."
+        ],
+        "reference": [
+          [
+            "Diaspora · peaceful and militant enclaves",
+            "A peaceful enclave adds frog to its clearing’s suit. A militant one replaces that suit. At Birdsong, after crafting, either recruit once per militant enclave or turn militant enclaves peaceful. In the second case, the ruler of each affected clearing draws a card.",
+            "Take up to three Daylight actions. Settle brings in neighbouring warriors then allows battle or placing a peaceful enclave in a ruled clearing without one. Provoke adds or flips a militant enclave as indicated, recruits at every militant one and discards a random card. In Evening battle enemies at militant enclaves, then optionally spend one card for one point per matching peaceful enclave. Frog cannot be scored this way."
+          ],
+          [
+            "Council and captains · what counts in Evening?",
+            "Council: assemblies are where decisions happen. In Evening resolve returned cards according to their suit on your board, then craft with assemblies or draw according to exposed icons. You may remove assemblies and flip those you rule to Governing. Count governing assemblies sharing a clearing with an enemy building or token: 1/2–3/4/5–6 qualifying assemblies score 1/2/3/4 points respectively.",
+            "Knaves: choose a ready captain at Birdsong. That figure acts in Daylight, up to four actions (three when brought back into play). Its moves can bring skunks. It can battle, craft or steal once, or exhaust items for their actions. An enemy warrior hit when attacking can be taken prisoner to an adjacent forest free of prisoners. Keep acclaim on the map for Evening scoring."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mercenaires-riviere",
+      "source": "https://rules.ledergames.com/?product=root",
+      "fr": {
+        "name": "Mercenaires de la Rivière",
+        "setup": [
+          "Avant de choisir les factions, sélectionnez trois groupes de mercenaires. Écartez les factions qui leur correspondent. À deux, gardez les trois faces promues. À trois, retournez-en une sur sa face dégradée. À quatre, retournez-en deux. Dès cinq, retournez les trois. Placez les repères sur 4, 8 et 12 points."
+        ],
+        "turn": [
+          "La première personne à atteindre chaque seuil de mercenaires prend un groupe libre à la fin de son tour. Lancez le dé de contrôle et placez les marqueurs correspondants. À la fin de chacun de vos tours suivants, retirez un marqueur de chaque groupe contrôlé. À zéro, passez le groupe à un adversaire qui relance le dé. La carte du groupe indique quand utiliser son pouvoir."
+        ]
+      },
+      "en": {
+        "name": "Riverfolk Hirelings Pack",
+        "setup": [
+          "Before choosing factions, select three hirelings. Exclude matching player factions. Use all promoted sides at two players. Randomly demote one at three, two at four and all three at five or more. Mark 4, 8 and 12 on the score track."
+        ],
+        "turn": [
+          "The first player to reach each hireling threshold claims an available hireling at the end of their turn. Roll for control and place the indicated markers. At the end of subsequent turns remove one marker from each hireling you control. At zero, give it to another player, who rolls for control. Its card states when to use its ability."
+        ]
+      }
+    },
+    {
+      "id": "mercenaires-monde-souterrain",
+      "source": "https://rules.ledergames.com/?product=root",
+      "fr": {
+        "name": "Mercenaires du Monde souterrain",
+        "setup": [
+          "Avant de choisir les factions, sélectionnez trois groupes de mercenaires. Écartez les factions qui leur correspondent. À deux, gardez les trois faces promues. À trois, retournez-en une sur sa face dégradée. À quatre, retournez-en deux. Dès cinq, retournez les trois. Placez les repères sur 4, 8 et 12 points."
+        ],
+        "turn": [
+          "La première personne à atteindre chaque seuil de mercenaires prend un groupe libre à la fin de son tour. Lancez le dé de contrôle et placez les marqueurs correspondants. À la fin de chacun de vos tours suivants, retirez un marqueur de chaque groupe contrôlé. À zéro, passez le groupe à un adversaire qui relance le dé. La carte du groupe indique quand utiliser son pouvoir."
+        ]
+      },
+      "en": {
+        "name": "Underworld Hirelings Pack",
+        "setup": [
+          "Before choosing factions, select three hirelings. Exclude matching player factions. Use all promoted sides at two players. Randomly demote one at three, two at four and all three at five or more. Mark 4, 8 and 12 on the score track."
+        ],
+        "turn": [
+          "The first player to reach each hireling threshold claims an available hireling at the end of their turn. Roll for control and place the indicated markers. At the end of subsequent turns remove one marker from each hireling you control. At zero, give it to another player, who rolls for control. Its card states when to use its ability."
+        ]
+      }
+    },
+    {
+      "id": "mercenaires-maraude",
+      "source": "https://rules.ledergames.com/?product=root",
+      "fr": {
+        "name": "Mercenaires de la Maraude",
+        "setup": [
+          "Avant de choisir les factions, sélectionnez trois groupes de mercenaires. Écartez les factions qui leur correspondent. À deux, gardez les trois faces promues. À trois, retournez-en une sur sa face dégradée. À quatre, retournez-en deux. Dès cinq, retournez les trois. Placez les repères sur 4, 8 et 12 points."
+        ],
+        "turn": [
+          "La première personne à atteindre chaque seuil de mercenaires prend un groupe libre à la fin de son tour. Lancez le dé de contrôle et placez les marqueurs correspondants. À la fin de chacun de vos tours suivants, retirez un marqueur de chaque groupe contrôlé. À zéro, passez le groupe à un adversaire qui relance le dé. La carte du groupe indique quand utiliser son pouvoir."
+        ]
+      },
+      "en": {
+        "name": "Marauder Hirelings Pack",
+        "setup": [
+          "Before choosing factions, select three hirelings. Exclude matching player factions. Use all promoted sides at two players. Randomly demote one at three, two at four and all three at five or more. Mark 4, 8 and 12 on the score track."
+        ],
+        "turn": [
+          "The first player to reach each hireling threshold claims an available hireling at the end of their turn. Roll for control and place the indicated markers. At the end of subsequent turns remove one marker from each hireling you control. At zero, give it to another player, who rolls for control. Its card states when to use its ability."
+        ]
+      }
+    },
+    {
+      "id": "mercenaires-homeland",
+      "source": "https://rules.ledergames.com/?product=root",
+      "fr": {
+        "name": "Homeland Hirelings Pack",
+        "setup": [
+          "Avant de choisir les factions, sélectionnez trois groupes de mercenaires. Écartez les factions qui leur correspondent. À deux, gardez les trois faces promues. À trois, retournez-en une sur sa face dégradée. À quatre, retournez-en deux. Dès cinq, retournez les trois. Placez les repères sur 4, 8 et 12 points."
+        ],
+        "turn": [
+          "La première personne à atteindre chaque seuil de mercenaires prend un groupe libre à la fin de son tour. Lancez le dé de contrôle et placez les marqueurs correspondants. À la fin de chacun de vos tours suivants, retirez un marqueur de chaque groupe contrôlé. À zéro, passez le groupe à un adversaire qui relance le dé. La carte du groupe indique quand utiliser son pouvoir."
+        ]
+      },
+      "en": {
+        "name": "Homeland Hirelings Pack",
+        "setup": [
+          "Before choosing factions, select three hirelings. Exclude matching player factions. Use all promoted sides at two players. Randomly demote one at three, two at four and all three at five or more. Mark 4, 8 and 12 on the score track."
+        ],
+        "turn": [
+          "The first player to reach each hireling threshold claims an available hireling at the end of their turn. Roll for control and place the indicated markers. At the end of subsequent turns remove one marker from each hireling you control. At zero, give it to another player, who rolls for control. Its card states when to use its ability."
+        ]
+      }
+    },
+    {
+      "id": "exiles-partisans",
+      "source": "https://rules.ledergames.com/?product=root",
+      "fr": {
+        "name": "Exilés et Partisans",
+        "setup": [
+          "Avant la distribution, remplacez le paquet commun par un seul des paquets de remplacement cochés. Gardez ses cartes ensemble."
+        ],
+        "turn": [
+          "Pour fabriquer un effet du paquet choisi, activez les pièces indiquées au moment prévu par votre faction. Le texte de la carte précise si elle reste en jeu ou doit être défaussée."
+        ]
+      },
+      "en": {
+        "name": "Exiles and Partisans Deck",
+        "setup": [
+          "Before dealing, replace the shared deck with one of the selected replacement decks. Keep that deck together."
+        ],
+        "turn": [
+          "To craft an effect from the selected deck, activate the specified pieces at your faction’s crafting step. The card states whether it stays in play or is discarded."
+        ]
+      }
+    },
+    {
+      "id": "squires-disciples",
+      "source": "https://rules.ledergames.com/?product=root",
+      "fr": {
+        "name": "Écuyers et Disciples",
+        "setup": [
+          "Avant la distribution, remplacez le paquet commun par un seul des paquets de remplacement cochés. Gardez ses cartes ensemble."
+        ],
+        "turn": [
+          "Pour fabriquer un effet du paquet choisi, activez les pièces indiquées au moment prévu par votre faction. Le texte de la carte précise si elle reste en jeu ou doit être défaussée."
+        ]
+      },
+      "en": {
+        "name": "Squires and Disciples Deck",
+        "setup": [
+          "Before dealing, replace the shared deck with one of the selected replacement decks. Keep that deck together."
+        ],
+        "turn": [
+          "To craft an effect from the selected deck, activate the specified pieces at your faction’s crafting step. The card states whether it stays in play or is discarded."
+        ]
+      }
+    },
+    {
+      "id": "vagabonds",
+      "source": "https://rules.ledergames.com/?product=root",
+      "fr": {
+        "name": "Pack Vagabond",
+        "setup": [
+          "Si le Vagabond participe, ajoutez les trois cartes personnage aux choix disponibles. Prenez le pion assorti au personnage retenu et uniquement ses objets de départ. Utilisez sa capacité en épuisant les objets indiqués."
+        ]
+      },
+      "en": {
+        "name": "Vagabond Pack",
+        "setup": [
+          "If a Vagabond is playing, add the three character cards to the available choices. Take the pawn and starting items of the chosen character. Use its ability by exhausting the indicated items."
+        ]
+      }
+    },
+    {
+      "id": "monuments",
+      "source": "https://rules.ledergames.com/?product=root",
+      "fr": {
+        "name": "Monuments",
+        "setup": [
+          "Choisissez une ou deux cartes Monument et placez chaque pièce selon son encadré de mise en place. Laissez les cartes près du plateau."
+        ],
+        "turn": [
+          "Un monument modifie sa clairière. Au moment indiqué sur sa carte, la faction qui remplit la condition de présence ou de contrôle applique son effet."
+        ]
+      },
+      "en": {
+        "name": "Landmarks Pack",
+        "setup": [
+          "Choose one or two landmark cards and place each piece according to its setup box. Keep the cards beside the map."
+        ],
+        "turn": [
+          "A landmark changes its clearing. At the time stated on its card, the faction meeting its presence or rule condition can use its effect."
+        ]
+      }
+    },
+    {
+      "id": "mecanique",
+      "source": "https://rules.ledergames.com/?product=root",
+      "extraPlayers": [
+        1
+      ],
+      "fr": {
+        "name": "Monde mécanique",
+        "setup": [
+          "Choisissez un automate correspondant à une faction de la boîte de base. Installez son plateau à une place libre dans l’ordre du tour et attribuez les priorités aux clairières. En solo, installez au moins un automate adverse."
+        ],
+        "turn": [
+          "Au tour d’un automate, révélez une carte d’ordre. Lisez son plateau dans l’ordre des phases. Utilisez la couleur de l’ordre puis ses priorités imprimées pour départager cibles et destinations. Appliquez ses points au moment indiqué."
+        ]
+      },
+      "en": {
+        "name": "The Clockwork Expansion",
+        "setup": [
+          "Choose a bot matching one of the four base factions. Give it a seat in turn order, set up its board and assign clearing priorities. Solo, set up at least one opposing bot."
+        ],
+        "turn": [
+          "On a bot’s turn reveal an order card. Follow the bot board in phase order. Use the order’s suit and printed priorities to resolve ties for targets and destinations. Award its points at the stated time."
+        ]
+      }
+    },
+    {
+      "id": "mecanique-2",
+      "source": "https://rules.ledergames.com/?product=root",
+      "extraPlayers": [
+        1
+      ],
+      "fr": {
+        "name": "Monde mécanique 2",
+        "setup": [
+          "Choisissez un automate dont vous possédez les pièces de la Rivière ou du Monde souterrain. Installez son plateau à une place libre dans l’ordre du tour et attribuez les priorités aux clairières. En solo, installez au moins un automate adverse."
+        ],
+        "turn": [
+          "Au tour d’un automate, révélez une carte d’ordre. Lisez son plateau dans l’ordre des phases. Utilisez la couleur de l’ordre puis ses priorités imprimées pour départager cibles et destinations. Appliquez ses points au moment indiqué."
+        ]
+      },
+      "en": {
+        "name": "The Clockwork Expansion 2",
+        "setup": [
+          "Choose a bot whose physical faction pieces you own from Riverfolk or Underworld. Give it a seat in turn order, set up its board and assign clearing priorities. Solo, set up at least one opposing bot."
+        ],
+        "turn": [
+          "On a bot’s turn reveal an order card. Follow the bot board in phase order. Use the order’s suit and printed priorities to resolve ties for targets and destinations. Award its points at the stated time."
+        ]
+      }
+    }
+  ]
+}

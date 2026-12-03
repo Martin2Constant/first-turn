@@ -1,0 +1,183 @@
+{
+  "icon": "faraway-icon.webp",
+  "illustrations": [
+    {
+      "at": "goal",
+      "file": "faraway-goal-diagram.svg",
+      "fr": "À l’aller (1), posez huit régions de gauche à droite. Au retour (2), lisez-les dans l’autre sens. La corne de la 7e région est donc déjà visible pour la quête de la 2e.",
+      "en": "On the outward trip (1), lay eight regions from left to right. On the way back (2), score in reverse. The horn in region 7 is already visible when you reach the quest in region 2."
+    },
+    {
+      "at": "turn.0",
+      "file": "faraway-diagram.svg",
+      "fr": "Votre région précédente est 27. Posez 42 pour avoir droit à un sanctuaire. Avec deux indices visibles (loupes), vous en piochez trois, puis vous n’en gardez qu’un.",
+      "en": "Your previous region is 27. Playing 42 qualifies you for a sanctuary. With two visible clues (magnifiers), draw three sanctuaries and keep just one."
+    }
+  ],
+  "minutes": 25,
+  "complexity": 2,
+  "players": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "publisher": "Catch Up Games",
+  "source": "https://catchupgames.com/nos-jeux/faraway/",
+  "fr": {
+    "name": "Faraway",
+    "type": "Construction de tableau",
+    "pitch": "Posez votre voyage de gauche à droite. Vous compterez ses points au retour.",
+    "goal": "Préparez une expédition de huit régions en posant vos cartes de gauche à droite. Les quêtes se résolvent au retour, de la dernière région à la première. Si votre première quête demande une corne, vous pouvez donc poser cette corne bien plus tard : elle sera déjà visible au retour. Régions et sanctuaires vous rapportent de la renommée. Le plus haut total gagne.",
+    "setup": [
+      "Mélangez séparément régions et sanctuaires. Distribuez cinq régions à chacun. Gardez-en trois en secret, puis remélangez toutes les régions écartées dans la pioche avant de préparer l’offre.",
+      "Révélez au centre une région de plus que le nombre de joueurs. Gardez de la place pour une rangée de huit cartes devant chacun."
+    ],
+    "flow": "Pendant huit tours, tout le monde ajoute simultanément une région à droite de son parcours. Son numéro détermine à la fois l’accès à un sanctuaire et la priorité pour choisir la prochaine carte.",
+    "turn": [
+      "Choisissez une région de votre main face cachée, puis révélez ensemble. Dès la deuxième pose, si son numéro dépasse celui de votre région précédente, piochez un sanctuaire plus un par indice visible chez vous, nouvelle région comprise.",
+      "Du plus petit numéro joué au plus grand, prenez une région du centre, puis gardez un seul des sanctuaires proposés. Remettez les autres sous leur pioche. Renouvelez toute l’offre pour le prochain tour. Au huitième, gardez encore votre sanctuaire éventuel mais ne reprenez pas de région."
+    ],
+    "end": "Cachez les huit régions, laissez les sanctuaires visibles et retournez les régions une à une depuis la droite. À chaque quête, comptez seulement les cartes déjà visibles, région en cours comprise. Terminez par les sanctuaires. À égalité de renommée, la plus petite région des personnes à égalité départage.",
+    "faq": [
+      [
+        "Quand une ressource aide-t-elle une quête ?",
+        "Sa carte doit être visible à l’instant où vous évaluez la quête. Vérifiez les sanctuaires et les régions visibles, y compris celle dont vous comptez les points."
+      ],
+      [
+        "Faut-il dépenser les ressources d’une quête ?",
+        "Non. Les symboles visibles peuvent satisfaire plusieurs quêtes."
+      ]
+    ],
+    "reference": [
+      [
+        "Sanctuaire, indices et ordre de choix",
+        "Votre précédente région était 27. Vous jouez 42 et avez maintenant deux indices visibles, dont un sur la nouvelle région : tirez trois sanctuaires et gardez-les provisoirement en main. Quand vient votre rang, prenez une région de l’offre puis choisissez un seul sanctuaire, posez-le visible et remettez les autres sous leur pioche. Un numéro inférieur au précédent ne donne aucun sanctuaire, même si vous avez des indices.",
+        "Les indices déjà sur vos sanctuaires comptent aussi. Les conditions de quête au sommet d’une région n’empêchent jamais de la poser. Au huitième tour, résolvez encore l’éventuel sanctuaire qui peut changer tout votre décompte."
+      ],
+      [
+        "Décompter un trajet en sens inverse",
+        "Vérifiez d’abord les prérequis figurant à côté de la quête : vous devez disposer simultanément de tous les symboles demandés parmi les cartes visibles. S’ils manquent, notez zéro pour cette quête. Sinon, appliquez sa récompense fixe, par symbole, couleur ou série complète selon l’illustration. Les pierres, cornes et végétaux servent à plusieurs quêtes sans être consommés.",
+        "Exemple : votre deuxième région jouée demande une corne. La septième en fournit une. Au retour, la septième est déjà visible quand vous résolvez la deuxième : sa corne compte. Une corne uniquement sur la toute première région arriverait trop tard. Les symboles des sanctuaires comptent dès le début du retour, leurs propres quêtes se calculent à la fin."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Faraway",
+    "type": "Tableau building",
+    "pitch": "Lay out your journey forwards and score it on the way back.",
+    "goal": "Plan an eight-region expedition by laying cards from left to right. You score quests on the way home, from the last region back to the first. If your first quest needs a horn, you can play one much later: it will already be visible when you return. Earn the most fame from regions and sanctuaries to win.",
+    "setup": [
+      "Shuffle regions and sanctuaries separately. Deal five regions each. Secretly keep three, then shuffle all rejected regions back into the deck before revealing the market.",
+      "Reveal one more region than there are players. Leave space for a personal row of eight."
+    ],
+    "flow": "For eight rounds everyone adds a region to the right of their row. Its number controls both sanctuary access and priority for the next draft.",
+    "turn": [
+      "Choose a region from hand face down and reveal together. From the second placement onwards, if your new number exceeds your previous one, draw one sanctuary plus one per visible clue you own, including on the new region.",
+      "In ascending order of numbers just played, take one region from the common offer, then keep one of the sanctuaries you drew. Put the others under their deck. Refresh the entire offer for the next round. In round eight you may still keep a sanctuary but take no new region."
+    ],
+    "end": "Turn your eight regions face down and leave sanctuaries visible. Reveal regions one at a time from the right. Score each using only visible cards, including itself. Score sanctuaries last. Tied for most fame? The tied player with the lowest-numbered region wins.",
+    "faq": [
+      [
+        "When does a resource count for a quest?",
+        "Its card must be visible when you score that quest. Check visible sanctuaries and regions, including the region you are scoring."
+      ],
+      [
+        "Do I spend resources to complete a quest?",
+        "No. A visible symbol can qualify you for multiple quests."
+      ]
+    ],
+    "reference": [
+      [
+        "Sanctuaries, clues and picking order",
+        "Your previous region was 27. You play 42 and now have two visible clues, including one on the new region: draw three sanctuaries privately. When your number comes up, pick a region from the display, then keep one sanctuary face up and place the other two beneath their deck. A lower number gives no sanctuary, however many clues you have.",
+        "Clues on sanctuaries already in play count too. A region’s quest requirements never prevent you playing it. Still resolve your possible sanctuary on the eighth turn, as it can change your entire score."
+      ],
+      [
+        "Scoring the journey backwards",
+        "First check the requirements beside the quest: you need every required symbol at once on visible cards. If short, score zero for that quest. Otherwise apply its fixed reward or its reward per symbol, colour or complete set as illustrated. Stone, horn and plant symbols may support several quests without being spent.",
+        "Suppose the second region played needs a horn and the seventh provides one. On your return the seventh is already visible when you reach the second, so it counts. A horn only on your very first region arrives too late. Sanctuary symbols help from the start of the return and their own quests score last."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "peuple-du-dessous",
+      "source": "https://pandasaurusgames.com/products/faraway-people-from-below-expansion",
+      "extraPlayers": [
+        7
+      ],
+      "fr": {
+        "name": "Le Peuple du dessous",
+        "setup": [
+          "Avant de distribuer, mélangez les neuf nouvelles régions et les huit nouveaux sanctuaires dans leurs pioches respectives. À sept, exposez huit régions au centre."
+        ],
+        "turn": [
+          "Le havre mystique gris est une cinquième couleur, y compris sur les sanctuaires. Les quêtes qui le demandent comptent les cartes grises visibles. Pour une quête par lots de ressources, formez des lots complets avec les trois symboles demandés."
+        ]
+      },
+      "en": {
+        "name": "The People from Below",
+        "setup": [
+          "Before dealing, shuffle the nine new regions and eight new sanctuaries into their respective decks. At seven players, reveal eight regions in the market."
+        ],
+        "turn": [
+          "Grey mystical havens are a fifth colour, including on sanctuaries. Their quests count visible grey cards. For resource-set quests, count complete sets of the three indicated symbols."
+        ]
+      }
+    },
+    {
+      "id": "ciel-etoile",
+      "source": "https://ammd.ch/pdfregles/farawaysouslesetoiles.pdf",
+      "fr": {
+        "name": "Sous un ciel d’étoiles",
+        "setup": [
+          "Avant de distribuer, mélangez les quinze régions Météorite avec les régions."
+        ],
+        "turn": [
+          "À numéro égal, la Météorite est la plus élevée. Posée après votre région ordinaire de même numéro, elle donne donc un sanctuaire. Si deux joueurs révèlent ce numéro ensemble, le propriétaire de la Météorite choisit après l’autre."
+        ],
+        "replace": {
+          "end": "Au retour, laissez visibles vos sanctuaires, vos Météorites et toutes vos régions dont le chiffre des unités correspond à celui d’une de vos Météorites. Cachez vos autres régions. Parcourez les huit de droite à gauche : révélez celle-ci si nécessaire et comptez sa quête une seule fois. Une quête qui demande de détruire un ou deux sanctuaires les retire immédiatement si vous prenez ses points. Terminez par les sanctuaires restants. À égalité, la plus petite région départage."
+        }
+      },
+      "en": {
+        "name": "Under Starry Skies",
+        "setup": [
+          "Shuffle all fifteen Meteorite regions into the region deck before dealing."
+        ],
+        "turn": [
+          "On matching numbers the Meteorite ranks higher. Playing it after your ordinary region of that number earns a sanctuary. If two players reveal matching numbers together, the Meteorite owner chooses second."
+        ],
+        "replace": {
+          "end": "Leave your sanctuaries, Meteorites and regions whose final digit matches any of your Meteorites face up. Hide your other regions. Work through all eight from right to left. Reveal each if needed and score its quest exactly once. If you claim a quest requiring one or two sanctuaries to be destroyed, remove them immediately. Score surviving sanctuaries last. Lowest region breaks a tie."
+        }
+      }
+    },
+    {
+      "id": "au-dela-du-voile",
+      "source": "https://pandasaurusgames.com/products/faraway-beyond-theveil",
+      "fr": {
+        "name": "Au-delà du voile",
+        "setup": [
+          "Mélangez les treize Esprits, formez leur pioche face visible et placez deux Esprits face visible à côté."
+        ],
+        "turn": [
+          "Après votre choix de région et de sanctuaire, vérifiez les conditions d’un Esprit disponible avec vos cartes visibles. Si vous remplissiez déjà sa condition, votre nouvelle région ou votre nouveau sanctuaire doit encore en avoir augmenté le total. Gagnez au plus un Esprit et glissez-le sous la région posée ce tour. Complétez l’offre après le passage de tous."
+        ],
+        "scoring": "Un Esprit suit sa région : ses symboles deviennent visibles avec elle et ses points se comptent à sa position."
+      },
+      "en": {
+        "name": "Beyond the Veil",
+        "setup": [
+          "Shuffle the thirteen Spirits into a face-up deck and lay out two Spirits face up beside it."
+        ],
+        "turn": [
+          "After your region and sanctuary choices, check the available Spirits against your visible cards. If you already met a condition, your new region or sanctuary must have increased that total. Claim at most one Spirit and tuck it under the region you played this turn. Refill the display after everyone has chosen."
+        ],
+        "scoring": "A Spirit follows its host region: its symbols become visible with it and it scores at that position."
+      }
+    }
+  ]
+}

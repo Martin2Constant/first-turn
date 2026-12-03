@@ -1,0 +1,144 @@
+{
+  "icon": "codenames-pictures-icon.webp",
+  "illustrations": [
+    {
+      "at": "turn.0",
+      "file": "codenames-pictures-diagram.svg",
+      "fr": "« Arctique, deux » relie le phoque (1) et la banquise (3). L’équipe touche d’abord une seule image. Si elle révèle un de ses agents, elle peut tenter la seconde. La lune (2) est un intrus dans cet exemple.",
+      "en": "“Arctic, two” links the seal (1) and the ice (3). The team touches one picture first. If it reveals one of their agents, they may try the second. The moon (2) is a decoy here."
+    }
+  ],
+  "players": 2,
+  "minutes": 15,
+  "complexity": 1,
+  "publisher": "Czech Games Edition / IELLO",
+  "source": "https://iello.fr/wp-content/uploads/2017/03/CodenamesPictures_rulebook_FR.pdf",
+  "fr": {
+    "name": "Codenames Images",
+    "type": "Association d’images",
+    "pitch": "Un pingouin sur une fusée peut évoquer le froid, l’espace ou quelque chose que seul votre groupe verra.",
+    "goal": "Chaque image est un lieu de rendez-vous. Seuls les deux espions connaissent la répartition des lieux entre les équipes. Un espion peut relier plusieurs images par un seul indice, même si les détails qui les rapprochent sont très différents. En équipes rivales, retrouvez tous les lieux de votre couleur, puis désignez l’assassin pour gagner.",
+    "setup": [
+      "Formez deux équipes. Les deux espions s’assoient ensemble, face aux joueurs qui devinent. Disposez 20 images en quatre rangées de cinq. Orientez leurs repères dans le même sens.",
+      "Placez une clé au hasard sur son support, visible uniquement des espions. L’équipe indiquée par les lumières commence et prend la tuile supplémentaire de sa couleur. Elle a huit images à trouver, l’autre sept. Quatre images sont neutres et une cache l’assassin."
+    ],
+    "flow": "Les équipes alternent. L’espion donne un indice pour plusieurs cartes de sa couleur. Ses partenaires discutent à voix haute et désignent les cartes une par une. L’espion garde une expression neutre, même si l’équipe interprète mal son indice.",
+    "turn": [
+      "Donnez un mot qui évoque le sujet ou le sens des images, puis un nombre. « Arctique, deux » peut relier une banquise et un phoque. La position sur la table ou la simple teinte du dessin ne sont pas des indices valables. Gardez le silence après l’indice.",
+      "L’équipe doit tenter au moins une réponse en touchant une carte. Consultez la clé et recouvrez cette carte. Un agent de votre couleur permet de continuer ou de s’arrêter. Une carte neutre ou adverse termine le tour ; un agent adverse reste acquis à l’autre équipe.",
+      "Pour un indice chiffré ordinaire, vous avez au plus le nombre annoncé plus un essai. L’essai supplémentaire permet de revenir sur un indice précédent. Avec « zéro », le mot exclut les cartes auxquelles il fait penser. Avec « illimité », le nombre de cartes visées est secret. Dans ces deux cas, le nombre d’essais est libre jusqu’à l’arrêt ou à l’erreur."
+    ],
+    "end": "En équipes rivales, une fois toutes vos images couvertes, désignez l’assassin pour gagner. Si vous le touchez trop tôt, votre équipe doit retrouver immédiatement toutes ses images restantes, sans nouvel indice et sans aucune erreur. Si elle échoue, l’adversaire gagne.",
+    "faq": [
+      [
+        "Puis-je demander si mon indice est autorisé ?",
+        "Avant de l’annoncer, consultez discrètement l’espion adverse. Évitez toute discussion qui renseignerait les joueurs qui devinent."
+      ],
+      [
+        "Comment jouer à deux ou trois ?",
+        "À deux, faites équipe contre le jeu et commencez. Après chacun de vos tours, l’espion recouvre un lieu adverse de son choix. Trouvez tous les vôtres avant que ceux de l’adversaire soient couverts, en évitant l’assassin. Votre score est le nombre de tuiles adverses restantes. À trois, deux espions peuvent s’affronter avec la troisième personne qui devine tour à tour pour chacun."
+      ]
+    ],
+    "reference": [
+      [
+        "Relier une image à la clé et donner un indice",
+        "Placez la clé dans l’orientation qui reproduit le rectangle des vingt images vu par les espions. Ne la tournez plus. Les enquêteurs touchent une seule image à la fois. L’espion couvre exactement l’emplacement correspondant avec l’identité de la clé, même si l’équipe visait en réalité une autre image.",
+        "Imaginez un violon dont la caisse a la forme d’une poire et une image de panier de pommes. « Verger, 2 » peut viser le sujet commun même si le violon est au premier plan. « Gauche, 2 » ne peut pas désigner deux cartes du bord gauche. N’accompagnez pas l’indice de gestes ou d’approbation."
+      ],
+      [
+        "Combien de tentatives et comment finir ?",
+        "Pour un indice de deux, la première bonne image donne le choix de s’arrêter ou de continuer. Après la deuxième, une troisième tentative est possible. Une mauvaise image met immédiatement fin à ce tour. Si c’est une image adverse, elle reste couverte pour l’adversaire.",
+        "Dans la partie en équipes décrite ici, si votre dernière image est trouvée, il vous reste à localiser l’assassin. Exemple : il vous reste deux images et vous touchez d’abord l’assassin. Sans nouvel indice, désignez vos deux images. Deux succès vous sauvent et vous font gagner ; une seule erreur donne la victoire à l’autre équipe. Pour la partie contre le jeu, utilisez la condition distincte de la FAQ."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Codenames: Pictures",
+    "type": "Picture association",
+    "pitch": "A penguin riding a rocket could suggest ice, space or something only your team would notice.",
+    "goal": "Each picture is a meeting place. Only the two spymasters know which places belong to which team. One clue can link several pictures, even when the connection comes from a different detail in each. In rival teams, uncover all your own meeting places, then identify the assassin to win.",
+    "setup": [
+      "Form two teams. The spymasters sit together facing the guessers. Deal 20 pictures in four rows of five, with their orientation marks aligned.",
+      "Place a random key in the stand, visible only to the spymasters. The edge lights identify the starting team, which takes the extra tile in its colour. It has eight pictures to find and the other team seven. Four pictures hide bystanders and one hides the assassin."
+    ],
+    "flow": "Teams alternate. A spymaster gives a clue linking cards of their colour. Their teammates discuss and pick cards one at a time. Spymasters stay expressionless, even if their teammates misinterpret a clue.",
+    "turn": [
+      "Give one word about the subject or meaning of the pictures and a number. “Arctic, two” might connect an ice floe and a seal. The picture’s position or its shading alone is not a legal clue. Stay silent once the clue is given.",
+      "The team must make at least one guess by touching a card. Check the key and cover the card. A friendly agent lets the team continue or stop. A bystander or enemy ends the turn, and an enemy agent stays covered for the other team.",
+      "For a normal numbered clue, the team may make at most that number plus one guesses. The extra guess can revisit an earlier clue. With “zero”, the clue tells the team what to avoid. With “unlimited”, its intended number is hidden. Both allow guessing until the team stops or makes a mistake."
+    ],
+    "end": "With rival teams, once all your pictures are covered, identify the assassin to win. If you touch the assassin early, your team must immediately find every remaining friendly picture without another clue or a single mistake. If you fail, the other team wins.",
+    "faq": [
+      [
+        "Can I check whether my clue is legal?",
+        "Ask the opposing spymaster privately before giving it. Avoid revealing anything to the guessers while checking."
+      ],
+      [
+        "How do two or three people play?",
+        "With two, play together and go first. After each of your turns the spymaster covers one enemy agent of their choice. Find all your agents before the enemy agents are covered and avoid the assassin. Score the number of unused enemy tiles. With three, use two rival spymasters and one guesser, who guesses for each side in turn."
+      ]
+    ],
+    "reference": [
+      [
+        "Matching pictures to the key and giving a clue",
+        "Orient the key to match the rectangle of twenty pictures from the spymasters’ side. Keep it fixed. Operatives touch one picture at a time. The spymaster covers exactly that position with the identity shown, even if the team had actually been thinking of another picture.",
+        "Imagine a violin with a pear-shaped body and a basket of apples. ‘Orchard, 2’ can link their subjects even when the violin stands out more. ‘Left, 2’ cannot identify two cards on the left edge. No pointing or confirming the team’s reasoning."
+      ],
+      [
+        "How many guesses, and how to finish?",
+        "For a clue of two, one correct picture lets you stop or continue. A second success allows one more attempt. A wrong picture ends this turn immediately. An opposing agent stays covered for that team.",
+        "In the team game described here, after finding your last picture you still need to locate the assassin. Suppose you have two pictures left and touch the assassin first. Choose both remaining pictures without another clue. Two successes win the game; one error gives it to your opponents. For the game against an imaginary rival use the distinct FAQ victory condition."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "sci-fi",
+      "source": "https://www.czechgames.com/news/codenames-expansion-packs",
+      "fr": {
+        "name": "Sci-Fi",
+        "setup": [
+          "Mélangez les cartes Image bonus des extensions cochées à la pioche des images avant de former la grille. Chaque paquet thématique apporte quatre nouvelles illustrations."
+        ]
+      },
+      "en": {
+        "name": "Sci-Fi",
+        "setup": [
+          "Before building the grid, mix in the bonus picture cards from the selected packs. Each themed pack contributes four new pictures."
+        ]
+      }
+    },
+    {
+      "id": "fairy-tales",
+      "source": "https://www.czechgames.com/news/codenames-expansion-packs",
+      "fr": {
+        "name": "Fairy Tales",
+        "setup": [
+          "Mélangez les cartes Image bonus des extensions cochées à la pioche des images avant de former la grille. Chaque paquet thématique apporte quatre nouvelles illustrations."
+        ]
+      },
+      "en": {
+        "name": "Fairy Tales",
+        "setup": [
+          "Before building the grid, mix in the bonus picture cards from the selected packs. Each themed pack contributes four new pictures."
+        ]
+      }
+    },
+    {
+      "id": "cute-critters",
+      "source": "https://www.czechgames.com/for-press-games/codenames-cute-critters-expansion-pack",
+      "fr": {
+        "name": "Cute Critters",
+        "setup": [
+          "Mélangez les quarante illustrations animalières du paquet aux autres images avant de constituer la grille de vingt."
+        ]
+      },
+      "en": {
+        "name": "Cute Critters",
+        "setup": [
+          "Shuffle the forty animal pictures into the other picture cards before dealing the twenty-card grid."
+        ]
+      }
+    }
+  ]
+}

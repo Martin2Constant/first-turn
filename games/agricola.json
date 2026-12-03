@@ -1,0 +1,307 @@
+{
+  "icon": "agricola-icon.webp",
+  "illustrations": [
+    {
+      "at": "turn.2",
+      "file": "agricola-diagram.svg",
+      "fr": "Semez un grain de votre réserve dans un champ vide (1). Ajoutez deux grains de la réserve générale (2). À la récolte, prenez un seul des trois grains (3) et laissez les deux autres dans le champ.",
+      "en": "Sow one grain from your supply in an empty field (1). Add two from the general supply (2). At harvest take just one grain (3), leaving the other two in the field."
+    },
+    {
+      "at": "turn.0",
+      "file": "agricola-ouvriers.svg",
+      "fr": "Deux personnes veulent du bois. A occupe la forêt et prend tout le bois accumulé. La forêt reste occupée : à son tour, B doit choisir une autre case libre, par exemple Labourer.",
+      "en": "Two farmers want wood. A takes the forest action and all the wood accumulated there. A stays on the space. B must choose a different free space on their turn, such as Plow."
+    }
+  ],
+  "minutes": 90,
+  "complexity": 3,
+  "players": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "publisher": "Lookout Games",
+  "source": "https://www.lookout-spiele.de/upload/en_agricolare.html_Rules_Agricola-RE_EN.pdf",
+  "fr": {
+    "name": "Agricola",
+    "type": "Placement d’ouvriers",
+    "pitch": "Un champ pour demain ou du pain pour la prochaine récolte ?",
+    "goal": "Vous avez quatorze tours pour transformer une petite exploitation en ferme prospère. Chaque membre de la famille peut occuper une case d’action, mais une case prise devient indisponible pour les autres. Agrandir la famille vous donne plus de bras, et aussi plus de bouches à nourrir aux récoltes. Diversifiez cultures, élevage et bâtiments pour finir avec le plus de points.",
+    "setup": [
+      "Prenez une ferme et placez une personne dans chacune des deux pièces en bois. À plusieurs, le premier joueur reçoit deux nourritures, les autres trois.",
+      "Adaptez le plateau à l’effectif. Installez les aménagements majeurs. Triez les cartes Action par période, mélangez séparément et empilez-les avec la période 1 au-dessus.",
+      "Donnez sept savoir-faire adaptés à l’effectif à chacun. À plusieurs, gardez-en un, passez le reste à gauche et répétez jusqu’à avoir sept cartes choisies. Faites de même avec sept aménagements mineurs chacun. En solo, gardez les cartes distribuées. Préparez ressources et animaux."
+    ],
+    "flow": "À chaque tour, révélez une nouvelle case Action et approvisionnez les cases d’accumulation, même si elles contiennent déjà des ressources. Chacun place une personne à la fois. Quand tout le monde a terminé, les familles rentrent. Récoltez après les tours 4, 7, 9, 11, 13 et 14.",
+    "turn": [
+      "Posez une personne disponible sur une case libre et exécutez son action immédiatement. Par exemple, la forêt donne tout le bois accumulé ; labourer ajoute un champ vide. La case reste occupée jusqu’au retour à la maison.",
+      "Pour cultiver, obtenez d’abord du grain puis utilisez une action Semer sur un champ labouré. Pour agrandir la famille avec l’action ordinaire, prévoyez une pièce libre. Le nouveau-né travaillera dès le tour suivant.",
+      "À la récolte, prenez un produit par champ semé, puis payez deux nourritures par personne, une par nouveau-né de ce tour. Chaque nourriture manquante coûte une carte Mendicité de −3 points. Enfin, chaque espèce dont vous hébergez au moins deux animaux donne un petit si vous avez de la place."
+    ],
+    "end": "Après la dernière récolte, utilisez le barème du plateau : champs, pâturages, cultures, animaux, maison, famille, étables clôturées et cartes. Retirez un point par case inutilisée et les pénalités. Le meilleur total gagne ; à égalité, comparez les matériaux de construction en réserve.",
+    "faq": [
+      [
+        "Un animal peut-il nourrir ma famille directement ?",
+        "Il faut un aménagement qui le convertit, par exemple un foyer. Le grain et les légumes valent chacun une nourriture sans aménagement."
+      ],
+      [
+        "Qu’est-ce qui change en solo ?",
+        "Commencez à zéro nourriture sur la configuration deux joueurs. La forêt reçoit deux bois par tour et chaque adulte consomme trois nourritures à la récolte. Un nouveau-né en consomme toujours une."
+      ]
+    ],
+    "reference": [
+      [
+        "Lire les cases Action",
+        "Une flèche d’accumulation fait ajouter les ressources imprimées à chaque début de tour, même s’il en reste. Qui utilise la case prend tout. Sur une case sans flèche, prenez seulement la quantité indiquée à la réserve. Une personne doit réaliser au moins une action permise. Une case occupée bloque aussi les autres membres de votre propre famille.",
+        "Le joueur avec le marqueur commence chaque tour. La case du premier joueur permet de prendre ce marqueur pour le prochain tour et, si vous le souhaitez, de jouer un aménagement mineur en payant son coût et en respectant son prérequis. Pour un savoir-faire, utilisez une case Enseignement et payez le tarif imprimé."
+      ],
+      [
+        "Construire, rénover et agrandir la famille",
+        "Posez une nouvelle pièce sur une case vide par un côté d’une pièce existante. Toutes les pièces sont du même matériau. Payez cinq bois, argiles ou pierres selon le matériau de la maison, plus deux roseaux par nouvelle pièce. Une étable coûte deux bois et occupe une case de ferme libre de bâtiment ou de champ. L’action de construction permet plusieurs pièces et/ou étables si vous payez chacune.",
+        "Pour rénover, changez toute la maison en une fois : bois vers argile, puis argile vers pierre lors d’une autre rénovation. Payez une unité du nouveau matériau par pièce plus un roseau en tout. Pour une naissance ordinaire, il faut davantage de pièces que de personnes avant la naissance. Mettez le bébé avec le parent sur la case, puis ramenez les deux au foyer. Le bébé pourra agir au prochain tour."
+      ],
+      [
+        "Labourer, semer et cuire du pain",
+        "Placez votre premier champ sur une case vide. Les suivants doivent toucher un champ existant par un côté. Labourer ne sème rien. Avec Semer, placez un grain de votre réserve sur un champ vide, puis ajoutez deux grains de la réserve générale. Pour un légume, ajoutez un seul légume. Répétez sur autant de champs vides que vous pouvez fournir. Un champ n’accueille qu’une culture à la fois.",
+        "Cuire du pain exige l’action correspondante et un équipement portant le symbole pain. Transformez le grain de votre réserve au taux de cet équipement. Le grain encore dans les champs doit d’abord être récolté. Un foyer permet aussi de cuisiner des animaux ou légumes selon ses taux."
+      ],
+      [
+        "Clôtures et capacité des animaux",
+        "Payez un bois par segment de clôture. Fermez complètement un ou plusieurs pâturages pendant l’action. Le bord du plateau ne fait pas clôture. Vos pâturages doivent former un ensemble relié par les côtés. Deux pâturages peuvent partager une clôture. Une case de pâturage accueille deux animaux et tout le pâturage n’héberge qu’une espèce. Chaque étable dans ce pâturage double sa capacité.",
+        "Exemple : deux cases réunies hébergent quatre moutons, ou huit avec une étable. Une étable non clôturée héberge un animal et la maison un seul animal au total. Réorganisez vos bêtes à tout moment. Pour chaque espèce ayant au moins deux adultes à la reproduction, accueillez au plus un petit et seulement avec une place libre. On ne cuisine ni les parents ni le nouveau-né pour faire cette place pendant la reproduction."
+      ],
+      [
+        "Calculer les points de ferme",
+        "Les seuils suivants donnent successivement 1, 2, 3 ou 4 points. Champs : 2/3/4/5. Pâturages distincts : 1/2/3/4. Grains : 1/4/6/8. Légumes : 1/2/3/4. Moutons : 1/4/6/8. Sangliers : 1/3/5/7. Bœufs : 1/2/4/6. En dessous du premier seuil, comptez −1 pour la catégorie. Au-delà du dernier, gardez 4 points. Comptez les cultures dans la réserve et sur les champs.",
+        "Ajoutez un point par étable clôturée, un par pièce en argile ou deux par pièce en pierre, trois par personne, ainsi que les points des cartes. Les pièces en bois valent zéro. Retirez un par case inutilisée et trois par carte Mendicité. Exemple : trois champs donnent 2 points, trois pâturages distincts en donnent 3, et trois moutons en donnent 1. Appliquez ensuite les ajustements de vos cartes."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Agricola",
+    "type": "Worker placement",
+    "pitch": "Plough for the future or put food aside for the next harvest?",
+    "goal": "You have fourteen rounds to turn a small holding into a thriving farm. Each family member can take one action space, blocking it for everyone else. Growing your family lets you do more, but you will need more food at harvest. Balance crops, livestock and buildings to finish with the most points.",
+    "setup": [
+      "Take a farm with one person in each of its two wooden rooms. In multiplayer the starting player gets two food and the others get three.",
+      "Set the board for your player count and display the major improvements. Shuffle action cards within each stage, then stack the stages with stage one on top.",
+      "Deal seven occupations suitable for the player count to each player. With others, keep one, pass the rest left and repeat until you have seven chosen cards. Repeat separately with seven minor improvements each. Solo, keep the dealt cards. Set out resources and animals."
+    ],
+    "flow": "Reveal one new action space each round and refill accumulation spaces even if goods remain. Take turns placing one person. Once all are done, everyone returns home. Harvest after rounds 4, 7, 9, 11, 13 and 14.",
+    "turn": [
+      "Place an available person on an empty space and immediately carry out its action. For example, Forest gives all accumulated wood; Plough adds one empty field. The space stays blocked until homecoming.",
+      "To farm grain, obtain grain and then use Sow with a ploughed field. For ordinary family growth, first have a spare room. The newborn starts working next round.",
+      "At harvest, take one crop from each sown field. Pay two food per person, one per newborn from this round. Each missing food gives a −3 begging card. Then each species with at least two animals produces one offspring if you can house it."
+    ],
+    "end": "After the last harvest use the board’s scoring table for fields, pastures, crops, animals, house, family, fenced stables and cards. Deduct one per unused space and apply penalties. Highest total wins, with remaining building resources breaking ties.",
+    "faq": [
+      [
+        "Can I eat an animal directly?",
+        "You need a conversion improvement such as a Fireplace. Grain and vegetables can each supply one food without an improvement."
+      ],
+      [
+        "What changes in solo play?",
+        "Use the two-player setup and start with zero food. Forest gains two wood a round. Adults need three food each at harvest and newborns still need one."
+      ]
+    ],
+    "reference": [
+      [
+        "Reading action spaces",
+        "An accumulation arrow adds the printed resources every round even to leftovers. Whoever takes the space collects the whole pile. A space without an arrow gives its printed amount from supply. A person must perform at least one permitted action. Even your own occupied spaces block your remaining family members.",
+        "The starting-player marker determines who begins each round. Its action space takes the marker for the next round and optionally plays a minor improvement if you meet the prerequisite and pay its cost. To play an occupation, use a teaching space and pay its printed fee."
+      ],
+      [
+        "Building, renovation and family growth",
+        "Build a room on an empty space sharing an edge with an existing room. All rooms use the same material. Each new room costs five of the current material (wood, clay or stone) plus two reed. A stable costs two wood and goes on a farm space without a field or building. The building action can buy multiple rooms and/or stables if paid for separately.",
+        "Renovate the whole house together, wood to clay and later clay to stone. Pay one new material per room plus one reed in total. For ordinary family growth you need more rooms than people before the birth. Put the baby with the acting parent, then bring both home. The child works from the next round."
+      ],
+      [
+        "Ploughing, sowing and baking",
+        "Your first field can occupy any empty space. Later fields must share an edge with a field. Ploughing does not sow. With Sow, place one grain from your supply on an empty field and top it with two from the general supply. For a vegetable add just one from supply. Repeat for as many empty fields as you can seed. A field holds one crop at a time.",
+        "Baking bread needs a bake action and equipment bearing the bread symbol. Convert grain from your personal supply at the equipment’s rate. Grain still in fields must be harvested first. A fireplace can also cook animals and vegetables at its listed rates."
+      ],
+      [
+        "Fences and animal capacity",
+        "Pay one wood per fence segment. Enclose one or more complete pastures during the action. The board edge does not count as fencing. Your pastures must form an edge-connected group and may share fences. Each pasture space holds two animals, with one species throughout that pasture. Each stable within it doubles its capacity.",
+        "Two spaces in one pasture hold four sheep, or eight with a stable. An unfenced stable houses one animal, and the house can keep one pet in total. Rearrange animals freely. At breeding, each species with at least two adults produces at most one offspring if you have room. You cannot cook the parents or newborn during breeding to make that room."
+      ],
+      [
+        "Scoring the farm",
+        "These thresholds earn 1, 2, 3 and 4 points respectively. Fields: 2/3/4/5. Separate pastures: 1/2/3/4. Grain: 1/4/6/8. Vegetables: 1/2/3/4. Sheep: 1/4/6/8. Wild boar: 1/3/5/7. Cattle: 1/2/4/6. Below the first threshold score −1 for that category. Above the last, score 4. Count crops in fields as well as in your supply.",
+        "Add one per fenced stable, one per clay room or two per stone room, three per family member and the points on your cards. Wood rooms score zero. Deduct one per unused space and three per begging card. For example, three fields score 2, three distinct pastures score 3, and three sheep score 1. Apply any card-specific adjustments."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "fermiers-de-la-lande",
+      "source": "https://lookout-spiele.de/upload/en_agricolare_farmers_re.html_Rules_Agricola-RE-Farmers_EN.pdf",
+      "fr": {
+        "name": "Les Fermiers de la lande",
+        "setup": [
+          "Placez les forêts et les landes selon votre carte de départ. Préparez chevaux, combustibles, nouveaux aménagements et lits. Réservez l’action Aménagement majeur pour le tour 1. À plusieurs, exposez les actions spéciales de votre effectif. En solo, mélangez celles du jeu solo en pioche."
+        ],
+        "turn": [
+          "Tant qu’une personne est encore chez vous, vous pouvez consacrer votre tour à une action spéciale sans placer de personne. À plusieurs, prenez gratuitement une carte du centre, réalisez un de ses effets et gardez-la face visible. Un adversaire peut la reprendre pour deux nourritures versées à la réserve, agir et la retourner face cachée.",
+          "À la récolte, chauffez la maison à raison d’un combustible par pièce. Réduisez le total de 1 dans une maison en argile ou de 2 dans une maison en pierre. Un bois peut fournir un combustible. Par combustible manquant, couchez une personne disponible : sa prochaine action sera de se rétablir à l’infirmerie."
+        ],
+        "replace": {
+          "end": "Après la dernière récolte, appliquez le barème de la ferme et des cartes. Les forêts et les landes occupent leurs cases. Comptez 1 point par cheval, ou −1 si vous n’en avez aucun. Chaque personne encore alitée vaut 1 point. Le meilleur total gagne et les ex æquo partagent la victoire.",
+          "setup.2": "Formez d’abord les mains de sept savoir-faire adaptés à l’effectif en passant les cartes restantes vers la gauche après chaque choix. Pour les aménagements mineurs, faites circuler vers la droite quatre cartes de la Lande par personne, puis trois de l’ensemble des cartes disponibles. En solo, gardez directement les cartes distribuées."
+        },
+        "reference": [
+          [
+            "Libérer les cases de la ferme",
+            "Abattre des arbres : retirez une forêt de votre ferme et gagnez deux bois. Culture sur brûlis : remplacez une forêt par un champ, en respectant la règle de voisinage de vos champs. Extraire la tourbe : retirez une lande et gagnez trois combustibles. Ces actions exigent la tuile de terrain correspondante. Une forêt ne peut donc pas être à la fois abattue pour du bois et transformée en champ.",
+            "Le cheval occupe les mêmes espaces qu’un autre animal, dans un pâturage réservé à son espèce. Le chauffage se paie en plus de la nourriture. Exemple : trois pièces d’argile exigent deux combustibles ; un combustible et un bois suffisent. Une nourriture ne remplace pas le combustible manquant."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Farmers of the Moor",
+        "setup": [
+          "Place forests and moors according to your starting card. Prepare horses, fuel, beds and the new improvements. Put Major Improvement in round one. With others, display the special actions for your player count. Solo, shuffle the solo special actions into a deck."
+        ],
+        "turn": [
+          "While you still have someone at home, you may spend a turn on a special action without placing a person. In multiplayer, take a central card for free, perform one printed action and keep it face up. Another player may pay two food to the supply to use it, then turn it face down.",
+          "At harvest, heat the house for one fuel per room. Reduce the total by one for a clay house or two for stone. Each wood can supply one fuel. For each fuel short, put one available person to bed: their next action is spent recovering in the infirmary."
+        ],
+        "replace": {
+          "end": "After the last harvest, score the farm and cards as usual. Forests and moors count as used spaces. Score 1 per horse or −1 if you have none. Each person still in bed is worth 1 point. Highest score wins and tied players share victory.",
+          "setup.2": "Draft seven eligible occupations first, passing left after each choice. For minor improvements, pass right: draft four Moor cards each, then three each from the entire available pool. Solo, keep the dealt cards."
+        },
+        "reference": [
+          [
+            "Freeing farm spaces",
+            "Fell trees: remove a forest from your farm for two wood. Slash and burn: replace a forest with a field, respecting field adjacency. Cut peat: remove a moor for three fuel. Each action needs the corresponding tile. One forest therefore cannot both give wood and become a field.",
+            "House horses like other animals, with their own species in a pasture. Heating is paid in addition to food. For example, three clay rooms need two fuel; one fuel and one wood suffice. Food cannot replace missing fuel."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cinq-six-joueurs",
+      "source": "https://lookout-spiele.de/upload/de_agricolare_56spieler.html_Rules_Agricola-RE-56Expansion_EN.pdf",
+      "extraPlayers": [
+        5,
+        6
+      ],
+      "fr": {
+        "name": "Extension 5–6 joueurs",
+        "setup": [
+          "À cinq ou six, ajoutez les fermes, les personnes et le plateau d’actions de l’effectif correspondant. Intégrez les savoir-faire marqués pour cet effectif. À six, glissez les huit aménagements majeurs supplémentaires sous leurs équivalents : seule la carte du dessus peut être construite."
+        ],
+        "turn": [
+          "Sur le plateau supplémentaire, si deux cases sont reliées comme une seule case de placement, occuper l’une bloque aussi l’autre jusqu’au retour à la maison. Approvisionnez les cases d’accumulation indiquées à chaque nouveau tour."
+        ]
+      },
+      "en": {
+        "name": "5–6 Player Extension",
+        "setup": [
+          "At five or six, add the farms, family pieces and action board for your count. Include occupations marked for this count. At six, stack the eight additional major improvements under their matching originals: only the top card is available to build."
+        ],
+        "turn": [
+          "On the extra board, where two actions share a placement space, occupying one also blocks the other until workers return home. Refill the indicated accumulation spaces each round."
+        ]
+      }
+    },
+    {
+      "id": "artifex",
+      "source": "https://www.lookout-spiele.de/en/news/rule-clarification-agricola-decks.html",
+      "fr": {
+        "name": "Artifex",
+        "setup": [
+          "Avant la distribution, triez les cartes des paquets cochés par dos : savoir-faire et aménagements mineurs. Écartez les savoir-faire qui demandent plus de joueurs que vous. Mélangez chaque type avec les cartes correspondantes pour former les mains."
+        ]
+      },
+      "en": {
+        "name": "Artifex",
+        "setup": [
+          "Before dealing, sort the selected card packs by back: occupations and minor improvements. Set aside occupations requiring a higher player count. Shuffle each type into its matching deck to form starting hands."
+        ]
+      }
+    },
+    {
+      "id": "bubulcus",
+      "source": "https://www.lookout-spiele.de/en/news/rule-clarification-agricola-decks.html",
+      "fr": {
+        "name": "Bubulcus",
+        "setup": [
+          "Avant la distribution, triez les cartes des paquets cochés par dos : savoir-faire et aménagements mineurs. Écartez les savoir-faire qui demandent plus de joueurs que vous. Mélangez chaque type avec les cartes correspondantes pour former les mains."
+        ]
+      },
+      "en": {
+        "name": "Bubulcus",
+        "setup": [
+          "Before dealing, sort the selected card packs by back: occupations and minor improvements. Set aside occupations requiring a higher player count. Shuffle each type into its matching deck to form starting hands."
+        ]
+      }
+    },
+    {
+      "id": "corbarius",
+      "source": "https://www.lookout-spiele.de/en/news/rule-clarification-agricola-decks.html",
+      "fr": {
+        "name": "Corbarius",
+        "setup": [
+          "Avant la distribution, triez les cartes des paquets cochés par dos : savoir-faire et aménagements mineurs. Écartez les savoir-faire qui demandent plus de joueurs que vous. Mélangez chaque type avec les cartes correspondantes pour former les mains."
+        ]
+      },
+      "en": {
+        "name": "Corbarius",
+        "setup": [
+          "Before dealing, sort the selected card packs by back: occupations and minor improvements. Set aside occupations requiring a higher player count. Shuffle each type into its matching deck to form starting hands."
+        ]
+      }
+    },
+    {
+      "id": "dulcinaria",
+      "source": "https://www.lookout-spiele.de/en/news/rule-clarification-agricola-decks.html",
+      "fr": {
+        "name": "Dulcinaria",
+        "setup": [
+          "Avant la distribution, triez les cartes des paquets cochés par dos : savoir-faire et aménagements mineurs. Écartez les savoir-faire qui demandent plus de joueurs que vous. Mélangez chaque type avec les cartes correspondantes pour former les mains."
+        ]
+      },
+      "en": {
+        "name": "Dulcinaria",
+        "setup": [
+          "Before dealing, sort the selected card packs by back: occupations and minor improvements. Set aside occupations requiring a higher player count. Shuffle each type into its matching deck to form starting hands."
+        ]
+      }
+    },
+    {
+      "id": "consul-dirigens",
+      "source": "https://www.lookout-spiele.de/upload/en_agricolare_consuldirigens.html_Agricola_CD_Regeln_EN_V7.pdf",
+      "fr": {
+        "name": "Consul Dirigens",
+        "setup": [
+          "Avant la distribution, triez les cartes des paquets cochés par dos : savoir-faire et aménagements mineurs. Écartez les savoir-faire qui demandent plus de joueurs que vous. Mélangez chaque type avec les cartes correspondantes pour former les mains."
+        ]
+      },
+      "en": {
+        "name": "Consul Dirigens",
+        "setup": [
+          "Before dealing, sort the selected card packs by back: occupations and minor improvements. Set aside occupations requiring a higher player count. Shuffle each type into its matching deck to form starting hands."
+        ]
+      }
+    },
+    {
+      "id": "ephipparius",
+      "source": "https://www.lookout-spiele.de/en/games/agricola_ephipparius.html",
+      "fr": {
+        "name": "Ephipparius",
+        "setup": [
+          "Avant la distribution, triez les cartes des paquets cochés par dos : savoir-faire et aménagements mineurs. Écartez les savoir-faire qui demandent plus de joueurs que vous. Mélangez chaque type avec les cartes correspondantes pour former les mains."
+        ]
+      },
+      "en": {
+        "name": "Ephipparius",
+        "setup": [
+          "Before dealing, sort the selected card packs by back: occupations and minor improvements. Set aside occupations requiring a higher player count. Shuffle each type into its matching deck to form starting hands."
+        ]
+      }
+    }
+  ]
+}

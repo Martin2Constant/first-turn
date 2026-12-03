@@ -1,0 +1,326 @@
+{
+  "icon": "endeavor-eaux-profondes-icon.webp",
+  "illustrations": [
+    {
+      "at": "turn.1",
+      "file": "endeavor-eaux-profondes-diagram.svg",
+      "fr": "Sonar en deux disques. Prenez le premier dans votre transit et couvrez le cercle du spécialiste (1). Dans la zone de votre submersible, posez le second sur la première case libre de la piste Sonar (2), puis gagnez son effet.",
+      "en": "Sonar takes two discs. Move the first from transit to the specialist’s circle (1). In your submersible’s zone, place the second on the first empty sonar space (2), then gain its effect."
+    },
+    {
+      "at": "flow",
+      "file": "endeavor-transit.svg",
+      "fr": "Une manche en trois gestes avant les activations. Recrutez un spécialiste (1). Selon votre inspiration, faites passer des disques neufs de la réserve au transit (2). Selon votre coordination, récupérez aussi des disques posés sur vos spécialistes (3). Le transit est la réserve disponible pour jouer.",
+      "en": "Three steps before activations. Recruit a specialist (1). Use Inspiration to move new discs from supply to staging (2). Use Coordination to return discs from specialists to staging (3). The discs in staging are the ones available to spend."
+    }
+  ],
+  "minutes": 90,
+  "complexity": 3,
+  "players": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "publisher": "Super Meeple",
+  "source": "https://www.supermeeple.com/wp-content/uploads/2015/02/FR_ENDS_rules_versionok_comp.pdf",
+  "fr": {
+    "name": "Endeavor : Eaux profondes",
+    "type": "Exploration et gestion",
+    "pitch": "Quel spécialiste envoyer, et où placer votre submersible pour qu’il puisse agir ?",
+    "goal": "Vous dirigez un institut océanographique pendant six manches. Envoyez vos submersibles sur les sites où vous voulez plonger, publier des recherches ou protéger les fonds marins. Recruter des spécialistes vous donne de nouvelles actions, mais il faut encore des disques disponibles pour les activer. En compétition, choisissez vos expéditions selon les objectifs de la mission pour finir avec le plus de points.",
+    "setup": [
+      "Pour une première partie, prenez L’Appel de l’océan (mission 1). Reproduisez le plan imprimé sur la fiche et préparez L’Étoile des Mers comme zone de lancement. Triez les tuiles par profondeur. Les quantités de jetons, les quatre revues de départ et le casier de spécialistes sont détaillés dans « Préparer la première mission ».",
+      "Chacun place ses cinq cubes à zéro et un disque sur son chef d’équipe. Séparez la réserve de disques de la zone de transit : seuls les disques en transit sont disponibles.",
+      "Attribuez la Vague au premier joueur. Placez le submersible de chacun au départ indiqué par la mission et prenez le bonus d’arrivée correspondant."
+    ],
+    "flow": "En compétition, jouez six manches. À la préparation, recrutez un spécialiste accessible par votre réputation, gagnez les disques indiqués par votre inspiration, puis récupérez depuis vos spécialistes les disques permis par votre coordination. Viennent ensuite les tours d’activation en sens horaire.",
+    "turn": [
+      "À votre tour, placez un disque du transit sur le cercle libre d’un spécialiste et utilisez ses actions. Les symboles indiquent les choix. Vous pouvez aussi passer : la manche est alors terminée pour vous.",
+      "Le voyage déplace un submersible selon vos capacités. Pour agir sur un site, un de vos submersibles doit se trouver dans sa zone. Par exemple, pour un sonar, activez le spécialiste puis posez un deuxième disque sur la première case libre de la piste locale ; gagnez le bonus indiqué.",
+      "Les plongées procurent des jetons, les publications et les sites de conservation demandent les coûts affichés. Résolvez les récompenses et progressions immédiatement. Quand tous ont passé, transmettez la Vague pour la manche suivante."
+    ],
+    "end": "Après six manches, additionnez attributs, Impact, publications, spécialistes seniors de rang 5 et objectifs de mission. Les recherches restantes et les disques en transit rapportent ensemble 1 point par groupe de 3, jeton Plongée restant compté selon la feuille de score. Le plus haut total gagne ; les ex æquo partagent la victoire.",
+    "faq": [
+      [
+        "Un disque sur mon spécialiste suffit-il pour le sonar ?",
+        "Non. Il paie l’activation. Il faut encore un disque disponible en transit pour la piste Sonar, même si la réserve générale en contient beaucoup."
+      ],
+      [
+        "Comment déterminer ma victoire en solo ?",
+        "Faites une pile de quatre Revers au hasard et posez dessus trois Objectifs bonus aléatoires. Révélez la carte du dessus au début de chacune des sept manches. Un objectif reste visible, un revers s’applique immédiatement. À la fin, vérifiez vos trois objectifs bonus, les trois objectifs de mission et le seuil Impact de la fiche, en lisant la colonne solo. Réussissez les sept pour la victoire au niveau le plus exigeant."
+      ]
+    ],
+    "reference": [
+      [
+        "Préparer la première mission · L’Appel de l’océan",
+        "Posez la fiche Mission 1 côté compétition. Elle sert à la fois de plan de l’océan, de plateau Impact et de feuille d’objectifs. Reproduisez ses tuiles visibles en laissant les rangées profondes libres. Formez cinq piles de tuiles restantes par profondeur. Écartez les tuiles réservées à d’autres missions. Sur chaque site de plongée, mettez autant de jetons face cachée qu’indiqué (quatre sur L’Étoile des Mers).",
+        "Séparez les revues de départ des revues standard. Offrez quatre revues de départ face visible, rangez le surplus et gardez les standard pour renouveler l’offre. Dans le casier, faites une pile par spécialiste identique des rangs 1 à 4, côté Junior visible. Distribuez les rangs 5 au hasard, trois par emplacement de leur colonne.",
+        "À votre couleur, prenez trente disques, cinq cubes, vingt pions Impact et trois submersibles. Posez le premier sur L’Étoile des Mers. Son bonus transfère un disque de la réserve au transit. Les deux autres submersibles attendent près de votre plateau."
+      ],
+      [
+        "Préparer une manche · trois opérations dans l’ordre",
+        "Recrutement : lisez le rang sous votre cube Réputation, prenez un Junior de ce rang ou d’un rang inférieur, même en double. Appliquez immédiatement ses gains. Effort : le nombre sous Inspiration vous dit combien de disques neufs passent de la réserve au transit. Récupération : le nombre sous Coordination vous dit combien de disques déjà posés sur vos spécialistes reviennent au transit. Vous choisissez lesquels libérer.",
+        "Exemple : si vous pouvez récupérer un seul disque et que le chef et le pilote sont occupés, reprenez celui du chef pour le rendre disponible. Le pilote restera occupé. Les disques de l’océan ne rentrent pas à cette étape."
+      ],
+      [
+        "Lire un spécialiste et jouer sa première activation",
+        "Un cercle libre et un disque en transit permettent d’activer le spécialiste. Une barre oblique entre deux icônes signifie « choisissez ». Deux icônes côte à côte permettent de faire les deux dans l’ordre de votre choix, en terminant la première avant la seconde. Vérifiez votre submersible et les coûts au moment de chaque action.",
+        "Sur L’Étoile des Mers, si vous activez un plongeur, posez un disque sur lui, prenez le premier jeton du site et décidez si vous voulez sa recherche ou son effet. Avec un spécialiste Sonar, prévoyez deux disques en transit, un pour lui et un pour la piste de la tuile. Une activation ordinaire terminée, c’est au joueur suivant."
+      ],
+      [
+        "Voyage et nouveaux submersibles",
+        "Votre niveau technologique, sous Ingéniosité, fixe à la fois la profondeur accessible et le nombre de zones franchissables. Déplacez un submersible de tuile en tuile, par un côté, sans traverser de vide. Au niveau 2, vous pouvez par exemple avancer d’une tuile en surface puis descendre en profondeur 2. Encaissez uniquement le bonus d’arrivée de votre destination.",
+        "Quand Ingéniosité atteint pour la première fois une icône de nouveau submersible, placez cet engin dans la zone de lancement de la mission, même si un autre y reste, puis prenez son bonus."
+      ],
+      [
+        "Sonar et découverte d’une tuile",
+        "Choisissez une piste Sonar dans une zone avec votre submersible. Couvrez son premier cercle libre en partant de la gauche avec un disque de transit, puis gagnez l’effet. Une icône Découvrir indique les profondeurs autorisées. Piochez deux tuiles parmi ces profondeurs, choisissez-en une et replacez l’autre sous sa pile.",
+        "Installez la tuile à sa profondeur dans les limites de la mission. Sous la surface il faut une tuile juste au-dessus. Vous pouvez découvrir plus profond que votre submersible. Prenez les bonus du coin supérieur gauche, garnissez les sites de plongée et laissez votre engin où il était. Si toutes les profondeurs proposées sont pleines, utilisez la profondeur libre la moins profonde."
+      ],
+      [
+        "Plongée, recherche et conservation",
+        "Plongée : prenez le jeton supérieur d’un site encore garni dans la zone de votre submersible. Dépensez-le pour avancer le cube Recherche de sa valeur, ou pour l’effet illustré. Vous pouvez le garder, mais un seul jeton peut rester stocké en fin de tour. Vous pouvez aussi dépenser des jetons entre deux actions. La recherche plafonne à 12.",
+        "Conservation : avec un engin dans la zone, choisissez un site libre. Reculez votre cube Recherche du coût affiché, prenez la récompense et posez un disque de transit sur le site. Il y reste. Si le site coûte 3 et que vous avez 2 recherches, vous pouvez d’abord dépenser un jeton pour atteindre le montant voulu."
+      ],
+      [
+        "Publication, promotion et connexions",
+        "Pour publier, trouvez un site libre dans votre zone et une revue visible portant au moins un symbole correspondant. Payez la recherche inscrite sur la revue et posez un disque de transit sur le site. Prenez la carte, appliquez les gains « vous » et « les autres » aux personnes concernées, puis révélez une nouvelle revue. Une case Action de votre revue peut recevoir un disque lors d’un tour ultérieur à la place d’un spécialiste. Ce disque y reste.",
+        "Une promotion retourne un Junior côté Senior et donne les nouveaux bonus. Son disque éventuel retourne à la réserve. Une ligne entre deux sites devient active au moment où sa seconde extrémité est couverte. Chaque propriétaire concerné reçoit une fois le bonus de la ligne. Un disque peut fermer plusieurs lignes à la fois."
+      ],
+      [
+        "Impact, objectifs et feuille de score",
+        "Pour chaque Impact, posez un de vos pions sur un hexagone de départ libre (flèche) ou sur un hexagone libre adjacent à un pion de n’importe quelle couleur. Prenez son effet. Les hexagones de score suivent la légende de la mission. L’emplacement ∞ peut accueillir plusieurs pions une fois ouvert.",
+        "À la fin de la sixième manche, pour chaque objectif, comptez d’abord vos éléments puis le bonus de rang prévu. Il faut participer au critère pour réclamer un bonus. À égalité en tête, chacun reçoit la première prime et personne la deuxième. Ajoutez les valeurs en haut des quatre pistes, l’Impact, les revues et les spécialistes concernés. Additionnez enfin les disques en transit et la recherche restante, y compris la valeur du jeton conservé. Par exemple, 4 disques et 4 recherches donnent 2 points."
+      ],
+      [
+        "Lire les symboles jaunes d’une zone",
+        "Un triangle jaune avec un point d’exclamation précise une propriété de toute la zone. Une ligne jaune partant d’un site ajoute un effet juste après l’action sur ce site. Un cercle jaune autour d’un emplacement accorde l’avantage à la personne qui y a placé son disque. Par exemple, si Plongée est reliée à Impact par une ligne, prenez votre jeton de plongée puis placez immédiatement un pion Impact.",
+        "Une silhouette d’action vide sur une tuile signale que l’action est disponible à cet endroit. Il vous faut encore une activation ou un effet qui vous l’accorde. Pour un gain d’attribut au choix, avancez une des quatre pistes de développement. Si l’icône précise « le plus bas », choisissez parmi les pistes les moins avancées. La recherche, cinquième piste, reste une ressource à payer."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Endeavor: Deep Sea",
+    "type": "Exploration and management",
+    "pitch": "Which specialist can work here, and where does your vessel need to be?",
+    "goal": "Run an ocean research institute over six rounds. Send submersibles to the sites where you want to dive, publish research or conserve marine habitats. Recruiting specialists gives you new actions, but you still need available discs to activate them. In competitive play, choose expeditions that fit the mission objectives and finish with the most points.",
+    "setup": [
+      "For your first game take Mission 1. Copy the map on its sheet and use The Sea Star as the launch zone. Sort tiles by depth. For dive tokens, the four starting journals and the specialist tray, see ‘Setting up Mission 1’.",
+      "Start all five cubes at zero. Put one disc on your Team Leader. Keep your supply apart from your staging area: only staged discs are available to spend.",
+      "Give the Wave to the first player. Place each player’s first submersible at the scenario’s starting location and collect its arrival bonus."
+    ],
+    "flow": "Play six competitive rounds. During preparation, recruit within your Reputation limit, gain discs according to Inspiration, then use Coordination to reclaim discs from specialists. Follow with clockwise activation turns.",
+    "turn": [
+      "On your turn put a staged disc on an empty specialist circle and take the actions shown. Alternatively pass and sit out the rest of this round.",
+      "Travel moves a vessel within its capabilities. To use a site you need a vessel in that zone. For example, activate a specialist for Sonar, then place a second disc on the first empty space of the local sonar track and take its reward.",
+      "Dive to collect tokens; journal and conserve at suitable sites by paying their marked costs. Resolve rewards and advances immediately. When all have passed, pass the Wave for the next round."
+    ],
+    "end": "After six rounds score attributes, Impact, journals, tier-five senior specialists and mission goals. Leftover research and staged discs together earn 1 per full 3, including remaining dive-token research as indicated on the scoresheet. Highest score wins; ties share victory.",
+    "faq": [
+      [
+        "Does the disc on my specialist pay for Sonar?",
+        "It pays for activation. You also need a staged disc for the sonar track. Discs still in supply cannot pay for it."
+      ],
+      [
+        "How do I determine a solo victory?",
+        "Stack four random Setbacks with three random Bonus Goals on top. Reveal one card at the start of each of the seven rounds. A goal stays visible; a setback resolves immediately. At the end check the three bonus goals, three mission goals and the Impact threshold using the solo column. Meet all seven to win at the highest difficulty."
+      ]
+    ],
+    "reference": [
+      [
+        "Setting up Mission 1 · the opening ocean",
+        "Use the competitive side of Mission 1. Its sheet is your map, Impact board and set of scoring objectives. Copy its visible tiles, leaving space for deeper rows. Make five separate shuffled depth stacks and set aside tiles reserved for other missions. Stock each dive site with its printed number of face-down tokens (four on The Sea Star).",
+        "Separate starter and regular journals. Reveal four starters, put the remaining starters away and use regular journals to refill the display. In the specialist tray, stack identical rank 1–4 tiles junior side up. Randomly deal three rank-5 tiles into each slot in their column.",
+        "Take thirty discs, five cubes, twenty Impact markers and three vessels in your colour. Launch one vessel on The Sea Star and use its arrival bonus to move one disc from supply to staging. Keep the other two vessels by your player board."
+      ],
+      [
+        "Preparing a round · three operations in order",
+        "Recruit: read the rank below your Reputation cube and take a junior of that rank or lower, even a duplicate. Apply its immediate gains. Effort: the value under Inspiration moves that many fresh discs from supply to staging. Recovery: the value under Coordination returns that many discs from your specialists to staging. Choose which specialists to free.",
+        "For example, if the leader and pilot are occupied and recovery is one, take the disc off your leader to use them this round. The pilot stays occupied. Discs on ocean sites do not return in recovery."
+      ],
+      [
+        "Reading a specialist and taking a first action",
+        "An empty circle and one staged disc let you activate a specialist. A slash means choose an icon. Adjacent icons allow both actions in either order, completing each before the next. Check vessel location and costs at the time of each action.",
+        "At The Sea Star, activating a diver uses one disc on the specialist. Take the top dive token and decide whether to use its research or its effect. A sonar specialist needs two staged discs to use the local sonar track, one to activate and one for the track. After the activation the next player takes a turn."
+      ],
+      [
+        "Travel and unlocking vessels",
+        "The technology level below Ingenuity gives both your maximum depth and your movement allowance. Move a vessel across shared tile edges without crossing empty space. At level 2 you might travel one tile across the surface and then down to depth 2. Collect only the destination’s arrival bonus.",
+        "On first reaching a new-vessel symbol on Ingenuity, launch another vessel in the mission’s starting zone, even if another vessel is still there, and collect its arrival bonus."
+      ],
+      [
+        "Sonar and discovering a tile",
+        "Choose a sonar track in a zone with your vessel. Place a staged disc on its leftmost empty circle and gain the effect. A Discover icon shows eligible depths. Draw two tiles from those depths, choose one and return the other beneath its stack.",
+        "Place the chosen tile at its depth within the mission boundaries. Below the surface it needs a tile directly overhead. Discovery may exceed your vessel’s depth rating. Gain the upper-left discovery bonuses and stock the dive sites. Your vessel stays put. If no listed depth has room, use the shallowest available depth."
+      ],
+      [
+        "Diving, research and conservation",
+        "Dive: take the top token at a stocked site in your vessel’s zone. Spend it to advance the Research cube by its value or use its special effect. You may save it, but can hold only one token at turn end. Tokens can also be spent between actions. Research is capped at 12.",
+        "Conserve: with a vessel in the zone, choose an empty site. Pay its printed cost by moving the Research cube back, gain the reward and place a staged disc on the site permanently. A cost of 3 with only 2 research is affordable if you first spend a suitable dive token."
+      ],
+      [
+        "Publishing, promotion and connections",
+        "To publish, match an empty site in your vessel’s zone with at least one symbol on a displayed journal. Pay the research printed on the journal and put a staged disc on the site. Take the card, give the publisher and other players their respective rewards, then refill the display. A journal action space may take a disc on a later turn in place of activating a specialist. That disc stays there.",
+        "Promotion flips a junior to senior and grants the new bonuses. Any disc on the tile goes back to supply. A line between two sites triggers when its second end is covered. Each owner involved gains the reward once. One disc can complete several lines at once."
+      ],
+      [
+        "Impact, objectives and the score sheet",
+        "For each Impact, place a marker on a free starting hex (arrow) or a free hex next to a marker of any colour. Take its effect. Score coloured hexes using the mission legend. Once unlocked, the infinity space can hold further markers.",
+        "After round six, count your qualifying pieces for each objective, then its printed ranking bonus. You must contribute to qualify. Tied leaders each receive first-place points and nobody takes second. Add the values at the top of the four tracks, Impact, journals and qualifying specialists. Finally pool staged discs and unused research, including a stored token’s research value. Four discs and four research yield 2 points."
+      ],
+      [
+        "Reading yellow symbols on a zone",
+        "A yellow warning triangle marks a property of the whole zone. A yellow line from a site adds an effect immediately after the action at that site. A yellow circle around a space gives its benefit to the owner of the occupying disc. For instance, if a yellow line links Dive to Impact, take the dive token and then immediately place an Impact marker.",
+        "An action outline on a tile makes that action available there. You still need an activation or effect granting it. A choice of attribute advances one of the four development tracks. A lowest-attribute symbol restricts the choice to your least advanced tracks. Research, the fifth track, is a spendable resource."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "mers-inconnues",
+      "source": "https://www.burntislandgames.com/uncharted-waters",
+      "fr": {
+        "name": "Mers inconnues",
+        "setup": [
+          "Ajoutez les 11 tuiles Océan ordinaires aux piles de leur profondeur. Gardez les 8 tuiles spéciales à part jusqu’à ce qu’un effet les appelle. Ajoutez aux réserves les nouveaux jetons Plongée, spécialistes et quatre publications ordinaires. Réservez les trois publications spéciales. Les missions 11 à 14 se préparent selon leur propre fiche."
+        ],
+        "turn": [
+          "À la découverte d’une zone, appliquez son texte spécial. Quand une tuile ou une mission nomme une publication ou une zone réservée, prenez le composant désigné. Reportez les points des nouveaux objectifs sur la piste de score."
+        ]
+      },
+      "en": {
+        "name": "Uncharted Waters",
+        "setup": [
+          "Shuffle the 11 regular Ocean boards into their depth stacks. Keep the 8 special boards out until called for. Add the new dive tokens, specialists and four regular journals to their supplies. Reserve the three special journals. Set up scenarios 11–14 from their individual sheets."
+        ],
+        "turn": [
+          "When discovering a zone, resolve its special text. When a tile or scenario names a reserved journal or zone, take that specific component. Use the scoring track for points from new objectives."
+        ]
+      }
+    },
+    {
+      "id": "cinquieme-joueur",
+      "source": "https://www.burntislandgames.com/product-page/endeavor-deep-sea-5th-player-extension-12usd",
+      "extraPlayers": [
+        5
+      ],
+      "fr": {
+        "name": "Cinquième joueur",
+        "setup": [
+          "À cinq, installez une équipe turquoise complète avec son chef, son plateau, ses marqueurs, ses disques et ses submersibles. Incluez sa place dans l’ordre du tour et appliquez les indications de la mission pour cinq."
+        ]
+      },
+      "en": {
+        "name": "5th Player Extension",
+        "setup": [
+          "At five, set up the full teal institute with its team leader, board, markers, discs and submersibles. Include it in turn order and follow the scenario’s five-player instructions."
+        ]
+      }
+    },
+    {
+      "id": "reintroduction-orques",
+      "source": "https://frostedgames.de/wp-content/uploads/2024/01/endeavor-die-tiefsee-orca-auswilderung_Anleitung.pdf",
+      "fr": {
+        "name": "Réintroduction des orques",
+        "setup": [
+          "Mélangez la tuile de réintroduction aux tuiles de profondeur 1 et préparez les cinq orques."
+        ],
+        "turn": [
+          "À sa découverte, posez les cinq orques dans l’enclos de la tuile. Utilisez les sites indiqués pour les relâcher."
+        ],
+        "reference": [
+          [
+            "Embarquer une orque et la relâcher",
+            "Le bonus d’arrivée au centre de réintroduction permet de prendre une orque de l’enclos dans votre transit. Vous pouvez en transporter plusieurs. Plus tard, lors d’une Conservation dans une zone sans orque, posez-y une des vôtres. Votre action coûte alors zéro recherche, mais vous devez toujours fournir le disque du site. L’orque reste dans la zone. Ce rabais ne s’applique qu’à cette action. Si le sonar du centre découvre une zone comportant un site Conservation, gagnez aussi une réputation."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Orca Reintroduction",
+        "setup": [
+          "Shuffle Orca Reintroduction into the depth-1 stack and set the five orcas aside."
+        ],
+        "turn": [
+          "When discovered, place the five orcas in the rehab pen. Use the indicated sites to release them."
+        ],
+        "reference": [
+          [
+            "Picking up and releasing an orca",
+            "The centre’s arrival bonus lets you take an orca from its pen into staging. You may carry several. Later, when conserving in a zone with no orca, release one there. That action costs zero research but still requires a disc for the site. The orca stays in the zone. This discount applies only to that action. Discovering a zone with a conservation site using the centre’s sonar also gives one Reputation."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "academie-sous-marine",
+      "source": "https://frostedgames.de/wp-content/uploads/2024/01/endeavor-die-tiefsee-unterwasser-akademie_Anleitung.pdf",
+      "fr": {
+        "name": "Académie sous-marine",
+        "setup": [
+          "Ajoutez l’Académie à la pile de profondeur 2 et préparez cinq badges."
+        ],
+        "turn": [
+          "Quand elle est découverte, posez les cinq badges côté bleu visible sur la nouvelle zone. Suivez les indications de formation de sa tuile."
+        ],
+        "reference": [
+          [
+            "Attribuer et améliorer un badge",
+            "En arrivant à l’Académie, prenez un badge disponible et posez-le côté bleu sur un spécialiste de rang 1 ou 2 sans badge. Lors de son activation, vous pouvez remplacer une de ses actions imprimées par celle du badge. Quand vous couvrez un site de l’Académie ou y prenez un jeton Plongée, retournez un de vos badges bleus côté rouge si possible. Lors d’une activation ultérieure, le côté rouge ajoute son action aux actions imprimées. Le spécialiste garde son badge après promotion."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Underwave Academy",
+        "setup": [
+          "Shuffle Underwave Academy into the depth-2 stack and set five training badges aside."
+        ],
+        "turn": [
+          "When discovered, put all five badges blue side up in the new zone. Follow the training instructions on its board."
+        ],
+        "reference": [
+          [
+            "Assigning and upgrading a badge",
+            "On arriving at the Academy take an available badge and put it blue side up on a rank 1 or 2 specialist without a badge. When activating that specialist you may substitute the badge action for one of its printed actions. When covering an Academy site or taking a dive token there, flip one of your blue badges to red if possible. On a later activation the red badge adds its action to the printed ones. Promotion keeps the badge."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "robot-explorateur",
+      "source": "https://frostedgames.de/wp-content/uploads/2024/01/endeavor-die-tiefsee-tauchroboter_Anleitung.pdf",
+      "fr": {
+        "name": "Robot explorateur",
+        "setup": [
+          "Ajoutez le dock du robot aux tuiles de profondeur 3. Gardez le robot et ses quatre cubes à proximité."
+        ],
+        "turn": [
+          "À sa découverte, posez les cubes dans les cases non attribuées. La personne qui a découvert le dock place le robot dans une case Voyage accessible aux submersibles."
+        ],
+        "reference": [
+          [
+            "Piloter le robot et installer ses améliorations",
+            "En arrivant au dock, vous pouvez déplacer le robot d’une zone adjacente et prendre le bonus de sa destination, même à une profondeur que vous ne pourriez pas atteindre. Tant qu’un de vos submersibles est au dock, vous pouvez effectuer sonar, plongée, conservation et publication dans la zone du robot. Le robot est commun et ne compte jamais comme submersible pour les objectifs.",
+            "Publier au dock débloque une amélioration libre pour tout le monde. Via le robot : le sonar amélioré prend le disque du site dans la réserve ; la plongée permet de choisir un jeton dans toute la pile, puis de mélanger le reste ; la conservation coûte une recherche de moins (minimum zéro) ; la publication accepte n’importe quel domaine de revue."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Robotic Wanderer",
+        "setup": [
+          "Shuffle Wanderer Dock into the depth-3 stack. Keep the robot and its four cubes nearby."
+        ],
+        "turn": [
+          "When discovered, put the cubes in the unassigned slots. The discoverer places the Wanderer in the Travel box of a zone that allows vessels."
+        ],
+        "reference": [
+          [
+            "Operating and upgrading the robot",
+            "Arriving at the dock lets you move the robot one zone and collect its destination’s arrival bonus, even beyond your own depth rating. While you have a vessel at the dock, you may sonar, dive, conserve and journal in the robot’s zone. The robot is shared and never counts as a vessel for goals.",
+            "Publishing at the dock unlocks an available upgrade for everyone. Through the robot, upgraded sonar takes its site disc from supply; diving lets you choose from the whole stack then reshuffle it; conservation costs one less research (minimum zero); a publication site matches any journal field."
+          ]
+        ]
+      }
+    }
+  ]
+}

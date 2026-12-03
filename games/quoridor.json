@@ -1,0 +1,101 @@
+{
+  "icon": "quoridor-icon.webp",
+  "illustrations": [
+    {
+      "at": "turn.1",
+      "file": "quoridor.png",
+      "fr": "Une barrière ferme deux passages voisins. Pour la dépasser, contournez une de ses extrémités.",
+      "en": "A fence blocks two neighbouring passages. Go around either end to get past it."
+    },
+    {
+      "at": "flow",
+      "file": "quoridor-choisir.svg",
+      "fr": "Deux coups possibles depuis la même position. À gauche, A avance d’une case. À droite, A reste en place et pose une barrière entre deux paires de cases. Un chemin vers le bord opposé doit rester ouvert pour chaque pion.",
+      "en": "Two possible turns from the same position. On the left, A moves one square. On the right, A stays put and places a fence across two adjacent gaps. Each pawn must still have a route to its target edge."
+    }
+  ],
+  "minutes": 15,
+  "complexity": 1,
+  "players": [
+    2,
+    4
+  ],
+  "source": "https://export.gigamic.com/wp-content/uploads/2021/01/INS-RULES-QUORIDOR_10-2016.pdf",
+  "publisher": "Gigamic",
+  "fr": {
+    "name": "Quoridor",
+    "type": "Parcours",
+    "pitch": "Traversez le plateau avant que les barrières ne rallongent votre chemin.",
+    "goal": "Gagnez la course en atteignant n’importe quelle case du bord opposé à votre départ. À chaque tour, il faut choisir entre avancer votre pion et consacrer le tour à poser une barrière pour allonger le trajet adverse. Tout le monde doit conserver un chemin vers son but, et une barrière peut aussi vous obliger à faire un détour.",
+    "setup": [
+      "À deux, placez vos pions au milieu de deux bords opposés du plateau de 9 × 9. Prenez dix barrières chacun.",
+      "À quatre, partez chacun du milieu d’un bord différent, avec cinq barrières par personne."
+    ],
+    "flow": "Tirez au sort qui commence puis jouez à tour de rôle. À chaque tour, choisissez entre avancer et modifier le parcours. Une fois vos barrières épuisées, déplacez votre pion.",
+    "turn": [
+      "Pour avancer, allez sur une case voisine par un côté libre. Vous pouvez aussi reculer.",
+      "Pour poser une barrière, glissez-la entre deux paires de cases. Les barrières restent en place et ne peuvent ni se croiser ni se chevaucher.",
+      "Vérifiez que chaque pion garde au moins un chemin vers son bord d’arrivée."
+    ],
+    "end": "Dès qu’un pion atteint son bord d’arrivée, son propriétaire gagne.",
+    "faq": [
+      [
+        "Puis-je sauter un pion ?",
+        "Oui, si vous êtes voisins sans barrière entre vous. Sautez juste derrière. Si une barrière ou le bord l’empêche, vous pouvez passer sur un côté libre du pion."
+      ],
+      [
+        "À quatre, peut-on sauter deux pions à la fois ?",
+        "Non. Un saut ne franchit qu’un pion et doit aboutir sur une case libre."
+      ]
+    ],
+    "reference": [
+      [
+        "Poser une barrière et tester les chemins",
+        "Une barrière occupe deux intervalles voisins sur une même ligne. Glissez-la horizontalement ou verticalement, à cheval sur une intersection. Deux barrières peuvent se toucher bout à bout. Un croisement au milieu, un chevauchement même partiel ou une barrière qui ferme le dernier chemin de quelqu’un est interdit.",
+        "Pour trancher, partez de chaque pion et essayez de rejoindre une case quelconque de son bord d’arrivée par des pas orthogonaux sans franchir de barrière. Pour ce test, les pions peuvent bouger plus tard. Quand vos barrières sont épuisées, vous continuez en déplaçant votre pion à chaque tour."
+      ],
+      [
+        "Quand peut-on sauter de côté ?",
+        "Votre pion est en E4 et l’adversaire en E5, sans barrière entre vous. E6 libre et accessible : le saut va en E6. Si une barrière empêche de passer de E5 en E6, vous pouvez aller en D5 ou F5 en un coup, à condition que le côté correspondant soit libre et la case vide. Un pion isolé ne se déplace jamais en diagonale. Une barrière entre E4 et E5 interdit même le début du saut."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Quoridor",
+    "type": "Racing",
+    "pitch": "Cross the board before the fences send you on a detour.",
+    "goal": "Win the race by reaching any square on the edge opposite your start. Each turn, choose between moving your pawn and spending the turn placing a fence to lengthen an opponent’s route. Everyone must still have a path to their goal, and a fence you place can force you to take a detour too.",
+    "setup": [
+      "With two players, start at the middle of opposite edges of the 9 × 9 board. Take ten fences each.",
+      "With four, start in the middle of a different edge each and take five fences apiece."
+    ],
+    "flow": "Pick a starting player at random and take turns. Move or change the route on each turn. Once you run out of fences, you must move.",
+    "turn": [
+      "To move, step to a neighbouring square through an open side. Stepping backwards is fine.",
+      "To place a fence, block two adjacent passages. Fences stay put and cannot cross or overlap.",
+      "Make sure everyone still has a route to their finishing edge."
+    ],
+    "end": "Win immediately when your pawn touches its finishing edge.",
+    "faq": [
+      [
+        "Can I jump over a pawn?",
+        "Yes. If it is directly beside you with no fence between you, jump straight over it. If a fence or the edge blocks the landing, you may land on an open side of that pawn."
+      ],
+      [
+        "Can I jump two pawns in a four-player game?",
+        "No. Jump just one pawn and land on an empty square."
+      ]
+    ],
+    "reference": [
+      [
+        "Placing a fence and testing routes",
+        "A fence spans two neighbouring gaps on the same line. Place it horizontally or vertically, centred on an intersection. Fences may meet end to end. They cannot cross at the centre, overlap even partly, or close someone’s last route.",
+        "To check, trace a path from each pawn to any square of its goal edge using steps along open sides. Pawns may move later and are not permanent walls. When out of fences you continue by moving your pawn every turn."
+      ],
+      [
+        "When can you jump sideways?",
+        "Your pawn is on E4 and the opponent on E5 with no fence between you. If E6 is free and accessible, the jump goes to E6. If a fence blocks E5–E6, you may land on D5 or F5 in one move if that side is open and the square empty. A lone pawn never moves diagonally. A fence between E4 and E5 prevents even starting the jump."
+      ]
+    ]
+  }
+}

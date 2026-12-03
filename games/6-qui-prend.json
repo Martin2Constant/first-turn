@@ -1,0 +1,148 @@
+{
+  "icon": "6-qui-prend-icon.webp",
+  "illustrations": [
+    {
+      "at": "turn.1",
+      "file": "6-qui-prend-diagram.svg",
+      "fr": "Votre 37 doit suivre le plus grand bout de rangée inférieur à 37. Entre 12, 20, 29 et 45, c’est 29. La rangée contient déjà cinq cartes : ramassez-les toutes et laissez le 37 seul.",
+      "en": "Your 37 must follow the largest row end below 37. Of 12, 20, 29 and 45, that is 29. The row already has five cards, so take all five and leave the 37 as its new start."
+    },
+    {
+      "at": "flow",
+      "file": "6-qui-prend-ordre.svg",
+      "fr": "Deux cartes sont révélées, 28 et 31. Jouez d’abord le 28 après le 25. Quand vient le tour du 31, le bout de rangée est désormais 28. Ces deux cartes rejoignent donc la même rangée.",
+      "en": "Two cards are revealed: 28 and 31. Place 28 after 25 first. By the time 31 is played, that row ends in 28. Both cards therefore join the same row."
+    }
+  ],
+  "minutes": 45,
+  "complexity": 1,
+  "players": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "publisher": "Gigamic",
+  "source": "https://www.gigamic.com/plus-de-cinq-joueurs/58-6-qui-prend--3421272101337.html",
+  "fr": {
+    "name": "6 qui prend !",
+    "type": "Cartes et anticipation",
+    "pitch": "Vous avez choisi le 28 pour le poser après le 23. Qui pourrait bien y glisser son 25 avant vous ?",
+    "goal": "Essayez de finir avec le moins de têtes de bœuf. Tout le monde choisit une carte en secret, puis les numéros déterminent dans quel ordre et dans quelle rangée elles arrivent. Si la vôtre arrive en sixième position, vous ramassez les cinq cartes précédentes et leurs pénalités. Une rangée presque vide au moment de votre choix peut donc se remplir avant vous.",
+    "setup": [
+      "Gardez les cartes numérotées de 1 jusqu’à dix fois le nombre de joueurs plus quatre. À quatre, par exemple, utilisez les cartes 1 à 44. Étalez-les face visible.",
+      "À tour de rôle, prenez une carte parmi celles qui restent. Continuez jusqu’à avoir dix cartes chacun. Les quatre cartes restantes forment le début de quatre rangées distinctes. Prévoyez une feuille pour les scores."
+    ],
+    "flow": "Une manche dure dix tours. À chaque tour, tout le monde choisit une carte en secret. Révélez ensemble, puis placez les cartes de la plus petite à la plus grande. Chaque pose peut changer la destination de la suivante.",
+    "turn": [
+      "Quand vient le tour de votre carte, regardez le dernier numéro de chaque rangée. Parmi ceux qui sont plus petits que votre carte, trouvez le plus grand. C’est là que vous devez la poser.",
+      "Si votre carte est la sixième de cette rangée, ramassez les cinq déjà posées et gardez-les à part pour le score. Votre carte reste seule pour commencer la nouvelle rangée.",
+      "Si votre numéro est plus petit que les quatre bouts de rangée, choisissez une rangée entière à ramasser, même si elle ne contient qu’une carte. Remplacez-la par votre carte."
+    ],
+    "end": "Une fois les mains vides, comptez les têtes imprimées sur les cartes ramassées et ajoutez-les à vos scores précédents. Dès que quelqu’un atteint ou dépasse 66, le plus petit total gagne. Sinon, réunissez les cartes et préparez une nouvelle manche.",
+    "faq": [
+      [
+        "Les rangées finissent par 8, 15, 23 et 31. Où va mon 28 ?",
+        "Après le 23. Si quelqu’un joue 25 au même tour, son 25 se place d’abord. Vérifiez ensuite où il se trouve. S’il a pris la cinquième place après le 23, votre 28 vous fait ramasser les cinq cartes."
+      ],
+      [
+        "Vaut-il mieux ramasser une seule carte ou trois ?",
+        "Comptez les têtes. Le 55 à lui seul en vaut sept. Trois cartes à une tête chacune ne coûtent que trois points."
+      ],
+      [
+        "Les cartes encore sur la table comptent-elles ?",
+        "Non. Seules les cartes dans votre pile de pénalités entrent dans votre score."
+      ]
+    ],
+    "reference": [
+      [
+        "Résoudre plusieurs cartes dans le même tour",
+        "Supposons que les quatre rangées finissent par 14, 18, 26 et 35. La rangée du 18 contient déjà cinq cartes. Vous révélez 20 et votre voisine 22. Résolvez 20 en premier : 18 est le plus grand bout inférieur, vous ramassez donc ses cinq cartes et laissez 20 seul. Pour le 22, les bouts sont maintenant 14, 20, 26 et 35 : il va après 20, sans pénalité.",
+        "Une carte inférieure à tous les bouts donne le choix de la rangée à prendre. Dans tous les autres cas, la rangée est imposée, même si elle va vous coûter cher. Une rangée avec exactement cinq cartes reste en place jusqu’à ce qu’une sixième doive la rejoindre."
+      ],
+      [
+        "Compter les têtes imprimées",
+        "Un nombre ordinaire coûte une tête. Un multiple de 5 qui ne finit pas par 0 en coûte deux, un multiple de 10 en coûte trois, un multiple de 11 en coûte cinq. Le 55 est le cas particulier à sept. Les valeurs ne s’additionnent pas sur une carte. Par exemple, ramasser 7, 15 et 22 coûte 1 + 2 + 5 = 8 points. Seules les cartes ramassées sont à vous."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Take 5 (6 nimmt!)",
+    "type": "Cards and prediction",
+    "pitch": "You picked 28 to follow 23. Who might slip a 25 in first?",
+    "goal": "Finish with the fewest bullheads. Everyone secretly picks a card, then the numbers determine the order of play and which row each card joins. If yours lands sixth, you take the five cards already there and score their bullheads as penalties. A row that looked safe when you chose your card can fill up before your turn.",
+    "setup": [
+      "Keep the numbered cards from 1 through ten times the player count plus four. For example, at four players use 1 through 44. Spread them face up.",
+      "Take turns picking one of the remaining cards until everyone has ten. Use the four cards left over to start four separate rows. Have a score sheet ready."
+    ],
+    "flow": "A round lasts ten turns. Everyone secretly chooses one card each turn. Reveal together, then place the cards from lowest to highest. Each placement can change where the next card will go.",
+    "turn": [
+      "When your number comes up, look at the last number in each row. Find the highest one below yours. Your card goes in that row.",
+      "If yours would be the sixth card, collect the five cards already there and keep them in your penalty pile. Your card stays by itself to start the row again.",
+      "If your number is below all four row ends, choose any entire row to collect, even if it contains a single card. Your card replaces it."
+    ],
+    "end": "When hands are empty, add the bullheads printed on the cards you collected to your running total. Once anyone reaches 66 or more, the lowest total wins. Otherwise gather the cards and set up another round.",
+    "faq": [
+      [
+        "The rows end in 8, 15, 23 and 31. Where does my 28 go?",
+        "After 23. If someone plays 25 this turn, place their 25 first and check the rows again. If their 25 took the fifth spot after 23, your 28 makes you collect those five cards."
+      ],
+      [
+        "Is taking one card better than taking three?",
+        "Count bullheads. The 55 alone is worth seven. Three single-bullhead cards cost only three points."
+      ],
+      [
+        "Do cards left on the table count?",
+        "No. Only cards in your own penalty pile count towards your score."
+      ]
+    ],
+    "reference": [
+      [
+        "Resolving several cards in one turn",
+        "Suppose the four rows end in 14, 18, 26 and 35, with five cards already in the 18 row. You reveal 20 and your neighbour reveals 22. Resolve 20 first: 18 is the closest lower end, so you take its five cards and leave 20 alone. The ends are now 14, 20, 26 and 35. The 22 goes after 20 without penalty.",
+        "A card lower than every end lets you choose which row to take. Otherwise the row is compulsory, even if costly. A row of exactly five stays until a sixth would join it."
+      ],
+      [
+        "Counting the printed heads",
+        "An ordinary card costs one head. A multiple of 5 not ending in zero costs two, a multiple of 10 costs three, and a multiple of 11 costs five. The 55 is the exception worth seven. Do not add several values for one card. For example, taking 7, 15 and 22 costs 1 + 2 + 5 = 8 points. Only cards you took count against you."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "vachement-bien",
+      "source": "https://www.gigamic.com/index.php?controller=attachment&id_attachment=177",
+      "fr": {
+        "name": "L’Extension Vachement bien !",
+        "setup": [
+          "Mélangez à part les dix jokers numérotés de 0,0 à 0,9. Distribuez-en un au hasard à chacun en plus des dix cartes numérotées. Écartez les jokers restants."
+        ],
+        "replace": {
+          "flow": "Une manche dure onze tours. Choisissez et révélez une carte chacun. Placez d’abord les jokers dans l’ordre de leur décimale, puis les cartes ordinaires par ordre croissant."
+        },
+        "turn": [
+          "Un joker peut prolonger n’importe quelle rangée qui se termine par un numéro ordinaire. Ajoutez sa décimale au numéro précédent pour les poses suivantes. Ainsi, après le 23, le joker 0,4 donne une fin de rangée à 23,4. Un joker en sixième place fait ramasser les cinq cartes comme d’habitude.",
+          "Vous pouvez aussi prendre une rangée de votre choix et la recommencer avec votre joker. Si les quatre rangées finissent par des jokers, c’est obligatoire car deux jokers ne peuvent pas se toucher."
+        ]
+      },
+      "en": {
+        "name": "6 nimmt! – The Jokers (L’Extension Vachement bien !)",
+        "setup": [
+          "Shuffle the ten jokers numbered 0.0 to 0.9 separately. Deal one at random to each player in addition to their ten number cards. Set the remaining jokers aside."
+        ],
+        "replace": {
+          "flow": "A round lasts eleven turns. Each player chooses and reveals one card. Place jokers first in ascending decimal order, then ordinary cards in ascending number order."
+        },
+        "turn": [
+          "You may add a joker to any row ending in an ordinary number. Add its decimal to that last number for subsequent placements. For example, a 0.4 joker after 23 makes the row end 23.4. A joker in sixth place still makes you collect the five cards.",
+          "You may also collect any row and start it again with your joker. If all four rows end in jokers you must do this, because two jokers cannot be adjacent."
+        ]
+      }
+    }
+  ]
+}

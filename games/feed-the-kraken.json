@@ -1,0 +1,152 @@
+{
+  "icon": "feed-the-kraken-icon.webp",
+  "illustrations": [
+    {
+      "at": "turn.2",
+      "file": "feed-the-kraken-diagram.svg",
+      "fr": "Le capitaine et le lieutenant reçoivent chacun deux cartes Navigation et en gardent une. On mélange leurs deux choix dans le livre de bord. Le navigateur en retient une seule, qui fixe le cap du navire.",
+      "en": "The Captain and Lieutenant each receive two Navigation cards and keep one. Shuffle those two choices in the logbook. The Navigator keeps just one, which sets the ship’s course."
+    }
+  ],
+  "players": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "minutes": 70,
+  "complexity": 2,
+  "publisher": "IELLO / Funtails",
+  "source": "https://iello.fr/wp-content/uploads/2024/03/Ombre-du-Kraken_Rulebook_FR_V1_Light.pdf",
+  "fr": {
+    "name": "L’Ombre du Kraken",
+    "type": "Déduction sociale",
+    "pitch": "Le capitaine promet de mettre le cap à l’est. Mais qui choisira vraiment la carte de navigation ?",
+    "goal": "Tout l’équipage voyage sur le même navire, mais les destinations souhaitées sont secrètes. Les marins veulent atteindre le port bleu à l’est et les pirates le port rouge à l’ouest. Surveillez le cap choisi et les officiers qui l’ont fixé avant de leur confier à nouveau la barre. Le culte gagne si le navire atteint le Kraken au nord ou si son chef est sacrifié au monstre.",
+    "setup": [
+      "Placez le navire au sud. À 5–6, utilisez la traversée courte et ses 19 cartes Navigation (retirez une jaune, une bleue Ivresse et les deux rouges qui donnent un pistolet). À partir de 7, jouez la longue traversée avec les 23 cartes. Posez les jetons d’action sur les cases correspondantes.",
+      "Disposez les cinq rituels mélangés face cachée. Chacun prend trois jetons Pistolet. À l’aide de la carte Équipage de votre effectif, distribuez en secret une faction par personne. À cinq, préparez trois marins et deux pirates, retirez-en un sans le regarder, puis ajoutez le chef du culte avant de distribuer.",
+      "Fermez les yeux. Seuls les pirates regardent qui sont leurs alliés, puis tout le monde rouvre les yeux. Préparez autant de cartes Personnage que de joueurs en incluant Capitaine. Distribuez-les au hasard. La personne qui révèle Capitaine reçoit le livre de bord et pioche un nouveau personnage secret."
+    ],
+    "flow": "À chaque tour, le capitaine propose deux officiers. L’équipage peut se mutiner avant le départ. Si la nomination tient, les trois officiers choisissent en silence un cap. Après la révélation, tout le monde peut discuter de leurs choix.",
+    "turn": [
+      "Le capitaine désigne deux autres personnes distinctes et disponibles, une comme lieutenant et l’autre comme navigateur. Chaque membre d’équipage sauf le capitaine cache dans son poing autant de jetons Pistolet qu’il le souhaite. Révélez ensemble. Il faut au total 3 jetons à 5–7 joueurs, 4 à 8–9 et 5 à 10–11 pour réussir la mutinerie.",
+      "Si elle réussit, rendez les jetons montrés à la réserve. La personne qui en a montré le plus prend le commandement et recommence les nominations sans déplacer le navire. Sinon, chacun récupère ses jetons et la navigation commence.",
+      "Le capitaine puis le lieutenant piochent chacun deux cartes. Chacun en défausse une en secret et glisse l’autre dans le livre de bord. Mélangez ces deux cartes sans les regarder. Le navigateur en écarte une en secret. Le capitaine révèle la dernière et la garde visible devant lui.",
+      "Suivez la flèche de la couleur révélée sur la case de départ. Résolvez d’abord le symbole de la case d’arrivée, puis celui de la carte Navigation. Une carte jaune déclenche un rituel tiré au hasard. Si le navire franchit la ligne de ravitaillement, les joueurs qui ont moins de trois jetons Pistolet complètent leur réserve jusqu’à trois.",
+      "Remplacez les marqueurs de repos après la navigation. À 5–6, le navigateur se repose. À 7–8, le lieutenant aussi. À 9–11, les trois officiers se reposent. Le marqueur empêche d’être nommé lieutenant ou navigateur au prochain départ. Chacun peut révéler son personnage pour son pouvoir au moment indiqué sur la carte."
+    ],
+    "end": "Dès que le navire arrive à une destination finale, son camp gagne, y compris ses membres déjà éliminés. Sur une case de sacrifice, le capitaine choisit une autre personne. Si c’est le chef du culte, le culte gagne immédiatement. Sinon, la personne quitte le jeu sans révéler sa faction et garde le silence.",
+    "faq": [
+      [
+        "Que se passe-t-il à égalité lors d’une mutinerie ?",
+        "Le capitaine sortant écarte une des personnes à égalité pour le plus grand nombre de jetons révélés. Celle-ci en écarte une autre, et ainsi de suite. La dernière devient capitaine."
+      ],
+      [
+        "Comment quelqu’un change-t-il de camp ?",
+        "Lors d’un rituel de conversion, les personnes éligibles tendent le poing, les yeux fermés. Le chef touche un poing. La personne choisie reconnaît son chef et joue désormais pour le culte. Après une fouille de cabine ou un interrogatoire au fouet, on ne peut plus être converti."
+      ],
+      [
+        "Le navigateur est-il obligé de choisir une carte ?",
+        "Il peut refuser les deux et passer par-dessus bord. Il est éliminé et garde le silence. Le capitaine choisit un navigateur de secours, même au repos. Les trois officiers recommencent la navigation avec de nouvelles cartes, sans vote. Un chef du culte qui saute lui-même ne déclenche pas la victoire par sacrifice."
+      ]
+    ],
+    "reference": [
+      [
+        "Lire les symboles Navigation",
+        "Ivresse : passez le livre de bord au prochain joueur éligible en sens horaire parmi ceux qui ont le moins de cartes Navigation devant eux. Sirène : le capitaine désigne une autre personne qui mélange et regarde en secret les trois cartes écartées pendant cette navigation. Longue-vue : une autre personne choisie par le capitaine regarde le dessus de la pioche et le laisse ou le défausse.",
+        "Armé ou désarmé : c’est le navigateur qui prend un pistolet ou en rend un s’il en possède. Insurrection : résolvez le rituel après la navigation. Avant une nouvelle navigation, s’il reste moins de quatre cartes en pioche, mélangez-les avec la défausse sans les regarder. Les routes visibles devant les anciens capitaines restent sur la table."
+      ],
+      [
+        "Cases de la carte · qui voit quoi ?",
+        "Fouille : le capitaine regarde en secret la faction d’une autre personne, qui conserve le jeton de fouille. Un converti signale discrètement son appartenance au culte. Fouet : la cible cache la carte de sa propre faction, mélange les deux autres et le capitaine en retourne une. La table apprend seulement à quel camp la cible n’appartient pas. Un joueur ainsi inspecté ne peut plus être converti.",
+        "Langue coupée : la cible ne prononce plus de mots et ne devient plus capitaine, mais peut faire des gestes et des sons. Sacrifice : le capitaine désigne quelqu’un d’autre. Si ce n’est pas le chef du culte, retirez cette personne en silence et poursuivez. Un ordre de repos empêche une nomination comme officier, mais permet encore de participer à une mutinerie."
+      ],
+      [
+        "Résoudre un rituel sans révéler le chef",
+        "Cache d’armes : tout le monde ferme les yeux et tend la main ouverte. Le chef distribue trois pistolets de la réserve comme il veut, y compris à lui-même. Fouille du culte : les trois officiers montrent leur jeton, yeux fermés. Seul le chef regarde, puis les jetons sont recachés avant que la table rouvre les yeux.",
+        "Conversion : les personnes convertibles présentent leur poing. Le chef en touche un, puis se fait reconnaître discrètement par le nouveau membre. Ce dernier adopte immédiatement les conditions de victoire du culte. Le camp d’origine inscrit sur le jeton du converti ne change pas physiquement."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Feed the Kraken",
+    "type": "Social deduction",
+    "pitch": "The captain promised to head east. Who actually gets to choose the course?",
+    "goal": "You share a ship, but your preferred destinations are secret. Sailors want the blue port to the east and Pirates want the red port to the west. Watch the course the ship takes and remember who set it before trusting them with the helm again. The Cult wins if the ship reaches the Kraken in the north or its leader is fed to the monster.",
+    "setup": [
+      "Start the ship in the south. At 5–6 use the short map and 19 navigation cards: remove one yellow, one blue Drunk and both red Armed cards. At 7–11 use the long map and all 23 cards. Put the action tokens on their matching spaces.",
+      "Shuffle the five rituals face down. Give everyone three gun tokens. Use the Crew card for your count to deal secret factions. At five, prepare three Sailors and two Pirates, remove one unseen, then add the Cult Leader and deal.",
+      "Everyone closes their eyes. Only Pirates look to identify each other, then everyone opens their eyes again. Prepare one character per player including the Captain card. Shuffle and deal. Whoever reveals Captain takes the logbook and draws a new secret character."
+    ],
+    "flow": "The captain proposes two officers each round. The crew can mutiny before the ship moves. If the appointments stand, the three officers silently choose a course. Everyone can discuss their decisions after the reveal.",
+    "turn": [
+      "Appoint two distinct, available players other than the captain as lieutenant and navigator. Everyone except the captain secretly commits any number of gun tokens in a fist. Reveal together. A mutiny needs 3 tokens at 5–7 players, 4 at 8–9, or 5 at 10–11.",
+      "On success, return all committed tokens to the supply. The player showing the most becomes captain and starts nominations again without moving the ship. On failure, take the tokens back and start navigation.",
+      "The captain draws two navigation cards, then the lieutenant draws two. Each secretly discards one and puts the other in the logbook. Shuffle those two together. The navigator secretly discards one. The captain reveals the survivor and keeps it face up as a record.",
+      "Follow the matching coloured arrow from the current space. Resolve the arrival space first and the navigation card’s symbol second. A yellow card triggers a random ritual. Crossing the supply line tops up anyone below three gun tokens to three.",
+      "Replace the off-duty signs after navigation. At 5–6 the navigator rests, at 7–8 both lieutenant and navigator rest, and at 9–11 all three rest. A resting player cannot be appointed lieutenant or navigator for the next departure. Players may reveal their character to use its power at the time printed on the card."
+    ],
+    "end": "Arriving at a final destination wins for its faction, including eliminated members. On a Feed the Kraken space, the captain must choose another player. Feeding the Cult Leader to the Kraken wins immediately for the Cult. Any other victim leaves play silently without revealing their faction.",
+    "faq": [
+      [
+        "Who becomes captain if a successful mutiny is tied?",
+        "The outgoing captain removes one tied highest bidder from contention. That bidder removes another tied bidder, and so on. The last bidder becomes captain."
+      ],
+      [
+        "How can a player switch factions?",
+        "During a conversion ritual, eligible players extend a fist and close their eyes. The leader touches one fist. That player sees the leader and now plays for the Cult. Cabin Search and Flogging protect their target from later conversion."
+      ],
+      [
+        "Must the navigator choose a course?",
+        "They may discard both cards and jump overboard. They are eliminated and remain silent. The captain selects an emergency navigator, even an off-duty player. The three officers navigate again with fresh cards and no vote. A Cult Leader jumping overboard does not win by sacrifice."
+      ]
+    ],
+    "reference": [
+      [
+        "Navigation symbols",
+        "Drunk: pass the log clockwise to the next eligible player among those with the fewest navigation cards in front of them. Mermaid: someone else chosen by the captain secretly shuffles and inspects the three cards rejected during this navigation. Telescope: another chosen player looks at the top of the deck and keeps it there or discards it.",
+        "Armed or Disarmed: the navigator gains a gun or returns one if able. Cult Uprising triggers a ritual after navigation. Before a new navigation, if fewer than four cards remain, shuffle them into the discards without inspecting them. The face-up routes in front of previous captains stay out."
+      ],
+      [
+        "Map spaces · who learns what?",
+        "Cabin search: the captain secretly inspects another player’s faction. That person keeps the search token. A convert privately signals their cult membership. Flogging: the target sets aside their own faction, shuffles the other two and the captain reveals one. Everyone learns one camp the target does not belong to. An inspected player can no longer be converted.",
+        "Off with the Tongue: the target cannot speak words or become captain, but can gesture and make sounds. Sacrifice: the captain chooses someone else. Unless that person is the Cult Leader, remove them silently and continue. Being off duty blocks officer appointments but still allows a mutiny vote."
+      ],
+      [
+        "Resolving a ritual without exposing the leader",
+        "Gun stash: everyone closes their eyes and extends an open hand. The leader distributes three supply guns as desired, including to themselves. Cult cabin search: the three officers reveal their faction tokens with eyes closed. Only the leader looks, then tokens are hidden before everyone opens their eyes.",
+        "Conversion: eligible players extend a fist. The leader touches one and lets the convert privately identify them. The convert immediately adopts the cult’s victory conditions. The original faction printed on the convert’s token stays unchanged."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "sea-of-shadows",
+      "source": "https://gamefound.com/en/projects/funtails-gmbh/feed-the-kraken-sea-of-shadows/updates/10",
+      "fr": {
+        "name": "Sea of Shadows",
+        "setup": [
+          "D’après l’aperçu de l’éditeur, placez les tuiles Ombre face cachée pour découvrir les lieux en chemin. La personne qui organise la traversée compose le paquet de rituels parmi onze cartes. Pour la disposition exacte et le matériel de la mission de ravitaillement, suivez le livret de votre boîte."
+        ],
+        "replace": {
+          "setup.1": "Chacun prend trois jetons Pistolet. À l’aide de la carte Équipage de votre effectif, distribuez en secret une faction par personne. À cinq, préparez trois marins et deux pirates, retirez-en un sans le regarder, puis ajoutez le chef du culte avant de distribuer.",
+          "turn.3": "Suivez la flèche de la couleur révélée sur la case de départ. Résolvez d’abord le symbole de la case d’arrivée, puis celui de la carte Navigation. À l’approche du navire, dévoilez les tuiles Ombre selon le scénario. Sur un rituel, le chef du culte choisit secrètement parmi les cartes proposées. Sur une mission de ravitaillement, trois membres partent en expédition et suivent sa carte. Si le navire franchit la ligne de ravitaillement, les joueurs qui ont moins de trois jetons Pistolet complètent leur réserve jusqu’à trois."
+        }
+      },
+      "en": {
+        "name": "Sea of Shadows",
+        "setup": [
+          "The publisher’s preview uses face-down Shadow Tiles to discover locations along the way. The Journeymaster builds the ritual deck from eleven cards. For exact tile placement and supply mission components, follow the booklet supplied with your copy."
+        ],
+        "replace": {
+          "setup.1": "Give everyone three gun tokens. Use the Crew card for your count to deal secret factions. At five, prepare three Sailors and two Pirates, remove one unseen, then add the Cult Leader and deal.",
+          "turn.3": "Follow the matching coloured arrow from the current space. Resolve the arrival space first and the navigation card’s symbol second. Reveal Shadow Tiles as the ship approaches, following the scenario. For a ritual the Cult Leader secretly chooses from the offered cards. On a supply mission three crew members set out and resolve its instructions. Crossing the supply line tops up anyone below three gun tokens to three."
+        }
+      }
+    }
+  ]
+}

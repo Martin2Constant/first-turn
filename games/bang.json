@@ -1,0 +1,439 @@
+{
+  "icon": "bang-icon.webp",
+  "illustrations": [
+    {
+      "at": "turn.2",
+      "file": "bang-diagram.svg",
+      "fr": "À quatre autour de la table, A compte les places occupées par le chemin le plus court. B et D sont à distance 1. C est à distance 2 : sans effet ni équipement, le Colt de portée 1 ne peut pas le toucher.",
+      "en": "With four at the table, A counts occupied seats by the shortest route. B and D are at distance 1. C is at distance 2, out of reach of the range-1 Colt without other effects or equipment."
+    }
+  ],
+  "minutes": 30,
+  "complexity": 2,
+  "players": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "publisher": "DV Games",
+  "source": "https://www.dvgiochi.com/giochi/lapallottola/download/Bang_TheBullet_rules_FRA.pdf",
+  "fr": {
+    "name": "BANG! (Wanted!)",
+    "type": "Cartes et rôles cachés",
+    "pitch": "Le shérif porte la seule étoile visible. La personne qui vient de le sauver est-elle son adjointe, ou le renégat qui attend son heure ?",
+    "goal": "Seul le shérif révèle son rôle. Observez qui tire sur qui pour décider qui protéger et qui viser à portée de vos cartes. Le shérif et ses adjoints gagnent en éliminant les hors-la-loi et le renégat. Les hors-la-loi veulent abattre le shérif. Le renégat doit le garder en vie jusqu’au duel final, puis être le seul survivant.",
+    "setup": [
+      "À quatre, prenez un shérif, deux hors-la-loi et un renégat. À cinq, ajoutez un adjoint à ces quatre cartes. À six, ajoutez encore un hors-la-loi. À sept, ajoutez enfin un deuxième adjoint. Mélangez et distribuez un rôle secret par personne. Seul le shérif révèle le sien.",
+      "Distribuez un personnage face visible à chacun. Lisez son pouvoir à la table. Chaque balle imprimée vaut un point de vie. Le shérif commence avec un point de plus, qui augmente aussi son maximum.",
+      "Mélangez les cartes de jeu. Donnez à chacun autant de cartes que de points de vie. Gardez les mains secrètes et laissez de la place pour la défausse."
+    ],
+    "flow": "Le shérif commence, puis on joue dans le sens horaire. Réagir à une carte peut vous faire jouer pendant le tour d’un autre. Si la pioche est vide, mélangez la défausse pour la reformer.",
+    "turn": [
+      "Avant de piocher, résolvez d’abord la Dynamite puis la Prison si elles sont devant vous. Piochez ensuite deux cartes.",
+      "Jouez autant de cartes que vous voulez. Une carte marron agit puis part à la défausse. Une bleue reste en jeu. Vous pouvez remplacer votre arme, mais ne pouvez garder qu’une arme et qu’un exemplaire de chaque carte en jeu devant vous.",
+      "Pour jouer un BANG!, choisissez une cible à portée. Comptez les places jusqu’à elle par le chemin le plus court en ignorant les joueurs éliminés. Sans autre arme, vous atteignez vos voisins (portée 1). La cible défausse un Raté! ou perd une vie. Sauf pouvoir contraire, vous ne jouez qu’une carte BANG! par tour. Par exemple, à six, une personne assise deux places à votre gauche est à distance 2. Une arme de portée 2 suffit, sauf si un effet modifie cette distance.",
+      "Quand vous avez fini, défaussez les cartes de votre choix jusqu’à avoir au plus autant de cartes en main que de vies restantes. Les cartes posées devant vous ne comptent pas."
+    ],
+    "end": "Dès que tous les hors-la-loi et le renégat sont éliminés, le shérif et ses adjoints gagnent, même les adjoints éliminés. Si le shérif tombe, le renégat gagne uniquement s’il est le seul survivant. Dans tous les autres cas, les hors-la-loi gagnent, même s’ils sont déjà éliminés.",
+    "faq": [
+      [
+        "Que faire quand je perds ma dernière vie ?",
+        "À votre tour, une Bière vous rend une vie, sans dépasser votre maximum. Vous pouvez aussi la jouer dès que vous perdez votre dernière vie, même hors de votre tour. Si vous ne vous sauvez pas, révélez votre rôle et défaussez votre main et vos cartes en jeu. À deux survivants, la Bière ne soigne plus."
+      ],
+      [
+        "Qui pioche la prime ?",
+        "Quiconque élimine un hors-la-loi pioche trois cartes. Si le shérif élimine un adjoint, il perd toutes ses cartes en main et en jeu. La Dynamite n’attribue l’élimination à personne."
+      ],
+      [
+        "Comment lire la Dynamite et la Prison ?",
+        "Retournez la première carte de la pioche pour chaque vérification, puis défaussez-la. Pour la Dynamite, du 2 au 9 de pique inclus, elle explose et vous perdez trois vies. Sinon, passez-la au joueur suivant. Pour la Prison, un cœur vous libère, tout autre résultat vous fait passer le tour. Défaussez la Prison dans les deux cas. Le shérif ne peut pas aller en Prison."
+      ],
+      [
+        "Comment répondre à un Duel, à la Gatling et aux Indiens ?",
+        "En Duel, la cible défausse un BANG! en premier, puis vous alternez jusqu’à ce que l’un de vous refuse ou ne puisse plus et perde une vie. Ces défausses ne consomment pas votre BANG! du tour. La Gatling vise tous les autres joueurs, qui répondent chacun avec un Raté! ou perdent une vie. Contre les Indiens, chacun des autres défausse un BANG! ou perd une vie."
+      ],
+      [
+        "Puis-je tenter ma Planque avant de jouer Raté! ?",
+        "Oui. Contre un BANG!, révélez puis défaussez la première carte de la pioche. Un cœur annule le tir. Sinon, vous pouvez encore jouer la carte Raté! pour éviter la perte de vie."
+      ]
+    ],
+    "reference": [
+      [
+        "Portée, distance et équipements",
+        "Mesurez entre deux joueurs encore en vie en comptant les pas autour de la table, dans le sens le plus court. Un Mustang devant la cible ajoute un à la distance vue par les autres. Une Lunette devant vous soustrait un à la distance à laquelle vous voyez les autres, avec un minimum de un. Un nombre sur une arme indique la portée de vos BANG!, sans modifier la distance des autres cartes.",
+        "Exemple : votre cible est à deux places et monte un Mustang. Il faut une portée de trois, ou une Lunette et une portée de deux. Le Volcanic vous autorise plusieurs cartes BANG! mais sa portée est un. Les effets imprimés de votre personnage peuvent changer ces calculs."
+      ],
+      [
+        "Cartes de main, cartes en jeu et cartes communes",
+        "Coup de foudre (Panic!) : à distance un, prenez une carte au hasard dans la main de la cible ou choisissez une carte visible devant elle, et gardez-la en main. Braquage (Cat Balou) : même choix, à toute distance, mais la carte va à la défausse. Pour un Magasin, révélez autant de cartes de la pioche que de personnes en vie. En commençant par vous puis en sens horaire, chacun en prend une.",
+        "Convoi et Diligence vous font piocher le nombre de cartes figuré sur votre carte. Le Saloon soigne chaque joueur d’une vie, dans la limite de son maximum. Seule la Bière permet de réagir à sa propre perte de dernière vie. Pour la Dynamite que vous posez devant vous, attendez votre prochain tour avant de vérifier son effet."
+      ],
+      [
+        "Exemple · une main après une blessure",
+        "Vous commencez votre tour avec trois vies et trois cartes. Vous piochez deux cartes, posez une arme bleue et jouez un BANG! sur une cible à portée. Si elle répond avec Raté!, elle reste à son total de vies. Il vous reste trois cartes : vous pouvez les garder. Si vous perdez ensuite une vie hors tour, attendez la fin de votre prochain tour pour appliquer votre nouvelle limite de main."
+      ]
+    ]
+  },
+  "en": {
+    "name": "BANG!",
+    "type": "Cards and hidden roles",
+    "pitch": "The Sheriff wears the only visible badge. Is the player who just saved the Sheriff a Deputy, or a Renegade waiting for the right moment?",
+    "goal": "Only the Sheriff reveals their role. Watch who shoots at whom to decide who to protect and who to target within range. The Sheriff and Deputies win by eliminating the Outlaws and the Renegade. The Outlaws want the Sheriff dead. The Renegade needs the Sheriff alive until their final duel, then must be the sole survivor.",
+    "setup": [
+      "For four players, use one Sheriff, two Outlaws and one Renegade. For five, add a Deputy to those four cards. For six, also add an Outlaw. For seven, add a second Deputy. Shuffle and deal one secret role to each player. Only the Sheriff reveals theirs.",
+      "Deal one face-up character to each player and read the abilities aloud. Each printed bullet gives one life point. The Sheriff starts with one extra life point and a correspondingly higher maximum.",
+      "Shuffle the playing deck. Deal each player one card per life point. Keep hands secret and leave room for a discard pile."
+    ],
+    "flow": "The Sheriff takes the first turn. Play clockwise. You may respond to a card during someone else’s turn. When the deck runs out, shuffle the discards to make a new one.",
+    "turn": [
+      "Before drawing, resolve Dynamite and then Jail if they are in front of you. Then draw two cards.",
+      "Play as many cards as you like. Brown cards take effect and go to the discard pile. Blue cards stay in play. You may replace your weapon, but may keep only one weapon and only one card of each name in front of you.",
+      "To play a BANG!, choose a target in range. Count seats by the shorter way around the table, skipping eliminated players. Your starting gun reaches either neighbour (range 1). The target discards a Missed! or loses one life. Unless an ability says otherwise, you may play just one BANG! card per turn. For example, at a table of six, a player two seats to your left is at distance 2. A range-2 weapon reaches them unless an effect changes that distance.",
+      "When finished, discard cards of your choice until your hand size is at most your remaining life. Ignore cards on the table when counting your hand."
+    ],
+    "end": "As soon as all Outlaws and the Renegade are gone, the Sheriff and all Deputies win, including eliminated Deputies. If the Sheriff falls, the Renegade wins only if they are the sole survivor. Otherwise the Outlaws win, even if all of them are already out.",
+    "faq": [
+      [
+        "What if I lose my last life?",
+        "On your turn, Beer restores one life, up to your maximum. You can also play it the moment you lose your last life, even outside your turn. If you cannot save yourself, reveal your role and discard your hand and your cards in play. When only two players remain, Beer no longer heals."
+      ],
+      [
+        "Who collects the bounty?",
+        "Anyone who eliminates an Outlaw draws three cards. If the Sheriff eliminates a Deputy, the Sheriff discards their whole hand and all their cards in play. Nobody collects a bounty or suffers a penalty for Dynamite."
+      ],
+      [
+        "How do Dynamite and Jail work?",
+        "For each check, reveal the top card of the deck and discard it. Dynamite explodes on the 2 through 9 of spades, costing three lives. Otherwise pass it to the next player. A heart gets you out of Jail; any other result costs you the turn. Discard Jail either way. The Sheriff cannot be jailed."
+      ],
+      [
+        "How do I answer Duel, Gatling and Indians!?",
+        "In a Duel, the challenged player discards a BANG! first. Alternate until someone declines or runs out and loses one life. These discards do not use your turn’s BANG! allowance. Gatling targets everyone else, each needing a Missed! to avoid losing one life. Against Indians!, each other player must discard a BANG! or lose one life."
+      ],
+      [
+        "Can I try my Barrel before playing Missed!?",
+        "Yes. Against a BANG!, reveal and discard the top card of the deck. A heart cancels the shot. If it fails, you can still play a Missed! card."
+      ]
+    ],
+    "reference": [
+      [
+        "Range, distance and equipment",
+        "Count steps between surviving players by the shorter route around the table. A Mustang in front of a target makes them one step farther from others. A Scope in front of you makes others one step nearer to you, to a minimum of one. Weapon range extends your BANG! cards without changing the distance on other cards.",
+        "For example, someone two seats away with a Mustang needs range three, or a Scope and range two. The Volcanic lets you play multiple BANG! cards but has range one. Your character’s printed ability may modify these rules."
+      ],
+      [
+        "Hand cards, table cards and shared effects",
+        "Panic!: at distance one, take a random hand card or choose a face-up card in front of the target and add it to your hand. Cat Balou: choose the same way at any distance but discard the card. For General Store, reveal one deck card per living player. Starting with you and continuing clockwise, each player takes one.",
+        "Stagecoach and Wells Fargo draw the number of cards shown. Saloon heals each player by one up to their maximum. Beer is the base healing card you can play in response to losing your last life. When you put Dynamite in front of yourself, wait until your next turn to check it."
+      ],
+      [
+        "Worked turn · taking a wound",
+        "You begin with three lives and three cards. Draw two, equip a blue weapon and play a BANG! at a target in range. If they answer with Missed!, their life stays the same. You have three cards left and may keep them. If you lose a life later outside your turn, apply the new hand limit at the end of your next turn."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "dodge-city",
+      "source": "https://www.dvgiochi.com/giochi/dodgecity/download/bang_dodge_city-rules.pdf",
+      "extraPlayers": [
+        3,
+        8
+      ],
+      "fr": {
+        "name": "Dodge City",
+        "setup": [
+          "Mélangez les personnages et les cartes de jeu de Dodge City dans leurs paquets respectifs."
+        ],
+        "replace": {
+          "setup.0": "À quatre, prenez un shérif, deux hors-la-loi et un renégat. À cinq, ajoutez un adjoint à ces quatre cartes. À six, ajoutez encore un hors-la-loi. À sept, ajoutez enfin un deuxième adjoint. Mélangez et distribuez un rôle secret par personne. Seul le shérif révèle le sien. À huit, ajoutez un second renégat. À trois, distribuez seulement un adjoint, un renégat et un hors-la-loi, tous face visible.",
+          "flow": "Le shérif commence, ou l’adjoint si vous êtes trois. Continuez dans le sens horaire. Mélangez la défausse pour reformer la pioche quand elle est vide.",
+          "goal": "À partir de quatre, observez qui protège le shérif et qui lui tire dessus pour deviner les rôles cachés. Le shérif et ses adjoints doivent éliminer tous les hors-la-loi et renégats. Les hors-la-loi visent le shérif, et chaque renégat veut rester seul en vie. À trois, les rôles sont visibles : l’adjoint doit achever le renégat, le renégat le hors-la-loi, et le hors-la-loi l’adjoint.",
+          "end": "À trois, vous gagnez en portant vous-même le dernier coup à votre cible. Si quelqu’un élimine la mauvaise cible, le dernier survivant gagne. À partir de quatre, la loi gagne dès qu’il ne reste plus de hors-la-loi ni de renégat. Si le shérif tombe, un renégat doit être le seul survivant pour gagner. Sinon les hors-la-loi gagnent, même éliminés."
+        },
+        "turn": [
+          "Posez une carte verte devant vous. À partir du tour suivant, défaussez-la pour produire son effet. Seul un effet de défense marqué Raté! peut servir hors de votre tour. Si une carte exige une défausse supplémentaire, payez avec une autre carte de votre main."
+        ],
+        "faq": [
+          [
+            "Quelle prime à trois ?",
+            "Quiconque élimine personnellement un autre joueur pioche trois cartes, quel que soit son rôle. Il n’y a pas de shérif et tout le monde peut aller en Prison."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Dodge City",
+        "setup": [
+          "Shuffle the Dodge City characters and playing cards into their respective decks."
+        ],
+        "replace": {
+          "setup.0": "For four players, use one Sheriff, two Outlaws and one Renegade. For five, add a Deputy to those four cards. For six, also add an Outlaw. For seven, add a second Deputy. Shuffle and deal one secret role to each player. Only the Sheriff reveals theirs. For eight, add a second Renegade. For three, use only a Deputy, a Renegade and an Outlaw. Deal these roles face up.",
+          "flow": "The Sheriff starts, or the Deputy in a three-player game. Continue clockwise. Reshuffle the discard pile when the draw deck runs out.",
+          "goal": "With four or more, watch who protects the Sheriff and who shoots at them to work out the hidden roles. The Sheriff and Deputies must eliminate all Outlaws and Renegades. The Outlaws target the Sheriff, and each Renegade wants to be the sole survivor. With three, roles are public: the Deputy must finish off the Renegade, the Renegade the Outlaw, and the Outlaw the Deputy.",
+          "end": "With three, win by dealing the final hit to your own target. If someone eliminates the wrong target, win by being the last survivor. With four or more, the law wins once all Outlaws and Renegades are out. If the Sheriff falls, a Renegade must be the sole survivor to win. Otherwise the Outlaws win, including eliminated ones."
+        },
+        "turn": [
+          "Play a green card face up in front of you. From the following turn on, discard it for its effect. Only a defence marked with the Missed! symbol works outside your turn. When a card shows an extra discard cost, pay with a different card from your hand."
+        ],
+        "faq": [
+          [
+            "Who earns a bounty with three players?",
+            "Personally eliminating either other player earns three cards, regardless of role. There is no Sheriff and anyone can be jailed."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "high-noon",
+      "source": "https://www.dvgiochi.com/giochi/BangExpansionPack/download/BANG-Expansion-Pack-ENG-Rules_WEB.pdf",
+      "fr": {
+        "name": "High Noon",
+        "setup": [
+          "Pour les événements, faites une seule pile face visible près du shérif, avec la carte finale tout dessous. Si vous réunissez High Noon et Pour une poignée de cartes en plus, mélangez leurs événements ordinaires, prenez-en douze au hasard et tirez au sort laquelle des deux cartes finales placer dessous."
+        ],
+        "turn": [
+          "Dès le deuxième tour du shérif, avant ses autres actions, déplacez l’événement du dessus au centre. Lisez-le à tous. Il remplace l’événement en vigueur. La carte finale reste active jusqu’à la fin."
+        ],
+        "faq": [
+          [
+            "Que fait le dernier événement de High Noon ?",
+            "Lorsqu’il est actif, chaque joueur perd une vie au début de son propre tour."
+          ]
+        ]
+      },
+      "en": {
+        "name": "High Noon",
+        "setup": [
+          "Make one face-up event stack by the Sheriff with its finale at the bottom. If using both High Noon and A Fistful of Cards, shuffle their regular events together, take twelve at random and put one randomly chosen finale underneath."
+        ],
+        "turn": [
+          "Starting on the Sheriff’s second turn, before anything else, move the top event to the centre and read it aloud. It replaces the current event. The finale stays active for the rest of the game."
+        ],
+        "faq": [
+          [
+            "What does the High Noon finale do?",
+            "While it is active, each player loses one life at the start of their own turn."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "a-fistful-of-cards",
+      "source": "https://www.dvgiochi.com/giochi/BangExpansionPack/download/BANG-Expansion-Pack-ENG-Rules_WEB.pdf",
+      "fr": {
+        "name": "Pour une poignée de cartes en plus",
+        "setup": [
+          "Pour les événements, faites une seule pile face visible près du shérif, avec la carte finale tout dessous. Si vous réunissez High Noon et Pour une poignée de cartes en plus, mélangez leurs événements ordinaires, prenez-en douze au hasard et tirez au sort laquelle des deux cartes finales placer dessous."
+        ],
+        "turn": [
+          "Dès le deuxième tour du shérif, avant ses autres actions, déplacez l’événement du dessus au centre. Lisez-le à tous. Il remplace l’événement en vigueur. La carte finale reste active jusqu’à la fin."
+        ],
+        "faq": [
+          [
+            "Comment jouer la dernière carte de cette pile ?",
+            "Au début de votre tour, comptez les cartes que vous avez en main. Vous êtes la cible d’autant de BANG!, un à la fois."
+          ]
+        ]
+      },
+      "en": {
+        "name": "A Fistful of Cards",
+        "setup": [
+          "Make one face-up event stack by the Sheriff with its finale at the bottom. If using both High Noon and A Fistful of Cards, shuffle their regular events together, take twelve at random and put one randomly chosen finale underneath."
+        ],
+        "turn": [
+          "Starting on the Sheriff’s second turn, before anything else, move the top event to the centre and read it aloud. It replaces the current event. The finale stays active for the rest of the game."
+        ],
+        "faq": [
+          [
+            "How do I resolve this stack’s final event?",
+            "Count the cards in your hand at the start of your turn. You face that many BANG! effects, one at a time."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wild-west-show",
+      "source": "https://www.dvgiochi.com/giochi/wildwestshow/download/BANG%21_wild_west_show_rules.pdf",
+      "fr": {
+        "name": "Wild West Show",
+        "setup": [
+          "Ajoutez les personnages. Mélangez les événements du spectacle en une pile à part, face cachée, avec Wild West Show tout dessous."
+        ],
+        "turn": [
+          "Quand quelqu’un joue Diligence ou Convoi, cette personne prend la pile du spectacle et révèle un nouvel événement. Il remplace le précédent."
+        ],
+        "scoring": "Si l’événement final Wild West Show est révélé, chacun doit désormais être le dernier survivant. La partie continue même si le shérif tombe."
+      },
+      "en": {
+        "name": "Wild West Show",
+        "setup": [
+          "Add the characters. Shuffle the show events into their own face-down pile, with Wild West Show on the bottom."
+        ],
+        "turn": [
+          "When someone plays Stagecoach or Wells Fargo, they take the show pile and reveal a new event to replace the previous one."
+        ],
+        "scoring": "If the Wild West Show finale is revealed, everyone must now win by being the last survivor. Play continues even if the Sheriff falls."
+      }
+    },
+    {
+      "id": "gold-rush",
+      "source": "https://www.dvgiochi.com/giochi/goldrush/download/bang%21_gold_rush_rules.pdf",
+      "fr": {
+        "name": "La Ruée vers l’or",
+        "setup": [
+          "Ajoutez les personnages. Mélangez séparément les équipements, exposez-en trois et laissez les pépites en réserve. Chacun commence sans pépite."
+        ],
+        "turn": [
+          "Prenez une pépite pour chaque vie que vous faites perdre à un adversaire. Pendant votre phase de jeu, une Bière peut aussi rapporter une pépite au lieu de vous soigner. Payez le prix affiché pour acheter un équipement et regarnissez l’étal. Un bord marron s’utilise immédiatement, un bord noir reste devant vous. Pour faire défausser un équipement adverse, payez son prix plus une pépite."
+        ]
+      },
+      "en": {
+        "name": "Gold Rush",
+        "setup": [
+          "Add the characters. Shuffle equipment separately, reveal three items for sale and leave the nuggets in a common supply. Everyone starts with no gold."
+        ],
+        "turn": [
+          "Take one nugget per life you cause another player to lose. During your play phase, you can also trade a Beer for a nugget instead of healing. Pay an item’s price to buy it, then refill the display. Brown equipment resolves immediately, black equipment stays in play. Pay an opponent’s equipment price plus one nugget to make them discard it."
+        ]
+      }
+    },
+    {
+      "id": "valley-of-shadows",
+      "source": "https://www.dvgiochi.com/giochi/BangExpansionPack/download/BANG-Expansion-Pack-ENG-Rules_WEB.pdf",
+      "fr": {
+        "name": "La Vallée des ombres",
+        "setup": [
+          "Ajoutez les huit personnages aux personnages disponibles et mélangez les seize cartes de jeu dans la pioche."
+        ],
+        "turn": [
+          "La carte Fantôme ramène un joueur éliminé en jeu sans points de vie. Il prend ses tours et vide toute sa main à la fin de chacun. Si la carte quitte la table, le joueur quitte de nouveau la partie."
+        ],
+        "faq": [
+          [
+            "Une Gatling peut-elle remplacer une carte BANG! demandée ?",
+            "Non. Quand un effet exige une carte BANG! ou Raté!, utilisez cette carte ou une carte qu’un pouvoir permet de traiter comme telle."
+          ]
+        ]
+      },
+      "en": {
+        "name": "The Valley of Shadows",
+        "setup": [
+          "Add the eight characters to the character pool and shuffle the sixteen playing cards into the main deck."
+        ],
+        "turn": [
+          "Ghost brings an eliminated player back into play with no life points. They take turns and discard their whole hand at the end of each one. If the Ghost card leaves play, that player leaves again."
+        ],
+        "faq": [
+          [
+            "Can Gatling stand in for a required BANG! card?",
+            "No. When an effect requires a BANG! or a Missed! card, use that card or one an ability lets you treat as such."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "armed-and-dangerous",
+      "source": "https://www.dvgiochi.com/giochi/BangArmedAndDangerous/download/BANG%21_A%26D_Rules_ENG.pdf",
+      "fr": {
+        "name": "Armés & Dangereux",
+        "setup": [
+          "Ajoutez personnages et cartes aux paquets correspondants. Gardez les jetons de charge au centre."
+        ],
+        "turn": [
+          "Quand vous posez une carte orange, prenez les trois charges requises dans la réserve. Payez le coût indiqué pour activer son pouvoir. Défaussez-la dès qu’elle perd sa dernière charge. Chaque carte bleue que vous jouez et chaque carte défaussée pour respecter la limite de main vous permet de placer une charge sur votre personnage ou sur une de vos cartes orange (maximum quatre par carte)."
+        ]
+      },
+      "en": {
+        "name": "Armed & Dangerous",
+        "setup": [
+          "Add the characters and playing cards to their respective decks. Keep the load tokens in a common supply."
+        ],
+        "turn": [
+          "To play an orange card, take its required three loads from the supply. Spend the printed cost to use its ability. Discard it when its last load is removed. Each blue card you play and each hand card discarded to meet your hand limit lets you put one load on your character or one of your orange cards (maximum four per card)."
+        ]
+      }
+    },
+    {
+      "id": "great-train-robbery",
+      "source": "https://www.dvgiochi.com/giochi/BangTheGreatTrainRobbery/download/BANG-TGTR-ENG-rules_WEB.pdf",
+      "fr": {
+        "name": "Le Vol du Grand Rapide",
+        "setup": [
+          "Ajoutez les personnages et cartes de jeu. Alignez une gare au hasard par joueur. Sous la gare de gauche, placez la locomotive sur une face tirée au sort, puis trois wagons visibles à sa gauche."
+        ],
+        "turn": [
+          "Au début de chaque tour du shérif, y compris le premier, avancez le train d’une gare vers la droite. À votre tour, vous pouvez une fois payer le coût d’une gare pour prendre son wagon. Juste avant cet achat, vous pouvez avancer le train d’une gare si vous prenez ensuite un wagon. Resserrez le train et tirez un wagon en queue. Quand la locomotive dépasse la dernière gare, terminez l’achat éventuel, appliquez son effet, puis reformez la ligne avec la locomotive retournée."
+        ]
+      },
+      "en": {
+        "name": "The Great Train Robbery",
+        "setup": [
+          "Add the new characters and playing cards. Lay out one random station per player. Place the locomotive on a random side below the leftmost station, with three face-up railcars trailing to its left."
+        ],
+        "turn": [
+          "At the start of every Sheriff turn, including the first, move the train one station right. Once on your turn you may pay a station’s cost to take its railcar. You can advance the train one station before this purchase if you then take a railcar. Close the gap and draw a new tail car. When the locomotive passes the last station, finish any purchase, resolve its effect and set up a new line with the locomotive flipped."
+        ]
+      }
+    },
+    {
+      "id": "legends",
+      "source": "https://www.dvgiochi.com/giochi/bang-legends/download/BANG%21%20Legends_ENG-Rules.pdf",
+      "fr": {
+        "name": "Legends",
+        "replace": {
+          "setup.1": "Pour Legends, utilisez les personnages grand format. Distribuez-en un à chacun, face normale visible, et donnez cinq jetons de renommée de même couleur par personne. Prenez les vies indiquées, plus une pour le shérif. Mélangez les exploits à part et révélez-en un.",
+          "setup.2": "Distribuez quatre cartes de jeu à chacun, sauf aux sixième et septième joueurs dans l’ordre du tour, qui en reçoivent cinq.",
+          "turn.3": "En fin de tour, défaussez jusqu’à votre nombre de vies. À une vie, vous pouvez garder deux cartes."
+        },
+        "turn": [
+          "Après la pioche, accomplissez un exploit visible encore sans jeton de votre couleur pour y poser deux de vos jetons, ou votre dernier. Sans exploit ce tour, vous pouvez vous vanter en fin de tour. Révélez un exploit, retirez celui qui a le plus de jetons si vous en avez maintenant cinq, puis posez un jeton sur un exploit où vous n’en avez pas. Une fois vos cinq jetons placés, retournez votre personnage et remontez au moins à trois vies. En tant que légende, revendiquer un exploit permet de faire perdre une vie à une autre légende, sauf sa dernière, puis de remplacer l’exploit."
+        ],
+        "faq": [
+          [
+            "Comment sortir de Prison avec Legends ?",
+            "Avant de retourner la carte de vérification, vous pouvez choisir de défausser un cœur de votre main pour sortir à coup sûr. Il faut choisir une seule méthode."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Legends",
+        "replace": {
+          "setup.1": "For Legends, use the oversized characters. Deal one to each player, normal side up. Each player takes five matching Fame tokens and the printed life total, plus one life for the Sheriff. Shuffle the Feats separately and reveal one.",
+          "setup.2": "Deal everyone four playing cards, except the sixth and seventh players in turn order, who receive five.",
+          "turn.3": "At the end of your turn, discard down to your remaining life. At one life, you may keep two cards."
+        },
+        "turn": [
+          "After drawing, perform a visible Feat without your colour on it to place two of your tokens there, or your last one. If you performed none this turn, you may boast at turn end. Reveal a Feat, remove the one with the most tokens if five are showing, then put one token on a Feat without your colour. When all five tokens are out, flip your character and raise your life to at least three. As a Legend, claiming a Feat lets you take one life from another Legend, except their last, then replace the Feat."
+        ],
+        "faq": [
+          [
+            "How can I get out of Jail with Legends?",
+            "Before making the usual check, you can choose to discard a heart from your hand to escape for certain. Choose only one method."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "most-wanted",
+      "source": "https://bang.dvgiochi.com/prod.php?id=25&lang=en",
+      "fr": {
+        "name": "Most Wanted",
+        "setup": [
+          "Ajoutez les personnages imprimés du paquet, dont Johnny Kisch et Annie Versary, aux autres personnages. Les deux événements, Menottes et Nouvelle Identité, rejoignent la pile High Noon si vous l’utilisez. Gardez les cartes vierges à part."
+        ],
+        "turn": [
+          "Quand vous recevez un personnage Most Wanted, appliquez son pouvoir à l’instant indiqué sur la carte."
+        ]
+      },
+      "en": {
+        "name": "Most Wanted",
+        "setup": [
+          "Add the printed characters, including Johnny Kisch and Annie Versary, to the character pool. Add the two events, Handcuffs and New Identity, to the High Noon stack if using it. Set the blank cards aside."
+        ],
+        "turn": [
+          "If you are dealt a Most Wanted character, use its ability at the time specified on the card."
+        ]
+      }
+    }
+  ]
+}

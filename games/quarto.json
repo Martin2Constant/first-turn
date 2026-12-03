@@ -1,0 +1,91 @@
+{
+  "icon": "quarto-icon.webp",
+  "illustrations": [
+    {
+      "at": "goal",
+      "file": "quarto.png",
+      "fr": "Les quatre pièces de la ligne sont claires. Leurs formes et leurs hauteurs peuvent différer.",
+      "en": "All four pieces in the line are light. Their shapes and heights can differ."
+    },
+    {
+      "at": "turn.1",
+      "file": "quarto-diagram.svg",
+      "fr": "Vu du dessus, le trait commun est le trou central. Les quatre pièces sont creuses, même si certaines sont rondes et d’autres carrées. Poser la dernière dans le coin libre de ce carré de 2 × 2 permet d’annoncer « Quarto ! ».",
+      "en": "Seen from above, the common feature is the hole. All four pieces are hollow, even though some are round and others square. Placing the last piece in the open corner of this 2 × 2 square lets you call “Quarto!”"
+    }
+  ],
+  "minutes": 15,
+  "complexity": 1,
+  "players": [
+    2
+  ],
+  "source": "https://export.gigamic.com/wp-content/uploads/2021/01/INS-RULE_QUARTO-CLASSIC_11-2016.pdf",
+  "publisher": "Gigamic",
+  "featured": true,
+  "fr": {
+    "name": "Quarto",
+    "pitch": "Quatre pièces, un point commun. Le piège ? C’est votre adversaire qui choisit la pièce que vous allez poser.",
+    "type": "Alignement",
+    "goal": "Toutes les pièces sont communes. À votre tour, vous placez la pièce que l’adversaire a choisie pour vous, puis vous choisissez celle qu’il devra poser. Cherchez un trait partagé par quatre pièces, par exemple quatre pièces hautes de couleurs différentes. Annoncez « Quarto ! » pour gagner si elles forment une rangée, une colonne, une grande diagonale ou un carré de 2 × 2 cases voisines.",
+    "setup": [
+      "Posez le plateau vide entre vous. Les 16 pièces forment une réserve commune.",
+      "Comparez deux pièces. Chacune est claire ou foncée, haute ou basse, ronde ou carrée, pleine ou creuse."
+    ],
+    "flow": "Tirez au sort qui commence. Cette personne tend une pièce de la réserve à l’autre, qui fait la première pose. Ensuite, chacun pose la pièce reçue et choisit celle du tour suivant.",
+    "turn": [
+      "Posez la pièce reçue sur une case libre.",
+      "Vérifiez les lignes et les carrés touchés par votre pose. Montrez les quatre pièces et annoncez leur trait commun pour gagner.",
+      "Sinon, donnez à votre adversaire une pièce encore en réserve."
+    ],
+    "end": "Une figure valable annoncée gagne la partie. Si le plateau est plein sans victoire annoncée, la partie est nulle.",
+    "faq": [
+      [
+        "Quelqu’un a oublié d’annoncer « Quarto ! ». Puis-je encore gagner ?",
+        "Oui, après avoir reçu la prochaine pièce et avant de la poser. Une fois celle-ci posée, la figure oubliée ne peut plus être réclamée."
+      ]
+    ],
+    "reference": [
+      [
+        "Examiner une ligne ou un carré",
+        "Testez un seul caractère à la fois sur les quatre pièces : sont-elles toutes hautes, toutes basses, toutes claires, toutes foncées, toutes rondes, toutes carrées, toutes pleines ou toutes creuses ? Une réponse positive suffit. Vérifiez les lignes complètes, colonnes, grandes diagonales et les blocs de quatre cases voisines en carré 2 × 2. Les quatre pièces n’appartiennent à personne."
+      ],
+      [
+        "Exemple · le choix qui termine la partie",
+        "Une colonne contient trois pièces claires dont les autres caractères diffèrent. Votre adversaire vous remet une quatrième pièce claire. Posez-la dans la case vide et annoncez « Quarto ! » en montrant le caractère commun. Si aucune pose gagnante n’est possible, choisissez ensuite dans la réserve une pièce à remettre à votre adversaire. On ne la pose jamais à sa place."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Quarto",
+    "pitch": "Four pieces with one thing in common. The catch? Your opponent picks the piece you have to place.",
+    "type": "Alignment",
+    "goal": "The pieces belong to both players. Place the piece your opponent chose for you, then pick the one they must place. Look for four pieces that have a feature in common, such as four tall pieces of different colours. Call “Quarto!” to win when they form a full row, column, main diagonal or a square of four adjacent spaces.",
+    "setup": [
+      "Start with an empty board. Keep all 16 pieces in a shared pool.",
+      "Compare two pieces. Each is light or dark, tall or short, round or square, and solid or hollow."
+    ],
+    "flow": "Choose a starting player at random. They hand over one piece. The other player makes the first placement. From then on, place the piece you receive and choose the next one for your opponent.",
+    "turn": [
+      "Put the piece you received on an empty space.",
+      "Check the lines and squares touching your new piece. Point out the four pieces and call their shared trait to win.",
+      "Otherwise, hand your opponent one of the remaining pieces."
+    ],
+    "end": "A correctly claimed pattern wins. A full board without a winning claim is a draw.",
+    "faq": [
+      [
+        "Can I claim a Quarto that my opponent missed?",
+        "Yes, after they hand you the next piece and before you place it. Once you place it, the missed pattern can no longer be claimed."
+      ]
+    ],
+    "reference": [
+      [
+        "Checking a line or square",
+        "Test one feature at a time across the four pieces: are all tall, short, light, dark, round, square, solid or hollow? One yes is enough. Check complete rows, columns, long diagonals and four neighbouring squares in a 2 × 2 block. Neither player owns any of the pieces."
+      ],
+      [
+        "Example · the handoff that ends the game",
+        "A column contains three light pieces that differ in other ways. Your opponent hands you a fourth light piece. Put it in the open square, call ‘Quarto!’ and point out the shared feature. If you cannot complete a win, after placing choose a reserve piece to hand over. You never place that next piece for the opponent."
+      ]
+    ]
+  }
+}

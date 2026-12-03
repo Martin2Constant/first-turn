@@ -1,0 +1,82 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs/promises');
+const { resolve } = require('node:path');
+const { chromium } = require('playwright');
+
+async function library(t, platform) {
+  const browser = await chromium.launch({channel:'chrome'});
+  t.after(() => browser.close());
+  const page = await browser.newPage({viewport:{width:390,height:844}});
+  if (platform) await page.addInitScript(platform => { window.Capacitor={getPlatform:()=>platform}; },platform);
+  await page.route('https://library.test/', route => route.fulfill({path:resolve('dist/premier-tour.html'),contentType:'text/html'}));
+  return page;
+}
+test('Exporter toute fiche conserve son contenu et la proposition demande confirmation', async t => {
+  const page = await library(t);
+  await page.addInitScript(() => {
+    const normal = HTMLAnchorElement.prototype.click;
+    HTMLAnchorElement.prototype.click = function () {
+      if (!this.download) return normal.call(this);
+      window.lastExport = {name:this.download, content:fetch(this.href).then(r=>r.json())};
+    };
+  });
+  for (const file of await fs.readdir('games')) {
+    const original = JSON.parse(await fs.readFile('games/'+file,'utf8'));
+    await page.goto('https://library.test/#/edit/'+file.slice(0,-5));
+    await page.getByRole('button',{name:'Télécharger la fiche JSON'}).click();
+    const saved = await page.evaluate(async()=>({file:lastExport.name,data:await lastExport.content}));
+    assert.equal(saved.file,file);
+    assert.deepEqual(saved.data,original);
+  }
+  await page.goto('https://library.test/#/edit/faraway');
+  await page.locator('.game-editor details').filter({has:page.locator('summary:text-is("Français")')}).first().getByLabel('Nom du jeu',{exact:true}).fill('Faraway corrigé');
+  await page.route('https://martinconstant.com/jeux/proposer.php', async route=>{
+    const request = new URLSearchParams(route.request().postData());
+    assert.equal(JSON.parse(request.get('game')).fr.name,'Faraway corrigé');
+    assert.equal(JSON.parse(request.get('base')).fr.name,'Faraway');
+    assert.equal(request.get('slug'),'faraway');
+    await route.fulfill({json:{draft:'a'.repeat(48)},headers:{'Access-Control-Allow-Origin':'*'}});
+  });
+  await page.getByRole('button',{name:'Proposer sans compte GitHub'}).click();
+  const confirmation=page.getByRole('link',{name:'Confirmer sur martinconstant.com'});
+  await confirmation.waitFor();
+  assert.equal(await confirmation.getAttribute('href'),'https://martinconstant.com/jeux/proposer.php?draft='+'a'.repeat(48));
+});
+
+test('Créer une fiche française complète et exporter le JSON', async t => {
+  const page=await library(t);
+  await page.goto('https://library.test/#/create');
+  const form=page.locator('form');
+  const values=[
+    ['Nom du fichier (ex. faraway)','jeu-test'],['Éditeur','Test'],['Lien HTTPS vers la règle officielle','https://example.org/rules'],
+    ['Joueurs (ex. 2, 3, 4 ou 3+)','2, 3'],['Durée moyenne (minutes)','15'],
+    ['Nom du jeu','Jeu test'],['Type de jeu','Cartes'],['Présentation courte','Une course'],['But du jeu','Gagner la course'],
+    ['Mise en place (une étape par ligne)','Distribuez.'],['Déroulé de la partie','Alternez.'],
+    ['Déroulé d’un tour (une étape par ligne)','Piochez.\nJouez.'],['Fin de partie','Le premier gagne.'],
+    ['Question','Qui commence ?'],['Réponse','Le donneur.']
+  ];
+  for(const [label,value] of values) await form.getByLabel(label,{exact:true}).first().fill(value);
+  const download=page.waitForEvent('download',{timeout:5000});
+  await page.getByRole('button',{name:'Télécharger la fiche JSON'}).click();
+  const saved=await download;
+  assert.equal(saved.suggestedFilename(),'jeu-test.json');
+  const data=JSON.parse(await fs.readFile(await saved.path(),'utf8'));
+  assert.deepEqual(data.fr.turn,['Piochez.','Jouez.']);assert.equal(data.en,undefined);
+});
+
+for (const platform of ['android','ios']) test(platform+' garde le catalogue après redémarrage hors ligne',async t=>{
+  const page=await library(t,platform);
+  const feed=JSON.parse(await fs.readFile('dist/catalog-v1.json','utf8'));
+  feed.games.push({...structuredClone(feed.games[0]),id:'test-en-ligne',fr:{...feed.games[0].fr,name:'Nouveau jeu test'}});
+  const url='https://martinconstant.com/jeux/catalog-v1.json';
+  await page.route(url,route=>route.fulfill({json:feed,headers:{'Access-Control-Allow-Origin':'*'}}));
+  await page.goto('https://library.test/');
+  await page.getByText('Nouveau jeu test',{exact:true}).waitFor();
+  await page.unroute(url);
+  await page.route(url,route=>route.abort());
+  await page.reload();
+  await page.getByText('Nouveau jeu test',{exact:true}).click();
+  await page.locator('figure img').first().evaluate(img=>img.decode());
+  assert.equal(await page.locator('.guide-title h1').textContent(),'Nouveau jeu test');
+});

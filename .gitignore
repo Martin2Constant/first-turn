@@ -1,0 +1,9 @@
+node_modules/
+/dist/
+/www/catalog.js
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.mobileprovision

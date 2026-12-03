@@ -1,0 +1,128 @@
+{
+  "icon": "codenames-icon.webp",
+  "illustrations": [
+    {
+      "at": "setup",
+      "file": "codenames-diagram.svg",
+      "fr": "L’espion consulte la clé de gauche. La case cerclée, deuxième ligne et quatrième colonne, correspond au mot exactement au même endroit sur la table. Seuls les espions voient la clé.",
+      "en": "The spymaster checks the key on the left. The circled square in the second row, fourth column matches the word in the very same position on the table. Only the spymasters see the key."
+    }
+  ],
+  "players": 2,
+  "minutes": 15,
+  "complexity": 1,
+  "publisher": "Czech Games Edition / IELLO",
+  "source": "https://filemanager.czechgames.com/storage/files/codenames/rules/codenames-rules-en.pdf",
+  "fr": {
+    "name": "Codenames",
+    "type": "Association de mots",
+    "pitch": "Quel mot peut relier plusieurs de vos agents sans faire penser à l’assassin ?",
+    "goal": "Deux équipes voient les mêmes mots, mais seuls leurs espions savent lesquels cachent quels agents. À vous de relier plusieurs mots de votre couleur avec un seul indice, ou de deviner ce qui les relie quand votre espion parle. Retrouvez tous vos agents en premier. Désigner un agent adverse aide l’autre équipe, et toucher l’assassin vous fait perdre sur-le-champ.",
+    "setup": [
+      "Formez deux équipes et choisissez un espion dans chacune. Les deux espions s’assoient du même côté de la table. Étalez 25 mots en carré de 5 × 5.",
+      "Tirez une clé au hasard, placez-la dans le support et gardez son orientation fixe. Seuls les espions la voient. La couleur sur les bords commence avec neuf agents à retrouver, contre huit pour l’autre équipe. Préparez aussi les sept tuiles neutres et l’assassin."
+    ],
+    "flow": "Les équipes alternent. L’espion donne un indice pour plusieurs cartes de sa couleur. Ses partenaires discutent à voix haute et désignent les cartes une par une. L’espion garde une expression neutre, même si l’équipe interprète mal son indice.",
+    "turn": [
+      "Dites un seul mot lié au sens des cartes visées, puis leur nombre. Par exemple, « orbite, deux » peut faire penser à LUNE et SATELLITE. Aucun geste, commentaire, indice de position ou mot encore visible sur la table (ni dérivé de ce mot).",
+      "L’équipe doit tenter au moins une réponse en touchant une carte. Consultez la clé et recouvrez cette carte. Un agent de votre couleur permet de continuer ou de s’arrêter. Une carte neutre ou adverse termine le tour ; un agent adverse reste acquis à l’autre équipe.",
+      "Pour un indice chiffré ordinaire, vous avez au plus le nombre annoncé plus un essai. L’essai supplémentaire permet de revenir sur un indice précédent. Avec « zéro », le mot exclut les cartes auxquelles il fait penser. Avec « illimité », le nombre de cartes visées est secret. Dans ces deux cas, le nombre d’essais est libre jusqu’à l’arrêt ou à l’erreur."
+    ],
+    "end": "La première équipe dont tous les agents sont couverts gagne aussitôt, même si l’adversaire a révélé son dernier agent. Toucher l’assassin fait perdre immédiatement l’équipe qui l’a désigné.",
+    "faq": [
+      [
+        "Puis-je demander si mon indice est autorisé ?",
+        "Avant de l’annoncer, consultez discrètement l’espion adverse. Évitez toute discussion qui renseignerait les joueurs qui devinent."
+      ],
+      [
+        "Comment jouer à deux ou trois ?",
+        "À deux, faites équipe contre le jeu et commencez. Après chacun de vos tours, l’espion recouvre un agent adverse de son choix. Trouvez tous les vôtres avant que ceux de l’adversaire soient couverts, en évitant l’assassin. Votre score est le nombre de tuiles adverses restantes. À trois, deux espions peuvent s’affronter avec la troisième personne qui devine tour à tour pour chacun."
+      ]
+    ],
+    "reference": [
+      [
+        "Utiliser la clé sans orienter les réponses",
+        "Les 25 cases de la clé correspondent aux 25 positions du carré. Gardez-la dans la même orientation jusqu’à la fin. Les lumières du bord indiquent la couleur qui commence. Prenez la tuile d’agent bicolore du côté de cette couleur. Après chaque désignation, les espions cherchent la position exacte sur la clé et la couvrent avec l’identité indiquée. Les cartes couvertes sortent des choix futurs.",
+        "Les enquêteurs peuvent proposer plusieurs idées à voix haute. C’est toucher un mot qui engage l’équipe. L’espion peut répéter ou épeler l’indice, mais ne confirme aucune hypothèse et ne prévient pas lorsque quelqu’un se rapproche de l’assassin."
+      ],
+      [
+        "Ce que permet « planète, 2 »",
+        "Avec MARS et TERRE visibles, « planète, 2 » peut les viser par leur sens. « Cinq, 2 » pour viser deux mots de cinq lettres, ou montrer du regard la rangée voulue, donnerait une information interdite. Un élément d’un mot composé encore visible ne devient pas un indice valable simplement parce qu’on le prononce seul. Si un indice invalide est signalé, l’équipe termine son tour et l’espion adverse peut couvrir un de ses propres agents.",
+        "Après un premier agent correct, vous pouvez vous arrêter. Après deux bonnes réponses, la troisième tentative est facultative et peut reprendre un mot manqué au tour précédent. Si votre première réponse est neutre, vous perdez immédiatement toutes les tentatives restantes."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Codenames",
+    "type": "Word association",
+    "pitch": "Which word links several of your agents without pointing your teammates towards the assassin?",
+    "goal": "Both teams see the same words, but only their spymasters know which ones stand for which agents. As spymaster, link several of your words with a single clue. As a guesser, work out what your spymaster saw in common. Find all your agents first. Pointing to an enemy agent helps the other team, and touching the assassin loses the game immediately.",
+    "setup": [
+      "Form two teams and choose one spymaster per team. Sit the two spymasters on the same side. Lay out 25 words in a 5 × 5 square.",
+      "Take a random key and fix its orientation in the stand. Only the spymasters see it. The colour around the edge goes first and has nine agents to find. The other team has eight. Prepare the seven bystanders and the assassin."
+    ],
+    "flow": "Teams alternate. A spymaster gives a clue linking cards of their colour. Their teammates discuss and pick cards one at a time. Spymasters stay expressionless, even if their teammates misinterpret a clue.",
+    "turn": [
+      "Give one word about the meanings of the cards and the number it connects. For example, “orbit, two” might point to MOON and SATELLITE. Do not gesture, comment, refer to a position, or use a visible word or a form of it.",
+      "The team must make at least one guess by touching a card. Check the key and cover the card. A friendly agent lets the team continue or stop. A bystander or enemy ends the turn, and an enemy agent stays covered for the other team.",
+      "For a normal numbered clue, the team may make at most that number plus one guesses. The extra guess can revisit an earlier clue. With “zero”, the clue tells the team what to avoid. With “unlimited”, its intended number is hidden. Both allow guessing until the team stops or makes a mistake."
+    ],
+    "end": "The first team with all its agents covered wins immediately, even if its final agent was revealed by the opponents. Touching the assassin immediately loses the game for the team that chose it.",
+    "faq": [
+      [
+        "Can I check whether my clue is legal?",
+        "Ask the opposing spymaster privately before giving it. Avoid revealing anything to the guessers while checking."
+      ],
+      [
+        "How do two or three people play?",
+        "With two, play together and go first. After each of your turns the spymaster covers one enemy agent of their choice. Find all your agents before the enemy agents are covered and avoid the assassin. Score the number of unused enemy agent tiles. With three, use two rival spymasters and one guesser, who guesses for each side in turn."
+      ]
+    ],
+    "reference": [
+      [
+        "Using the key without steering guesses",
+        "The 25 key squares correspond to the 25 board positions. Keep its orientation fixed. Edge lights give the starting colour. Turn the double agent to that colour. After each choice, check the exact key position and cover it with the depicted identity. Covered cards are out of future choices.",
+        "Operatives can suggest several ideas aloud. Touching a word commits the team. A spymaster may repeat or spell the clue, but does not confirm reasoning or react when someone approaches the assassin."
+      ],
+      [
+        "What ‘planet, 2’ permits",
+        "With MARS and EARTH visible, ‘planet, 2’ links their meanings. ‘Five, 2’ to indicate two five-letter words, or looking pointedly at a row, would give forbidden information. Part of a compound still visible cannot become a clue just by saying it separately. If an invalid clue is noticed, the team’s turn ends and the opposing spymaster may cover one of their own agents.",
+        "One correct agent lets you stop. After two correct guesses a third is optional and may revisit a previously missed word. A neutral first guess immediately forfeits every remaining guess."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "sci-fi",
+      "source": "https://www.czechgames.com/news/codenames-expansion-packs",
+      "fr": {
+        "name": "Sci-Fi",
+        "setup": [
+          "Mélangez les cartes Mot des extensions cochées au paquet avant de former la grille. Chaque extension ajoute 50 noms de code thématiques. Vous pouvez remplacer les tuiles Agent rouge et bleue par celles du même paquet."
+        ]
+      },
+      "en": {
+        "name": "Sci-Fi",
+        "setup": [
+          "Before laying out the grid, shuffle in the word cards from the selected packs. Each pack adds 50 themed codenames. You can use the matching red and blue agent tiles in place of the originals."
+        ]
+      }
+    },
+    {
+      "id": "fairy-tales",
+      "source": "https://www.czechgames.com/news/codenames-expansion-packs",
+      "fr": {
+        "name": "Fairy Tales",
+        "setup": [
+          "Mélangez les cartes Mot des extensions cochées au paquet avant de former la grille. Chaque extension ajoute 50 noms de code thématiques. Vous pouvez remplacer les tuiles Agent rouge et bleue par celles du même paquet."
+        ]
+      },
+      "en": {
+        "name": "Fairy Tales",
+        "setup": [
+          "Before laying out the grid, shuffle in the word cards from the selected packs. Each pack adds 50 themed codenames. You can use the matching red and blue agent tiles in place of the originals."
+        ]
+      }
+    }
+  ]
+}
