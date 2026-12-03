@@ -44,6 +44,26 @@ test('Export preserves each guide and submission requires confirmation', async t
   assert.equal(await confirmation.getAttribute('href'),'https://martinconstant.com/jeux/proposer.php?draft='+'a'.repeat(48));
 });
 
+test('Spicy separates optional cards and its edit button opens the current language first', async t => {
+  const page = await library(t);
+  for (const [code, current, next, special, edit] of [
+    ['en','English','Français','Special rules','Edit this guide'],
+    ['fr','Français','English','Règles spéciales','Modifier cette fiche']
+  ]) {
+    await page.goto('https://library.test/#spicy');
+    await page.locator('[data-lang="'+code+'"]').click();
+    const section = page.locator('.rules section').filter({has:page.getByRole('heading',{name:special,exact:true})});
+    assert.equal(await section.locator('details').count(),7);
+    await page.locator('.guide-title').getByRole('link',{name:edit}).click();
+    const summaries = page.locator('form > details > summary');
+    await summaries.first().waitFor();
+    assert.deepEqual((await summaries.allTextContents()).slice(1,3),[current,next]);
+    assert.equal(await summaries.nth(1).evaluate(node=>node.parentElement.open),true);
+    assert.equal(await summaries.nth(2).evaluate(node=>node.parentElement.open),false);
+    assert.equal(await page.locator('.editor-picker select').inputValue(),'spicy');
+  }
+});
+
 test('Create a complete French guide and export its JSON', async t => {
   const page=await library(t);
   await page.goto('https://library.test/#/create');

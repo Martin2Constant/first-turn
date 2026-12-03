@@ -23,6 +23,7 @@ Make your changes on a new branch and open a pull request against `main`. Includ
 | `minutes`, `complexity` | Average playing time in minutes and rules complexity from 1 (easy) to 3 (advanced). |
 | `publisher`, `source` | Publisher name and HTTPS link to the official rules. |
 | `fr`, `en` | Game name, genre, short description and rules. Use one entry per step in `setup` and `turn`. Each `faq` entry contains a question and its answer. English is optional. |
+| `fr.specialRules`, `en.specialRules` | Optional rules with their conditions of use. Each entry contains a heading followed by one or more paragraphs. See Spicy for an example. |
 | `illustrations` | For each image, supply its filename, a caption in each available language and its position. For example, `turn.0` places an illustration after the first step of a turn. |
 | `expansions` | For each expansion, supply its ID, rules source and the instructions to add or replace when a player selects it. |
 
