@@ -103,6 +103,23 @@ test('My game adapts to the group and opens fixed games without questions', asyn
   assert.equal(await page.locator('.table-form').count(),0);
 });
 
+test('Agricola shows the board for each count and resolves both expansions at six', async t => {
+  const page = await library(t);
+  await page.addInitScript(()=>localStorage.setItem('expansion/agricola/cinq-six-joueurs','1'));
+  for (const [i,board] of [/bande de score étroite/,/bande de score étroite/,/ajoute quatre cases/,/ses six cases/,/cinquième ferme/,/face 6 visible/].entries()) {
+    await page.goto('https://library.test/#/table/agricola?players='+(i+1)+'&play=1');
+    await page.getByText(board).waitFor();
+  }
+  await page.locator('[data-lang="en"]').click();
+  await page.getByText(/under the 3-clay Fireplace/).waitFor();
+  await page.getByText(/4, 3, 2, 2, 2 and 1 cards/).waitFor();
+  await page.evaluate(()=>localStorage.setItem('expansion/agricola/fermiers-de-la-lande','1'));
+  await page.reload();
+  await page.getByText(/12 stacks of two/).waitFor();
+  await page.getByText(/other 13 cards/).waitFor();
+  assert.doesNotMatch(await page.locator('.table-view').innerText(),/under the 3-clay Fireplace|4, 3, 2, 2, 2 and 1 cards/);
+});
+
 test('Root orders only chosen factions and keeps advanced draft order on reload', async t => {
   const page = await library(t);
   await page.addInitScript(()=>{

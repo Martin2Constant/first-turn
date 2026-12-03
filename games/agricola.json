@@ -42,8 +42,8 @@
           1
         ],
         "at": "setup.0",
-        "fr": "Préparez le plateau pour deux. Installez deux adultes dans les pièces de votre ferme et commencez sans nourriture. En solo, la forêt reçoit deux bois par tour et chaque adulte demande trois nourritures à la récolte.",
-        "en": "Use the two-player board. Place two adults in your farmhouse and start with no food. In solo play the forest gains two wood each round and each adult needs three food at harvest."
+        "fr": "Installez deux adultes dans les pièces de votre ferme et commencez sans nourriture. En solo, la forêt reçoit deux bois par tour et chaque adulte demande trois nourritures à la récolte.",
+        "en": "Place two adults in your farmhouse and start with no food. In solo play the forest gains two wood each round and each adult needs three food at harvest."
       },
       {
         "players": [
@@ -56,6 +56,57 @@
         "at": "setup.0",
         "fr": "Installez deux adultes dans les pièces de chaque ferme. Le premier joueur reçoit deux nourritures et chacun des autres trois.",
         "en": "Put two adults in each farmhouse. Give two food to the starting player and three to everyone else."
+      },
+      {
+        "players": [
+          1,
+          2
+        ],
+        "at": "setup.1",
+        "fr": "Emboîtez la bande de score étroite sur le bord gauche du grand plateau. Elle affiche le barème de fin de partie. Les cases Action de départ sont déjà imprimées sur le grand plateau.",
+        "en": "Fit the narrow scoring strip to the left edge of the main board. It shows the end-game scoring categories. All starting action spaces for the base game are already printed on the main board."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.1",
+        "fr": "Emboîtez la rallonge de la boîte de base à gauche du grand plateau, face 3 joueurs visible. Elle ajoute quatre cases. Deux accumulent des ressources à chaque tour (+2 bois et +1 argile). Au marché, prenez 1 nourriture et, au choix, 1 roseau ou 1 pierre. Sur la case d’enseignement, payez 2 nourritures pour jouer un savoir-faire.",
+        "en": "Attach the base-game extension to the left edge of the main board, 3-player side up. It adds four spaces. Grove accumulates 2 wood per round and Hollow accumulates 1 clay. At the Resource Market, take 1 food and choose either 1 reed or 1 stone. At Lessons, pay 2 food to play an occupation."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.1",
+        "fr": "Emboîtez la rallonge de la boîte de base à gauche du grand plateau, face 4 joueurs visible. Quatre de ses six cases accumulent des ressources à chaque tour (+1 bois, +2 bois, +2 argiles et +1 nourriture chez les artistes ambulants). Le marché donne 1 roseau, 1 pierre et 1 nourriture ensemble. Sur la case d’enseignement, chacun paie 1 nourriture pour son premier et son deuxième savoir-faire, puis 2 pour les suivants.",
+        "en": "Attach the base-game extension to the left edge of the main board, 4-player side up. Four of its six spaces accumulate goods each round. Copse gets 1 wood, Grove 2 wood, Hollow 2 clay and Traveling Players 1 food. The Resource Market gives you 1 reed, 1 stone and 1 food together. At Lessons, pay 1 food for your first or second occupation and 2 for each later one."
+      },
+      {
+        "players": [
+          5
+        ],
+        "expansion": "cinq-six-joueurs",
+        "at": "setup.1",
+        "fr": "Emboîtez la rallonge de l’extension 5–6 joueurs à gauche du grand plateau, face 5 visible. Rangez les rallonges de la boîte de base. Ajoutez la cinquième ferme, ses pions et les savoir-faire autorisés à cinq. Repérez les paires de cases entourées du même muret. Une personne placée sur une de ces cases bloque sa voisine jusqu’à la fin du tour.",
+        "en": "Attach the 5–6 Player Extension to the left of the main board, 5-player side up. Put the base-game extensions away. Add the fifth farm, its pieces and the occupations eligible at five. Look for pairs of spaces inside one stone wall. Placing a person on either space blocks its neighbour for the rest of the round."
+      },
+      {
+        "players": [
+          6
+        ],
+        "expansion": "cinq-six-joueurs",
+        "at": "setup.1",
+        "fr": "Emboîtez la rallonge de l’extension 5–6 joueurs à gauche du grand plateau, face 6 visible. Rangez les rallonges de la boîte de base. Ajoutez les deux fermes, leurs pions et les savoir-faire autorisés à six. Repérez la case qui permet de payer 1 nourriture pour labourer un champ et 1 autre pour acheter un grain. Vous pouvez y faire l’un, l’autre ou les deux.",
+        "en": "Attach the 5–6 Player Extension to the left of the main board, 6-player side up. Put the base-game extensions away. Add the two extra farms, their pieces and the occupations eligible at six. Look for Farm Supplies. Here you can pay 1 food to plow a field, 1 food to buy a grain, or 2 food to do both."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.3",
+        "fr": "Placez le présentoir des aménagements majeurs près du plateau. Posez les dix cartes rouges face visible à leurs emplacements. Repérez les deux foyers (2 et 3 argiles) et les deux fourneaux (4 et 5 argiles). Prenez les huit cartes rouges de l’extension 5–6 joueurs. Glissez chacune sous la carte de base correspondante. Le foyer et le fourneau supplémentaires vont sous ceux à 3 et 5 argiles. Seule la carte du dessus de chaque pile peut être construite.",
+        "en": "Place the major improvement board beside the main board. Lay the ten red cards face up in their printed spaces. Match the two Fireplaces to the 2- and 3-clay spaces and the two Cooking Hearths to the 4- and 5-clay spaces. Slide each of the eight extra red cards under its matching base card. Put the extra Fireplace under the 3-clay Fireplace and the extra Cooking Hearth under the 5-clay Cooking Hearth. Only the top card of each stack is available to build."
       }
     ]
   },
@@ -91,8 +142,10 @@
     "goal": "Vous avez quatorze tours pour transformer une petite exploitation en ferme prospère. Chaque membre de la famille peut occuper une case d’action, mais une case prise devient indisponible pour les autres. Agrandir la famille vous donne plus de bras, et aussi plus de bouches à nourrir aux récoltes. Diversifiez cultures, élevage et bâtiments pour finir avec le plus de points.",
     "setup": [
       "Prenez une ferme et placez une personne dans chacune des deux pièces en bois. À plusieurs, le premier joueur reçoit deux nourritures, les autres trois.",
-      "Adaptez le plateau à l’effectif. Installez les aménagements majeurs. Triez les cartes Action par période, mélangez séparément et empilez-les avec la période 1 au-dessus.",
-      "Donnez sept savoir-faire adaptés à l’effectif à chacun. À plusieurs, gardez-en un, passez le reste à gauche et répétez jusqu’à avoir sept cartes choisies. Faites de même avec sept aménagements mineurs chacun. En solo, gardez les cartes distribuées. Préparez ressources et animaux."
+      "Posez le grand plateau au centre. En solo ou à deux, emboîtez la bande de score étroite sur son bord gauche. À trois ou quatre, emboîtez à cet endroit la rallonge large de la boîte de base, avec le nombre de joueurs de votre groupe visible.",
+      "Donnez sept savoir-faire adaptés à l’effectif à chacun. À plusieurs, gardez-en un, passez le reste à gauche et répétez jusqu’à avoir sept cartes choisies. Faites de même avec sept aménagements mineurs chacun. En solo, gardez les cartes distribuées. Préparez ressources et animaux.",
+      "Placez le présentoir des aménagements majeurs près du plateau. Posez les dix cartes rouges face visible à leurs emplacements. Repérez les deux foyers (2 et 3 argiles) et les deux fourneaux (4 et 5 argiles).",
+      "Triez les 14 cartes Action par numéro de période au dos. Les périodes 1 à 6 comptent respectivement 4, 3, 2, 2, 2 et 1 cartes. Mélangez chaque paquet séparément. Posez la période 6 face cachée, puis empilez dessus les périodes 5, 4, 3, 2 et 1. Au début du premier tour, retournez la carte du dessus sur la case 1 du plateau. Son action est disponible dès ce tour."
     ],
     "flow": "À chaque tour, révélez une nouvelle case Action et approvisionnez les cases d’accumulation, même si elles contiennent déjà des ressources. Chacun place une personne à la fois. Quand tout le monde a terminé, les familles rentrent. Récoltez après les tours 4, 7, 9, 11, 13 et 14.",
     "turn": [
@@ -146,8 +199,10 @@
     "goal": "You have fourteen rounds to turn a small holding into a thriving farm. Each family member can take one action space, blocking it for everyone else. Growing your family lets you do more, but you will need more food at harvest. Balance crops, livestock and buildings to finish with the most points.",
     "setup": [
       "Take a farm with one person in each of its two wooden rooms. In multiplayer the starting player gets two food and the others get three.",
-      "Set the board for your player count and display the major improvements. Shuffle action cards within each stage, then stack the stages with stage one on top.",
-      "Deal seven occupations suitable for the player count to each player. With others, keep one, pass the rest left and repeat until you have seven chosen cards. Repeat separately with seven minor improvements each. Solo, keep the dealt cards. Set out resources and animals."
+      "Lay out the main board. Solo or with two players, fit the narrow scoring strip to its left edge. With three or four, use the wider base-game extension there and turn it so your player count is showing.",
+      "Deal seven occupations suitable for the player count to each player. With others, keep one, pass the rest left and repeat until you have seven chosen cards. Repeat separately with seven minor improvements each. Solo, keep the dealt cards. Set out resources and animals.",
+      "Place the major improvement board beside the main board. Lay the ten red cards face up in their printed spaces. Match the two Fireplaces to the 2- and 3-clay spaces and the two Cooking Hearths to the 4- and 5-clay spaces.",
+      "Sort the 14 action space cards by the stage number on their backs. Stages 1 through 6 contain 4, 3, 2, 2, 2 and 1 cards respectively. Shuffle each group separately. Put stage 6 face down, then stack stages 5, 4, 3, 2 and 1 on top in that order. At the start of round 1, turn the top card face up on round space 1. You can use its action this round."
     ],
     "flow": "Reveal one new action space each round and refill accumulation spaces even if goods remain. Take turns placing one person. Once all are done, everyone returns home. Harvest after rounds 4, 7, 9, 11, 13 and 14.",
     "turn": [
@@ -201,7 +256,7 @@
       "fr": {
         "name": "Les Fermiers de la lande",
         "setup": [
-          "Placez les forêts et les landes selon votre carte de départ. Préparez chevaux, combustibles, nouveaux aménagements et lits. Réservez l’action Aménagement majeur pour le tour 1. À plusieurs, exposez les actions spéciales de votre effectif. En solo, mélangez celles du jeu solo en pioche."
+          "Placez les forêts et les landes selon votre carte de départ. Préparez chevaux, combustibles, nouveaux aménagements et lits. À plusieurs, exposez les actions spéciales de votre effectif. En solo, mélangez celles du jeu solo en pioche. Insérez l’infirmerie entre le grand plateau et sa rallonge, face 1–2 ou 3–6 selon votre effectif."
         ],
         "turn": [
           "Tant qu’une personne est encore chez vous, vous pouvez consacrer votre tour à une action spéciale sans placer de personne. À plusieurs, prenez gratuitement une carte du centre, réalisez un de ses effets et gardez-la face visible. Un adversaire peut la reprendre pour deux nourritures versées à la réserve, agir et la retourner face cachée.",
@@ -209,7 +264,10 @@
         ],
         "replace": {
           "end": "Après la dernière récolte, appliquez le barème de la ferme et des cartes. Les forêts et les landes occupent leurs cases. Comptez 1 point par cheval, ou −1 si vous n’en avez aucun. Chaque personne encore alitée vaut 1 point. Le meilleur total gagne et les ex æquo partagent la victoire.",
-          "setup.2": "Formez d’abord les mains de sept savoir-faire adaptés à l’effectif en passant les cartes restantes vers la gauche après chaque choix. Pour les aménagements mineurs, faites circuler vers la droite quatre cartes de la Lande par personne, puis trois de l’ensemble des cartes disponibles. En solo, gardez directement les cartes distribuées."
+          "setup.2": "Formez d’abord les mains de sept savoir-faire adaptés à l’effectif en passant les cartes restantes vers la gauche après chaque choix. Pour les aménagements mineurs, faites circuler vers la droite quatre cartes de la Lande par personne, puis trois de l’ensemble des cartes disponibles. En solo, gardez directement les cartes distribuées.",
+          "setup.3": "Posez les dix aménagements majeurs de base sur leur présentoir et emboîtez à droite celui de la Lande. Glissez sous chaque carte de base la nouvelle carte qui la désigne en haut à gauche. Placez les quatre cartes restantes sur le nouveau présentoir, par paires, en suivant les indications sur les cartes. Ces 24 cartes forment 12 piles. Même à six, laissez les huit doublons de l’extension 5–6 joueurs dans la boîte.",
+          "setup.4": "Prenez la carte Action de période 1 qui permet de construire un aménagement majeur ou mineur. Posez-la face visible sur la case du tour 1. Triez les 13 cartes restantes par période et mélangez chaque groupe séparément. Empilez-les face cachée, de la période 6 en bas à la période 1 en haut. Vous retournerez la première de ces cartes au début du tour 2.",
+          "flow": "La carte du tour 1 est déjà en place. À partir du tour 2, révélez une nouvelle case Action au début de chaque tour. À chaque tour, approvisionnez les cases d’accumulation, même si elles contiennent déjà des ressources. Chacun place une personne à la fois. Quand tout le monde a terminé, les familles rentrent. Récoltez après les tours 4, 7, 9, 11, 13 et 14."
         },
         "reference": [
           [
@@ -222,7 +280,7 @@
       "en": {
         "name": "Farmers of the Moor",
         "setup": [
-          "Place forests and moors according to your starting card. Prepare horses, fuel, beds and the new improvements. Put Major Improvement in round one. With others, display the special actions for your player count. Solo, shuffle the solo special actions into a deck."
+          "Place forests and moors according to your starting card. Prepare horses, fuel, beds and the new improvements. With others, display the special actions for your player count. Solo, shuffle the solo special actions into a deck. Fit the infirmary between the main board and its extension, using the side marked 1–2 or 3–6 for your player count."
         ],
         "turn": [
           "While you still have someone at home, you may spend a turn on a special action without placing a person. In multiplayer, take a central card for free, perform one printed action and keep it face up. Another player may pay two food to the supply to use it, then turn it face down.",
@@ -230,7 +288,10 @@
         ],
         "replace": {
           "end": "After the last harvest, score the farm and cards as usual. Forests and moors count as used spaces. Score 1 per horse or −1 if you have none. Each person still in bed is worth 1 point. Highest score wins and tied players share victory.",
-          "setup.2": "Draft seven eligible occupations first, passing left after each choice. For minor improvements, pass right: draft four Moor cards each, then three each from the entire available pool. Solo, keep the dealt cards."
+          "setup.2": "Draft seven eligible occupations first, passing left after each choice. For minor improvements, pass right: draft four Moor cards each, then three each from the entire available pool. Solo, keep the dealt cards.",
+          "setup.3": "Lay the ten base major improvements on their board and fit the Moor improvement board to its right. Under each base card, slide the new card that names it in the upper left corner. Put the remaining four cards in two stacks on the new board, following the starting positions printed on them. This gives 12 stacks of two. Even at six players, leave the eight duplicates from the 5–6 Player Extension in the box.",
+          "setup.4": "Find the stage 1 action card that lets you build a major or minor improvement. Put it face up on round space 1. Sort the other 13 cards by stage and shuffle each group separately. Stack them face down with stage 6 at the bottom and stage 1 on top. Reveal the first card from this stack at the start of round 2.",
+          "flow": "The round 1 card is already in place. From round 2 onward, reveal one new action space at the start of each round. Refill accumulation spaces every round, even when goods are still on them. Take turns placing one person. Once all are done, everyone returns home. Harvest after rounds 4, 7, 9, 11, 13 and 14."
         },
         "reference": [
           [
@@ -250,20 +311,28 @@
       ],
       "fr": {
         "name": "Extension 5–6 joueurs",
-        "setup": [
-          "À cinq ou six, ajoutez les fermes, les personnes et le plateau d’actions de l’effectif correspondant. Intégrez les savoir-faire marqués pour cet effectif. À six, glissez les huit aménagements majeurs supplémentaires sous leurs équivalents : seule la carte du dessus peut être construite."
-        ],
         "turn": [
           "Sur le plateau supplémentaire, si deux cases sont reliées comme une seule case de placement, occuper l’une bloque aussi l’autre jusqu’au retour à la maison. Approvisionnez les cases d’accumulation indiquées à chaque nouveau tour."
+        ],
+        "reference": [
+          [
+            "Installer l’extension à cinq ou six",
+            "Utilisez la rallonge de l’extension à la place de la bande ou de la rallonge de base. Emboîtez-la à gauche du plateau, face 5 ou 6 selon votre effectif. Ajoutez une ferme et ses pions par joueur supplémentaire, ainsi que les savoir-faire autorisés pour votre effectif.",
+            "À six, sauf si vous jouez avec Les Fermiers de la lande, préparez aussi les aménagements en double. Prenez les huit cartes rouges de l’extension 5–6 joueurs. Glissez chacune sous la carte de base correspondante. Le foyer et le fourneau supplémentaires vont sous ceux à 3 et 5 argiles. Seule la carte du dessus de chaque pile peut être construite."
+          ]
         ]
       },
       "en": {
         "name": "5–6 Player Extension",
-        "setup": [
-          "At five or six, add the farms, family pieces and action board for your count. Include occupations marked for this count. At six, stack the eight additional major improvements under their matching originals: only the top card is available to build."
-        ],
         "turn": [
           "On the extra board, where two actions share a placement space, occupying one also blocks the other until workers return home. Refill the indicated accumulation spaces each round."
+        ],
+        "reference": [
+          [
+            "Setting up for five or six",
+            "Use the expansion board in place of the base-game strip or extension. Fit it to the left of the main board with the 5- or 6-player side showing. Add one farm and set of pieces per extra player and include occupations eligible at your count.",
+            "At six, unless playing with Farmers of the Moor, also prepare the duplicate major improvements. Slide each of the eight extra red cards under its matching base card. Put the extra Fireplace under the 3-clay Fireplace and the extra Cooking Hearth under the 5-clay Cooking Hearth. Only the top card of each stack is available to build."
+          ]
         ]
       }
     },
