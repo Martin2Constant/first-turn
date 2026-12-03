@@ -152,6 +152,7 @@ details p{padding:0 0 10px}
 .game-editor label,.editor-picker{font-weight:600}.game-editor label{display:block;margin:12px 0}
 .game-editor input:not([type=checkbox]),.game-editor textarea,.game-editor select,.editor-picker select{width:100%;display:block;margin-top:4px;padding:9px 12px;border:1px solid #abb8aa;border-radius:6px;background:#fffdf7;font:inherit;font-weight:400;color:var(--ink)}
 .game-editor textarea{resize:vertical}.game-editor fieldset{min-width:0;border:1px solid var(--line);border-radius:8px;margin:18px 0;padding:8px 14px 14px}
+.game-editor [hidden]{display:none}
 .game-editor button{border:1px solid var(--line);border-radius:6px;min-height:42px;padding:6px 14px;background:#e5eddf}
 .game-editor button[type=submit]{background:#284c3f;color:white}.editor-row{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:12px}
 .editor-submit p{flex-basis:100%}.editor-submit [role=status]:empty{display:none}

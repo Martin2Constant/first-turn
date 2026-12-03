@@ -24,13 +24,13 @@ test('Exporter toute fiche conserve son contenu et la proposition demande confir
   for (const file of await fs.readdir('games')) {
     const original = JSON.parse(await fs.readFile('games/'+file,'utf8'));
     await page.goto('https://library.test/#/edit/'+file.slice(0,-5));
-    await page.getByRole('button',{name:'Télécharger la fiche JSON'}).click();
+    await page.getByRole('button',{name:'Télécharger ma fiche'}).click();
     const saved = await page.evaluate(async()=>({file:lastExport.name,data:await lastExport.content}));
     assert.equal(saved.file,file);
     assert.deepEqual(saved.data,original);
   }
   await page.goto('https://library.test/#/edit/faraway');
-  await page.locator('.game-editor details').filter({has:page.locator('summary:text-is("Français")')}).first().getByLabel('Nom du jeu',{exact:true}).fill('Faraway corrigé');
+  await page.getByLabel('Nom du jeu',{exact:true}).first().fill('Faraway corrigé');
   await page.route('https://martinconstant.com/jeux/proposer.php', async route=>{
     const request = new URLSearchParams(route.request().postData());
     assert.equal(JSON.parse(request.get('game')).fr.name,'Faraway corrigé');
@@ -38,7 +38,7 @@ test('Exporter toute fiche conserve son contenu et la proposition demande confir
     assert.equal(request.get('slug'),'faraway');
     await route.fulfill({json:{draft:'a'.repeat(48)},headers:{'Access-Control-Allow-Origin':'*'}});
   });
-  await page.getByRole('button',{name:'Proposer sans compte GitHub'}).click();
+  await page.getByRole('button',{name:'Proposer ma fiche'}).click();
   const confirmation=page.getByRole('link',{name:'Confirmer sur martinconstant.com'});
   await confirmation.waitFor();
   assert.equal(await confirmation.getAttribute('href'),'https://martinconstant.com/jeux/proposer.php?draft='+'a'.repeat(48));
@@ -49,20 +49,27 @@ test('Créer une fiche française complète et exporter le JSON', async t => {
   await page.goto('https://library.test/#/create');
   const form=page.locator('form');
   const values=[
-    ['Nom du fichier (ex. faraway)','jeu-test'],['Éditeur','Test'],['Lien HTTPS vers la règle officielle','https://example.org/rules'],
+    ['Éditeur','Test'],['Lien vers la règle officielle','example.org/rules'],
     ['Joueurs (ex. 2, 3, 4 ou 3+)','2, 3'],['Durée moyenne (minutes)','15'],
-    ['Nom du jeu','Jeu test'],['Type de jeu','Cartes'],['Présentation courte','Une course'],['But du jeu','Gagner la course'],
+    ['Nom du jeu','Jeu testé !'],['Type de jeu','Cartes'],['Présentation courte','Une course'],['But du jeu','Gagner la course'],
     ['Mise en place (une étape par ligne)','Distribuez.'],['Déroulé de la partie','Alternez.'],
     ['Déroulé d’un tour (une étape par ligne)','Piochez.\nJouez.'],['Fin de partie','Le premier gagne.'],
     ['Question','Qui commence ?'],['Réponse','Le donneur.']
   ];
   for(const [label,value] of values) await form.getByLabel(label,{exact:true}).first().fill(value);
+  await form.getByText('Illustrations et extensions',{exact:true}).click();
+  await form.getByRole('button',{name:'Ajouter · Illustrations',exact:true}).click();
+  await form.getByLabel('Image à montrer').selectOption({index:1});
+  await form.getByLabel('Où montrer cette image ?').selectOption({value:'turn.1'});
+  await form.getByLabel('Légende FR').fill('Voici la deuxième action.');
+  assert.doesNotMatch(await form.innerText(),/www\/art\/|https|turn\.0|JSON/i);
   const download=page.waitForEvent('download',{timeout:5000});
-  await page.getByRole('button',{name:'Télécharger la fiche JSON'}).click();
+  await page.getByRole('button',{name:'Télécharger ma fiche'}).click();
   const saved=await download;
-  assert.equal(saved.suggestedFilename(),'jeu-test.json');
+  assert.equal(saved.suggestedFilename(),'jeu-teste.json');
   const data=JSON.parse(await fs.readFile(await saved.path(),'utf8'));
   assert.deepEqual(data.fr.turn,['Piochez.','Jouez.']);assert.equal(data.en,undefined);
+  assert.equal(data.illustrations[0].at,'turn.1'); assert.equal(data.source,'https://example.org/rules');
 });
 
 for (const platform of ['android','ios']) test(platform+' garde le catalogue après redémarrage hors ligne',async t=>{

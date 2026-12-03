@@ -7,13 +7,15 @@ Premier Tour aide à lancer une première partie de jeu de société. Chaque fic
 1. Dans la ludothèque, choisissez **Créer une fiche** pour ajouter un jeu ou **Modifier une fiche** pour partir de la version existante. Vous pouvez aussi choisir **Modifier cette fiche** en bas de la règle que vous lisez.
 2. Indiquez l’édition utilisée, l’éditeur, le lien vers sa règle officielle, les effectifs, la durée moyenne et la complexité. Rédigez la fiche en français. Si vous ajoutez l’anglais, traduisez aussi les questions, les légendes et les règles des extensions concernées.
 3. Décrivez une première partie dans l’ordre où les joueurs en auront besoin. Un exemple comme « le 9 vert gagne contre le 13 jaune car la couleur demandée est le vert » aide à résoudre un premier pli. Une interaction rare entre trois cartes a plutôt sa place dans la FAQ.
-4. Cliquez sur **Télécharger la fiche JSON**. Dans votre copie du dépôt GitHub, créez une branche, ajoutez le fichier dans `games/` ou remplacez le fichier existant en gardant son nom. Ouvrez une **pull request** vers `main` et précisez dans sa description le jeu, l’édition et les règles ajoutées ou corrigées.
+4. Choisissez **Proposer ma fiche** pour l’envoyer à la relecture. Vous pouvez aussi choisir **Télécharger ma fiche** pour en garder une copie ou la proposer vous-même sur GitHub.
 
-Le bouton **Proposer sans compte GitHub**, lorsque le formulaire de contribution est disponible, permet aussi de transmettre une fiche et de la relire avant de confirmer la proposition. Une fiche peut être publiée après relecture et fusion de sa pull request.
+Le nom du fichier est créé automatiquement à partir du nom du jeu. Le formulaire propose les images de la ludothèque et permet de choisir à quelle étape les montrer. Lorsque le service de contribution est disponible, vous pouvez confirmer votre proposition sans compte GitHub.
 
 ## Contribuer directement dans le dépôt
 
 Chaque jeu possède un fichier dans `games/`. Pour en ajouter un, vous pouvez copier une fiche existante sous un nom stable comme `mon-jeu.json`. Retirez le champ `featured` de la copie s’il est présent. Pour une correction, modifiez directement le fichier du jeu.
+
+Sur une nouvelle branche, ajoutez ou remplacez le fichier puis ouvrez une pull request vers `main`. Indiquez le jeu, l’édition et ce qui change.
 
 | Champ | Contenu |
 | --- | --- |
