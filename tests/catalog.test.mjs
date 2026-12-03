@@ -7,7 +7,7 @@ import { readCatalog } from '../tools/catalog.mjs';
 import expansions from '../www/expansions.js';
 const { selectedRules, playersWithExpansions } = expansions;
 
-test('Les filtres combinent effectif possible, durée et complexité, extensions comprises', async () => {
+test('Filters combine supported player counts, duration and complexity, including expansions', async () => {
   const games = await readCatalog('games', 'www/art');
   const find = id => games.find(game => game.id === id);
   const matches = (game, filters, owned = []) => expansions.matchesFilters(game,
@@ -23,11 +23,11 @@ test('Les filtres combinent effectif possible, durée et complexité, extensions
   assert.equal(matches(find('faraway'), { duration: '24' }), false);
 });
 
-test('Les fiches du catalogue sont lisibles et valides', async () => {
+test('All catalog guides can be loaded and validated', async () => {
   assert((await readCatalog('games', 'www/art')).length > 0);
 });
 
-test('Les détails des pièges promotionnels suivent la case et la langue', async () => {
+test('Promotional trap details follow the expansion selection and language', async () => {
   const game = (await readCatalog('games', 'www/art')).find(g => g.id === 'obscurio');
   const promo = game.expansions.find(e => e.id === 'pieges-promotionnels');
   for (const lang of ['fr', 'en']) {
@@ -39,7 +39,7 @@ test('Les détails des pièges promotionnels suivent la case et la langue', asyn
   }
 });
 
-test('Les extensions se cumulent et se retirent sans modifier la fiche de base', async () => {
+test('Expansions can be combined and removed without altering the base guide', async () => {
   const catalog = await readCatalog('games', 'www/art');
   const vale = catalog.find(game => game.id === 'the-vale-of-eternity');
   const faraway = catalog.find(game => game.id === 'faraway');
@@ -59,7 +59,7 @@ test('Les extensions se cumulent et se retirent sans modifier la fiche de base',
   assert.equal(playersWithExpansions(faraway, new Set()).at(-1), 6);
 });
 
-test('Deux extensions ne peuvent pas donner des consignes incompatibles pour la même étape', async t => {
+test('Two expansions cannot give conflicting instructions for the same step', async t => {
   const dir = await mkdtemp(join(tmpdir(), 'premier-tour-'));
   t.after(() => rm(dir, { recursive: true, force: true }));
   const game = JSON.parse(await readFile('games/skull-king.json', 'utf8'));
@@ -68,10 +68,10 @@ test('Deux extensions ne peuvent pas donner des consignes incompatibles pour la 
   duplicate.fr.replace['setup.1'] = 'Distribuez toutes les cartes.';
   game.expansions.push(duplicate);
   await writeFile(join(dir, 'jeu.json'), JSON.stringify(game));
-  await assert.rejects(readCatalog(dir, 'www/art'), /Remplacements incompatibles pour fr.setup.1/);
+  await assert.rejects(readCatalog(dir, 'www/art'), /Conflicting replacements for fr.setup.1/);
 });
 
-test('Une fiche française sans image apparaît automatiquement et une FAQ incomplète est signalée', async t => {
+test('A French guide without artwork is included and an incomplete FAQ is rejected', async t => {
   const dir = await mkdtemp(join(tmpdir(), 'premier-tour-'));
   t.after(() => rm(dir, { recursive: true, force: true }));
   const game = JSON.parse(await readFile('games/quarto.json', 'utf8'));
@@ -105,7 +105,7 @@ test('Une fiche française sans image apparaît automatiquement et une FAQ incom
   await assert.rejects(readCatalog(dir, dir), /nouveau-jeu.json.*fr.faq/);
 });
 
-test('Plusieurs illustrations peuvent accompagner une étape présente dans les deux langues', async t => {
+test('Multiple illustrations can share a step that exists in both languages', async t => {
   const dir = await mkdtemp(join(tmpdir(), 'premier-tour-'));
   t.after(() => rm(dir, { recursive: true, force: true }));
   const game = JSON.parse(await readFile('games/skull-king.json', 'utf8'));
@@ -116,9 +116,9 @@ test('Plusieurs illustrations peuvent accompagner une étape présente dans les 
   assert.deepEqual((await readCatalog(dir, 'www/art'))[0].illustrations, game.illustrations);
   item.at = 'turn.' + game.en.turn.length;
   await save();
-  await assert.rejects(readCatalog(dir, 'www/art'), /Étape illustrée absente/);
+  await assert.rejects(readCatalog(dir, 'www/art'), /Illustrated step does not exist/);
   item.at = 'end';
   delete item.en;
   await save();
-  await assert.rejects(readCatalog(dir, 'www/art'), /Légende/);
+  await assert.rejects(readCatalog(dir, 'www/art'), /Missing illustration caption/);
 });

@@ -4,7 +4,7 @@ const { resolve } = require('node:path');
 const { pathToFileURL } = require('node:url');
 const { chromium } = require('playwright');
 
-test('La dernière fiche ouverte reste à la une après rechargement', async t => {
+test('The last guide opened stays featured after a reload', async t => {
   const browser = await chromium.launch({ channel: 'chrome' });
   t.after(() => browser.close());
   const page = await browser.newPage();

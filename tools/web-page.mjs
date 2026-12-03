@@ -7,7 +7,7 @@ const read = name => readFileSync(join('www', name), 'utf8');
 const mime = { '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.woff2': 'font/woff2' };
 function embed(file) {
   const type = mime[extname(file)];
-  if (!type) throw new Error('Format inconnu : ' + file);
+  if (!type) throw new Error('Unknown file format : ' + file);
   return 'data:' + type + ';base64,' + readFileSync(join('www', file)).toString('base64');
 }
 
@@ -28,7 +28,7 @@ const page = read('index.html')
     + '<script>' + scripts.join('\n').replace(/<\/script/gi, '<\\/script') + '</script>\n</body>');
 
 assert(scripts.length > 1 && !/<script\b[^>]*\bsrc=|<link\b[^>]*\bhref="(?!data:)|url\("(?!data:)/i.test(page),
-  'La page contient encore une ressource à charger séparément.');
+  'The page still references an external asset.');
 mkdirSync('dist', { recursive: true });
 writeFileSync('dist/premier-tour.html', page);
 writeFileSync('dist/first-turn.html', page);

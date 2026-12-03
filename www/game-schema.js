@@ -7,18 +7,18 @@ const validateGameData = (() => {
 
   function validateExpansions(game) {
     if (game.expansions === undefined) return;
-    assert(Array.isArray(game.expansions), 'expansions doit être une liste');
+    assert(Array.isArray(game.expansions), 'expansions must be an array');
     const ids = new Set();
     const replacements = new Map();
     for (const e of game.expansions) {
-      assert(nonempty(e.id) && slug.test(e.id) && !ids.has(e.id), 'Identifiant d’extension invalide ou en double');
+      assert(nonempty(e.id) && slug.test(e.id) && !ids.has(e.id), 'Invalid or duplicate expansion ID');
       ids.add(e.id);
-      assert(new URL(e.source).protocol === 'https:', e.id + ' — source HTTPS requise');
+      assert(new URL(e.source).protocol === 'https:', e.id + ' — HTTPS source required');
       if (e.extraPlayers !== undefined) assert(Array.isArray(game.players) && Array.isArray(e.extraPlayers) &&
-        e.extraPlayers.every(n => Number.isSafeInteger(n) && n > 0), e.id + ' — effectif invalide');
+        e.extraPlayers.every(n => Number.isSafeInteger(n) && n > 0), e.id + ' — invalid player count');
       for (const lang of game.en ? ['fr', 'en'] : ['fr']) {
         const patch = e[lang], label = e.id + '.' + lang;
-        assert(nonempty(patch?.name) && Object.keys(patch).length > 1, label + ' incomplet');
+        assert(nonempty(patch?.name) && Object.keys(patch).length > 1, label + ' is incomplete');
         for (const [key, value] of Object.entries(patch)) {
           if (key === 'name' || key === 'scoring') assert(nonempty(value), label + '.' + key);
           else if (key === 'setup' || key === 'turn') {
@@ -35,10 +35,10 @@ const validateGameData = (() => {
               const [section, index] = path.split('.');
               assert(index === undefined || Number(index) < game[lang][section].length, label + '.' + path);
               const target = lang + '.' + path;
-              assert(!replacements.has(target) || replacements.get(target) === text, 'Remplacements incompatibles pour ' + target);
+              assert(!replacements.has(target) || replacements.get(target) === text, 'Conflicting replacements for ' + target);
               replacements.set(target, text);
             }
-          } else assert(false, label + ' — rubrique inconnue : ' + key);
+          } else assert(false, label + ' — unknown field: ' + key);
         }
       }
     }
@@ -46,45 +46,45 @@ const validateGameData = (() => {
 
   function validateGameData(game) {
     const imageFiles = [];
-    assert(Number.isSafeInteger(game.minutes) && game.minutes > 0, 'minutes invalide');
-    assert([1, 2, 3].includes(game.complexity), 'complexity doit valoir 1, 2 ou 3');
+    assert(Number.isSafeInteger(game.minutes) && game.minutes > 0, 'minutes must be a positive integer');
+    assert([1, 2, 3].includes(game.complexity), 'complexity must be 1, 2 or 3');
     const counts = Array.isArray(game.players) ? game.players : [game.players];
-    assert(counts.length > 0 && counts.every(n => Number.isSafeInteger(n) && n > 0), 'players invalide');
-    assert(nonempty(game.publisher) && new URL(game.source).protocol === 'https:', 'Source HTTPS requise');
+    assert(counts.length > 0 && counts.every(n => Number.isSafeInteger(n) && n > 0), 'Invalid player count');
+    assert(nonempty(game.publisher) && new URL(game.source).protocol === 'https:', 'Publisher and HTTPS source required');
     function checkImage(name) {
-      assert(typeof name === 'string' && /^[a-z0-9-]+\.(png|webp|jpg|svg)$/.test(name), 'Nom d’image invalide');
+      assert(typeof name === 'string' && /^[a-z0-9-]+\.(png|webp|jpg|svg)$/.test(name), 'Invalid image filename');
       imageFiles.push(name);
     }
     for (const field of ['art', 'icon', 'turnArt']) {
       if (game[field] !== undefined) checkImage(game[field]);
     }
     if (game.illustrations !== undefined) {
-      assert(Array.isArray(game.illustrations), 'illustrations doit être une liste');
+      assert(Array.isArray(game.illustrations), 'illustrations must be an array');
       for (const { at, file, fr, en } of game.illustrations) {
-        assert(nonempty(fr) && (game.en === undefined || nonempty(en)), 'Légende d’illustration manquante');
-        assert(typeof at === 'string' && /^(goal|setup|flow|end|turn\.(0|[1-9]\d*))$/.test(at), 'Emplacement d’illustration invalide');
+        assert(nonempty(fr) && (game.en === undefined || nonempty(en)), 'Missing illustration caption');
+        assert(typeof at === 'string' && /^(goal|setup|flow|end|turn\.(0|[1-9]\d*))$/.test(at), 'Invalid illustration position');
         if (at.startsWith('turn.')) {
           const index = Number(at.slice(5));
-          assert(index < game.fr.turn.length && (!game.en || index < game.en.turn.length), 'Étape illustrée absente');
+          assert(index < game.fr.turn.length && (!game.en || index < game.en.turn.length), 'Illustrated step does not exist');
         }
         checkImage(file);
       }
     }
-    if (game.featured !== undefined) assert(typeof game.featured === 'boolean', 'featured invalide');
+    if (game.featured !== undefined) assert(typeof game.featured === 'boolean', 'featured must be a boolean');
     for (const lang of game.en === undefined ? ['fr'] : ['fr', 'en']) {
       const t = game[lang];
       if (t?.reference !== undefined) assert(validReference(t.reference), lang + '.reference');
       for (const key of ['name', 'type', 'pitch', 'goal', 'flow', 'end']) {
-        assert(nonempty(t?.[key]), lang + '.' + key + ' manquant');
+        assert(nonempty(t?.[key]), lang + '.' + key + ' is required');
       }
       for (const key of ['setup', 'turn']) {
-        assert(Array.isArray(t[key]) && t[key].length && t[key].every(nonempty), lang + '.' + key + ' invalide');
+        assert(Array.isArray(t[key]) && t[key].length && t[key].every(nonempty), lang + '.' + key + ' is invalid');
       }
       assert(Array.isArray(t.faq) && t.faq.length && t.faq.every(pair =>
-        Array.isArray(pair) && pair.length === 2 && pair.every(nonempty)), lang + '.faq invalide');
-      if (t.example !== undefined) assert(game.art && nonempty(t.example), lang + '.example exige une illustration');
+        Array.isArray(pair) && pair.length === 2 && pair.every(nonempty)), lang + '.faq is invalid');
+      if (t.example !== undefined) assert(game.art && nonempty(t.example), lang + '.example requires an illustration');
       if (game.turnArt || t.turnExample !== undefined) {
-        assert(game.turnArt && nonempty(t.turnExample), lang + '.turnExample exige un schéma et une légende');
+        assert(game.turnArt && nonempty(t.turnExample), lang + '.turnExample requires an illustration and a caption');
       }
     }
     validateExpansions(game);

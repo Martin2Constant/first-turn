@@ -166,7 +166,7 @@ const renderEditor = (() => {
     const figures = repeated(details, t('Illustrations','Illustrations'),game.illustrations || [], (row, i = {}) => {
       const file = imageChoice(row,t('Image à montrer','Image to show'),i.file);
       const at = placement(row,t('Où montrer cette image ?','Where should this image appear?'),i.at,true,french.inputs);
-      const fr = field(row,'Légende FR',i.fr,true), en = field(row,'Caption EN',i.en,true);
+      const fr = field(row,t('Légende FR','French caption'),i.fr,true), en = field(row,t('Légende EN','English caption'),i.en,true);
       en.parentElement.dataset.translation=''; en.parentElement.hidden=!english.checked;
       return () => ({at:at.value,file:file(),fr:fr.value.trim(),...(en.value.trim()?{en:en.value.trim()}:{})});
     });
@@ -240,7 +240,7 @@ const renderEditor = (() => {
         }
         for(const expansion of data.expansions||[]) if(!validLink(expansion.source)) throw Error(t('Ajoutez le lien vers la règle de chaque extension.','Add a rules link for each expansion.'));
         try { validateGameData(data); } catch(error) {
-          if(/image|illustr|[ée]tape/i.test(error.message)) throw Error(t('Vérifiez chaque image, sa légende et l’étape où elle apparaît.','Check each image, its caption and the step where it appears.'));
+          if(/image|illustr|caption|step/i.test(error.message)) throw Error(t('Vérifiez chaque image, sa légende et l’étape où elle apparaît.','Check each image, its caption and the step where it appears.'));
           if(/reference/.test(error.message)) throw Error(t('Pour chaque règle détaillée, ajoutez un titre et une explication.','Give each detailed rule a title and an explanation.'));
           throw Error(t('Vérifiez que chaque extension a un nom distinct et au moins une règle complète dans les langues choisies.','Give each expansion a distinct name and at least one complete rule in each selected language.'));
         }
@@ -261,7 +261,7 @@ const renderEditor = (() => {
         })});
         if (!response.ok) throw Error(response.status===429?t('Limite de propositions atteinte. Réessayez plus tard.','Submission limit reached. Try later.'):t('L’envoi est indisponible. Vous pouvez télécharger votre fiche.','Submissions are unavailable. You can download your guide.'));
         const {draft}=await response.json();
-        if (!/^[a-f0-9]{48}$/.test(draft)) throw Error('Réponse invalide');
+        if (!/^[a-f0-9]{48}$/.test(draft)) throw Error(t('Réponse invalide','Invalid response'));
         confirm.href=propose+'?draft='+draft;confirm.hidden=false; confirm.focus();
         status.textContent=t('Fiche transmise. Confirmez sa proposition avec le lien ci-dessous.','Draft ready. Confirm the submission using the link below.');
       } catch(error) {status.textContent=error.message;}

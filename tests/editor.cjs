@@ -12,7 +12,7 @@ async function library(t, platform) {
   await page.route('https://library.test/', route => route.fulfill({path:resolve('dist/premier-tour.html'),contentType:'text/html'}));
   return page;
 }
-test('Exporter toute fiche conserve son contenu et la proposition demande confirmation', async t => {
+test('Export preserves each guide and submission requires confirmation', async t => {
   const page = await library(t);
   await page.addInitScript(() => {
     const normal = HTMLAnchorElement.prototype.click;
@@ -44,7 +44,7 @@ test('Exporter toute fiche conserve son contenu et la proposition demande confir
   assert.equal(await confirmation.getAttribute('href'),'https://martinconstant.com/jeux/proposer.php?draft='+'a'.repeat(48));
 });
 
-test('Créer une fiche française complète et exporter le JSON', async t => {
+test('Create a complete French guide and export its JSON', async t => {
   const page=await library(t);
   await page.goto('https://library.test/#/create');
   const form=page.locator('form');
@@ -72,7 +72,7 @@ test('Créer une fiche française complète et exporter le JSON', async t => {
   assert.equal(data.illustrations[0].at,'turn.1'); assert.equal(data.source,'https://example.org/rules');
 });
 
-for (const platform of ['android','ios']) test(platform+' garde le catalogue après redémarrage hors ligne',async t=>{
+for (const platform of ['android','ios']) test(platform+' retains the catalog after restarting offline',async t=>{
   const page=await library(t,platform);
   const feed=JSON.parse(await fs.readFile('dist/catalog-v1.json','utf8'));
   feed.games.push({...structuredClone(feed.games[0]),id:'test-en-ligne',fr:{...feed.games[0].fr,name:'Nouveau jeu test'}});

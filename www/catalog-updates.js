@@ -4,18 +4,18 @@ async function syncMobileCatalog(apply) {
   const feed = 'https://martinconstant.com/jeux/catalog-v1.json';
   function decode(raw) {
     const snapshot = JSON.parse(raw);
-    if (snapshot.version !== 1 || !Array.isArray(snapshot.games) || !snapshot.games.length) throw Error('Catalogue incompatible');
+    if (snapshot.version !== 1 || !Array.isArray(snapshot.games) || !snapshot.games.length) throw Error('Incompatible catalog');
     const ids = new Set();
     for (const game of snapshot.games) {
-      if (typeof game.id !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(game.id) || ids.has(game.id)) throw Error('Identifiant invalide');
+      if (typeof game.id !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(game.id) || ids.has(game.id)) throw Error('Invalid game ID');
       ids.add(game.id);
       for (const name of validateGameData(game)) {
-        if (!Object.hasOwn(snapshot.artwork, name)) throw Error('Illustration absente');
+        if (!Object.hasOwn(snapshot.artwork, name)) throw Error('Missing illustration');
       }
     }
     for (const [key, data] of Object.entries(snapshot.artwork)) {
       if (!/^[a-z0-9-]+\.(svg|png|jpg|webp)$/.test(key) || typeof data !== 'string' ||
-          !/^data:image\/(svg\+xml|png|jpeg|webp);base64,[A-Za-z0-9+/]+=*$/.test(data)) throw Error('Image invalide');
+          !/^data:image\/(svg\+xml|png|jpeg|webp);base64,[A-Za-z0-9+/]+=*$/.test(data)) throw Error('Invalid image');
     }
     return snapshot;
   }

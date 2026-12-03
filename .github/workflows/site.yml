@@ -1,4 +1,4 @@
-name: Ludothèque
+name: Game library
 on:
   pull_request:
     branches: [main]
@@ -43,7 +43,7 @@ jobs:
         with:
           name: web
           path: ${{ runner.temp }}/generated
-      - name: Publier les fichiers sur la branche site
+      - name: Publish the generated files to the site branch
         shell: bash
         run: |
           set -euo pipefail
@@ -57,6 +57,6 @@ jobs:
           cp "$RUNNER_TEMP/generated/"{first-turn.html,catalog-v1.json} "$target/"
           git -C "$target" add -- first-turn.html catalog-v1.json
           if ! git -C "$target" diff --cached --quiet; then
-            git -C "$target" -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Catalogue ${GITHUB_SHA:0:12}"
+            git -C "$target" -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Build catalog from ${GITHUB_SHA:0:12}"
             git push origin "$(git -C "$target" rev-parse HEAD):refs/heads/site"
           fi
