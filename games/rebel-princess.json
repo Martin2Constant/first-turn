@@ -1,147 +1,151 @@
 {
-  "icon": "rebel-princess-icon.webp",
-  "illustrations": [
-    {
-      "at": "turn.1",
-      "file": "rebel-princess-pli.svg",
-      "fr": "A ouvre avec le 4 et B fournit le 9 de la même famille. C n’a plus cette famille et défausse un Prince. Le 9 de B remporte le pli. B ramasse donc le Prince et sa demande en mariage.",
-      "en": "A leads the 4 and B follows with the 9 of the same suit. C has none of that suit and discards a Prince. B’s 9 wins the trick, so B collects the Prince and one marriage proposal."
-    }
-  ],
-  "minutes": 40,
-  "complexity": 2,
-  "players": [
-    3,
-    4,
-    5,
-    6
-  ],
-  "publisher": "Zombi Paella",
-  "source": "https://zombipaella.com/wp-content/uploads/2024/02/rebelprincess-ed02_rulebook_en.pdf",
-  "fr": {
-    "name": "Rebelles Princesses",
-    "type": "Jeu de plis",
-    "pitch": "La grenouille paraît inoffensive. À elle seule, elle vaut cinq demandes en mariage.",
-    "goal": "Traversez les cinq journées du bal en recevant le moins de demandes en mariage. Chaque personne joue une carte et la plus forte de la famille demandée ramasse le pli entier, y compris les Princes que les autres ont pu y glisser. Un Prince vaut une demande et la Grenouille en vaut cinq à elle seule. Choisissez donc quand prendre la main et quand la laisser filer.",
-    "setup": [
-      "À trois, retirez les 1, 11 et 12 des quatre familles. À quatre ou cinq, retirez les 11 et 12. À six, gardez tout. Mélangez et distribuez toutes les cartes à parts égales.",
-      "Choisissez chacun une princesse. La première personne à choisir commence. Mélangez les cartes Manche et tirez-en cinq pour les cinq journées du bal."
+    "icon": "rebel-princess-icon.webp",
+    "illustrations": [
+        {
+            "at": "turn.1",
+            "file": "rebel-princess-pli.svg",
+            "fr": "A ouvre avec le 4 et B fournit le 9 de la même famille. C n’a plus cette famille et défausse un Prince. Le 9 de B remporte le pli. B ramasse donc le Prince et sa demande en mariage.",
+            "en": "A leads the 4 and B follows with the 9 of the same suit. C has none of that suit and discards a Prince. B’s 9 wins the trick, so B collects the Prince and one marriage proposal."
+        }
     ],
-    "flow": "Au début de chaque manche, lisez sa règle spéciale : elle prime sur la règle habituelle. Échangez simultanément les cartes indiquées avant de regarder ce que vous recevez. Votre pouvoir de princesse est disponible une fois par manche.",
-    "turn": [
-      "La personne qui ouvre joue une carte. Dans le sens horaire, fournissez la famille demandée si possible ; sinon, défaussez n’importe quelle autre famille.",
-      "La plus forte valeur dans la famille demandée ramasse le pli et ouvre le suivant. Un Prince défaussé sur une autre famille peut donc vous donner un point sans remporter le pli.",
-      "À la fin de la main, chaque Prince ramassé vaut une demande. Le 8 des Animaux, la Grenouille, en vaut cinq. Notez les totaux, redistribuez et redressez les princesses. Le gagnant du dernier pli ouvre la manche suivante."
+    "minutes": 40,
+    "complexity": 2,
+    "players": [
+        3,
+        4,
+        5,
+        6
     ],
-    "end": "Après cinq manches, le plus petit total gagne. En cas d’égalité, comparez le nombre de manches à zéro demande, puis partagez la victoire si nécessaire.",
-    "faq": [
-      [
-        "Puis-je ouvrir avec un Prince ?",
-        "Attendez qu’un Prince ait été défaussé faute de pouvoir fournir, sauf si vous n’avez plus que des Princes. Défausser la Grenouille ne débloque pas les Princes."
-      ]
-    ],
-    "reference": [
-      [
-        "Lire la carte de journée et jouer un pli",
-        "Repérez sa lettre puis appliquez l’échange imprimé : sélectionnez le nombre de cartes demandé et passez-les dans la direction de la flèche avant de prendre celles reçues. Une flèche dans chaque sens peut demander une carte à chaque voisin. Les plis déjà gagnés restent face cachée et ne se consultent qu’au décompte.",
-        "Exemple : le 4 Reine ouvre, puis viennent 9 Reine et 10 Prince. Le 9 Reine prend tout, dont une demande. Le 10 était légal seulement si sa propriétaire n’avait plus de Reines. Si la journée change l’atout ou le gagnant, appliquez sa lettre ci-dessous. Pour votre pouvoir personnel, vérifiez le moment imprimé, lisez-le et tournez la princesse d’un quart de tour ; elle redevient disponible à la manche suivante."
-      ],
-      [
-        "Journées A à F",
-        "A et B : faites l’échange indiqué puis jouez normalement. C : seul le joueur qui entame montre sa carte. Les autres fournissent face cachée puis tous révèlent pour attribuer le pli. D : toute Reine bat les autres familles, la plus forte Reine gagne.",
-        "E : après chaque pli, passez simultanément une carte de votre main à droite. F : au décompte, chaque Animal ajoute une demande, la Grenouille en vaut donc six."
-      ],
-      [
-        "Journées G à K",
-        "G : après l’échange, réservez face cachée votre carte du dernier pli. H : si quelqu’un ne peut pas fournir, sa défausse bat la famille demandée. Entre plusieurs défausses, le plus grand numéro gagne ; à égalité, le dernier joué. I : chacun expose toutes ses cartes d’une famille de son choix. Elles restent jouables de sa main.",
-        "J : chaque 6 inverse l’ordre des valeurs pour ce pli ; deux 6 rétablissent l’ordre habituel. K : au décompte, associez Princes et Reines gagnés. Une paire de même valeur donne trois demandes, une paire dépareillée deux, un Prince seul une."
-      ],
-      [
-        "Journées L à P",
-        "L : faites deux tours de table pour un pli. Additionnez, par joueur, seulement les valeurs de la famille d’entame. Le plus haut total prend tout, départagé par la plus forte carte de cette famille. M : avant chaque pli, chacun glisse une carte cachée au milieu ; le gagnant du pli emporte aussi ce cadeau.",
-        "N : séparez votre main en deux moitiés. Jouez entièrement la première avant la seconde. O : les Princes valent double, sauf pour les joueurs qui avaient le plus de demandes cumulées au début de la manche. P : chaque Fée remportée retire une demande, même si votre score de manche devient négatif."
-      ],
-      [
-        "Journées Q à U",
-        "Q : jouez la première moitié de votre main, puis donnez la moitié réservée à droite et jouez celle reçue. R : une Fée peut fournir n’importe quelle famille. Tant que vous avez une Fée, vous pouvez fournir. La plus forte carte entre famille demandée et Fées gagne, la dernière à égalité. Une Fée en entame demande les Fées.",
-        "S : toute nouvelle famille légalement défaussée devient la famille à fournir pour les suivants. La plus forte carte de la dernière famille gagne. T : après avoir gagné un pli, vous pouvez montrer une carte de votre main et l’échanger contre une carte du pli autre que celle que vous avez jouée. U : fournissez famille et parité si possible. Sinon, la famille prime ; à défaut de cette famille, respectez la parité si possible."
-      ]
-    ]
-  },
-  "en": {
-    "name": "Rebel Princess",
-    "type": "Trick-taking",
-    "pitch": "That innocent frog brings five marriage proposals in a single trick.",
-    "goal": "Get through five days at the ball with the fewest marriage proposals. Everyone plays one card. The highest card in the suit led takes the whole trick, including any Princes the others slipped in. Each Prince brings one proposal, and the Frog brings five on its own. Choose when to take the lead and when to let a trick go.",
-    "setup": [
-      "For three players remove 1, 11 and 12 from every suit. For four or five remove 11 and 12. For six use everything. Shuffle and deal evenly.",
-      "Choose a princess each. The first to choose leads. Shuffle the round cards and draw five for the five days of the ball."
-    ],
-    "flow": "Reveal the round rule before playing. It overrides the usual rules. Pass the indicated cards simultaneously before looking at incoming cards. You may use your princess power once per round.",
-    "turn": [
-      "Lead one card. Continuing clockwise, follow the led suit if able. Otherwise discard any suit.",
-      "Highest card in the led suit takes the trick and leads next. A Prince discarded onto a different suit can give someone a point without winning the trick.",
-      "At hand end, count one proposal per Prince taken and five for the Frog, the 8 of Pets. Record scores, shuffle, redeal and refresh powers. The winner of the last trick opens the next round."
-    ],
-    "end": "Lowest total after five rounds wins. Break ties in favour of whoever had more zero-proposal rounds, then share victory if still tied.",
-    "faq": [
-      [
-        "Can I lead a Prince?",
-        "Only after someone has discarded a Prince when unable to follow suit, or if your entire hand is Princes. Discarding the Frog does not unlock the Prince suit."
-      ]
-    ],
-    "reference": [
-      [
-        "Reading the round card and playing a trick",
-        "Find its letter and make its printed exchange. Select the indicated number and pass in the arrow direction before taking incoming cards. One arrow each way can mean one card to each neighbour. Keep won tricks face down and do not consult them until scoring.",
-        "Example: Queen 4 leads, followed by Queen 9 and Prince 10. Queen 9 wins everything, including a proposal. The Prince was legal only if its owner had no Queens. If today’s rule changes trump or the winner, apply the letter below. For a personal power, check its printed timing, read it out and turn the princess sideways; it refreshes next round."
-      ],
-      [
-        "Rounds A to F",
-        "A and B: make the shown exchange and play normally. C: only the leader shows their card. Everyone else follows face down, then reveal to award the trick. D: Queens beat other suits, highest Queen wins.",
-        "E: after each trick everyone passes a hand card to the right simultaneously. F: at scoring every Pet adds one proposal, making the Frog worth six."
-      ],
-      [
-        "Rounds G to K",
-        "G: after exchanging, set your card for the final trick aside face down. H: any discard by someone unable to follow beats the lead suit. Highest such discard wins, latest if tied. I: everyone lays all their cards of one chosen suit face up. They remain part of their hand.",
-        "J: every 6 reverses rank order for this trick; two restore normal order. K: at scoring pair captured Princes with Queens. A matching-rank pair gives three proposals, an unmatched pair two and a lone Prince one."
-      ],
-      [
-        "Rounds L to P",
-        "L: play twice around the table in each trick. For each player sum only their cards in the lead suit; highest total wins, breaking ties by highest card of that suit. M: before each trick everyone sets one hidden card in the centre; the trick winner takes that gift as well.",
-        "N: split your hand in half. Use up the first half before playing the second. O: Princes count double except for players who started the round with the highest accumulated proposals. P: subtract one proposal per captured Fairy, even below zero for the round."
-      ],
-      [
-        "Rounds Q to U",
-        "Q: play the first half of your hand, then pass your reserved half to the right and play the one received. R: Fairies can follow any suit, so holding one means you can follow. Highest card among the lead suit and Fairies wins, latest if tied. A Fairy lead calls Fairies.",
-        "S: a legal off-suit discard changes the suit everyone after it must follow. Highest of the final suit wins. T: after winning, you may show a hand card and exchange it for a card in the trick other than your own play. U: match suit and odd/even parity if possible. Otherwise suit has priority; when void, match parity if possible."
-      ]
-    ]
-  },
-  "expansions": [
-    {
-      "id": "rebel-princess-2",
-      "source": "https://www.connexxion24.com/downloads/anleitungen/rebel-princess-doppelt-rebellisch-spielregeln-auf-deutsch-1.pdf",
-      "fr": {
-        "name": "Rebel Princess 2",
-        "replace": {
-          "setup.1": "Mélangez les nouvelles princesses et journées avec les anciennes. À quatre ou six, formez des binômes en alternant les équipes autour de la table. Aux autres effectifs, écartez les cartes réservées aux équipes. Donnez deux personnages à chacun, gardez-en un. Préparez cinq journées et suivez leurs échanges.",
-          "end": "À quatre ou six, additionnez les demandes des deux partenaires à chaque manche. Après cinq manches, le plus petit total d’équipe gagne. Aux autres effectifs, comparez les totaux individuels : le plus petit gagne. À égalité individuelle, départagez par le nombre de manches à zéro, puis partagez la victoire."
-        },
+    "publisher": "Zombi Paella",
+    "source": "https://zombipaella.com/wp-content/uploads/2024/02/rebelprincess-ed02_rulebook_en.pdf",
+    "fr": {
+        "name": "Rebelles Princesses",
+        "type": "Jeu de plis",
+        "pitch": "La grenouille paraît inoffensive. À elle seule, elle vaut cinq demandes en mariage.",
+        "goal": "Traversez les cinq journées du bal en recevant le moins de demandes en mariage. Chaque personne joue une carte et la plus forte de la famille demandée ramasse le pli entier, y compris les Princes que les autres ont pu y glisser. Un Prince vaut une demande et la Grenouille en vaut cinq à elle seule. Choisissez donc quand prendre la main et quand la laisser filer.",
+        "setup": [
+            "À trois, retirez les 1, 11 et 12 des quatre familles. À quatre ou cinq, retirez les 11 et 12. À six, gardez tout. Mélangez et distribuez toutes les cartes à parts égales.",
+            "Choisissez chacun une princesse. La première personne à choisir commence. Mélangez les cartes Manche et tirez-en cinq pour les cinq journées du bal."
+        ],
+        "flow": "Au début de chaque manche, lisez sa règle spéciale : elle prime sur la règle habituelle. Échangez simultanément les cartes indiquées avant de regarder ce que vous recevez. Votre pouvoir de princesse est disponible une fois par manche.",
         "turn": [
-          "Lisez votre pouvoir avant le premier pli. Un effet qui vise votre partenaire vise uniquement l’autre membre du binôme. Pour les demandes en mariage, appliquez d’abord les effets de la journée et des personnages."
+            "La personne qui ouvre joue une carte. Dans le sens horaire, fournissez la famille demandée si possible ; sinon, défaussez n’importe quelle autre famille.",
+            "La plus forte valeur dans la famille demandée ramasse le pli et ouvre le suivant. Un Prince défaussé sur une autre famille peut donc vous donner un point sans remporter le pli.",
+            "À la fin de la main, chaque Prince ramassé vaut une demande. Le 8 des Animaux (la Grenouille) en vaut cinq. La somme totale vaut 17 (6 joueurs) ou 15 (moins de 6 joueurs). Si un joueur récolte tous les princes ET la Grenouille, il obtient -10 points au lieu de 17/15 points.",
+            "Notez les totaux, redistribuez les cartes et réactivez les princesses.",
+            "Le gagnant du dernier pli ouvre la manche suivante."
+        ],
+        "end": "Après cinq manches, le plus petit total gagne. En cas d’égalité, comparez le nombre de manches à zéro demande, puis partagez la victoire si nécessaire.",
+        "faq": [
+            [
+                "Puis-je ouvrir avec un Prince ?",
+                "Attendez qu’un Prince ait été défaussé faute de pouvoir fournir, sauf si vous n’avez plus que des Princes. Défausser la Grenouille ne débloque pas les Princes."
+            ]
+        ],
+        "reference": [
+            [
+                "Lire la carte de journée et jouer un pli",
+                "Repérez sa lettre puis appliquez l’échange imprimé : sélectionnez le nombre de cartes demandé et passez-les dans la direction de la flèche avant de prendre celles reçues. Une flèche dans chaque sens peut demander une carte à chaque voisin. Les plis déjà gagnés restent face cachée et ne se consultent qu’au décompte.",
+                "Exemple : le 4 Reine ouvre, puis viennent 9 Reine et 10 Prince. Le 9 Reine prend tout, dont une demande. Le 10 était légal seulement si sa propriétaire n’avait plus de Reines. Si la journée change l’atout ou le gagnant, appliquez sa lettre ci-dessous. Pour votre pouvoir personnel, vérifiez le moment imprimé, lisez-le et tournez la princesse d’un quart de tour ; elle redevient disponible à la manche suivante."
+            ],
+            [
+                "Journées A à F",
+                "A et B : faites l’échange indiqué puis jouez normalement. C : seul le joueur qui entame montre sa carte. Les autres fournissent face cachée puis tous révèlent pour attribuer le pli. D : toute Reine bat les autres familles, la plus forte Reine gagne.",
+                "E : après chaque pli, passez simultanément une carte de votre main à droite. F : au décompte, chaque Animal ajoute une demande, la Grenouille en vaut donc six."
+            ],
+            [
+                "Journées G à K",
+                "G : après l’échange, réservez face cachée votre carte du dernier pli. H : si quelqu’un ne peut pas fournir, sa défausse bat la famille demandée. Entre plusieurs défausses, le plus grand numéro gagne ; à égalité, le dernier joué. I : chacun expose toutes ses cartes d’une famille de son choix. Elles restent jouables de sa main.",
+                "J : chaque 6 inverse l’ordre des valeurs pour ce pli ; deux 6 rétablissent l’ordre habituel. K : au décompte, associez Princes et Reines gagnés. Une paire de même valeur donne trois demandes, une paire dépareillée deux, un Prince seul une."
+            ],
+            [
+                "Journées L à P",
+                "L : faites deux tours de table pour un pli. Additionnez, par joueur, seulement les valeurs de la famille d’entame. Le plus haut total prend tout, départagé par la plus forte carte de cette famille. M : avant chaque pli, chacun glisse une carte cachée au milieu ; le gagnant du pli emporte aussi ce cadeau.",
+                "N : séparez votre main en deux moitiés. Jouez entièrement la première avant la seconde. O : les Princes valent double, sauf pour les joueurs qui avaient le plus de demandes cumulées au début de la manche. P : chaque Fée remportée retire une demande, même si votre score de manche devient négatif."
+            ],
+            [
+                "Journées Q à U",
+                "Q : jouez la première moitié de votre main, puis donnez la moitié réservée à droite et jouez celle reçue. R : une Fée peut fournir n’importe quelle famille. Tant que vous avez une Fée, vous pouvez fournir. La plus forte carte entre famille demandée et Fées gagne, la dernière à égalité. Une Fée en entame demande les Fées.",
+                "S : toute nouvelle famille légalement défaussée devient la famille à fournir pour les suivants. La plus forte carte de la dernière famille gagne. T : après avoir gagné un pli, vous pouvez montrer une carte de votre main et l’échanger contre une carte du pli autre que celle que vous avez jouée. U : fournissez famille et parité si possible. Sinon, la famille prime ; à défaut de cette famille, respectez la parité si possible."
+            ]
         ]
-      },
-      "en": {
-        "name": "Rebel Princess 2",
-        "replace": {
-          "setup.1": "Mix the new princesses and round cards with the original ones. At four or six, form pairs and alternate teams around the table. At other counts, set team-only cards aside. Deal two characters each and keep one. Prepare five round cards and follow their exchange instructions.",
-          "end": "At four or six, add the two partners’ proposals each round. After five rounds the team with the lowest total wins. At other counts compare individual totals: lowest wins. Break individual ties by most zero-proposal rounds, then share victory."
-        },
+    },
+    "en": {
+        "name": "Rebel Princess",
+        "type": "Trick-taking",
+        "pitch": "That innocent frog brings five marriage proposals in a single trick.",
+        "goal": "Get through five days at the ball with the fewest marriage proposals. Everyone plays one card. The highest card in the suit led takes the whole trick, including any Princes the others slipped in. Each Prince brings one proposal, and the Frog brings five on its own. Choose when to take the lead and when to let a trick go.",
+        "setup": [
+            "For three players remove 1, 11 and 12 from every suit. For four or five remove 11 and 12. For six use everything. Shuffle and deal evenly.",
+            "Choose a princess each. The first to choose leads. Shuffle the round cards and draw five for the five days of the ball."
+        ],
+        "flow": "Reveal the round rule before playing. It overrides the usual rules. Pass the indicated cards simultaneously before looking at incoming cards. You may use your princess power once per round.",
         "turn": [
-          "Read your power before the first trick. An effect referring to your partner means the other member of your pair. Apply round and character effects before recording proposals."
+            "Lead one card. Continuing clockwise, follow the led suit if able. Otherwise discard any suit.",
+            "Highest card in the led suit takes the trick and leads next. A Prince discarded onto a different suit can give someone a point without winning the trick.",
+            "At hand end, count one proposal per Prince taken and five for the Frog, the 8 of Pets. The total sum across player should be 17 (6 players) or 15 (less than 6 players). If someone has all the princes AND the Frog, they are the Rebel of the Ball and get -10 points instead of 17/15 points.",
+            "Record scores, shuffle, redeal and refresh powers.",
+            "The winner of the last trick opens the next round."
+        ],
+        "end": "Lowest total after five rounds wins. Break ties in favour of whoever had more zero-proposal rounds, then share victory if still tied.",
+        "faq": [
+            [
+                "Can I lead a Prince?",
+                "Only after someone has discarded a Prince when unable to follow suit, or if your entire hand is Princes. Discarding the Frog does not unlock the Prince suit."
+            ]
+        ],
+        "reference": [
+            [
+                "Reading the round card and playing a trick",
+                "Find its letter and make its printed exchange. Select the indicated number and pass in the arrow direction before taking incoming cards. One arrow each way can mean one card to each neighbour. Keep won tricks face down and do not consult them until scoring.",
+                "Example: Queen 4 leads, followed by Queen 9 and Prince 10. Queen 9 wins everything, including a proposal. The Prince was legal only if its owner had no Queens. If today’s rule changes trump or the winner, apply the letter below. For a personal power, check its printed timing, read it out and turn the princess sideways; it refreshes next round."
+            ],
+            [
+                "Rounds A to F",
+                "A and B: make the shown exchange and play normally. C: only the leader shows their card. Everyone else follows face down, then reveal to award the trick. D: Queens beat other suits, highest Queen wins.",
+                "E: after each trick everyone passes a hand card to the right simultaneously. F: at scoring every Pet adds one proposal, making the Frog worth six."
+            ],
+            [
+                "Rounds G to K",
+                "G: after exchanging, set your card for the final trick aside face down. H: any discard by someone unable to follow beats the lead suit. Highest such discard wins, latest if tied. I: everyone lays all their cards of one chosen suit face up. They remain part of their hand.",
+                "J: every 6 reverses rank order for this trick; two restore normal order. K: at scoring pair captured Princes with Queens. A matching-rank pair gives three proposals, an unmatched pair two and a lone Prince one."
+            ],
+            [
+                "Rounds L to P",
+                "L: play twice around the table in each trick. For each player sum only their cards in the lead suit; highest total wins, breaking ties by highest card of that suit. M: before each trick everyone sets one hidden card in the centre; the trick winner takes that gift as well.",
+                "N: split your hand in half. Use up the first half before playing the second. O: Princes count double except for players who started the round with the highest accumulated proposals. P: subtract one proposal per captured Fairy, even below zero for the round."
+            ],
+            [
+                "Rounds Q to U",
+                "Q: play the first half of your hand, then pass your reserved half to the right and play the one received. R: Fairies can follow any suit, so holding one means you can follow. Highest card among the lead suit and Fairies wins, latest if tied. A Fairy lead calls Fairies.",
+                "S: a legal off-suit discard changes the suit everyone after it must follow. Highest of the final suit wins. T: after winning, you may show a hand card and exchange it for a card in the trick other than your own play. U: match suit and odd/even parity if possible. Otherwise suit has priority; when void, match parity if possible."
+            ]
         ]
-      }
-    }
-  ]
+    },
+    "expansions": [
+        {
+            "id": "rebel-princess-2",
+            "source": "https://www.connexxion24.com/downloads/anleitungen/rebel-princess-doppelt-rebellisch-spielregeln-auf-deutsch-1.pdf",
+            "fr": {
+                "name": "Rebel Princess 2",
+                "turn": [
+                    "Lisez votre pouvoir avant le premier pli. Un effet qui vise votre partenaire vise uniquement l’autre membre du binôme. Pour les demandes en mariage, appliquez d’abord les effets de la journée et des personnages."
+                ],
+                "replace": {
+                    "setup.1": "Mélangez les nouvelles princesses et journées avec les anciennes. À quatre ou six, formez des binômes en alternant les équipes autour de la table. Aux autres effectifs, écartez les cartes réservées aux équipes. Donnez deux personnages à chacun, gardez-en un. Préparez cinq journées et suivez leurs échanges.",
+                    "end": "À quatre ou six, additionnez les demandes des deux partenaires à chaque manche. Après cinq manches, le plus petit total d’équipe gagne. Aux autres effectifs, comparez les totaux individuels : le plus petit gagne. À égalité individuelle, départagez par le nombre de manches à zéro, puis partagez la victoire."
+                }
+            },
+            "en": {
+                "name": "Rebel Princess 2",
+                "turn": [
+                    "Read your power before the first trick. An effect referring to your partner means the other member of your pair. Apply round and character effects before recording proposals."
+                ],
+                "replace": {
+                    "setup.1": "Mix the new princesses and round cards with the original ones. At four or six, form pairs and alternate teams around the table. At other counts, set team-only cards aside. Deal two characters each and keep one. Prepare five round cards and follow their exchange instructions.",
+                    "end": "At four or six, add the two partners’ proposals each round. After five rounds the team with the lowest total wins. At other counts compare individual totals: lowest wins. Break individual ties by most zero-proposal rounds, then share victory."
+                }
+            }
+        }
+    ]
 }
