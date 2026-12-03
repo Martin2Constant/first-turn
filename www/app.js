@@ -176,7 +176,7 @@ function guide(game) {
   app.innerHTML = `<a class="back" href="#">${icon('back')}${t.back}</a>
     <div class="guide-title">${game.icon ? gameIcon(game) : ''}<div class="genre" lang="${code}">${escapeText(g.type)}</div>
     <h1 tabindex="-1" lang="${code}">${title(game)}</h1>${gameMeta(game)}
-    <div class="guide-actions"><a class="cta" href="#/table/${game.id}">${lang==='fr'?'À table · Lancer la partie':'At the table · Start game'} ${icon('arrow')}</a>
+    <div class="guide-actions"><a class="cta" href="#/table/${game.id}">${lang==='fr'?'Préparer ma partie':'Set up my game'} ${icon('arrow')}</a>
     <a href="#/edit/${game.id}">${lang==='fr'?'Modifier cette fiche':'Edit this guide'}</a></div></div>
     ${code !== lang ? para(t.fallback) : ''}
     ${picker}

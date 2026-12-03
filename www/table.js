@@ -45,7 +45,7 @@ function renderTable(game, params) {
   const ready = validCount && (!askChoice || option) && (!factions.length || (selected.length === count && !badPair));
   const playing = !hasQuestions || (params.get('play') === '1' && ready);
   const url = '#/table/'+game.id;
-  const mode = tr('À table','At the table');
+  const mode = tr('Ma partie','My game');
   document.title = mode+' · '+copy(game).name;
   const back = '<a class="back" href="#'+game.id+'">'+icon('back')+tr('Fiche du jeu','Game guide')+'</a>';
   const shell = body => { app.innerHTML = '<div class="table-view">'+back+'<div class="genre">'+mode+'</div><h1 tabindex="-1">'+title(game)+'</h1>'+body+'</div>'; };

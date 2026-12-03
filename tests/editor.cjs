@@ -64,11 +64,11 @@ test('Spicy separates optional cards and its edit button opens the current langu
   }
 });
 
-test('At the table adapts to the group and opens fixed games without questions', async t => {
+test('My game adapts to the group and opens fixed games without questions', async t => {
   const page = await library(t);
   async function configure(id, count) {
     await page.goto('https://library.test/#'+id);
-    await page.getByRole('link',{name:/À table/}).click();
+    await page.getByRole('link',{name:'Préparer ma partie',exact:true}).click();
     await page.getByLabel('Combien de joueurs ?').selectOption(String(count));
   }
   const start = () => page.getByRole('button',{name:'Afficher l’aide de partie'}).click();
@@ -98,7 +98,7 @@ test('At the table adapts to the group and opens fixed games without questions',
   await page.locator('[data-lang="en"]').click();
   await page.getByText(/5 sailors, 4 pirates and one cult leader plus one cultist/).waitFor();
   await page.goto('https://library.test/#puissance-4');
-  await page.getByRole('link',{name:/At the table/}).click();
+  await page.getByRole('link',{name:'Set up my game',exact:true}).click();
   await page.getByRole('heading',{name:'On your turn'}).waitFor();
   assert.equal(await page.locator('.table-form').count(),0);
 });
