@@ -1,4 +1,28 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          1
+        ],
+        "at": "setup.0",
+        "fr": "Préparez le plateau pour deux. Installez deux adultes dans les pièces de votre ferme et commencez sans nourriture. En solo, la forêt reçoit deux bois par tour et chaque adulte demande trois nourritures à la récolte.",
+        "en": "Use the two-player board. Place two adults in your farmhouse and start with no food. In solo play the forest gains two wood each round and each adult needs three food at harvest."
+      },
+      {
+        "players": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "at": "setup.0",
+        "fr": "Installez deux adultes dans les pièces de chaque ferme. Le premier joueur reçoit deux nourritures et chacun des autres trois.",
+        "en": "Put two adults in each farmhouse. Give two food to the starting player and three to everyone else."
+      }
+    ]
+  },
   "icon": "agricola-icon.webp",
   "illustrations": [
     {

@@ -44,6 +44,48 @@ const validateGameData = (() => {
     }
   }
 
+  function validateTable(game) {
+    const table = game.table;
+    if (table === undefined) return;
+    assert(table && typeof table === 'object' && !Array.isArray(table), 'Invalid table configuration');
+    const langs = game.en ? ['fr','en'] : ['fr'];
+    const packs = game.expansions || [];
+    const allCounts = [...(Array.isArray(game.players)?game.players:[]),...packs.flatMap(e=>e.extraPlayers||[])];
+    const counts = ns => Array.isArray(ns) && ns.length && ns.every(n=>Number.isSafeInteger(n) && (allCounts.includes(n) || (!Array.isArray(game.players) && n>=game.players)));
+    const uniqueIds = rows => Array.isArray(rows) && rows.length && rows.every(x=>x && nonempty(x.id) && slug.test(x.id)) && new Set(rows.map(x=>x.id)).size===rows.length;
+    function validateChanges(rows) {
+      assert(Array.isArray(rows),'Invalid table changes');
+      for (const row of rows) {
+        assert(row && counts(row.players) && /^(flow|end|(setup|turn)\.(0|[1-9]\d*))$/.test(row.at),'Invalid table rule target');
+        assert(!row.expansion || packs.some(e=>e.id===row.expansion),'Unknown table expansion');
+        const [key,index] = row.at.split('.');
+        assert(langs.every(l=>nonempty(row[l]) && (index===undefined || index<game[l][key].length)),'Invalid table rule');
+      }
+    }
+    if (table.changes!==undefined) validateChanges(table.changes);
+    if (table.choice!==undefined) {
+      const c = table.choice;
+      assert(c && counts(c.players) && uniqueIds(c.options) && langs.every(l=>nonempty(c[l])),'Invalid table choice');
+      for (const o of c.options) { assert(langs.every(l=>nonempty(o[l])),'Invalid table option'); validateChanges(o.changes); }
+    }
+    if (table.factions!==undefined) {
+      assert(!table.setupCards || packs.some(e=>e.id===table.setupCards),'Unknown setup-card expansion');
+      assert(uniqueIds(table.factions),'Invalid table factions');
+      const ids = new Set(table.factions.map(f=>f.id));
+      for (const f of table.factions) {
+        const source = f.expansion ? packs.find(e=>e.id===f.expansion) : game;
+        assert(source && Number.isInteger(f.turn) && f.turn>=0 && langs.every(l=>
+          nonempty((source[l]||source.fr).turn?.[f.turn]) && Array.isArray(f[l]) && [2,3].includes(f[l].length) && f[l].every(nonempty)), 'Invalid faction help');
+        assert((!f.requires || ids.has(f.requires)) && (!f.excludes || (Array.isArray(f.excludes) && f.excludes.every(id=>ids.has(id)))), 'Invalid faction pairing');
+      }
+    }
+    if (table.specialCards!==undefined) {
+      const cards = table.specialCards;
+      assert(cards && Number.isInteger(cards.step) && cards.step>=0 && langs.every(l=>cards.step<game[l].setup.length &&
+        game[l].specialRules?.length>1 && Array.isArray(cards[l]) && cards[l].length===2 && cards[l].every(nonempty)), 'Invalid special cards');
+    }
+  }
+
   function validateGameData(game) {
     const imageFiles = [];
     assert(Number.isSafeInteger(game.minutes) && game.minutes > 0, 'minutes must be a positive integer');
@@ -89,6 +131,7 @@ const validateGameData = (() => {
       }
     }
     validateExpansions(game);
+    validateTable(game);
     return imageFiles;
   }
   return validateGameData;

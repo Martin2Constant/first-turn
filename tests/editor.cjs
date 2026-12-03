@@ -64,6 +64,45 @@ test('Spicy separates optional cards and its edit button opens the current langu
   }
 });
 
+test('At the table adapts to the group and opens fixed games without questions', async t => {
+  const page = await library(t);
+  async function configure(id, count) {
+    await page.goto('https://library.test/#'+id);
+    await page.getByRole('link',{name:/À table/}).click();
+    await page.getByLabel('Combien de joueurs ?').selectOption(String(count));
+  }
+  const start = () => page.getByRole('button',{name:'Afficher l’aide de partie'}).click();
+  await configure('rebel-princess',5);
+  await start();
+  await page.getByText(/distribuez-en 8 par personne/).waitFor();
+  await page.reload();
+  await page.getByText(/distribuez-en 8 par personne/).waitFor();
+  await page.getByRole('link',{name:'Modifier les choix'}).click();
+  assert.equal(await page.getByLabel('Combien de joueurs ?').inputValue(),'5');
+  await configure('root',2);
+  await page.getByLabel('Marquise de Chat').check();
+  await start();
+  await page.getByRole('alert').getByText(/une faction par joueur/).waitFor();
+  await page.getByLabel('Dynasties de la Canopée').check();
+  await start();
+  await page.getByText(/Posez le donjon dans un coin/).waitFor();
+  assert.doesNotMatch(await page.locator('.table-view').innerText(),/Vagabond|partisans de la bonne couleur/);
+  await configure('secret-hitler',8);
+  await start();
+  await page.getByText(/5 enveloppes libérales, 2 pour les fascistes/).waitFor();
+  await configure('feed-the-kraken',11);
+  await page.getByLabel('Quelle traversée jouez-vous ?').selectOption('short');
+  await start();
+  await page.getByText(/5 marins, 4 pirates et un chef du culte ainsi qu’un cultiste/).waitFor();
+  await page.getByText(/19 cartes Navigation/).waitFor();
+  await page.locator('[data-lang="en"]').click();
+  await page.getByText(/5 sailors, 4 pirates and one cult leader plus one cultist/).waitFor();
+  await page.goto('https://library.test/#puissance-4');
+  await page.getByRole('link',{name:/At the table/}).click();
+  await page.getByRole('heading',{name:'On your turn'}).waitFor();
+  assert.equal(await page.locator('.table-form').count(),0);
+});
+
 test('Create a complete French guide and export its JSON', async t => {
   const page=await library(t);
   await page.goto('https://library.test/#/create');

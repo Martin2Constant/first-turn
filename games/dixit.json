@@ -1,4 +1,56 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.0",
+        "fr": "Choisissez vos lapins et vos cadrans. Placez les lapins sur 0 et distribuez 7 images à chacun. Gardez le reste en pioche.",
+        "en": "Choose your rabbits and voting dials. Start at zero and deal 7 images to each player. Set the rest aside as the draw pile."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.0",
+        "fr": "Choisissez vos lapins et vos cadrans. Placez les lapins sur 0 et distribuez 6 images à chacun. Gardez le reste en pioche.",
+        "en": "Choose your rabbits and voting dials. Start at zero and deal 6 images to each player. Set the rest aside as the draw pile."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.0",
+        "fr": "Choisissez vos lapins et vos cadrans. Placez les lapins sur 0 et distribuez 6 images à chacun. Gardez le reste en pioche.",
+        "en": "Choose your rabbits and voting dials. Start at zero and deal 6 images to each player. Set the rest aside as the draw pile."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.0",
+        "fr": "Choisissez vos lapins et vos cadrans. Placez les lapins sur 0 et distribuez 6 images à chacun. Gardez le reste en pioche.",
+        "en": "Choose your rabbits and voting dials. Start at zero and deal 6 images to each player. Set the rest aside as the draw pile."
+      },
+      {
+        "players": [
+          7
+        ],
+        "at": "setup.0",
+        "fr": "Choisissez vos lapins et vos cadrans. Placez les lapins sur 0 et distribuez 6 images à chacun. Gardez le reste en pioche.",
+        "en": "Choose your rabbits and voting dials. Start at zero and deal 6 images to each player. Set the rest aside as the draw pile."
+      },
+      {
+        "players": [
+          8
+        ],
+        "at": "setup.0",
+        "fr": "Choisissez vos lapins et vos cadrans. Placez les lapins sur 0 et distribuez 6 images à chacun. Gardez le reste en pioche.",
+        "en": "Choose your rabbits and voting dials. Start at zero and deal 6 images to each player. Set the rest aside as the draw pile."
+      }
+    ]
+  },
   "icon": "dixit-icon.webp",
   "illustrations": [
     {

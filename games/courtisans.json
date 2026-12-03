@@ -1,4 +1,85 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.0",
+        "fr": "Déroulez la table de la reine et mélangez les courtisans. Écartez 30 cartes au hasard, sans les regarder.",
+        "en": "Lay out the queen’s table and shuffle the courtiers. Set aside 30 random cards unseen."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.0",
+        "fr": "Déroulez la table de la reine et mélangez les courtisans. Écartez 18 cartes au hasard, sans les regarder.",
+        "en": "Lay out the queen’s table and shuffle the courtiers. Set aside 18 random cards unseen."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.0",
+        "fr": "Déroulez la table de la reine et mélangez les courtisans. Écartez 6 cartes au hasard, sans les regarder.",
+        "en": "Lay out the queen’s table and shuffle the courtiers. Set aside 6 random cards unseen."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.0",
+        "fr": "Déroulez la table de la reine et mélangez les courtisans. Utilisez tout le paquet.",
+        "en": "Lay out the queen’s table and shuffle the courtiers. Use the full deck."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.0",
+        "fr": "Ajoutez les diplomates et les confidents au paquet. Écartez 36 cartes au hasard.",
+        "en": "Shuffle in the diplomats and confidants. Set aside 36 random cards.",
+        "expansion": "diplomates-confidents"
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.0",
+        "fr": "Ajoutez les diplomates et les confidents au paquet. Écartez 18 cartes au hasard.",
+        "en": "Shuffle in the diplomats and confidants. Set aside 18 random cards.",
+        "expansion": "diplomates-confidents"
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.0",
+        "fr": "Ajoutez les diplomates et les confidents au paquet. Écartez 12 cartes au hasard. Les partenaires s’assoient face à face.",
+        "en": "Shuffle in the diplomats and confidants. Set aside 12 random cards. Partners sit opposite each other.",
+        "expansion": "diplomates-confidents"
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.0",
+        "fr": "Ajoutez les diplomates et les confidents au paquet. Écartez 3 cartes au hasard.",
+        "en": "Shuffle in the diplomats and confidants. Set aside 3 random cards.",
+        "expansion": "diplomates-confidents"
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.0",
+        "fr": "Ajoutez les diplomates et les confidents au paquet. Gardez toutes les cartes. Les partenaires s’assoient face à face.",
+        "en": "Shuffle in the diplomats and confidants. Use the full deck. Partners sit opposite each other.",
+        "expansion": "diplomates-confidents"
+      }
+    ]
+  },
   "icon": "courtisans-icon.webp",
   "illustrations": [
     {

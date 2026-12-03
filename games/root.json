@@ -1,4 +1,237 @@
 {
+  "table": {
+    "setupCards": "maraude",
+    "changes": [
+      {
+        "players": [
+          2
+        ],
+        "at": "end",
+        "fr": "À deux factions, la première à atteindre 30 points gagne immédiatement.",
+        "en": "With two factions, the first to reach 30 points wins immediately."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.0",
+        "fr": "À deux joueurs sans automate, retirez les quatre cartes Domination. Marquise et Canopée forment une paire conseillée avec la boîte de base. Sur la carte Hiver, attribuez les couleurs de clairière au hasard.",
+        "en": "With two players and no bots, remove the four dominance cards. Cats and Eyrie make a good base-box pairing. On the winter map, assign clearing suits at random."
+      },
+      {
+        "players": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "at": "setup.0",
+        "fr": "Gardez les cartes Domination dans le paquet commun. Sur la carte Hiver, attribuez les couleurs de clairière au hasard.",
+        "en": "Leave the dominance cards in the shared deck. On the winter map, assign clearing suits at random."
+      },
+      {
+        "players": [
+          1
+        ],
+        "at": "setup.0",
+        "fr": "Installez aussi au moins un automate adverse selon sa fiche. Cochez uniquement votre faction humaine. Sur la carte Hiver, attribuez les couleurs de clairière au hasard.",
+        "en": "Set up at least one opposing bot using its board. Select only your human faction. On the winter map, assign clearing suits at random."
+      }
+    ],
+    "factions": [
+      {
+        "id": "cats",
+        "turn": 0,
+        "fr": [
+          "Marquise de Chat",
+          "Posez le donjon dans un coin. Placez un guerrier partout sauf dans le coin opposé. Répartissez scierie, atelier et recruteur dans la clairière du donjon ou ses voisines."
+        ],
+        "en": [
+          "Marquise de Cat",
+          "Place the keep in a corner and one warrior in every clearing except the opposite corner. Place one sawmill, workshop and recruiter in the keep clearing or its neighbours."
+        ]
+      },
+      {
+        "id": "eyrie",
+        "turn": 1,
+        "fr": [
+          "Dynasties de la Canopée",
+          "Placez six guerriers et un perchoir dans le coin opposé au donjon, ou dans un coin de votre choix sans Marquise. Choisissez un dirigeant et installez ses deux vizirs."
+        ],
+        "en": [
+          "Eyrie Dynasties",
+          "Put six warriors and a roost opposite the keep, or in any corner if the cats are absent. Choose a leader and place the two viziers in the indicated columns."
+        ]
+      },
+      {
+        "id": "alliance",
+        "turn": 2,
+        "fr": [
+          "Alliance de la Forêt",
+          "Commencez sans pièce sur la carte. Piochez trois partisans et gardez-les à part de votre main."
+        ],
+        "en": [
+          "Woodland Alliance",
+          "Start with no pieces on the map. Draw three supporters and keep them separate from your hand."
+        ]
+      },
+      {
+        "id": "vagabond",
+        "turn": 3,
+        "fr": [
+          "Vagabond",
+          "Choisissez un personnage et ses objets de départ. Placez votre pion dans une forêt et exposez trois quêtes."
+        ],
+        "en": [
+          "Vagabond",
+          "Choose a character and its starting items. Put your pawn in a forest and reveal three quests."
+        ]
+      },
+      {
+        "id": "company",
+        "turn": 0,
+        "fr": [
+          "Compagnie de la Rivière",
+          "Préparez les comptoirs. Placez vos guerriers de départ dans les clairières de rivière et fixez les prix des trois services sur votre plateau."
+        ],
+        "en": [
+          "Riverfolk Company",
+          "Prepare the trade posts. Place your starting warriors in river clearings and set the prices for all three services."
+        ],
+        "expansion": "riviere"
+      },
+      {
+        "id": "cult",
+        "turn": 1,
+        "fr": [
+          "Culte des Lézards",
+          "Installez votre jardin de départ et le marqueur des Parias. Gardez une zone pour les Âmes perdues."
+        ],
+        "en": [
+          "Lizard Cult",
+          "Set up your starting garden and outcast marker. Keep a separate pile for lost souls."
+        ],
+        "expansion": "riviere"
+      },
+      {
+        "id": "vagabond-2",
+        "turn": 0,
+        "fr": [
+          "Second Vagabond",
+          "Prenez un autre personnage et un plateau personnel. Préparez les objets de ruines pour deux Vagabonds.",
+          "Utilisez vos propres objets pour agir et suivez vos propres relations."
+        ],
+        "en": [
+          "Second Vagabond",
+          "Take a different character and a separate board. Prepare ruin items for two Vagabonds.",
+          "Use your own items for actions and keep your own relationship tracks."
+        ],
+        "expansion": "riviere",
+        "requires": "vagabond"
+      },
+      {
+        "id": "duchy",
+        "turn": 0,
+        "fr": [
+          "Duché souterrain",
+          "Posez le Terrier à côté de la carte. Préparez votre tunnel de départ et vos ministres."
+        ],
+        "en": [
+          "Underground Duchy",
+          "Place the Burrow beside the map. Prepare your starting tunnel and minister cards."
+        ],
+        "expansion": "monde-souterrain"
+      },
+      {
+        "id": "corvids",
+        "turn": 1,
+        "fr": [
+          "Conspiration des Corvidés",
+          "Séparez vos complots face cachée et préparez vos guerriers dans les trois couleurs de clairière."
+        ],
+        "en": [
+          "Corvid Conspiracy",
+          "Keep your plot tokens face down and prepare starting warriors in all three clearing suits."
+        ],
+        "expansion": "monde-souterrain"
+      },
+      {
+        "id": "hundreds",
+        "turn": 1,
+        "fr": [
+          "Seigneur des Centaines",
+          "Préparez votre seigneur de guerre, votre forteresse, vos humeurs et votre trésor. Suivez votre carte Installation pour la clairière de départ."
+        ],
+        "en": [
+          "Lord of the Hundreds",
+          "Prepare your warlord, stronghold, moods and hoard. Use your setup card to choose the starting clearing."
+        ],
+        "expansion": "maraude"
+      },
+      {
+        "id": "keepers",
+        "turn": 2,
+        "fr": [
+          "Gardiens de Fer",
+          "Préparez les reliques et les relais. Placez vos guerriers et vos fidèles serviteurs selon la carte Installation."
+        ],
+        "en": [
+          "Keepers in Iron",
+          "Prepare relics and waystations. Set up your warriors and faithful retainers as shown on the setup card."
+        ],
+        "expansion": "maraude"
+      },
+      {
+        "id": "diaspora",
+        "turn": 0,
+        "fr": [
+          "Diaspora des nénuphars",
+          "Préparez les enclaves et les cartes Grenouille.",
+          "Établissez des enclaves et utilisez les clairières pacifiques pour marquer."
+        ],
+        "en": [
+          "Lilypad Diaspora",
+          "Prepare the enclaves and frog cards.",
+          "Establish enclaves and use peaceful clearings to score."
+        ],
+        "expansion": "homeland"
+      },
+      {
+        "id": "council",
+        "turn": 0,
+        "fr": [
+          "Conseil du crépuscule",
+          "Préparez les assemblées et suivez votre carte Installation.",
+          "Tenez des assemblées et gouvernez leurs clairières pour marquer."
+        ],
+        "en": [
+          "Twilight Council",
+          "Prepare the assemblies and follow your setup card.",
+          "Hold assemblies and rule their clearings to score."
+        ],
+        "expansion": "homeland"
+      },
+      {
+        "id": "knaves",
+        "turn": 0,
+        "fr": [
+          "Brigands des bois profonds",
+          "Préparez vos capitaines et leurs équipages selon votre carte Installation.",
+          "Résolvez les actions du capitaine actif et gérez le butin et les prisonniers."
+        ],
+        "en": [
+          "Knaves of the Deepwood",
+          "Prepare your captains and crews according to your setup card.",
+          "Use the active captain’s actions and manage your loot and prisoners."
+        ],
+        "expansion": "homeland",
+        "excludes": [
+          "vagabond",
+          "vagabond-2"
+        ]
+      }
+    ]
+  },
   "icon": "root-icon.webp",
   "illustrations": [
     {

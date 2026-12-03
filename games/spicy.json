@@ -1,4 +1,11 @@
 {
+  "table": {
+    "specialCards": {
+      "step": 1,
+      "fr": ["Quelles cartes Assaisonnement sont en jeu ?", "Exposez les trois trophées et les cartes Assaisonnement choisies près de la pioche. La dernière personne à avoir mangé épicé commence."],
+      "en": ["Which Spice It Up cards are in play?", "Place the three trophies and the chosen Spice It Up cards beside the deck. Whoever last ate spicy food starts."]
+    }
+  },
   "icon": "spicy-icon.webp",
   "illustrations": [
     {

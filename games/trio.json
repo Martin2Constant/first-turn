@@ -1,4 +1,104 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.0",
+        "fr": "Mélangez les 36 cartes. Distribuez 9 cartes à chacun. Disposez les 9 cartes restantes face cachée au centre.",
+        "en": "Shuffle all 36 cards. Deal 9 to each player. Lay the remaining 9 face down in the centre."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.1",
+        "fr": "Jouez individuellement. Les cartes du centre peuvent être révélées pendant un tour. ",
+        "en": "Play individually. Centre cards can be revealed during a turn."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.2",
+        "fr": "Triez votre main et gardez-la cachée. La dernière personne à avoir mangé de l’avocat commence.",
+        "en": "Sort your hand and keep it hidden. Whoever last ate avocado starts."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.0",
+        "fr": "Mélangez les 36 cartes. Distribuez 9 cartes à chacun. Le centre reste vide.",
+        "en": "Shuffle all 36 cards. Deal 9 to each player. Leave the centre empty."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.1",
+        "fr": "Formez des binômes. Asseyez-vous face à votre partenaire.",
+        "en": "Form pairs and sit opposite your partner."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.2",
+        "fr": "Triez votre main et gardez-la cachée. Chaque binôme peut échanger une carte simultanément, en secret. La dernière personne à avoir mangé de l’avocat commence.",
+        "en": "Sort your hand and keep it hidden. Partners may swap one card simultaneously in secret. Whoever last ate avocado starts."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.0",
+        "fr": "Mélangez les 36 cartes. Distribuez 6 cartes à chacun. Disposez les 6 cartes restantes face cachée au centre.",
+        "en": "Shuffle all 36 cards. Deal 6 to each player. Lay the remaining 6 face down in the centre."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.1",
+        "fr": "Jouez individuellement. Les cartes du centre peuvent être révélées pendant un tour. ",
+        "en": "Play individually. Centre cards can be revealed during a turn."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.2",
+        "fr": "Triez votre main et gardez-la cachée. La dernière personne à avoir mangé de l’avocat commence.",
+        "en": "Sort your hand and keep it hidden. Whoever last ate avocado starts."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.0",
+        "fr": "Mélangez les 36 cartes. Distribuez 6 cartes à chacun. Le centre reste vide.",
+        "en": "Shuffle all 36 cards. Deal 6 to each player. Leave the centre empty."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.1",
+        "fr": "Formez des binômes. Asseyez-vous face à votre partenaire.",
+        "en": "Form pairs and sit opposite your partner."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.2",
+        "fr": "Triez votre main et gardez-la cachée. Chaque binôme peut échanger une carte simultanément, en secret. La dernière personne à avoir mangé de l’avocat commence.",
+        "en": "Sort your hand and keep it hidden. Partners may swap one card simultaneously in secret. Whoever last ate avocado starts."
+      }
+    ]
+  },
   "icon": "trio-icon.webp",
   "illustrations": [
     {

@@ -1,4 +1,51 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.0",
+        "fr": "Mélangez les couleurs, les personnages, les fuites et les monstres marins. Écartez les Butins et distribuez aussi une main cachée à Barbe Grise. Il joue entre vous en retournant sa carte du dessus ; sa Tigresse fuit. S’il gagne un pli, il entame le suivant.",
+        "en": "Shuffle the suits, characters, escapes and sea monsters. Remove the Loot cards and deal a third hand face down for Greybeard. He plays the top card between the two of you; his Tigress escapes. If he wins a trick, he leads the next one."
+      },
+      {
+        "players": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "at": "setup.0",
+        "fr": "Mélangez les quatre couleurs, les personnages, les fuites, les monstres marins et les deux Butins. Préparez la feuille des paris et des scores.",
+        "en": "Shuffle all four suits, characters, escapes, sea monsters and both Loot cards. Set out the bidding and score sheet."
+      },
+      {
+        "players": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "at": "setup.1",
+        "fr": "Distribuez une carte par main en manche 1, puis une de plus à chaque manche, jusqu’à dix.",
+        "en": "Deal one card per hand in round one and increase by one per round up to ten."
+      },
+      {
+        "players": [
+          8
+        ],
+        "at": "setup.1",
+        "fr": "Distribuez une à huit cartes en manches 1 à 8. Gardez huit cartes par main pour les manches 9 et 10.",
+        "en": "Deal one through eight cards in rounds one to eight. Deal eight again in rounds nine and ten."
+      }
+    ]
+  },
   "icon": "skull-king-icon.webp",
   "illustrations": [
     {

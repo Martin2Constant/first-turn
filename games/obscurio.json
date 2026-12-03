@@ -1,4 +1,102 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          2,
+          3
+        ],
+        "at": "turn.1",
+        "fr": "Après les indices, le Grimoire complète la sortie avec des illusions de la pioche jusqu’à avoir six portes, puis les mélange. Passez directement au choix des portes.",
+        "en": "After the clues, the Grimoire adds illusions from the deck to the exit until there are six doors, then shuffles them. Go straight to choosing doors."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "turn.2",
+        "fr": "Dès la première porte posée, lancez le sablier. Le magicien place son pion et son compagnon, ensemble ou séparément. Retirez deux cohésions si le magicien se trompe et une si le compagnon se trompe. Une bonne réponse suffit pour avancer.",
+        "en": "Start the timer when the first door is placed. The wizard places their own token and the companion together or separately. Lose two cohesion for an incorrect wizard token and one for an incorrect companion. One correct choice advances the group."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.2",
+        "fr": "Prenez 8 jetons de cohésion. Gardez-les ensemble dans la première zone.",
+        "en": "Take 8 cohesion tokens. Keep them together in the first area."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.2",
+        "fr": "Prenez 7 jetons de cohésion. Gardez-les ensemble dans la première zone.",
+        "en": "Take 7 cohesion tokens. Keep them together in the first area."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.2",
+        "fr": "Prenez 10 jetons de cohésion. Placez-en 5 dans la zone sombre et 5 dans la première zone.",
+        "en": "Take 10 cohesion tokens. Put 5 in the dark area and 5 in the first area."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.2",
+        "fr": "Prenez 12 jetons de cohésion. Placez-en 5 dans la zone sombre et 7 dans la première zone.",
+        "en": "Take 12 cohesion tokens. Put 5 in the dark area and 7 in the first area."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.2",
+        "fr": "Prenez 15 jetons de cohésion. Placez-en 7 dans la zone sombre et 8 dans la première zone.",
+        "en": "Take 15 cohesion tokens. Put 7 in the dark area and 8 in the first area."
+      },
+      {
+        "players": [
+          7
+        ],
+        "at": "setup.2",
+        "fr": "Prenez 18 jetons de cohésion. Placez-en 7 dans la zone sombre et 11 dans la première zone.",
+        "en": "Take 18 cohesion tokens. Put 7 in the dark area and 11 in the first area."
+      },
+      {
+        "players": [
+          8
+        ],
+        "at": "setup.2",
+        "fr": "Prenez 22 jetons de cohésion. Placez-en 7 dans la zone sombre et 15 dans la première zone.",
+        "en": "Take 22 cohesion tokens. Put 7 in the dark area and 15 in the first area."
+      },
+      {
+        "players": [
+          2,
+          3
+        ],
+        "at": "setup.1",
+        "fr": "Jouez sans traître. Laissez le porte-cartes vide, retirez les pièges violets et mettez les autres dans le sac.",
+        "en": "Play without a traitor. Leave the card holder empty, remove the purple traps and put the remaining traps in the bag."
+      },
+      {
+        "players": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "at": "setup.1",
+        "fr": "Distribuez en secret une carte Loyauté par magicien, dont une seule carte Traître. Le Grimoire remplit discrètement les huit cases du porte-cartes. Préparez le sac de pièges.",
+        "en": "Secretly deal one loyalty card to each wizard, including exactly one traitor. The Grimoire fills the eight card-holder slots in secret. Prepare the trap bag."
+      }
+    ]
+  },
   "icon": "obscurio-icon.webp",
   "illustrations": [
     {

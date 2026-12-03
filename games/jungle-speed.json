@@ -1,4 +1,54 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.0",
+        "fr": "Retirez les flèches de couleur. Préparez quatre réserves, une par main. Placez le totem au centre.",
+        "en": "Remove the coloured arrows. Make four draw piles, one per hand. Put the totem in the centre."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "flow",
+        "fr": "Jouez dans l’ordre droite A, droite B, gauche A, gauche B. Seules les mains en duel peuvent saisir le totem. Les deux mains d’une même personne ne s’affrontent pas.",
+        "en": "Play right hand A, right hand B, left hand A, left hand B. Only the hands involved in a duel may grab the totem. Your own hands never duel each other."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "end",
+        "fr": "Arrêtez dès que chacun a vidé une main ou qu’une personne a vidé les deux. Comptez les cartes restantes : le plus petit total gagne.",
+        "en": "Stop once each player has emptied one hand or one player has emptied both. Whoever has fewer cards left wins."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.0",
+        "fr": "Retirez les flèches de couleur. Placez le totem au centre et distribuez les cartes en trois réserves face cachée.",
+        "en": "Remove the coloured arrows. Put the totem in the centre and deal three face-down piles."
+      },
+      {
+        "players": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "at": "setup.0",
+        "fr": "Gardez les cartes Flèches de couleur dans le paquet. Placez le totem au centre et distribuez les cartes aussi équitablement que possible.",
+        "en": "Keep the coloured arrows in the deck. Place the totem in the centre and deal as evenly as possible."
+      }
+    ]
+  },
   "icon": "jungle-speed-icon.webp",
   "illustrations": [
     {

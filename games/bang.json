@@ -1,4 +1,94 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.0",
+        "fr": "Un adjoint, un renégat et un hors-la-loi, face visible. L’adjoint commence.",
+        "en": "One deputy, one renegade and one outlaw, face up. The deputy starts.",
+        "expansion": "dodge-city"
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.0",
+        "fr": "Un shérif, 2 hors-la-loi, un renégat. Distribuez au hasard. Seul le shérif se révèle.",
+        "en": "One sheriff, 2 outlaws, one renegade. Deal at random. Only the sheriff reveals their role."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.0",
+        "fr": "Un shérif, 2 hors-la-loi, un renégat. Distribuez au hasard. Seul le shérif se révèle.",
+        "en": "One sheriff, 2 outlaws, one renegade. Deal at random. Only the sheriff reveals their role.",
+        "expansion": "dodge-city"
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.0",
+        "fr": "Un shérif, 2 hors-la-loi, un renégat et 1 adjoint. Distribuez au hasard. Seul le shérif se révèle.",
+        "en": "One sheriff, 2 outlaws, one renegade and 1 deputy. Deal at random. Only the sheriff reveals their role."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.0",
+        "fr": "Un shérif, 2 hors-la-loi, un renégat et 1 adjoint. Distribuez au hasard. Seul le shérif se révèle.",
+        "en": "One sheriff, 2 outlaws, one renegade and 1 deputy. Deal at random. Only the sheriff reveals their role.",
+        "expansion": "dodge-city"
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.0",
+        "fr": "Un shérif, 3 hors-la-loi, un renégat et 1 adjoint. Distribuez au hasard. Seul le shérif se révèle.",
+        "en": "One sheriff, 3 outlaws, one renegade and 1 deputy. Deal at random. Only the sheriff reveals their role."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.0",
+        "fr": "Un shérif, 3 hors-la-loi, un renégat et 1 adjoint. Distribuez au hasard. Seul le shérif se révèle.",
+        "en": "One sheriff, 3 outlaws, one renegade and 1 deputy. Deal at random. Only the sheriff reveals their role.",
+        "expansion": "dodge-city"
+      },
+      {
+        "players": [
+          7
+        ],
+        "at": "setup.0",
+        "fr": "Un shérif, 3 hors-la-loi, un renégat et 2 adjoints. Distribuez au hasard. Seul le shérif se révèle.",
+        "en": "One sheriff, 3 outlaws, one renegade and 2 deputies. Deal at random. Only the sheriff reveals their role."
+      },
+      {
+        "players": [
+          7
+        ],
+        "at": "setup.0",
+        "fr": "Un shérif, 3 hors-la-loi, un renégat et 2 adjoints. Distribuez au hasard. Seul le shérif se révèle.",
+        "en": "One sheriff, 3 outlaws, one renegade and 2 deputies. Deal at random. Only the sheriff reveals their role.",
+        "expansion": "dodge-city"
+      },
+      {
+        "players": [
+          8
+        ],
+        "at": "setup.0",
+        "fr": "Un shérif, 3 hors-la-loi, deux renégats et 2 adjoints. Distribuez au hasard. Seul le shérif se révèle.",
+        "en": "One sheriff, 3 outlaws, two renegades and 2 deputies. Deal at random. Only the sheriff reveals their role.",
+        "expansion": "dodge-city"
+      }
+    ]
+  },
   "icon": "bang-icon.webp",
   "illustrations": [
     {

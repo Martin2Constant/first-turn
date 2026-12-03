@@ -1,4 +1,32 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          2
+        ],
+        "at": "flow",
+        "fr": "À chaque manche, révélez 4 créatures pour la chasse. Réservez-en une chacun dans le sens horaire, puis une dans l’ordre inverse. Enchaînez les phases d’actions et de résolution.",
+        "en": "Reveal 4 creatures for each hunt. Each player reserves one clockwise and another in reverse order. Continue with actions and resolution."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "flow",
+        "fr": "À chaque manche, révélez 6 créatures pour la chasse. Réservez-en une chacun dans le sens horaire, puis une dans l’ordre inverse. Enchaînez les phases d’actions et de résolution.",
+        "en": "Reveal 6 creatures for each hunt. Each player reserves one clockwise and another in reverse order. Continue with actions and resolution."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "flow",
+        "fr": "À chaque manche, révélez 8 créatures pour la chasse. Réservez-en une chacun dans le sens horaire, puis une dans l’ordre inverse. Enchaînez les phases d’actions et de résolution.",
+        "en": "Reveal 8 creatures for each hunt. Each player reserves one clockwise and another in reverse order. Continue with actions and resolution."
+      }
+    ]
+  },
   "icon": "the-vale-of-eternity-icon.webp",
   "illustrations": [
     {

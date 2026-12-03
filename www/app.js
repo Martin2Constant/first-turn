@@ -176,7 +176,8 @@ function guide(game) {
   app.innerHTML = `<a class="back" href="#">${icon('back')}${t.back}</a>
     <div class="guide-title">${game.icon ? gameIcon(game) : ''}<div class="genre" lang="${code}">${escapeText(g.type)}</div>
     <h1 tabindex="-1" lang="${code}">${title(game)}</h1>${gameMeta(game)}
-    <div><a class="cta" href="#/edit/${game.id}">${lang==='fr'?'Modifier cette fiche':'Edit this guide'}</a></div></div>
+    <div class="guide-actions"><a class="cta" href="#/table/${game.id}">${lang==='fr'?'À table · Lancer la partie':'At the table · Start game'} ${icon('arrow')}</a>
+    <a href="#/edit/${game.id}">${lang==='fr'?'Modifier cette fiche':'Edit this guide'}</a></div></div>
     ${code !== lang ? para(t.fallback) : ''}
     ${picker}
     <div class="guide-layout"><nav class="contents" aria-label="${t.menu}"><strong>${t.menu}</strong>
@@ -205,6 +206,11 @@ function render(rememberGame = false) {
   for (const b of document.querySelectorAll('[data-lang]')) b.setAttribute('aria-pressed', String(lang === b.dataset.lang));
   const editor = /^#\/(create|edit)(?:\/([a-z0-9-]+))?$/.exec(location.hash);
   if (editor) { renderEditor(editor[1],editor[2]); return; }
+  const table = /^#\/table\/([a-z0-9-]+)(?:\?(.*))?$/.exec(location.hash);
+  if (table) {
+    const game = games.find(item => item.id === table[1]);
+    if (game) { renderTable(game, new URLSearchParams(table[2])); return; }
+  }
   const game = games.find(g => '#' + g.id === location.hash);
   document.title = (game ? copy(game).name : labels().library) + ' · Premier Tour';
   if (game && rememberGame) {
@@ -231,7 +237,7 @@ syncMobileCatalog(snapshot => {
   globalThis.premierTourArtwork = snapshot.artwork;
   games.forEach(loadExpansions);
   if (document.getElementById('list')) {
-    if (games.some(game => '#' + game.id === location.hash)) render(true);
+    if (games.some(game => '#' + game.id === location.hash) || location.hash.startsWith('#/table/')) render(true);
     else listing();
   }
 });

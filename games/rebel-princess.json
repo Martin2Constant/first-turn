@@ -1,4 +1,60 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          3,
+          5
+        ],
+        "expansion": "rebel-princess-2",
+        "at": "setup.1",
+        "fr": "Écartez les cartes réservées aux équipes. Mélangez les nouvelles princesses et journées avec les anciennes. Donnez deux personnages à chacun et gardez-en un. Préparez cinq journées et suivez leurs échanges.",
+        "en": "Set aside team-only cards. Combine the old and new princesses and rounds. Deal two characters to each person and keep one. Prepare five rounds and follow their exchange instructions."
+      },
+      {
+        "players": [
+          4,
+          6
+        ],
+        "expansion": "rebel-princess-2",
+        "at": "setup.1",
+        "fr": "Formez des binômes en alternant les équipes autour de la table. Mélangez les nouvelles princesses et journées avec les anciennes. Donnez deux personnages à chacun et gardez-en un. Préparez cinq journées et suivez leurs échanges.",
+        "en": "Form pairs and alternate teams around the table. Combine the old and new princesses and rounds. Deal two characters to each person and keep one. Prepare five rounds and follow their exchange instructions."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.0",
+        "fr": "Retirez les 1, 11 et 12 dans chaque famille (2–10). Mélangez les 36 cartes et distribuez-en 12 par personne.",
+        "en": "Remove the 1s, 11s and 12s in each suit (2–10). Shuffle the 36 cards and deal 12 to each player."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.0",
+        "fr": "Retirez les 11 et 12 dans chaque famille (1–10). Mélangez les 40 cartes et distribuez-en 10 par personne.",
+        "en": "Remove the 11s and 12s in each suit (1–10). Shuffle the 40 cards and deal 10 to each player."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.0",
+        "fr": "Retirez les 11 et 12 dans chaque famille (1–10). Mélangez les 40 cartes et distribuez-en 8 par personne.",
+        "en": "Remove the 11s and 12s in each suit (1–10). Shuffle the 40 cards and deal 8 to each player."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.0",
+        "fr": "Gardez toutes les cartes dans chaque famille (1–12). Mélangez les 48 cartes et distribuez-en 8 par personne.",
+        "en": "Use all the cards in each suit (1–12). Shuffle the 48 cards and deal 8 to each player."
+      }
+    ]
+  },
     "icon": "rebel-princess-icon.webp",
     "illustrations": [
         {

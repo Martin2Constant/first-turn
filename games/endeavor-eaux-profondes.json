@@ -1,4 +1,90 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          1
+        ],
+        "at": "setup.0",
+        "fr": "Posez la fiche de mission côté coopératif. Pour L’Appel de l’océan, installez L’Étoile des Mers comme zone de départ. Empilez 4 cartes Revers au hasard, puis trois Objectifs bonus par-dessus, face cachée. Choisissez la difficulté avant de commencer.",
+        "en": "Use the cooperative side of the mission sheet. For Mission 1, start at The Sea Star. Stack 4 random setbacks face down, then put three random bonus goals on top. Choose a difficulty before starting."
+      },
+      {
+        "players": [
+          1
+        ],
+        "at": "flow",
+        "fr": "Jouez 7 manches. Au début de chacune, révélez une carte de la pile. Gardez les objectifs visibles et appliquez immédiatement chaque revers. Recrutez, gagnez puis récupérez vos disques et activez ensuite vos spécialistes.",
+        "en": "Play 7 rounds. Reveal one card from the stack at the start of each round. Keep goals visible and resolve setbacks immediately. Recruit, gain discs, recover discs and then activate specialists."
+      },
+      {
+        "players": [
+          1
+        ],
+        "at": "end",
+        "fr": "Après la manche 7, vérifiez les trois objectifs bonus, les trois objectifs de mission et l’objectif Impact pour votre effectif. Gagnez ensemble si vous en remplissez au moins 4 en débutant, 5 en intermédiaire, 6 en expert ou les 7 en légendaire.",
+        "en": "After round 7, check the three bonus goals, three mission goals and the impact target for your player count. Win with at least four goals on beginner, five on intermediate, six on expert or all seven on legendary."
+      }
+    ],
+    "choice": {
+      "fr": "Comment jouez-vous la mission ?",
+      "en": "How are you playing the mission?",
+      "players": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "options": [
+        {
+          "id": "competitive",
+          "fr": "En compétition",
+          "en": "Competitively",
+          "changes": []
+        },
+        {
+          "id": "cooperative",
+          "fr": "En coopération",
+          "en": "Cooperatively",
+          "changes": [
+            {
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "at": "setup.0",
+              "fr": "Posez la fiche de mission côté coopératif. Pour L’Appel de l’océan, installez L’Étoile des Mers comme zone de départ. Empilez 3 cartes Revers au hasard, puis trois Objectifs bonus par-dessus, face cachée. Choisissez la difficulté avant de commencer.",
+              "en": "Use the cooperative side of the mission sheet. For Mission 1, start at The Sea Star. Stack 3 random setbacks face down, then put three random bonus goals on top. Choose a difficulty before starting."
+            },
+            {
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "at": "flow",
+              "fr": "Jouez 6 manches. Au début de chacune, révélez une carte de la pile. Gardez les objectifs visibles et appliquez immédiatement chaque revers. Recrutez, gagnez puis récupérez vos disques et activez ensuite vos spécialistes.",
+              "en": "Play 6 rounds. Reveal one card from the stack at the start of each round. Keep goals visible and resolve setbacks immediately. Recruit, gain discs, recover discs and then activate specialists."
+            },
+            {
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "at": "end",
+              "fr": "Après la manche 6, vérifiez les trois objectifs bonus, les trois objectifs de mission et l’objectif Impact pour votre effectif. Gagnez ensemble si vous en remplissez au moins 4 en débutant, 5 en intermédiaire, 6 en expert ou les 7 en légendaire.",
+              "en": "After round 6, check the three bonus goals, three mission goals and the impact target for your player count. Win with at least four goals on beginner, five on intermediate, six on expert or all seven on legendary."
+            }
+          ]
+        }
+      ]
+    }
+  },
   "icon": "endeavor-eaux-profondes-icon.webp",
   "illustrations": [
     {

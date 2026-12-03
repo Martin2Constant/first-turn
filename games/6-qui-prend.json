@@ -1,4 +1,80 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.0",
+        "fr": "Prenez les cartes 1 à 24 incluses et étalez-les face visible pour le choix des mains.",
+        "en": "Lay out cards 1 through 24 face up to draft hands."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.0",
+        "fr": "Prenez les cartes 1 à 34 incluses et étalez-les face visible pour le choix des mains.",
+        "en": "Lay out cards 1 through 34 face up to draft hands."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.0",
+        "fr": "Prenez les cartes 1 à 44 incluses et étalez-les face visible pour le choix des mains.",
+        "en": "Lay out cards 1 through 44 face up to draft hands."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.0",
+        "fr": "Prenez les cartes 1 à 54 incluses et étalez-les face visible pour le choix des mains.",
+        "en": "Lay out cards 1 through 54 face up to draft hands."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.0",
+        "fr": "Prenez les cartes 1 à 64 incluses et étalez-les face visible pour le choix des mains.",
+        "en": "Lay out cards 1 through 64 face up to draft hands."
+      },
+      {
+        "players": [
+          7
+        ],
+        "at": "setup.0",
+        "fr": "Prenez les cartes 1 à 74 incluses et étalez-les face visible pour le choix des mains.",
+        "en": "Lay out cards 1 through 74 face up to draft hands."
+      },
+      {
+        "players": [
+          8
+        ],
+        "at": "setup.0",
+        "fr": "Prenez les cartes 1 à 84 incluses et étalez-les face visible pour le choix des mains.",
+        "en": "Lay out cards 1 through 84 face up to draft hands."
+      },
+      {
+        "players": [
+          9
+        ],
+        "at": "setup.0",
+        "fr": "Prenez les cartes 1 à 94 incluses et étalez-les face visible pour le choix des mains.",
+        "en": "Lay out cards 1 through 94 face up to draft hands."
+      },
+      {
+        "players": [
+          10
+        ],
+        "at": "setup.0",
+        "fr": "Prenez les cartes 1 à 104 incluses et étalez-les face visible pour le choix des mains.",
+        "en": "Lay out cards 1 through 104 face up to draft hands."
+      }
+    ]
+  },
   "icon": "6-qui-prend-icon.webp",
   "illustrations": [
     {

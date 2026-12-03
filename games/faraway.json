@@ -1,4 +1,56 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.1",
+        "fr": "Révélez 3 régions au centre. Prévoyez une rangée de huit cartes par joueur.",
+        "en": "Reveal 3 regions in the centre. Leave room for eight cards in front of each player."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.1",
+        "fr": "Révélez 4 régions au centre. Prévoyez une rangée de huit cartes par joueur.",
+        "en": "Reveal 4 regions in the centre. Leave room for eight cards in front of each player."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.1",
+        "fr": "Révélez 5 régions au centre. Prévoyez une rangée de huit cartes par joueur.",
+        "en": "Reveal 5 regions in the centre. Leave room for eight cards in front of each player."
+      },
+      {
+        "players": [
+          5
+        ],
+        "at": "setup.1",
+        "fr": "Révélez 6 régions au centre. Prévoyez une rangée de huit cartes par joueur.",
+        "en": "Reveal 6 regions in the centre. Leave room for eight cards in front of each player."
+      },
+      {
+        "players": [
+          6
+        ],
+        "at": "setup.1",
+        "fr": "Révélez 7 régions au centre. Prévoyez une rangée de huit cartes par joueur.",
+        "en": "Reveal 7 regions in the centre. Leave room for eight cards in front of each player."
+      },
+      {
+        "players": [
+          7
+        ],
+        "at": "setup.1",
+        "fr": "Révélez 8 régions au centre. Prévoyez une rangée de huit cartes par joueur.",
+        "en": "Reveal 8 regions in the centre. Leave room for eight cards in front of each player."
+      }
+    ]
+  },
   "icon": "faraway-icon.webp",
   "illustrations": [
     {

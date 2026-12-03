@@ -1,4 +1,40 @@
 {
+  "table": {
+    "changes": [
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.0",
+        "fr": "Placez chaque pion au milieu de son bord de départ. Utilisez des bords opposés.",
+        "en": "Place each pawn in the centre of its starting edge, on opposite sides."
+      },
+      {
+        "players": [
+          2
+        ],
+        "at": "setup.1",
+        "fr": "Distribuez 10 barrières à chaque joueur. Chacun vise le bord opposé à son départ.",
+        "en": "Give each player 10 fences. Each pawn aims for the edge opposite its start."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.0",
+        "fr": "Placez chaque pion au milieu de son bord de départ. Utilisez des bords différents.",
+        "en": "Place each pawn in the centre of its starting edge, on different sides."
+      },
+      {
+        "players": [
+          4
+        ],
+        "at": "setup.1",
+        "fr": "Distribuez 5 barrières à chaque joueur. Chacun vise le bord opposé à son départ.",
+        "en": "Give each player 5 fences. Each pawn aims for the edge opposite its start."
+      }
+    ]
+  },
   "icon": "quoridor-icon.webp",
   "illustrations": [
     {
