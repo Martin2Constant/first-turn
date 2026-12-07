@@ -33,13 +33,16 @@ function renderTable(game, params) {
   const table = game.table || {};
   const counts = playersWithExpansions(game, ownedHere);
   const factions = (table.factions || []).filter(f => !f.expansion || ownedHere.has(f.expansion));
-  const askCount = Boolean(factions.length || table.changes?.some(row => !row.expansion || ownedHere.has(row.expansion)));
+  const askCount = Boolean(factions.length || table.changes?.some(row => !row.expansion || ownedHere.has(row.expansion)) ||
+    (table.choice && !(Array.isArray(counts) && counts.length===1)));
   const cards = table.specialCards ? copy(game).specialRules.slice(1) : [];
-  const hasQuestions = askCount || cards.length > 0;
-  const count = Number(params.get('players'));
   const choice = table.choice;
+  const hasQuestions = askCount || cards.length > 0 || Boolean(choice);
+  const fixedCount = !askCount && Array.isArray(counts) && counts.length===1 ? counts[0] : 0;
+  const count = fixedCount || Number(params.get('players'));
   const askChoice = choice?.players.includes(count);
-  const option = askChoice ? choice.options.find(item=>item.id===params.get('option')) : null;
+  const options = (choice?.options || []).filter(item=>!item.expansion || ownedHere.has(item.expansion));
+  const option = askChoice ? options.find(item=>item.id===params.get('option') && (!item.players || item.players.includes(count))) : null;
   const chosen = new Set(params.getAll('faction'));
   const canDraft = Boolean(table.setupCardPacks?.some(id=>ownedHere.has(id)) && count>1);
   const draft = canDraft && params.get('method')==='draft';
@@ -63,7 +66,7 @@ function renderTable(game, params) {
       ? '<select required id="table-count" name="players"><option value="">'+tr('Choisir','Choose')+'</option>'+counts.map(n=>'<option '+(n===count?'selected':'')+'>'+n+'</option>').join('')+'</select>'
       : '<input required id="table-count" name="players" type="number" min="'+counts+'" value="'+(validCount?count:'')+'">';
     shell('<form class="table-form">'+(askCount?'<div><label for="table-count">'+countLabel+'</label>'+countField+'</div>':'')+
-      (choice?'<div id="table-choice"><label for="table-option">'+escapeText(choice[code]||choice.fr)+'</label><select id="table-option" name="option"><option value="">'+tr('Choisir','Choose')+'</option>'+choice.options.map(item=>'<option value="'+escapeText(item.id)+'" '+(option===item?'selected':'')+'>'+escapeText(item[code]||item.fr)+'</option>').join('')+'</select></div>':'')+
+      (choice?'<div id="table-choice"><label for="table-option">'+escapeText(choice[code]||choice.fr)+'</label><select id="table-option" name="option"><option value="">'+tr('Choisir','Choose')+'</option>'+options.map(item=>'<option value="'+escapeText(item.id)+'" '+(option===item?'selected':'')+'>'+escapeText(item[code]||item.fr)+'</option>').join('')+'</select></div>':'')+
       (table.setupCardPacks?.some(id=>ownedHere.has(id))?'<label id="method-label">'+tr('Comment installez-vous les factions ?','How are you setting up factions?')+'<select name="method"><option value="standard">'+tr('Ordre des lettres des plateaux','Board letter order')+'</option><option value="draft" '+(draft?'selected':'')+'>'+tr('Cartes Installation','Advanced setup cards')+'</option></select></label>':'')+
       (factions.length?'<fieldset id="table-factions"><legend>'+tr('Quelles factions jouez-vous ? Une par joueur.','Which factions are you playing? Choose one per player.')+'</legend>'+factions.map(f=>check('faction',f.id,(f[code]||f.fr)[0],chosen.has(f.id))).join('')+'</fieldset>':'')+
       (cards.length?'<fieldset><legend>'+escapeText(table.specialCards[code][0])+'</legend><p>'+tr('Pour une partie classique, laissez toutes les cases vides.','For a standard game, leave all boxes empty.')+'</p>'+cards.map(([name],i)=>check('card',String(i),name,params.getAll('card').includes(String(i)))).join('')+'</fieldset>':'')+
@@ -91,12 +94,18 @@ function renderTable(game, params) {
     }
     if (choice) {
       const update = () => {
-        const show = choice.players.includes(Number(form.elements.players.value));
+        const seats = fixedCount || Number(form.elements.players?.value);
+        const show = choice.players.includes(seats);
+        for (const [i,item] of options.entries()) {
+          const entry = form.elements.option.options[i+1];
+          entry.hidden = entry.disabled = Boolean(item.players && !item.players.includes(seats));
+          if (entry.disabled && entry.selected) form.elements.option.value = '';
+        }
         form.querySelector('#table-choice').hidden = !show;
         form.elements.option.disabled = !show;
         form.elements.option.required = show;
       };
-      form.elements.players.addEventListener('change',update);
+      form.elements.players?.addEventListener('change',update);
       update();
     }
     form.addEventListener('change', () => {
@@ -118,13 +127,14 @@ function renderTable(game, params) {
     return;
   }
   const rules = tableRules(game,code,ownedHere,count,option);
-  const list = rows => '<ol>'+rows.map(s=>'<li>'+escapeText(s)+'</li>').join('')+'</ol>';
+  const list = rows => '<ol>'+rows.map(s=>'<li>'+ruleStep(s)+'</li>').join('')+'</ol>';
   const section = (heading,html) => '<section><h2>'+escapeText(heading)+'</h2>'+html+'</section>';
   const labelsHere = labels().sections;
   const parts = [];
   const extras = (game.expansions||[]).filter(e=>ownedHere.has(e.id)).map(e=>(e[code]||e.fr).name);
   const settings = [askCount?count+' '+(count===1?labels().player:labels().players):'',option?.[code]||option?.fr, ...selected.map(f=>(f[code]||f.fr)[0]),...extras].filter(Boolean);
   if (settings.length) parts.push('<p>'+settings.map(escapeText).join(' · ')+'</p>');
+  if (option?.page) parts.push(scenarioLink(game,game.expansions.find(e=>e.id===option.expansion),code,option.page));
   if (hasQuestions) { const edit = new URLSearchParams(params); edit.delete('play'); parts.push('<a href="'+url+'?'+escapeText(edit.toString())+'">'+tr('Modifier les choix','Change choices')+'</a>'); }
   let setup = [...rules.setup];
   let factionHelp = '';

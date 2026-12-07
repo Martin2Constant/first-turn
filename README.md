@@ -32,6 +32,10 @@ Include new images in `www/art/` in the same pull request. Use your own artwork 
 
 For a turn step that only applies at certain player counts, use `table.turnPlayers` as in Jungle Speed. Root lists each faction’s standard setup position in `order`. Its bilingual `steps` can depend on setup method, player count or the presence of another faction. Advanced setup follows the order in which players pick their factions.
 
+For a scenario or mission, add an entry to `table.choice.options` with a stable ID, a label in each language and the setup, turn or victory instructions it changes. Sky Team shows how to offer a choice at a fixed player count. Bomb Busters shows how to change a mission’s deal by player count. Set an option’s `players` or `expansion` to limit when it appears.
+
+For an official printable pack, add the publisher’s French and English PDF links under its expansion ID in `table.choice.downloads`. Set each mission’s `page` to the page containing its sheet. Players can open the PDF from the guide before enabling the pack, or jump to the relevant page from their selected mission.
+
 ## Check your contribution
 
 Run these commands from the repository root with Node.js 22 or later.

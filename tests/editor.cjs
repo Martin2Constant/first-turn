@@ -12,6 +12,94 @@ async function library(t, platform) {
   await page.route('https://library.test/', route => route.fulfill({path:resolve('dist/premier-tour.html'),contentType:'text/html'}));
   return page;
 }
+test('Mission setup follows the selected flight, expansion, language and crew size', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/#/table/sky-team');
+  const mission = page.locator('#table-option');
+  assert.equal(await mission.locator('option').count(), 22);
+  assert.equal(await page.locator('#table-count').count(), 0);
+  await mission.selectOption('prg-y');
+  await page.getByRole('button', {name:'Afficher l’aide de partie'}).click();
+  await page.getByRole('link', {name:'Modifier les choix'}).waitFor();
+  assert.match(await page.locator('.table-view').innerText(), /différence entre les deux dés plus 1/);
+  await page.goto('https://library.test/#/table/sky-team?option=ter-k&play=1');
+  await page.locator('.table-form').waitFor();
+  await page.goto('https://library.test/#/table/bomb-busters');
+  await page.locator('#table-count').selectOption('3');
+  await mission.selectOption('mission-34');
+  await page.locator('#table-count').selectOption('2');
+  assert.equal(await mission.inputValue(), '');
+  assert.equal(await mission.locator('[value="mission-65"]').isDisabled(), true);
+  await mission.selectOption('mission-10');
+  await page.getByRole('button', {name:'Afficher l’aide de partie'}).click();
+  await page.getByRole('link', {name:'Modifier les choix'}).waitFor();
+  assert.match(await page.locator('.table-view').innerText(), /12 minutes/);
+  assert.doesNotMatch(await page.locator('.table-view').innerText(), /15 minutes/);
+});
+
+test('Sky Team resolves traffic at round start before crew actions', async t => {
+  const page = await library(t);
+  const roundStart = page.locator('.table-view section:has(ol) > p').first();
+  await page.goto('https://library.test/#/table/sky-team?option=osl-g&play=1');
+  assert.match(await roundStart.innerText(), /dé noir de trafic deux fois en case 1 .*une fois en case 4/);
+  assert.match(await roundStart.innerText(), /de la case 3 à la case 5.*en case 5, sans lancer/);
+  await page.locator('[data-lang="en"]').click();
+  assert.match(await roundStart.innerText(), /black traffic die twice on space 1 .*once on space 4/);
+  assert.match(await roundStart.innerText(), /from space 3 to space 5.*on space 5 with no traffic roll/);
+  await page.goto('https://library.test/#/table/sky-team?option=prg-y&play=1');
+  assert.match(await roundStart.innerText(), /once on space 4 and once on space 6\. Make no traffic roll on the starting space/);
+  await page.goto('https://library.test/#/table/sky-team?option=yul-g&play=1');
+  assert.match(await roundStart.innerText(), /leave the black traffic die in the box/);
+});
+
+test('Sky Team explains collisions and applies the selected approach’s landing checks', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/#sky-team');
+  const diagram = page.locator('figure').filter({hasText:'Un jeton Avion est en case 4'});
+  await diagram.locator('img').evaluate(img => img.decode());
+  await page.getByLabel(/J’ai l’extension.*Turbulences/).check();
+  const aid = page.locator('.table-view');
+  await page.goto('https://library.test/#/table/sky-team?option=yul-g&play=1');
+  assert.match(await aid.innerText(), /les cases 3 et 4 doivent donc être libres/);
+  assert.match(await aid.innerText(), /un voyant de train ou de volet reste éteint/);
+  await page.goto('https://library.test/#/table/sky-team?option=waw-y&play=1');
+  assert.match(await aid.innerText(), /train bloqué en position rentrée/);
+  assert.doesNotMatch(await aid.innerText(), /un voyant de train ou de volet reste éteint/);
+  await page.locator('[data-lang="en"]').click();
+  await page.goto('https://library.test/#/table/sky-team?option=ter-k&play=1');
+  assert.match(await aid.innerText(), /you collide and immediately lose/);
+  assert.match(await aid.innerText(), /if the axis is missing its blue or orange die/);
+  assert.doesNotMatch(await aid.innerText(), /either the axis or the engines are missing/);
+});
+
+test('Sky Team opens the official sheet for the chosen language and flight', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/#sky-team');
+  assert.match(await page.getByRole('link',{name:'Ouvrir Imprimer & jouer (PDF)'}).getAttribute('href'),/Print&Play_FR\.pdf$/);
+  await page.getByLabel('Inclure Imprimer & jouer').check();
+  await page.getByLabel('Inclure Prêt à jouer').check();
+  await page.getByRole('link',{name:/Préparer ma partie/}).click();
+  const mission = page.locator('#table-option');
+  assert.equal(await mission.locator('option').count(), 40);
+  await mission.selectOption('p-dus-k');
+  await page.getByRole('button',{name:'Afficher l’aide de partie'}).click();
+  await page.getByRole('link',{name:'Modifier les choix'}).waitFor();
+  const aid = page.locator('.table-view');
+  assert.match(await aid.innerText(), /octobre 2023/);
+  assert.match(await aid.innerText(), /60 secondes/);
+  assert.match(await aid.getByRole('link',{name:/Ouvrir Imprimer/}).getAttribute('href'),/Print&Play_FR\.pdf#page=12$/);
+  await page.locator('[data-lang="en"]').click();
+  assert.match(await aid.getByRole('link',{name:/Open Print/}).getAttribute('href'),/Print&Play_EN\.pdf#page=12$/);
+  await page.goto('https://library.test/#/table/sky-team?option=ready-prg-r&play=1');
+  assert.match(await aid.innerText(), /green track at the clouds.*red\/black altitude/);
+  assert.match(await aid.innerText(), /extra traffic on spaces 1 and 2/);
+  assert.equal(await aid.locator('ul li').count(), 6);
+  assert.match(await aid.getByRole('link',{name:/Open Ready/}).getAttribute('href'),/ReadyToPlay_EN\.pdf#page=2$/);
+  await page.goto('https://library.test/#/table/sky-team?option=p-blq-g&play=1');
+  assert.equal(await aid.locator('ul li').count(), 0);
+  assert.match(await aid.innerText(), /Fuel leak/);
+});
+
 test('Export preserves each guide and submission requires confirmation', async t => {
   const page = await library(t);
   await page.addInitScript(() => {
@@ -142,12 +230,14 @@ test('Every published guide and game aid renders in both languages with the supp
           guide(game);
           const label = [game.id,lang,...selection].join('/');
           if (!selection.length) await Promise.all([...app.querySelectorAll('img')].map(img=>img.decode()));
+          const sources = new Set([...selection,...Object.keys(game.table?.choice?.downloads || {})]);
           if (app.querySelectorAll('.rules section').length < 6 ||
-              app.querySelectorAll('.source').length !== selection.length+1) throw Error(label);
+              app.querySelectorAll('.source').length !== sources.size+1) throw Error(label);
           const counts = playersWithExpansions(game,active);
           const table = game.table || {};
           for (const n of Array.isArray(counts) ? counts : [counts,counts+1,counts+2,12]) {
-            const choices = table.choice?.players.includes(n) ? table.choice.options : [null];
+            const choices = table.choice?.players.includes(n) ? table.choice.options.filter(o=>
+              (!o.players || o.players.includes(n)) && (!o.expansion || active.has(o.expansion))) : [null];
             for (const choice of choices) {
               const params = new URLSearchParams({play:'1',players:String(n)});
               if (choice) params.set('option',choice.id);

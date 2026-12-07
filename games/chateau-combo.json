@@ -1,0 +1,123 @@
+{
+  "minutes": 25,
+  "complexity": 1,
+  "players": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "publisher": "Catch Up Games",
+  "source": "https://catchupgames.com/nos-jeux/chateau-combo/",
+  "expansions": [
+    {
+      "id": "au-cachot",
+      "source": "https://ammd.ch/pdfregles/chateaucomboaucachot.pdf",
+      "fr": {
+        "name": "Au cachot !",
+        "setup": [
+          "Mélangez les six nouvelles cartes de chaque lieu dans sa pioche avant de révéler les offres."
+        ],
+        "turn": [
+          "Quand vous recrutez un personnage à cadenas, posez une clé de la réserve dessus. Une fois par tour, dépensez la clé de l’un de vos cadenas pour résoudre son effet. Faites-le avant l’étape de la clé, entre cette étape et l’achat, ou après avoir rempli les lieux, même au tour de son acquisition."
+        ],
+        "scoring": "Avant de compter les points, ajoutez les clés encore posées sur vos cadenas à votre réserve personnelle."
+      },
+      "en": {
+        "name": "Out of the Oubliette",
+        "setup": [
+          "Shuffle six new cards into each location’s deck before dealing the displays."
+        ],
+        "turn": [
+          "On recruiting a padlock, put a supply key on it. Once on your turn, spend the key on one of your padlocks to use its effect. Do this before the key step, between that step and buying, or after refilling the displays, including on the turn you acquire it."
+        ],
+        "scoring": "Before scoring, collect the keys still on your padlocks."
+      }
+    }
+  ],
+  "illustrations": [
+    {
+      "at": "turn.1",
+      "file": "chateau-combo-placement.svg",
+      "fr": "Avec deux cartes côte à côte, les cases en pointillé touchent le tableau par un côté. La case barrée ne le touche que par un coin.",
+      "en": "With two cards side by side, the dashed spaces share an edge with the tableau. The crossed space touches only a corner."
+    }
+  ],
+  "icon": "chateau-combo-icon.svg",
+  "fr": {
+    "name": "Château Combo",
+    "type": "Tableau de cartes",
+    "pitch": "Neuf recrues, neuf places. Un personnage bon marché peut faire la fortune de son voisin.",
+    "goal": "Construisez un carré de neuf personnages. Au moment du recrutement, le personnage peut vous donner des ressources. À la fin, son parchemin rapporte des points selon le tableau terminé. Choisissez donc à la fois qui recruter et où garder une place libre.",
+    "setup": [
+      "Formez deux pioches distinctes. Révélez trois cartes Château en haut et trois cartes Village en dessous. Le Messager commence au Village.",
+      "Chacun prend 15 or et 2 clés. Choisissez au hasard la première personne."
+    ],
+    "flow": "Jouez dans le sens horaire. Chacun prend exactement une carte à chacun de ses neuf tours.",
+    "turn": [
+      "Vous pouvez dépenser une seule clé pour déplacer le Messager vers l’autre lieu OU défausser et remplacer les trois cartes du lieu où il se trouve.",
+      "Prenez une carte du lieu du Messager. Payez son prix après vos réductions, au minimum zéro. La première carte se place librement. Chaque suivante doit toucher un côté de votre tableau, rester dans un carré de 3 × 3 et ne plus bouger. Vous pouvez aussi prendre la carte gratuitement face cachée et recevoir 6 or et 2 clés.",
+      "Appliquez l’effet de la recrue visible en la comptant elle-même. Une réduction ne sert qu’aux prochains achats. Une carte face cachée occupe sa case et perd son texte, ses blasons et son score.",
+      "Suivez la flèche du Messager sur la nouvelle carte visible. Sans flèche il reste en place. Complétez les offres à trois cartes par lieu."
+    ],
+    "end": "Quand chacun a neuf cartes, répartissez votre or entre vos bourses en respectant leur capacité. Comptez chaque parchemin visible, puis un point par clé. L’or libre ne rapporte aucun point. Le meilleur total gagne. En cas d’égalité, comparez uniquement l’or resté hors des bourses, puis partagez la victoire.",
+    "faq": [
+      [
+        "Quand décide-t-on où est le haut du carré ?",
+        "Au fil des poses. Trois cartes alignées fixent la largeur ou la hauteur. Avant cela, le tableau peut encore s’étendre dans plusieurs directions."
+      ],
+      [
+        "Que faire si une pioche est vide ?",
+        "Mélangez sa défausse. Si vous ne pouvez toujours pas remplir la ligne, retirez ce lieu et laissez le Messager sur l’autre. Une clé peut encore renouveler son offre."
+      ],
+      [
+        "Peut-on utiliser l’or d’une bourse pour acheter une carte ?",
+        "Non. L’or déjà placé sur une bourse y reste pour le décompte. Si un effet remplit une bourse pendant la partie, prenez cet or dans la réserve générale."
+      ]
+    ],
+    "reference": [
+      [
+        "Exemple de décompte",
+        "Une carte rapporte 3 points par blason indiqué dans sa ligne. Si vous en comptez deux dans cette ligne à la fin, elle vaut 6 points. Les mêmes blasons peuvent satisfaire un autre parchemin."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Castle Combo",
+    "type": "Tableau building",
+    "pitch": "Nine recruits and nine spaces. A cheap character can make its neighbour much more valuable.",
+    "goal": "Build a square of nine characters. A recruit can earn resources immediately, but its scroll scores against the finished tableau. Decide whom to recruit and where to leave space for the next card.",
+    "setup": [
+      "Shuffle the Castle and Village separately. Reveal three Castle cards above three Village cards. Start the Messenger at the Village.",
+      "Give each player 15 gold and 2 keys. Pick a random starting player."
+    ],
+    "flow": "Go clockwise. Each player takes exactly one card on each of their nine turns.",
+    "turn": [
+      "You may spend one key to move the Messenger to the other location OR discard and replace all three cards at its current location.",
+      "Take one card from the Messenger’s location. Pay its price after discounts, to a minimum of zero. Place the first card freely. Each later card must share an edge with your tableau and fit within a 3 × 3 square. Cards stay put. You may instead take the card face down for free and gain 6 gold and 2 keys.",
+      "Resolve the face-up recruit’s effect, counting the recruit itself. A discount applies from your next purchase. A face-down card occupies its space and has no text, shields or score.",
+      "Follow the Messenger arrow on the new face-up card. Without an arrow it stays put. Refill each display to three cards."
+    ],
+    "end": "Once everyone has nine cards, allocate gold to your purses up to their capacities. Score each visible scroll, then one point per key. Loose gold scores nothing. Highest total wins. Break ties with gold left outside purses, then share the win.",
+    "faq": [
+      [
+        "When is the top of my square fixed?",
+        "As you place cards. Three cards across or down fix that dimension. Until then, you can still extend the tableau in several directions."
+      ],
+      [
+        "What if a deck runs out?",
+        "Shuffle its discard pile. If the row still cannot be filled, remove that location and keep the Messenger at the other. A key can still refresh that display."
+      ],
+      [
+        "Can I spend gold already on a purse?",
+        "No. Gold placed on a purse stays there for scoring. When an effect fills a purse during play, take that gold from the shared supply."
+      ]
+    ],
+    "reference": [
+      [
+        "Scoring example",
+        "A card scores 3 per matching shield in its row. Two matching shields there at game end score 6 points. The same shields may count again for another scroll."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,3685 @@
+{
+  "players": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "minutes": 30,
+  "complexity": 2,
+  "publisher": "Cocktail Games",
+  "source": "https://www.cocktailgames.com/jeu/bomb-busters/",
+  "expansions": [
+    {
+      "id": "kit-pro",
+      "source": "https://www.cocktailgames.com/wp-content/uploads/2026/08/Bombbusters_kit_pro_regles_0326_BD.pdf",
+      "fr": {
+        "name": "Le Kit Pro",
+        "setup": [
+          "Avec les tuiles acryliques, chaque support devient une rangée de tuiles debout. Gardez chaque rangée triée séparément. Pour les 66 missions proposées ici, préparez les couleurs indiquées et rangez les deux étoiles."
+        ]
+      },
+      "en": {
+        "name": "Pro Kit",
+        "setup": [
+          "With acrylic tiles, make a separate standing row for each stand and sort each row independently. For the 66 missions listed here, use the colours specified and leave both stars in the box."
+        ]
+      }
+    }
+  ],
+  "illustrations": [
+    {
+      "at": "turn.1",
+      "file": "bomb-busters-pair.svg",
+      "fr": "Vous avez un 4. Vous désignez le fil caché d’un coéquipier et annoncez « 4 ». Si c’est bien un 4, sortez les deux tuiles en conservant leurs places.",
+      "en": "You hold a 4. Point at a teammate’s hidden tile and call “4”. If correct, reveal both tiles in their original positions."
+    }
+  ],
+  "table": {
+    "choice": {
+      "players": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "fr": "Quelle mission de la boîte jouez-vous ?",
+      "en": "Which mission from the box are you playing?",
+      "options": [
+        {
+          "id": "mission-1",
+          "fr": "Mission 1",
+          "en": "Mission 1",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "24 bleus (quatre de chaque valeur de 1 à 6). Jaunes : 0. Rouges : 0.",
+              "en": "24 blues (four each from 1 to 6). Yellow: 0. Red: 0."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Gardez les quatre exemplaires de chaque valeur de 1 à 6. Pas d’équipement commun.",
+              "en": "Keep all four copies of 1–6. No shared equipment."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "En duo, annoncez un numéro présent dans votre main et pointez une tuile adverse. En solo, vous devez posséder tous les exemplaires restants du numéro (deux ou quatre).",
+              "en": "For a dual cut, call a number you hold and point to a teammate’s tile. For a solo cut you must hold all remaining copies of the number, either two or four."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz tous les supports en associant les 24 bleus avant la tête de mort.",
+              "en": "Pair all 24 blue tiles before the dial reaches the skull."
+            },
+            {
+              "at": "turn.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Pointez une tuile d’un autre joueur et annoncez une valeur présente dans votre propre main. Sur un succès, sortez les deux aux mêmes emplacements. Sur un échec, avancez le cadran et placez le vrai indice devant la tuile visée.",
+              "en": "Point to a teammate’s tile and call a value you hold. On a match reveal both in place. On a miss advance the dial and mark the target’s true value."
+            },
+            {
+              "at": "turn.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Pour une coupe solo, vous devez détenir tous les exemplaires restants de cette valeur : deux ou quatre. Vos deux supports éventuels forment une seule main.",
+              "en": "To solo cut, hold every remaining copy of that value: two or four. Your two stands, if you have two, are one hand."
+            },
+            {
+              "at": "turn.3",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Validez un numéro lorsque ses quatre bleus sont sortis. Chaque personnage peut utiliser une fois son Double Détector sur deux tuiles d’un même support pour chercher un numéro bleu. Il n’y a aucun équipement commun.",
+              "en": "Mark a number validated when all four blues are out. Each character can use their Double Detector once to look for one blue number among two tiles on one stand. There is no shared equipment."
+            }
+          ]
+        },
+        {
+          "id": "mission-2",
+          "fr": "Mission 2",
+          "en": "Mission 2",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "32 bleus (quatre de chaque valeur de 1 à 8). Jaunes : 2. Rouges : 0.",
+              "en": "32 blues (four each from 1 to 8). Yellow: 2. Red: 0."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Choisissez les deux jaunes parmi 1,1 à 7,1. Laissez les équipements communs dans la boîte.",
+              "en": "Draw the two yellows from 1.1–7.1. Leave shared equipment in the box."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Annoncez « jaune » pour associer les deux jaunes, quelle que soit leur position de tri. Aucun indice jaune au départ.",
+              "en": "Call “yellow” to match the two yellows regardless of sorting position. No yellow starting clue."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les supports, y compris la paire jaune, avant la tête de mort.",
+              "en": "Clear the stands, including the yellow pair, before the skull."
+            },
+            {
+              "at": "turn.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Pointez une tuile d’un autre joueur et annoncez une valeur présente dans votre propre main. Sur un succès, sortez les deux aux mêmes emplacements. Sur un échec, avancez le cadran et placez le vrai indice devant la tuile visée.",
+              "en": "Point to a teammate’s tile and call a value you hold. On a match reveal both in place. On a miss advance the dial and mark the target’s true value."
+            },
+            {
+              "at": "turn.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Pour une coupe solo, vous devez détenir tous les exemplaires restants de cette valeur : deux ou quatre. Vos deux supports éventuels forment une seule main.",
+              "en": "To solo cut, hold every remaining copy of that value: two or four. Your two stands, if you have two, are one hand."
+            },
+            {
+              "at": "turn.3",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Validez un numéro lorsque ses quatre bleus sont sortis. Chaque personnage peut utiliser une fois son Double Détector sur deux tuiles d’un même support pour chercher un numéro bleu. Il n’y a aucun équipement commun.",
+              "en": "Mark a number validated when all four blues are out. Each character can use their Double Detector once to look for one blue number among two tiles on one stand. There is no shared equipment."
+            }
+          ]
+        },
+        {
+          "id": "mission-3",
+          "fr": "Mission 3",
+          "en": "Mission 3",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "40 bleus (quatre de chaque valeur de 1 à 10). Jaunes : 0. Rouges : 1.",
+              "en": "40 blues (four each from 1 to 10). Yellow: 0. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Choisissez le rouge parmi 1,5 à 9,5. Tirez un équipement par joueur, en remplaçant Talkies-walkies (2) et Étiquette = (12).",
+              "en": "Draw the red from 1.5–9.5. Draw one equipment per player, replacing Walkie-Talkies (2) and Equals Label (12)."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Les équipements se débloquent dès que deux bleus de leur numéro sont coupés. Pointez un rouge en duo et la partie est perdue. Ne révélez vos rouges qu’une fois seuls dans votre main.",
+              "en": "An equipment unlocks once two blues of its number have been cut. Pointing at a red in an ordinary dual cut loses. Reveal your reds only once they are all that you hold."
+            }
+          ]
+        },
+        {
+          "id": "mission-4",
+          "fr": "Mission 4",
+          "en": "Mission 4",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 1."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Montrez les positions de toutes les tuiles de couleur avant le mélange.",
+              "en": "Mark all coloured positions before shuffling."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Associez les jaunes par paires. Les rouges restent cachés jusqu’à ce que leur propriétaire n’ait plus que des rouges.",
+              "en": "Match yellows in pairs. Reds stay hidden until their owner holds only reds."
+            }
+          ]
+        },
+        {
+          "id": "mission-5",
+          "fr": "Mission 5",
+          "en": "Mission 5",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2 parmi 3 positions possibles. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2 of 3 possible positions. Red: 2."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2 parmi 3 positions possibles. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2 of 3 possible positions. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Marquez les trois emplacements jaunes possibles avec « ? ». Écartez le jaune surnuméraire sans le regarder.",
+              "en": "Mark all three possible yellow positions with question marks. Set aside the extra yellow unseen."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Il n’y a que deux jaunes à associer. Une des trois positions jaunes indiquées est absente.",
+              "en": "Match just two yellows. One of the three marked yellow positions is absent."
+            }
+          ]
+        },
+        {
+          "id": "mission-6",
+          "fr": "Mission 6",
+          "en": "Mission 6",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 2."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Marquez les quatre jaunes certains avant la distribution.",
+              "en": "Mark all four known yellows before dealing."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Quatre jaunes forment une même famille. Une paire en main ne suffit à une coupe solo que si les deux autres jaunes sont déjà sortis.",
+              "en": "All four yellows form one family. Holding two permits a solo cut only after the other two have gone."
+            }
+          ]
+        },
+        {
+          "id": "mission-7",
+          "fr": "Mission 7",
+          "en": "Mission 7",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 1 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 1 of 3 possible positions."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 1 parmi 2 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 1 of 2 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Marquez les rouges candidats avec « ? » et mélangez uniquement le rouge retenu, sans en regarder la valeur.",
+              "en": "Mark candidate red positions with question marks. Mix in just the selected red without seeing it."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Il y a un seul rouge réel. Les marqueurs signalent des possibilités et ne dispensent pas d’identifier les bleus avant de les pointer.",
+              "en": "Only one red is in play. The markers are possibilities, so still deduce the blue tiles before pointing."
+            }
+          ]
+        },
+        {
+          "id": "mission-8",
+          "fr": "Mission 8",
+          "en": "Mission 8",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 1 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 1 of 3 possible positions."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2 parmi 3 positions possibles. Rouges : 1 parmi 2 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2 of 3 possible positions. Red: 1 of 2 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Installez séparément les marqueurs de positions possibles de chaque couleur. Gardez les candidats écartés secrets.",
+              "en": "Mark possible positions separately by colour. Keep rejected candidates secret."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Combinez les règles de coupe, les équipements débloqués et la révélation des rouges. Réussir cet examen ouvre la boîte 9–19.",
+              "en": "Combine matching cuts, unlocked equipment and revealing reds. Success unlocks box 9–19."
+            }
+          ]
+        },
+        {
+          "id": "mission-9",
+          "fr": "Mission 9",
+          "en": "Mission 9",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 2."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Alignez trois cartes Numéro aléatoires. Posez la Séquence face A au début de la ligne.",
+              "en": "Lay out three random number cards and put sequence side A at the start."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Coupez une paire du premier numéro pour libérer le deuxième, puis une paire du deuxième pour libérer le troisième. Les valeurs hors séquence sont libres.",
+              "en": "Cut a pair of the first number to unlock the second, and a pair of the second to unlock the third. Unlisted numbers are unrestricted."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les supports en débloquant les trois valeurs dans l’ordre. Une paire suffit à chaque déblocage.",
+              "en": "Empty the stands while unlocking the three values in order. Each unlock needs one pair."
+            }
+          ]
+        },
+        {
+          "id": "mission-10",
+          "fr": "Mission 10",
+          "en": "Mission 10",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2
+              ],
+              "fr": "Préparez un minuteur de 12 minutes et remplacez l’équipement 11.",
+              "en": "Prepare a 12-minute timer and replace equipment 11."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                3
+              ],
+              "fr": "Préparez un minuteur de 15 minutes et remplacez l’équipement 11.",
+              "en": "Prepare a 15-minute timer and replace equipment 11."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                4
+              ],
+              "fr": "Préparez un minuteur de 15 minutes et remplacez l’équipement 11.",
+              "en": "Prepare a 15-minute timer and replace equipment 11."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                5
+              ],
+              "fr": "Préparez un minuteur de 15 minutes et remplacez l’équipement 11.",
+              "en": "Prepare a 15-minute timer and replace equipment 11."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Lancez le minuteur après l’installation. Après chaque tour, la première personne qui annonce sa coupe joue. Deux tours consécutifs sont interdits sauf à deux ou si cette personne est seule à pouvoir encore jouer.",
+              "en": "Start after setup. After a turn finishes, whoever calls the next cut first plays. No consecutive turns except with two players or with just one active player left."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz tous les supports avant la sonnerie. Une tête de mort ou une coupe sur un rouge fait aussi perdre.",
+              "en": "Empty all stands before time expires. The skull or a cut on red also loses."
+            }
+          ]
+        },
+        {
+          "id": "mission-11",
+          "fr": "Mission 11",
+          "en": "Mission 11",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 0.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 0."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2. Rouges : 0.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2. Red: 0."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2
+              ],
+              "fr": "Retournez une carte Numéro. Remplacez un équipement de cette valeur. Le capitaine ne pose aucun indice initial.",
+              "en": "Reveal one number card. Replace equipment of that value. The captain gives no starting clue."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Les quatre bleus de ce numéro se comportent comme des rouges. Toute coupe de cette valeur fait perdre. Révélez-les seulement quand il ne reste qu’eux en main.",
+              "en": "Treat all four blues of that number as reds. Cutting that value loses. Reveal them only when your hand contains nothing else."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les supports, en révélant les bleus du numéro interdit comme des rouges en fin de main.",
+              "en": "Empty the stands, revealing blues of the forbidden number like reds at the end of each hand."
+            },
+            {
+              "at": "setup.2",
+              "fr": "Retournez une carte Numéro. Remplacez un équipement de cette valeur.",
+              "en": "Reveal one number card. Replace equipment of that value.",
+              "players": [
+                3,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mission-12",
+          "fr": "Mission 12",
+          "en": "Mission 12",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 2."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Ajoutez un Numéro visible sur chaque équipement en laissant sa propre valeur lisible.",
+              "en": "Put a visible number card on each equipment with its own number still visible."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Chaque équipement exige deux conditions : une paire du numéro ajouté pour enlever la carte et une paire de sa valeur imprimée pour l’activer.",
+              "en": "Each equipment needs both pairs: one of its extra number to remove the covering card and one of its own printed value to activate it."
+            }
+          ]
+        },
+        {
+          "id": "mission-13",
+          "fr": "Mission 13",
+          "en": "Mission 13",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Distribuez trois rouges séparément dès le capitaine, un par personne à la ronde. À deux, le capitaine en reçoit deux, un par support. Tirez les indices bleus au hasard : devant le bon fil, ou à côté si absent. À deux, aucun indice du capitaine.",
+              "en": "Deal the three reds separately clockwise from the captain. At two the captain gets two, one per stand. Draw random blue clues: mark a matching tile or show the clue beside the hand if absent. No captain clue at two."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Action spéciale : désignez ensemble les trois rouges en une seule tentative. Une erreur fait perdre. Si votre main ne contient plus que du rouge, cette action est obligatoire à la place de la révélation habituelle. À quatre ou cinq, même une personne sans fil peut la tenter.",
+              "en": "As one action identify all three reds at once. A mistake loses. With only reds you must attempt this instead of revealing them. At four or five players even someone without a wire may attempt it."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les supports et réussissez l’identification simultanée des trois rouges. La révélation individuelle des rouges est remplacée dans cette mission.",
+              "en": "Empty the stands and correctly identify all three reds together. This replaces ordinary individual red reveals."
+            },
+            {
+              "at": "turn.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Les solos ordinaires concernent les bleus. Avec uniquement des rouges, tentez l’action spéciale sur les trois rouges.",
+              "en": "Ordinary solo cuts apply to blues. If you hold only reds, perform the special action on all three reds."
+            }
+          ]
+        },
+        {
+          "id": "mission-14",
+          "fr": "Mission 14",
+          "en": "Mission 14",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2 parmi 3 positions possibles. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2 of 3 possible positions. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Distribuez secrètement les personnages au hasard, puis révélez-les. La personne avec le capitaine est la recrue.",
+              "en": "Randomly deal characters face down and reveal them. The person dealt the captain is the rookie."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "La recrue fait perdre l’équipe dès que sa coupe en duo échoue. Elle ne peut pas utiliser le Stabilisator (9).",
+              "en": "A failed dual cut by the rookie loses immediately. They cannot use Stabilizer (9)."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les supports sans une seule erreur de coupe en duo de la recrue.",
+              "en": "Empty the stands without the rookie missing a single dual cut."
+            }
+          ]
+        },
+        {
+          "id": "mission-15",
+          "fr": "Mission 15",
+          "en": "Mission 15",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 1 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 1 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Placez les équipements face cachée. Mélangez les douze cartes Numéro et révélez la première.",
+              "en": "Deal the equipment face down. Shuffle the twelve number cards and reveal the first."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Terminer les quatre fils du numéro visible débloque un équipement, utilisable immédiatement quelle que soit sa valeur. Révélez le prochain numéro ; sautez sans récompense ceux déjà terminés.",
+              "en": "Completing all four of the visible number unlocks an equipment for immediate use regardless of its value. Reveal the next number, skipping previously completed ones without reward."
+            }
+          ]
+        },
+        {
+          "id": "mission-16",
+          "fr": "Mission 16",
+          "en": "Mission 16",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 2."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2 parmi 3 positions possibles. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2 of 3 possible positions. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Alignez trois numéros aléatoires et commencez avec la Séquence face B.",
+              "en": "Lay out three random numbers and start sequence side B."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Terminez les quatre exemplaires du premier numéro avant d’attaquer le deuxième, puis les quatre du deuxième avant le troisième. Les autres valeurs restent libres. Si vos seuls fils sont encore interdits, la partie est perdue.",
+              "en": "Finish all four of the first before starting the second, and all four of the second before the third. Other values are free. If all your remaining tiles are still forbidden, you lose."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les supports en terminant chacune des trois séries imposées avant d’entamer la suivante. Une main entièrement bloquée fait perdre.",
+              "en": "Clear the stands by completing each required set before starting the next. A completely blocked hand loses."
+            }
+          ]
+        },
+        {
+          "id": "mission-17",
+          "fr": "Mission 17",
+          "en": "Mission 17",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Distribuez les personnages au hasard. Le capitaine place deux indices volontairement faux sur des fils non rouges.",
+              "en": "Randomly assign characters. The captain places two deliberately false clues on non-red tiles."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Tous les indices du capitaine sont faux. Après une erreur dans sa main, il pose la valeur annoncée. Il ne déclenche aucun équipement commun, mais peut subir les effets de 2 et 8.",
+              "en": "All clues from the captain are false. After a miss in their hand they mark the guessed value. They cannot activate shared equipment but can take part in the effects of 2 and 8."
+            }
+          ]
+        },
+        {
+          "id": "mission-18",
+          "fr": "Mission 18",
+          "en": "Mission 18",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Mélangez les douze numéros. Le Radar général (8) est le seul équipement et reste actif. Aucun indice initial.",
+              "en": "Shuffle all twelve numbers. General Radar (8) is the only shared equipment and stays active. No starting clues."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Révélez un numéro, demandez avec le radar qui le possède, puis désignez la personne qui doit le couper. Elle choisit sa cible. Le tour suivant revient au voisin de gauche du donneur d’ordre. Éliminez les numéros terminés, remélangez les autres au besoin.",
+              "en": "Reveal a number, use radar to ask who holds it, and choose who must cut it. That player chooses the target. Play continues left of whoever gave the order. Remove finished numbers and recycle the others."
+            }
+          ]
+        },
+        {
+          "id": "mission-19",
+          "fr": "Mission 19",
+          "en": "Mission 19",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2 parmi 3 positions possibles. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2 of 3 possible positions. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Préparez la piste sonore 19 avec le QR de la carte. Mettez le son à portée de toute la table.",
+              "en": "Queue soundtrack 19 using the card’s QR. Everyone must be able to hear it."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Lancez le son juste avant le premier tour. Les consignes et événements de la grotte arrivent pendant la partie : réagissez au moment du signal.",
+              "en": "Start the track immediately before the first turn. The cave’s instructions and events arrive during play. Act when cued."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les supports avant la fin du compte à rebours sonore. Fiez-vous aux annonces de temps, qui peuvent changer.",
+              "en": "Empty the stands before the audio countdown ends. Listen for changes to the announced time."
+            }
+          ]
+        },
+        {
+          "id": "mission-20",
+          "fr": "Mission 20",
+          "en": "Mission 20",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "À chaque support, placez la dernière tuile reçue tout à droite sans la trier et marquez-la X. Aucun indice de départ sur X. Remplacez l’équipement 2.",
+              "en": "Set the last tile dealt to each stand at the far right unsorted and mark it X. No starting clue on X. Replace equipment 2."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Les tuiles X se coupent normalement. Tous les équipements, même le radar et les détecteurs personnels, les ignorent.",
+              "en": "Cut X tiles normally. All equipment, including radar and personal detectors, ignores them."
+            }
+          ]
+        },
+        {
+          "id": "mission-21",
+          "fr": "Mission 21",
+          "en": "Mission 21",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 1 parmi 2 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 1 of 2 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Remplacez les indices numériques par les jetons de parité.",
+              "en": "Replace number clues with parity tokens."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Au départ, sur un échec ou avec le Post-it, indiquez uniquement pair ou impair, jamais la valeur exacte.",
+              "en": "At setup, after a miss and with the Post-it, give only parity, never the exact value."
+            }
+          ]
+        },
+        {
+          "id": "mission-22",
+          "fr": "Mission 22",
+          "en": "Mission 22",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Chacun indique à côté de sa main deux valeurs absentes, jaune autorisé. Avec deux supports, placez un indice à côté de chacun. S’il manque moins de deux valeurs, indiquez-en moins.",
+              "en": "Each player shows two absent values beside their hand. Yellow is allowed. With two stands put one clue by each. Show fewer clues if fewer values are missing."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Après la première paire jaune, chacun choisit un indice pour son voisin de gauche, dès le capitaine. Le voisin le place devant le fil correspondant ou à côté s’il est absent.",
+              "en": "After the first yellow pair, starting with the captain each player chooses a clue for their left neighbour. Mark a matching tile or put it beside the hand if absent."
+            }
+          ]
+        },
+        {
+          "id": "mission-23",
+          "fr": "Mission 23",
+          "en": "Mission 23",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 1 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 1 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Empilez sept équipements aléatoires face cachée. Après les indices de départ, révélez un numéro cible.",
+              "en": "Stack seven random equipment cards face down. Reveal a target number after starting clues."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "En une action, désignez les quatre fils cibles ensemble sans détecteur ni équipement. Une erreur fait perdre. Jusqu’à réussite, défaussez un équipement avant chaque nouveau tour de table. À la réussite, tous les équipements restants deviennent utilisables.",
+              "en": "Identify all four targets together without a detector or equipment. A mistake loses. Until success, discard one equipment before each new round. Success activates all surviving equipment."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Identifiez les quatre cibles en une seule action et videz tous les supports. Une erreur dans le groupe de quatre fait perdre.",
+              "en": "Identify all four targets in one action and empty the stands. A mistake in the group of four loses."
+            }
+          ]
+        },
+        {
+          "id": "mission-24",
+          "fr": "Mission 24",
+          "en": "Mission 24",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Remplacez les indices par ×1, ×2 et ×3. Ils dénombrent les exemplaires du même numéro sur ce support, fils déjà coupés inclus.",
+              "en": "Use ×1, ×2 and ×3 clues instead. Count copies of the same number on that stand, including cut tiles."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Posez le multiplicateur sur l’un des exemplaires concernés, jamais sur un rouge. Il remplace aussi l’indice après erreur et le Post-it. Le Post-it peut viser un fil déjà coupé.",
+              "en": "Mark any one of the matching tiles, never a red. Use multiplication clues after misses and with the Post-it, which may mark a cut tile."
+            }
+          ]
+        },
+        {
+          "id": "mission-25",
+          "fr": "Mission 25",
+          "en": "Mission 25",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Convenez de laisser les numéros sous forme de gestes, de sons ou de devinettes.",
+              "en": "Be ready to communicate numbers with gestures, sounds or riddles."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Pour annoncer une valeur, mimez-la, épelez-la ou faites-la deviner. Prononcer le nombre fait avancer le cadran d’un cran.",
+              "en": "For a guess, mime, spell or describe the number. Saying it aloud advances the dial one step."
+            }
+          ]
+        },
+        {
+          "id": "mission-26",
+          "fr": "Mission 26",
+          "en": "Mission 26",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Étalez les douze cartes Numéro visibles. Remplacez l’équipement 10.",
+              "en": "Lay out all twelve numbers face up. Replace equipment 10."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Retournez un numéro visible avant de tenter sa coupe. Sans valeur possible, passez gratuitement. Écartez les numéros entièrement coupés. Si toutes les cartes restantes sont cachées, retournez-les pour reprendre.",
+              "en": "Turn down a visible number and attempt to cut it. Pass freely if none is possible. Remove completed numbers. Reveal all remaining cards again when none is face up."
+            }
+          ]
+        },
+        {
+          "id": "mission-27",
+          "fr": "Mission 27",
+          "en": "Mission 27",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2
+              ],
+              "fr": "Retournez tous les personnages : aucun détecteur personnel. Remplacez l’équipement 7. Le capitaine ne pose aucun indice initial.",
+              "en": "Flip all characters: no personal detector. Replace equipment 7. The captain gives no starting clue."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "À la première paire jaune, tirez autant d’indices que de joueurs. Dès le capitaine, chacun en choisit un et marque une tuile, ou le place à côté s’il n’a pas cette valeur.",
+              "en": "After the first yellow pair draw one clue per player. Starting with the captain, each takes one and marks a tile, or places it beside their hand if absent."
+            },
+            {
+              "at": "setup.2",
+              "fr": "Retournez tous les personnages : aucun détecteur personnel. Remplacez l’équipement 7.",
+              "en": "Flip all characters: no personal detector. Replace equipment 7.",
+              "players": [
+                3,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mission-28",
+          "fr": "Mission 28",
+          "en": "Mission 28",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Le capitaine remet sa carte Personnage dans la boîte.",
+              "en": "The captain returns their character card to the box."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Le capitaine n’utilise aucun équipement commun ni personnel. Sa première coupe en duo ratée fait perdre. Il peut participer aux effets de 2 et 8 déclenchés par d’autres.",
+              "en": "The captain cannot activate shared or personal equipment. Their first failed dual cut loses. They may take part in effects of 2 and 8 triggered by others."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz tous les supports sans que le capitaine rate une coupe en duo.",
+              "en": "Empty all stands without the captain missing a dual cut."
+            }
+          ]
+        },
+        {
+          "id": "mission-29",
+          "fr": "Mission 29",
+          "en": "Mission 29",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2
+              ],
+              "fr": "Distribuez deux Numéros cachés à chacun et trois au voisin de droite du capitaine. Le reste forme une pioche. Le capitaine ne pose aucun indice initial.",
+              "en": "Deal two hidden number cards each, three to the captain’s right neighbour. Stack the rest. The captain gives no starting clue."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Avant votre tour, votre voisin de droite mise un Numéro caché. Après votre action, prenez-le : si vous avez coupé ce numéro, avancez le cadran. Éliminez les numéros terminés. À une carte en main, repiochez une valeur encore en jeu. Défaussez la dernière valeur lorsqu’elle est seule à couper.",
+              "en": "Your right neighbour bets one number face down. After your action take it: advance the dial if you just cut that number. Remove completed numbers. At one card in hand draw a still-live number. Discard the final number once it is the only one left to cut."
+            },
+            {
+              "at": "setup.2",
+              "fr": "Distribuez deux Numéros cachés à chacun et trois au voisin de droite du capitaine. Le reste forme une pioche.",
+              "en": "Deal two hidden number cards each, three to the captain’s right neighbour. Stack the rest.",
+              "players": [
+                3,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mission-30",
+          "fr": "Mission 30",
+          "en": "Mission 30",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 1 parmi 2 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 1 of 2 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Mélangez les douze numéros en pioche cachée et préparez la piste sonore 30.",
+              "en": "Shuffle all twelve numbers into a face-down deck and queue soundtrack 30."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Lancez le son avant le premier tour. Gardez la pioche à portée de main pour les annonces de la mission chronométrée. Aux signaux, retournez un numéro et tentez de le couper dans le délai annoncé. À la séquence finale, terminez les quatre exemplaires de chaque numéro avant le suivant.",
+              "en": "Start the track before the first turn. Keep the number deck within reach for this timed mission’s announcements. At the cues reveal a number and try to cut it within the announced window. In the final sequence finish all four copies of each number before the next."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Au signal final, terminez les trois numéros dans l’ordre et dans le délai annoncé. En cas d’échec de cette séquence, suivez la dernière chance donnée par le son : identifier ensemble les jaunes restants, puis terminer les fils à temps.",
+              "en": "At the final cue complete the three numbers in order within the announced time. If the sequence fails, follow the audio fallback: identify the remaining yellows together, then finish the wires before time runs out."
+            }
+          ]
+        },
+        {
+          "id": "mission-31",
+          "fr": "Mission 31",
+          "en": "Mission 31",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Étalez les contraintes A à E. Avant les indices, chacun en choisit une dans le sens du tour. Écartez les autres. À deux, évitez A+B ou C+D.",
+              "en": "Display constraints A–E. Before clues, each player chooses one in turn order. Set the rest aside. At two avoid A+B or C+D."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Respectez votre contrainte personnelle. Au début de votre tour, si vous ne pouvez pas la respecter, retournez-la définitivement et continuez normalement.",
+              "en": "Follow your own constraint. If you cannot fulfil it at the start of your turn, turn it down permanently and continue normally."
+            }
+          ]
+        },
+        {
+          "id": "mission-32",
+          "fr": "Mission 32",
+          "en": "Mission 32",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Mélangez les douze cartes Contrainte face cachée et révélez la première pour toute l’équipe.",
+              "en": "Shuffle all twelve constraint cards face down and reveal the first for the entire team."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Avant chaque tour, le capitaine peut consulter le groupe et remplacer la contrainte. Une impossibilité de coupe fait passer gratuitement. La révélation des rouges reste permise. Pioche épuisée, continuez librement.",
+              "en": "Before each turn the captain may consult the group and replace the constraint. Pass freely if no cut is possible. Revealing reds is exempt. Continue freely once the deck is exhausted."
+            }
+          ]
+        },
+        {
+          "id": "mission-33",
+          "fr": "Mission 33",
+          "en": "Mission 33",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Rendez les indices numériques et sortez les indices de parité de cette boîte.",
+              "en": "Return number clues and take the parity clues indicated by this box."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Au départ, après une erreur et avec le Post-it, utilisez le jeton de parité correspondant au fil plutôt que de révéler son numéro.",
+              "en": "At setup, after a miss and with the Post-it use the matching parity token instead of revealing the number."
+            }
+          ]
+        },
+        {
+          "id": "mission-34",
+          "fr": "Mission 34",
+          "en": "Mission 34",
+          "players": [
+            3,
+            4,
+            5
+          ],
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "Choisissez qui commence. Redistribuez en secret les personnages dont le capitaine et une contrainte A–E à chacun. Seul le capitaine secret applique sa contrainte. Les équipements personnels sont inactifs.",
+              "en": "Choose a starting player. Secretly deal characters including the captain and one A–E constraint each. Only the hidden captain obeys theirs. Personal equipment is inactive."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "Un autre joueur peut, au début de son tour, nommer le capitaine caché ET sa contrainte. Erreur : +1 au cadran. Double réussite : révélez les personnages, défaussez les contraintes et réactivez les équipements personnels. Si le capitaine est bloqué, +2 et abandonnez les contraintes.",
+              "en": "At turn start another player may guess both the hidden captain AND their constraint. A wrong guess costs one dial step. A fully correct guess reveals characters, discards constraints and restores personal equipment. If the captain is blocked, advance twice and drop the constraints."
+            }
+          ]
+        },
+        {
+          "id": "mission-35",
+          "fr": "Mission 35",
+          "en": "Mission 35",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Avant le mélange des couleurs, réservez un bleu par support, caché tout à droite, et marquez-le X. Remplacez l’équipement 2.",
+              "en": "Before mixing colours, set aside one blue per stand, unsorted at the far right, marked X. Replace equipment 2."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Les X sont inaccessibles tant que les quatre jaunes ne sont pas coupés. Ensuite coupez-les normalement. Les équipements et détecteurs ignorent toujours les X.",
+              "en": "X tiles cannot be cut until all four yellows are gone. Then cut them normally. Equipment and detectors always ignore X tiles."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Coupez les quatre jaunes avant les tuiles X puis videz les supports.",
+              "en": "Cut all four yellows before the X tiles, then empty the stands."
+            }
+          ]
+        },
+        {
+          "id": "mission-36",
+          "fr": "Mission 36",
+          "en": "Mission 36",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2. Rouges : 1 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2. Red: 1 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Alignez cinq numéros au hasard sans les réordonner. Le capitaine place seul la flèche A à l’extrémité de son choix.",
+              "en": "Lay out five random numbers without rearranging them. The captain alone chooses which end gets arrow A."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Parmi ces cinq valeurs, seule celle devant la flèche est libre. Après une paire, retirez sa carte et choisissez seul l’extrémité suivante. Les valeurs hors ligne sont libres. Avoir uniquement des valeurs interdites à son tour fait perdre.",
+              "en": "Of the five numbers, only the arrow’s target is free. After cutting a pair remove its card and choose the next end without consulting. Unlisted numbers are free. Holding only forbidden values on your turn loses."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz tous les supports sans rester bloqué par les cinq valeurs en séquence.",
+              "en": "Empty every stand without getting stuck behind the five-value sequence."
+            }
+          ]
+        },
+        {
+          "id": "mission-37",
+          "fr": "Mission 37",
+          "en": "Mission 37",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Mélangez les douze cartes Contrainte face cachée et révélez la première pour toute l’équipe.",
+              "en": "Shuffle all twelve constraint cards face down and reveal the first for the entire team."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Tous suivent la contrainte active. Changez-la après chaque série de quatre terminée. Un joueur bloqué passe gratuitement ; un tour de table entier bloqué coûte un cran et change la contrainte. Plus de pioche : plus de contrainte. Révéler ses rouges reste permis.",
+              "en": "Everyone follows the active constraint. Change it on each completed set of four. A blocked player passes freely. A whole blocked round costs a step and changes the constraint. Once the deck runs out play freely. Revealing reds is exempt."
+            }
+          ]
+        },
+        {
+          "id": "mission-38",
+          "fr": "Mission 38",
+          "en": "Mission 38",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Le capitaine ménage une tuile inconnue de lui, visible des autres, à droite de son support.",
+              "en": "The captain sets one unseen tile at the far right facing everyone else."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Seul le capitaine peut couper ce fil, sans équipement ni détecteur. Un échec fait perdre. Un autre joueur obligé de le viser passe et avance le cadran. Si c’est un rouge, le capitaine le révèle quand il ne lui reste que des rouges.",
+              "en": "Only the captain can cut this tile, without equipment or detector. A miss loses. Anyone else forced to target it passes and advances the dial. If red, the captain reveals it when holding only reds."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les supports. Le capitaine doit résoudre lui-même la tuile retournée, sans rater sa tentative.",
+              "en": "Empty the stands. The captain must personally resolve the reversed tile without a miss."
+            }
+          ]
+        },
+        {
+          "id": "mission-39",
+          "fr": "Mission 39",
+          "en": "Mission 39",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Aucun équipement commun. Exposez un Numéro cible et faites une pioche de huit autres Numéros cachés. Tirez chacun un indice bleu au hasard et placez-le, ou montrez-le à côté si absent.",
+              "en": "No shared equipment. Display one target number and stack eight other numbers face down. Draw one random blue clue each and mark a match, or show it beside the hand if absent."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Désignez les quatre fils cibles en une action sans équipement personnel, même si vous n’en possédez aucun. Une erreur fait perdre. Avant chaque nouveau tour de table, perdez une carte de la pioche jusqu’à réussite. Distribuez alors le reste dès le capitaine et posez les indices correspondants pour les fils que vous possédez.",
+              "en": "Identify all four targets in one action without personal equipment, even if you hold none. A miss loses. Before each new round discard a number until success. Then deal remaining cards from the captain and give matching clues for values you hold."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les supports en repérant les quatre fils cibles d’un seul coup. Une erreur sur cette action fait perdre.",
+              "en": "Empty the stands and identify all four targets in one attempt. A mistake on this action loses."
+            }
+          ]
+        },
+        {
+          "id": "mission-40",
+          "fr": "Mission 40",
+          "en": "Mission 40",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2
+              ],
+              "fr": "Remplacez les indices par ×1, ×2 et ×3. Le capitaine ne pose aucun indice initial.",
+              "en": "Replace clues with ×1, ×2 and ×3. The captain gives no starting clue."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Indiquez combien de fois le numéro figure sur ce support, fils sortis compris, au départ comme après une erreur. Le Post-it utilise aussi ces jetons et peut marquer une tuile déjà coupée.",
+              "en": "At setup and after a miss show the number of occurrences on that stand, including cut tiles. The Post-it uses these tokens too and may mark a cut tile."
+            },
+            {
+              "at": "setup.2",
+              "fr": "Remplacez les indices par ×1, ×2 et ×3.",
+              "en": "Replace clues with ×1, ×2 and ×3.",
+              "players": [
+                3,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mission-41",
+          "fr": "Mission 41",
+          "en": "Mission 41",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 3. Rouges : 1 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 3. Red: 1 of 3 possible positions."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 1 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 1 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Distribuez un jaune séparé par personne, maximum quatre. À cinq, le capitaine n’en reçoit pas. Réglez le cadran un cran avant la tête de mort. Tirez les indices initiaux au hasard. Remplacez Double-fond.",
+              "en": "Deal one separate yellow per player, maximum four. At five skip the captain. Start one step before the skull. Draw starting clues at random. Replace False Bottom."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Les jaunes se repèrent un à un dans la main d’un autre. Réussite : révélez le jaune, reculez le cadran. Erreur : indice et +1, ou défaite si la tuile est rouge. Avec seulement votre jaune et d’éventuels rouges, passez.",
+              "en": "Identify yellows one at a time in other hands. Success reveals the yellow and rewinds the dial. A miss gives a clue and costs one, or loses on red. Pass with only your own yellow and any reds."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Pour vider tous les supports, identifiez aussi chacun des jaunes individuellement. Une désignation rouge fait perdre.",
+              "en": "To empty every stand, identify each yellow individually as well. Targeting red loses."
+            },
+            {
+              "at": "turn.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Coupez les bleus en duo ou en solo. Pour les jaunes, utilisez l’identification individuelle décrite ci-dessus. Si vous n’avez plus que des rouges, révélez-les normalement.",
+              "en": "Cut blues in pairs or solo. For yellows use the single-tile identification above. Reveal reds normally if they are all you hold."
+            }
+          ]
+        },
+        {
+          "id": "mission-42",
+          "fr": "Mission 42",
+          "en": "Mission 42",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 1 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 1 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Libérez de la place autour de la table. Préparez la piste sonore 42 avec le QR de la carte.",
+              "en": "Clear space around the table. Queue soundtrack 42 with the card’s QR."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Lancez la piste avant le premier tour. Les consignes de spectacle s’appliquent à leur signal pendant que vous continuez les coupes. Certains signaux font changer les joueurs de siège en laissant les supports sur place. Le magicien peut remettre en jeu une paire déjà coupée.",
+              "en": "Start before the first turn. Carry out the performance instructions at their cues while continuing play. Some cues move the players to other seats while stands stay in place. The magician can put a previously cut pair back in play."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les supports pendant le spectacle en respectant les changements de place et les interventions de la bande-son.",
+              "en": "Clear the stands during the performance, following the soundtrack’s seat changes and interventions."
+            }
+          ]
+        },
+        {
+          "id": "mission-43",
+          "fr": "Mission 43",
+          "en": "Mission 43",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2
+              ],
+              "fr": "Placez Nano sur 1. Réservez-lui 5 tuiles cachées. Le capitaine tire son indice au hasard.",
+              "en": "Start Nano on 1 and deal it 5 hidden tiles. The captain draws a random clue."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                3
+              ],
+              "fr": "Placez Nano sur 1. Réservez-lui 4 tuiles cachées.",
+              "en": "Start Nano on 1 and deal it 4 hidden tiles."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                4
+              ],
+              "fr": "Placez Nano sur 1. Réservez-lui 4 tuiles cachées.",
+              "en": "Start Nano on 1 and deal it 4 hidden tiles."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                5
+              ],
+              "fr": "Placez Nano sur 1. Réservez-lui 3 tuiles cachées.",
+              "en": "Start Nano on 1 and deal it 3 hidden tiles."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Après chaque tour Nano avance d’une case, repartant en sens inverse au 12 puis au 1. Couper son numéro actuel permet de prendre une de ses tuiles et de l’insérer secrètement au bon rang. Le café ne suspend pas son mouvement.",
+              "en": "Nano advances after every turn and bounces at 12 and 1. Cutting its current number lets you take one of its tiles and secretly insert it in order. Coffee does not stop its movement."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz aussi la réserve de Nano. Chacune de ses tuiles doit rejoindre une main puis être coupée ou révélée selon sa couleur.",
+              "en": "Empty Nano’s reserve too. Each robot tile must join a hand and then be cut or revealed according to its colour."
+            }
+          ]
+        },
+        {
+          "id": "mission-44",
+          "fr": "Mission 44",
+          "en": "Mission 44",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 1 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 1 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Placez deux jetons Oxygène par joueur en réserve commune. Écartez le Rayon X ou Y, équipement 10 et personnage correspondant.",
+              "en": "Put two oxygen tokens per player in a shared reserve. Exclude X or Y Ray equipment 10 and the matching character."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Chaque tentative coûte 1 oxygène pour 1–4, 2 pour 5–8, 3 pour 9–12. Rechargez la réserve au début du tour du capitaine. Passer coûte un cran. Silence sous l’eau, pouce levé autorisé pour demander de l’oxygène.",
+              "en": "Each attempt costs one oxygen for 1–4, two for 5–8, three for 9–12. Refill at the start of the captain’s turn. Passing costs a dial step. Stay silent underwater, with thumbs up allowed to request oxygen."
+            }
+          ]
+        },
+        {
+          "id": "mission-45",
+          "fr": "Mission 45",
+          "en": "Mission 45",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Mélangez les douze numéros. Écartez les équipements 10 et 11 et le personnage Rayon X ou Y.",
+              "en": "Shuffle the twelve numbers. Exclude equipment 10 and 11 and the X or Y Ray character."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Le capitaine révèle un numéro. Le premier volontaire à annoncer sa coupe doit la faire. Sans volontaire le capitaine choisit. Une personne désignée sans la valeur donne un indice et coûte un cran. Une annonce erronée ou toute autre réponse coûte aussi un cran. Écartez les numéros terminés et recyclez la pioche. On peut se proposer pour révéler ses seuls rouges.",
+              "en": "The captain reveals a number. The first volunteer to call a cut must attempt it. Otherwise the captain appoints someone. An appointee lacking that value gives a clue and costs one step. A false call or another reply also costs a step. Remove completed numbers and recycle the rest. Players holding only reds may volunteer to reveal them."
+            }
+          ]
+        },
+        {
+          "id": "mission-46",
+          "fr": "Mission 46",
+          "en": "Mission 46",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 0.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 0."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2
+              ],
+              "fr": "Prenez précisément les jaunes 5,1, 6,1, 7,1 et 8,1. Remplacez l’équipement 7. Le capitaine ne pose aucun indice initial.",
+              "en": "Use exactly yellows 5.1, 6.1, 7.1 and 8.1. Replace equipment 7. The captain gives no starting clue."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Gardez les quatre 7 pour la fin. Un 7 trouvé par erreur avant cela vaut un échec ordinaire. Si vous commencez votre tour avec uniquement des 7, désignez les quatre en une seule action. Une mauvaise désignation fait perdre.",
+              "en": "Reserve all four 7s for last. Finding one by accident earlier is an ordinary miss. Start your turn with only 7s and you must identify all four at once. A wrong identification loses."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Gardez les quatre 7 pour la dernière action : il faut tous les identifier ensemble et correctement.",
+              "en": "Save all four 7s for the last action and identify them all correctly together."
+            },
+            {
+              "at": "setup.2",
+              "fr": "Prenez précisément les jaunes 5,1, 6,1, 7,1 et 8,1. Remplacez l’équipement 7.",
+              "en": "Use exactly yellows 5.1, 6.1, 7.1 and 8.1. Replace equipment 7.",
+              "players": [
+                3,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mission-47",
+          "fr": "Mission 47",
+          "en": "Mission 47",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Disposez les douze numéros visibles sur deux rangées. Écartez l’équipement 10 et le personnage Rayon X ou Y.",
+              "en": "Display all twelve numbers in two rows. Exclude equipment 10 and the X or Y Ray character."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Choisissez et dépensez deux numéros disponibles. Leur somme ou leur différence doit donner la valeur tentée. Par exemple, 9 − 3 permet un 6. Quand les douze ont servi, remettez-les en jeu. Passer coûte un cran.",
+              "en": "Spend two available numbers. Their sum or difference must give the number you attempt. For example 9 − 3 allows 6. Restore all twelve when used up. Passing costs a dial step."
+            }
+          ]
+        },
+        {
+          "id": "mission-48",
+          "fr": "Mission 48",
+          "en": "Mission 48",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 3. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 3. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 3. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 3. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Distribuez les trois jaunes séparément dès le capitaine, un par personne à la ronde. À deux, le capitaine en place un sur chacun de ses supports.",
+              "en": "Deal the three yellows separately clockwise from the captain. At two the captain puts one on each stand."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Les trois jaunes doivent être désignés ensemble. À quatre ou cinq, nul besoin d’en posséder un pour tenter. Une erreur donne un indice sur chaque tuile désignée et un seul cran au cadran.",
+              "en": "Identify all three yellows together. At four or five the caller may hold none. A miss marks each indicated tile but costs only one dial step."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les supports en incluant une identification simultanée des trois jaunes.",
+              "en": "Clear every stand, including a simultaneous identification of all three yellows."
+            },
+            {
+              "at": "turn.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Les solos ordinaires concernent les bleus. Traitez les trois jaunes ensemble avec l’action spéciale. Révélez vos rouges lorsqu’ils sont seuls en main.",
+              "en": "Ordinary solo cuts apply to blues. Resolve all three yellows together with the special action. Reveal reds when they are all you hold."
+            }
+          ]
+        },
+        {
+          "id": "mission-49",
+          "fr": "Mission 49",
+          "en": "Mission 49",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2
+              ],
+              "fr": "Donnez 7 jetons Oxygène à chaque personne. Écartez le Rayon X ou Y, équipement 10 et personnage correspondant.",
+              "en": "Give each player 7 oxygen tokens. Exclude X or Y Ray equipment 10 and its character."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                3
+              ],
+              "fr": "Donnez 6 jetons Oxygène à chaque personne. Écartez le Rayon X ou Y, équipement 10 et personnage correspondant.",
+              "en": "Give each player 6 oxygen tokens. Exclude X or Y Ray equipment 10 and its character."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                4
+              ],
+              "fr": "Donnez 5 jetons Oxygène à chaque personne. Écartez le Rayon X ou Y, équipement 10 et personnage correspondant.",
+              "en": "Give each player 5 oxygen tokens. Exclude X or Y Ray equipment 10 and its character."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                5
+              ],
+              "fr": "Donnez 4 jetons Oxygène à chaque personne. Écartez le Rayon X ou Y, équipement 10 et personnage correspondant.",
+              "en": "Give each player 4 oxygen tokens. Exclude X or Y Ray equipment 10 and its character."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Avant une coupe, transférez autant d’oxygène que la valeur annoncée à un seul coéquipier de votre choix. Passer coûte un cran. L’oxygène d’un joueur qui sort est perdu. Gardez le silence, sauf le pouce levé pour demander de l’oxygène.",
+              "en": "Before a cut transfer oxygen equal to the called value to one teammate of your choice. Passing costs a step. Oxygen leaves play with an eliminated hand. Stay silent apart from a thumbs-up oxygen request."
+            }
+          ]
+        },
+        {
+          "id": "mission-50",
+          "fr": "Mission 50",
+          "en": "Mission 50",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Mémorisez les tuiles colorées avant de les mélanger. Rangez marqueurs de couleur et validations. Pour l’indice initial, désignez le fil puis laissez le jeton à côté du support.",
+              "en": "Memorise coloured tiles before shuffling. Remove colour markers and validations. For the starting clue point to the tile, then put the token beside the stand."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Après un échec, l’indice reste lui aussi à côté du support. Chacun doit se souvenir du fil indiqué, sans partager ses souvenirs. Les équipements gardent leur effet.",
+              "en": "After a miss the clue also stays beside the stand. Remember which tile it described without sharing recollections. Equipment works normally."
+            }
+          ]
+        },
+        {
+          "id": "mission-51",
+          "fr": "Mission 51",
+          "en": "Mission 51",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2
+              ],
+              "fr": "Mélangez les douze numéros, reculez le cadran d’un cran. Remplacez l’équipement 10 et le personnage Rayon X ou Y. Le capitaine ne pose aucun indice initial.",
+              "en": "Shuffle twelve numbers and rewind the dial one step. Exclude equipment 10 and the X or Y Ray character. The captain gives no starting clue."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Révélez une valeur et désignez sans concertation qui doit la couper. Une personne sans ce numéro donne un indice et coûte un cran ; la désigner alors qu’elle ne possède que des rouges fait perdre. Passez le commandement à gauche du donneur d’ordre. Retirez les numéros terminés et recyclez les autres.",
+              "en": "Reveal a value and appoint its cutter without discussion. If they lack it, they give a clue and cost one step. Appointing someone who holds only reds loses. Command passes left of the caller. Remove completed numbers and recycle the others."
+            },
+            {
+              "at": "setup.2",
+              "fr": "Mélangez les douze numéros, reculez le cadran d’un cran. Remplacez l’équipement 10 et le personnage Rayon X ou Y.",
+              "en": "Shuffle twelve numbers and rewind the dial one step. Exclude equipment 10 and the X or Y Ray character.",
+              "players": [
+                3,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mission-52",
+          "fr": "Mission 52",
+          "en": "Mission 52",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 4. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 4. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Écartez les équipements 1 et 12. Chaque joueur pose deux indices faux, chacun sur une tuile bleue ou rouge de valeur différente de l’indice.",
+              "en": "Exclude equipment 1 and 12. Give two false clues each, each against a blue or red tile different from its clue."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Tout indice signifie « ce fil n’a pas cette valeur ». Après une coupe duo ratée, marquez le fil de la valeur annoncée à tort.",
+              "en": "Every clue means “this tile is not that value.” After a failed dual cut mark the tile with the incorrectly guessed value."
+            }
+          ]
+        },
+        {
+          "id": "mission-53",
+          "fr": "Mission 53",
+          "en": "Mission 53",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Placez Nano juste avant 1 et rangez le cadran. Écartez les équipements 6 et 9.",
+              "en": "Start Nano just before 1 and put the dial away. Exclude equipment 6 and 9."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "À la fin du tour, une coupe réussie fait avancer Nano de 1, sauf si son numéro actuel a été coupé : il recule alors de 1. Un échec le fait avancer de 2. Atteindre 12 fait perdre.",
+              "en": "At turn end a successful cut moves Nano forward one, except when its current number was cut: move it back one instead. A miss moves it forward two. Reaching 12 loses."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les supports avant que Nano arrive sur 12. Nano remplace le cadran ; viser un rouge fait toujours perdre.",
+              "en": "Empty all stands before Nano reaches 12. Nano replaces the dial. Hitting red still loses."
+            },
+            {
+              "at": "turn.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Duo : désignez un fil adverse correspondant à un des vôtres. Révélez les deux en cas de réussite ; en cas d’erreur sur un bleu, posez le vrai indice et déplacez Nano selon la règle ci-dessus. Un rouge fait perdre.",
+              "en": "Dual cut: target a teammate’s tile matching one you hold. Reveal both on success. On a blue miss give the true clue and move Nano as above. A red loses."
+            }
+          ]
+        },
+        {
+          "id": "mission-54",
+          "fr": "Mission 54",
+          "en": "Mission 54",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 11. Gardez les rouges en réserve séparée.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 11. Keep reds in a separate reserve."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2
+              ],
+              "fr": "Mettez les onze rouges en pile cachée sur la carte. Donnez 9 oxygènes à chacun et gardez le reste en réserve. Écartez le Rayon X ou Y, équipement 10 et personnage correspondant. Préparez la piste 54.",
+              "en": "Keep the eleven reds in a face-down pile on the mission card. Give each player 9 oxygen, with the rest in reserve. Exclude X or Y Ray equipment 10 and its character. Queue track 54."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                3
+              ],
+              "fr": "Mettez les onze rouges en pile cachée sur la carte. Donnez 6 oxygènes à chacun et gardez le reste en réserve. Écartez le Rayon X ou Y, équipement 10 et personnage correspondant. Préparez la piste 54.",
+              "en": "Keep the eleven reds in a face-down pile on the mission card. Give each player 6 oxygen, with the rest in reserve. Exclude X or Y Ray equipment 10 and its character. Queue track 54."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                4
+              ],
+              "fr": "Mettez les onze rouges en pile cachée sur la carte. Donnez 3 oxygènes à chacun et gardez le reste en réserve. Écartez le Rayon X ou Y, équipement 10 et personnage correspondant. Préparez la piste 54.",
+              "en": "Keep the eleven reds in a face-down pile on the mission card. Give each player 3 oxygen, with the rest in reserve. Exclude X or Y Ray equipment 10 and its character. Queue track 54."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                5
+              ],
+              "fr": "Mettez les onze rouges en pile cachée sur la carte. Donnez 2 oxygènes à chacun et gardez le reste en réserve. Écartez le Rayon X ou Y, équipement 10 et personnage correspondant. Préparez la piste 54.",
+              "en": "Keep the eleven reds in a face-down pile on the mission card. Give each player 2 oxygen, with the rest in reserve. Exclude X or Y Ray equipment 10 and its character. Queue track 54."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Démarrez la piste avant le premier tour. Payez à la réserve 1 oxygène pour couper 1–4, 2 pour 5–8, 3 pour 9–12. Jouez si vous pouvez, sinon passez et avancez le cadran. Chaque validation rend un oxygène à chaque joueur encore en jeu. Suivez les arrivées de rouges au signal.",
+              "en": "Start audio before turn one. Pay the reserve one oxygen for 1–4, two for 5–8, three for 9–12. Play if able, otherwise pass and advance the dial. Each validation gives every still-active player one oxygen. Follow red arrivals when cued."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Terminez les fils à temps en suivant le compte à rebours du sous-marin. Les onze rouges de réserve n’entrent en main qu’aux signaux correspondants.",
+              "en": "Finish in time for the submarine countdown. Reserve reds only enter hands when cued."
+            }
+          ]
+        },
+        {
+          "id": "mission-55",
+          "fr": "Mission 55",
+          "en": "Mission 55",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Révélez un défi par personne. Placez le cadran sur la case qui précède la tête de mort.",
+              "en": "Reveal one challenge per player. Set the dial one step before the skull."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Vérifiez les conditions individuelles et collectives des défis visibles. Chaque défi réalisé est défaussé et fait reculer le cadran d’un cran. Ces défis vous rendent une marge d’erreur.",
+              "en": "Watch the individual and group conditions on the visible challenges. Discard each completed challenge and rewind the dial one step to regain room for error."
+            }
+          ]
+        },
+        {
+          "id": "mission-56",
+          "fr": "Mission 56",
+          "en": "Mission 56",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Chacun met une tuile non regardée à droite, tournée vers ses coéquipiers. Rangez les cartes Numéro.",
+              "en": "Each player puts an unseen tile at the far right facing their teammates. No number cards are used."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Votre coupe sur votre tuile retournée doit réussir sans équipement, sinon défaite. Viser en duo celle d’un coéquipier coûte un cran. Une rouge retournée se révèle lorsque vous n’avez que du rouge.",
+              "en": "Your cut using your reversed tile must succeed without equipment or you lose. Targeting a teammate’s reversed tile in a dual cut costs one step. A reversed red is revealed when you hold only reds."
+            }
+          ]
+        },
+        {
+          "id": "mission-57",
+          "fr": "Mission 57",
+          "en": "Mission 57",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Associez chaque Numéro visible à une contrainte tirée au hasard. Remplacez le Désintégrateur (10).",
+              "en": "Pair every visible number with a random constraint. Replace Disintegrator (10)."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "À chaque validation, la contrainte du numéro validé remplace la précédente pour tous. Si bloqué, passez sans pénalité. Un tour de table entier sans pouvoir jouer fait perdre. La révélation de rouges reste libre.",
+              "en": "Each validation activates its paired constraint for everyone, replacing the previous one. Pass freely if blocked. A full round with nobody able to play loses. Revealing reds is exempt."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les mains sous la contrainte courante. Si personne ne peut jouer pendant un tour de table entier, perdez immédiatement.",
+              "en": "Empty all hands under the current constraint. A whole round with nobody able to play immediately loses."
+            }
+          ]
+        },
+        {
+          "id": "mission-58",
+          "fr": "Mission 58",
+          "en": "Mission 58",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Rangez tous les indices. Écartez les équipements 4 et 7. Donnez à chacun un personnage avec Double Détector.",
+              "en": "Remove all clues. Exclude equipment 4 and 7. Give every player a character with a Double Detector."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Après un échec, ne révélez aucune information sur la tuile. En compensation, chacun peut utiliser son Double Détector à chaque tour.",
+              "en": "Give no tile information after a miss. In exchange each player may use their Double Detector every turn."
+            },
+            {
+              "at": "turn.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "En duo, annoncez la valeur d’un fil que vous avez et désignez un fil adverse, ou deux avec votre détecteur. Sur un échec ordinaire non rouge, avancez le cadran sans aucun indice.",
+              "en": "For a dual cut call a value you hold and target one opposing tile, or two with your detector. An ordinary non-red miss advances the dial with no clue."
+            }
+          ]
+        },
+        {
+          "id": "mission-59",
+          "fr": "Mission 59",
+          "en": "Mission 59",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Alignez les douze Numéros en ordre aléatoire. Posez Nano sur 7, tourné vers le côté le plus long. Écartez l’équipement 10 et le personnage Rayon X ou Y.",
+              "en": "Randomly line up all twelve numbers. Start Nano on 7, facing the longer side. Exclude equipment 10 and the X or Y Ray character."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Laissez Nano sur place ou avancez-le jusqu’à un numéro de votre main. Tentez cette valeur et choisissez ensuite son orientation. Si aucun choix n’est possible, passez, avancez le cadran et retournez Nano. Retournez les numéros entièrement coupés.",
+              "en": "Stay or move Nano forward to a number you hold. Attempt that value, then choose its facing. With no legal choice, pass, advance the dial and turn Nano around. Flip completed numbers face down."
+            }
+          ]
+        },
+        {
+          "id": "mission-60",
+          "fr": "Mission 60",
+          "en": "Mission 60",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2 parmi 3 positions possibles.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2 of 3 possible positions."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Révélez un défi par joueur et réglez le cadran un cran avant la tête de mort. Les positions des rouges sont incertaines sauf dans la préparation à deux.",
+              "en": "Reveal one challenge per player and start one step before the skull. Red positions are uncertain except in the two-player setup."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Un défi visible peut dépendre d’une main ou d’une suite de coupes. Dès que sa condition est remplie, défaussez-le et reculez le cadran. Continuez jusqu’à avoir vidé les mains.",
+              "en": "A visible challenge can depend on a hand or a sequence of cuts. Discard it and rewind the dial as soon as its condition is met. Keep playing until all hands are empty."
+            }
+          ]
+        },
+        {
+          "id": "mission-61",
+          "fr": "Mission 61",
+          "en": "Mission 61",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Donnez une contrainte A–E aléatoire visible à chacun. À deux, ajoutez-en une à gauche et une à droite du capitaine. À trois, ajoutez-en une à sa gauche.",
+              "en": "Deal each player a random visible A–E constraint. At two add one on either side of the captain. At three add one on the captain’s left."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Avant le tour du capitaine, décidez ensemble si toutes les contraintes tournent d’une place, et dans quel sens. Vous pouvez payer un cran pour échanger la vôtre contre une F–L aléatoire. Bloqué, passez gratuitement. Une ronde entièrement bloquée fait perdre. Révéler les rouges reste permis.",
+              "en": "Before the captain plays, decide together whether to rotate all constraints one place in either direction. You may pay one step to replace yours with a random F–L card. Pass freely if blocked. A fully blocked round loses. Revealing reds is exempt."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz les supports. Une ronde entière sans action possible fait perdre même si le cadran est loin de la tête de mort.",
+              "en": "Empty the stands. A whole round without a possible action loses regardless of the dial."
+            }
+          ]
+        },
+        {
+          "id": "mission-62",
+          "fr": "Mission 62",
+          "en": "Mission 62",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Révélez autant de Numéros que de joueurs et démarrez un cran avant la tête de mort.",
+              "en": "Reveal one number per player and start one step before the skull."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Terminer les quatre fils d’un numéro visible fait reculer le cadran d’un cran. Une simple paire ne donne aucune marge d’erreur supplémentaire.",
+              "en": "Completing all four tiles of a visible number rewinds the dial one step. Just a pair earns no extra margin."
+            }
+          ]
+        },
+        {
+          "id": "mission-63",
+          "fr": "Mission 63",
+          "en": "Mission 63",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2
+              ],
+              "fr": "Le capitaine prend les 14 oxygènes. Écartez le Rayon X ou Y, équipement 10 et personnage correspondant.",
+              "en": "The captain takes all 14 oxygen. Exclude X or Y Ray equipment 10 and its character."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                3
+              ],
+              "fr": "Le capitaine prend les 18 oxygènes. Écartez le Rayon X ou Y, équipement 10 et personnage correspondant.",
+              "en": "The captain takes all 18 oxygen. Exclude X or Y Ray equipment 10 and its character."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                4
+              ],
+              "fr": "Le capitaine prend les 24 oxygènes. Écartez le Rayon X ou Y, équipement 10 et personnage correspondant.",
+              "en": "The captain takes all 24 oxygen. Exclude X or Y Ray equipment 10 and its character."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                5
+              ],
+              "fr": "Le capitaine prend les 30 oxygènes. Écartez le Rayon X ou Y, équipement 10 et personnage correspondant.",
+              "en": "The captain takes all 30 oxygen. Exclude X or Y Ray equipment 10 and its character."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Payez en oxygène la valeur tentée, puis passez tout le solde à gauche. Avant son tour suivant le capitaine récupère la réserve. Jouez si possible, sinon passez et avancez le cadran. Silence sous l’eau, pouce levé permis.",
+              "en": "Pay oxygen equal to the attempted number, then pass the whole balance left. The captain reclaims the reserve before their next turn. Play if able, otherwise pass and advance the dial. Stay silent underwater except for a thumbs-up."
+            }
+          ]
+        },
+        {
+          "id": "mission-64",
+          "fr": "Mission 64",
+          "en": "Mission 64",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 2."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 1.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 1."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Chacun retourne deux tuiles inconnues de lui. Avec l’aide des autres, mettez la plus petite à gauche et la plus grande à droite. Avec deux supports, une à chaque extrémité extérieure.",
+              "en": "Each player turns two unseen tiles outwards. With teammates’ help put the lower at the far left and the higher at the far right. With two stands use their two outer ends."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Une coupe sur votre fil retourné doit réussir sans équipement. En duo sur celui d’un coéquipier, avancez le cadran même si vous utilisez vous-même un fil retourné. Un rouge retourné attend la révélation des rouges.",
+              "en": "Your cut using your own reversed tile must succeed without equipment. A dual cut targeting a teammate’s reversed tile costs a step even if yours is also reversed. A reversed red waits for red reveal."
+            }
+          ]
+        },
+        {
+          "id": "mission-65",
+          "fr": "Mission 65",
+          "en": "Mission 65",
+          "players": [
+            3,
+            4,
+            5
+          ],
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 0. Rouges : 3.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 0. Red: 3."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "Répartissez les douze Numéros visibles aussi également que possible dès le capitaine. À cinq, le capitaine et son voisin de gauche en ont trois. Écartez l’équipement 10 et le personnage Rayon X ou Y.",
+              "en": "Deal all twelve numbers face up as evenly as possible from the captain. At five the captain and left neighbour have three. Exclude equipment 10 and the X or Y Ray character."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "Ne tentez qu’une de vos valeurs visibles. Si vous n’en avez aucune, passez et avancez le cadran. À la fin de chaque tour, donnez une de vos cartes à un coéquipier. Retournez les numéros terminés. Après votre dernière tuile et ce dernier don, toute carte encore visible devant vous fait perdre.",
+              "en": "Attempt only a number you have face up. With none, pass and advance the dial. After every turn give one card to a teammate. Flip completed numbers. After your last tile and that final gift, any face-up card still in front of you loses the mission."
+            },
+            {
+              "at": "end",
+              "players": [
+                3,
+                4,
+                5
+              ],
+              "fr": "Videz chaque support et transmettez les valeurs actives à temps. Après sa dernière tuile et son dernier don, un joueur avec un numéro encore visible fait perdre l’équipe.",
+              "en": "Empty every stand and hand off active numbers in time. A player left with a visible number after their last tile and final gift loses for everyone."
+            }
+          ]
+        },
+        {
+          "id": "mission-66",
+          "fr": "Mission 66",
+          "en": "Mission 66",
+          "changes": [
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "48 bleus (quatre de chaque valeur de 1 à 12). Jaunes : 2. Rouges : 2.",
+              "en": "48 blues (four each from 1 to 12). Yellow: 2. Red: 2."
+            },
+            {
+              "at": "setup.2",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Placez le pion sur l’hélicoptère du Bunker. Distribuez aléatoirement les contraintes A–E : une sur chaque côté et la cinquième à l’Action. Préparez la piste 66.",
+              "en": "Start the team standee on the bunker helicopter. Randomly place A–E, one at each side and the fifth on Action. Queue track 66."
+            },
+            {
+              "at": "turn.0",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Lancez la piste avant de jouer. Après une coupe, même ratée, avancez d’une case vers une contrainte respectée. Un mur bloque. Sur une case d’action hachurée, restez sur place : une coupe réussie respectant Action déclenche l’effet sonore prévu. Quatre en solo valent deux coupes. Attendez le signal pour les jaunes. Dans l’escalier, retournez le plan sans changer le nord.",
+              "en": "Start audio before play. After a cut, even a miss, move one space toward a matching constraint. Walls block movement. On a striped action space stay put: a successful cut meeting Action triggers the instructed effect. A solo four counts as two cuts. Wait for the cue for yellows. At stairs flip the floor without changing north."
+            },
+            {
+              "at": "end",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Sur le plan du Bunker, accomplissez aux signaux les étapes de la clé, du garde, de l’escalier, du levier et de l’arrestation. Terminez ensuite les fils avant le dernier signal. Rater une échéance de la bande-son fait perdre.",
+              "en": "On the bunker board, meet the cues for the key, guard, stairs, lever and arrest, then clear the remaining tiles before the final signal. Missing an audio deadline loses."
+            }
+          ]
+        }
+      ]
+    },
+    "changes": [
+      {
+        "at": "setup.0",
+        "players": [
+          2
+        ],
+        "fr": "Choisissez un capitaine au hasard pour la première partie, puis passez ce rôle à gauche à la suivante. Chacun prend deux supports. Sauf consigne de mission, mettez le cadran sur 2 joueurs. Distribuez les personnages. Sauf consigne contraire, piochez un équipement commun par joueur et placez-les face visible en position verrouillée.",
+        "en": "Pick a random captain for the first game, then pass the role left next game. Take two stands each. Unless overridden below, set the dial to 2 players. Deal the characters. Unless the mission says otherwise, draw one shared equipment per player and display them face up in their locked position."
+      },
+      {
+        "at": "setup.0",
+        "players": [
+          3
+        ],
+        "fr": "Choisissez un capitaine au hasard pour la première partie, puis passez ce rôle à gauche à la suivante. Le capitaine prend deux supports et les autres un chacun. Sauf consigne de mission, mettez le cadran sur 3 joueurs. Distribuez les personnages. Sauf consigne contraire, piochez un équipement commun par joueur et placez-les face visible en position verrouillée.",
+        "en": "Pick a random captain for the first game, then pass the role left next game. The captain takes two stands and everyone else one. Unless overridden below, set the dial to 3 players. Deal the characters. Unless the mission says otherwise, draw one shared equipment per player and display them face up in their locked position."
+      },
+      {
+        "at": "setup.0",
+        "players": [
+          4
+        ],
+        "fr": "Choisissez un capitaine au hasard pour la première partie, puis passez ce rôle à gauche à la suivante. Chacun prend un support. Sauf consigne de mission, mettez le cadran sur 4 joueurs. Distribuez les personnages. Sauf consigne contraire, piochez un équipement commun par joueur et placez-les face visible en position verrouillée.",
+        "en": "Pick a random captain for the first game, then pass the role left next game. Take one stand each. Unless overridden below, set the dial to 4 players. Deal the characters. Unless the mission says otherwise, draw one shared equipment per player and display them face up in their locked position."
+      },
+      {
+        "at": "setup.0",
+        "players": [
+          5
+        ],
+        "fr": "Choisissez un capitaine au hasard pour la première partie, puis passez ce rôle à gauche à la suivante. Chacun prend un support. Sauf consigne de mission, mettez le cadran sur 5 joueurs. Distribuez les personnages. Sauf consigne contraire, piochez un équipement commun par joueur et placez-les face visible en position verrouillée.",
+        "en": "Pick a random captain for the first game, then pass the role left next game. Take one stand each. Unless overridden below, set the dial to 5 players. Deal the characters. Unless the mission says otherwise, draw one shared equipment per player and display them face up in their locked position."
+      }
+    ]
+  },
+  "icon": "bomb-busters-icon.svg",
+  "fr": {
+    "name": "Bomb Busters",
+    "type": "Déduction coopérative",
+    "pitch": "Vous voyez vos tuiles. Pour trouver leurs jumelles chez les autres, vous ne voyez que leur dos et quelques indices.",
+    "goal": "Chaque numéro bleu existe quatre fois. Déduisez ce qui reste chez vos coéquipiers grâce aux tuiles déjà révélées et à l’ordre des supports. Faites les bonnes paires pour vider les mains ensemble. À chaque mission, la distribution et parfois même la façon de gagner changent. Commencez avec la mission 1.",
+    "setup": [
+      "Prenez un personnage par personne. À deux, chacun prend deux supports. À trois, seul le capitaine en prend deux. À quatre ou cinq, chacun en prend un. Réglez le cadran sur le nombre de joueurs.",
+      "Pour la première mission, prenez les 24 tuiles bleues de 1 à 6. Pour les suivantes, sélectionnez le numéro dans Ma partie afin de préparer les bonnes tuiles.",
+      "Appliquez la préparation de la carte Mission. Les premières missions n’utilisent pas d’équipement commun. À partir de la troisième, piochez normalement un équipement par joueur, initialement verrouillé.",
+      "Marquez publiquement les positions colorées tirées. Pour « 2 parmi 3 », marquez les trois positions avec « ? », mélangez les trois tuiles cachées et gardez-en deux sans regarder. Distribuez les tuiles cachées entre les supports aussi également que possible, sauf distribution spéciale ci-dessus. Triez chaque support de gauche à droite, face à son propriétaire. Dès le capitaine, chacun indique un bleu avec un jeton de sa valeur, sauf consigne différente de la mission."
+    ],
+    "flow": "Le capitaine commence, puis jouez dans le sens horaire sauf ordre spécial. Une action par tour. Un support vide n’élimine pas quelqu’un qui en possède un second. Passez les personnes sorties. Vous pouvez parler des règles et des équipements, mais pas communiquer les valeurs cachées ni vos déductions. Pendant la mission, ses consignes remplacent toute action ordinaire incompatible.",
+    "turn": [
+      "La consigne spéciale de votre mission a priorité sur les actions ordinaires ci-dessous.",
+      "Coupe en duo : pointez une tuile chez un coéquipier et annoncez la valeur que vous avez aussi en main. Si vous avez raison, révélez les deux devant leurs emplacements. Sinon, sur bleu ou jaune, avancez le cadran et indiquez la vraie valeur sur la tuile visée. Sur rouge, défaite immédiate sauf protection.",
+      "Coupe en solo : sortez deux ou quatre tuiles identiques si vous possédez tous les exemplaires restants, éventuellement répartis sur vos deux supports. Jaune est une valeur unique. À votre tour, si votre main ne contient plus que du rouge, révélez tout ce rouge, sauf action de remplacement imposée.",
+      "Posez la validation quand les quatre bleus du même numéro sont sortis. Sauf consigne différente, un équipement commun se débloque après les deux premiers bleus de sa valeur et sert une fois. Votre personnage donne aussi un pouvoir personnel : le Double Détector désigne deux fils d’un même support pour un seul numéro bleu."
+    ],
+    "end": "Videz tous les supports. Chaque paire bleue ou jaune doit être sortie et les rouges révélés quand ils sont seuls. Une erreur atteignant la tête de mort ou une coupe ordinaire sur un rouge fait perdre immédiatement.",
+    "faq": [
+      [
+        "Trois exemplaires en main suffisent-ils à une coupe solo ?",
+        "Non. Coupez d’abord en duo avec le quatrième. Si les deux derniers sont à vous, vous pourrez ensuite les sortir en solo."
+      ],
+      [
+        "À quoi servent les décimales ?",
+        "Elles ordonnent les tuiles sur le support. Par exemple, 5 bleu, 5,1 jaune, 5,5 rouge puis 6 bleu. On annonce « jaune » pour le jaune."
+      ],
+      [
+        "Et si le Double Détector manque sa cible ?",
+        "Le propriétaire indique un des deux fils avec son vrai indice. S’il y a un seul rouge, il indique l’autre et le cadran avance. Deux rouges font perdre. Si les deux sont corrects, il choisit lequel sortir sans dévoiler l’autre."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Bomb Busters",
+    "type": "Cooperative deduction",
+    "pitch": "You see your tiles. To find their partners across the table, all you see are tile backs and a handful of clues.",
+    "goal": "Each blue number occurs four times. Use revealed tiles and the order on each stand to deduce what your teammates have left. Match pairs to clear the hands together. Each mission changes the deal and can even change how you win. Start with mission 1.",
+    "setup": [
+      "Take one character per player. At two, take two stands each. At three, only the captain takes two. At four or five, take one each. Set the dial to the player count.",
+      "For mission one take the 24 blue tiles numbered 1–6. For later missions select the number in My game for the exact deal.",
+      "Follow mission setup. The first two missions use no shared equipment. From mission three normally draw one initially locked equipment per player.",
+      "Mark the drawn colour positions publicly. For “2 of 3”, mark all three with question marks, shuffle them face down and keep two unseen. Unless directed otherwise above, deal tiles face down as evenly as possible among stands. Sort each stand ascending left to right, facing its owner. Starting with the captain, each player marks a blue with its matching clue unless the mission changes clues."
+    ],
+    "flow": "The captain starts, then play clockwise unless the mission changes turn order. Take one action per turn. An empty stand does not eliminate a player who has another. Skip players with empty hands. You may discuss rules and equipment, but cannot share hidden values or deductions. During a mission its instructions override any conflicting ordinary action.",
+    "turn": [
+      "Your mission’s special instruction takes priority over the ordinary actions below.",
+      "Dual cut: point to a teammate’s tile and call a value you also hold. On a match reveal both at their positions. A blue or yellow miss advances the dial and marks the target’s true value. Red loses immediately unless protected.",
+      "Solo cut: reveal two or four matching tiles if you hold all remaining copies, even across both your stands. Yellow is one value. If your hand contains only reds on your turn, reveal all of them unless the mission substitutes another action.",
+      "Mark a validation when all four blues of a number are out. Unless specified otherwise, shared equipment unlocks after its first two matching blues and works once. Your character also has a personal power: the Double Detector tests two tiles on the same stand for one blue number."
+    ],
+    "end": "Empty every stand. Clear blue and yellow pairs and reveal reds when they alone remain. A miss reaching the skull or an ordinary cut targeting red immediately loses.",
+    "faq": [
+      [
+        "Can I solo cut if I hold three copies?",
+        "No. First match one with the fourth in a dual cut. If the two remaining copies are yours, you may then cut them solo."
+      ],
+      [
+        "What are the decimals for?",
+        "They sort the stand: blue 5, yellow 5.1, red 5.5, then blue 6. Call “yellow” for the yellow tile."
+      ],
+      [
+        "What if my Double Detector misses?",
+        "The owner marks one target truthfully. With one red, mark the other and advance the dial. Two reds lose. With two correct targets the owner chooses which to reveal without identifying the other."
+      ]
+    ]
+  }
+}

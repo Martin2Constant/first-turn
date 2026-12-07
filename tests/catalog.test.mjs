@@ -37,6 +37,31 @@ test('All catalog guides can be loaded and validated', async () => {
   assert((await readCatalog('games', 'www/art')).length > 0);
 });
 
+test('The mission catalog covers every boxed mission and restricts unavailable setups', async () => {
+  const games = await readCatalog('games', 'www/art');
+  const flights = games.find(g=>g.id==='sky-team').table.choice.options;
+  assert.equal(flights.filter(o=>!o.expansion).length, 21);
+  assert.equal(flights.filter(o=>o.expansion==='turbulences').length, 20);
+  assert.equal(flights.filter(o=>o.expansion==='print-and-play').length, 14);
+  assert.equal(flights.filter(o=>o.expansion==='ready-to-play').length, 4);
+  const sky = games.find(g=>g.id==='sky-team');
+  assert.ok(Buffer.byteLength(JSON.stringify(sky)) < 196608, 'Sky Team must fit the public submission form');
+  const broken = structuredClone(sky);
+  broken.table.choice.downloads['print-and-play'].fr = 'data:text/plain,invalid';
+  assert.throws(()=>schema.validateGameData(broken),/download/);
+  const bomb = games.find(g=>g.id==='bomb-busters');
+  const missions = bomb.table.choice.options;
+  assert.deepEqual(missions.map(m=>m.id), Array.from({length:66}, (_,i)=>'mission-'+(i+1)));
+  for (const m of missions) {
+    for (const n of m.players || bomb.players) {
+      for (const at of ['setup.1','setup.2','turn.0']) {
+        assert.equal(m.changes.filter(r=>r.at===at && r.players.includes(n)).length, 1, m.id+' / '+n+' / '+at);
+      }
+    }
+  }
+  assert.deepEqual(missions.filter(m=>m.players && !m.players.includes(2)).map(m=>m.id), ['mission-34','mission-65']);
+});
+
 test('Promotional trap details follow the expansion selection and language', async () => {
   const game = (await readCatalog('games', 'www/art')).find(g => g.id === 'obscurio');
   const promo = game.expansions.find(e => e.id === 'pieges-promotionnels');
