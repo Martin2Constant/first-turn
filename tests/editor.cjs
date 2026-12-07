@@ -37,6 +37,21 @@ test('Mission setup follows the selected flight, expansion, language and crew si
   assert.doesNotMatch(await page.locator('.table-view').innerText(), /15 minutes/);
 });
 
+test('Sky Team resolves traffic at round start before crew actions', async t => {
+  const page = await library(t);
+  const roundStart = page.locator('.table-view section:has(ol) > p').first();
+  await page.goto('https://library.test/#/table/sky-team?option=osl-g&play=1');
+  assert.match(await roundStart.innerText(), /dé noir de trafic deux fois en case 1 .*une fois en case 4/);
+  assert.match(await roundStart.innerText(), /de la case 3 à la case 5.*en case 5, sans lancer/);
+  await page.locator('[data-lang="en"]').click();
+  assert.match(await roundStart.innerText(), /black traffic die twice on space 1 .*once on space 4/);
+  assert.match(await roundStart.innerText(), /from space 3 to space 5.*on space 5 with no traffic roll/);
+  await page.goto('https://library.test/#/table/sky-team?option=prg-y&play=1');
+  assert.match(await roundStart.innerText(), /once on space 4 and once on space 6\. Make no traffic roll on the starting space/);
+  await page.goto('https://library.test/#/table/sky-team?option=yul-g&play=1');
+  assert.match(await roundStart.innerText(), /leave the black traffic die in the box/);
+});
+
 test('Export preserves each guide and submission requires confirmation', async t => {
   const page = await library(t);
   await page.addInitScript(() => {
