@@ -12,6 +12,31 @@ async function library(t, platform) {
   await page.route('https://library.test/', route => route.fulfill({path:resolve('dist/premier-tour.html'),contentType:'text/html'}));
   return page;
 }
+test('Mission setup follows the selected flight, expansion, language and crew size', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/#/table/sky-team');
+  const mission = page.locator('#table-option');
+  assert.equal(await mission.locator('option').count(), 22);
+  assert.equal(await page.locator('#table-count').count(), 0);
+  await mission.selectOption('prg-y');
+  await page.getByRole('button', {name:'Afficher l’aide de partie'}).click();
+  await page.getByRole('link', {name:'Modifier les choix'}).waitFor();
+  assert.match(await page.locator('.table-view').innerText(), /différence entre les deux dés plus 1/);
+  await page.goto('https://library.test/#/table/sky-team?option=ter-k&play=1');
+  await page.locator('.table-form').waitFor();
+  await page.goto('https://library.test/#/table/bomb-busters');
+  await page.locator('#table-count').selectOption('3');
+  await mission.selectOption('mission-34');
+  await page.locator('#table-count').selectOption('2');
+  assert.equal(await mission.inputValue(), '');
+  assert.equal(await mission.locator('[value="mission-65"]').isDisabled(), true);
+  await mission.selectOption('mission-10');
+  await page.getByRole('button', {name:'Afficher l’aide de partie'}).click();
+  await page.getByRole('link', {name:'Modifier les choix'}).waitFor();
+  assert.match(await page.locator('.table-view').innerText(), /12 minutes/);
+  assert.doesNotMatch(await page.locator('.table-view').innerText(), /15 minutes/);
+});
+
 test('Export preserves each guide and submission requires confirmation', async t => {
   const page = await library(t);
   await page.addInitScript(() => {
@@ -147,7 +172,8 @@ test('Every published guide and game aid renders in both languages with the supp
           const counts = playersWithExpansions(game,active);
           const table = game.table || {};
           for (const n of Array.isArray(counts) ? counts : [counts,counts+1,counts+2,12]) {
-            const choices = table.choice?.players.includes(n) ? table.choice.options : [null];
+            const choices = table.choice?.players.includes(n) ? table.choice.options.filter(o=>
+              (!o.players || o.players.includes(n)) && (!o.expansion || active.has(o.expansion))) : [null];
             for (const choice of choices) {
               const params = new URLSearchParams({play:'1',players:String(n)});
               if (choice) params.set('option',choice.id);

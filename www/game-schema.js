@@ -70,7 +70,11 @@ const validateGameData = (() => {
     if (table.choice!==undefined) {
       const c = table.choice;
       assert(c && counts(c.players) && uniqueIds(c.options) && langs.every(l=>nonempty(c[l])),'Invalid table choice');
-      for (const o of c.options) { assert(langs.every(l=>nonempty(o[l])),'Invalid table option'); validateChanges(o.changes); }
+      for (const o of c.options) {
+        assert(langs.every(l=>nonempty(o[l])) && (!o.players || counts(o.players)) &&
+          (!o.expansion || packs.some(e=>e.id===o.expansion)),'Invalid table option');
+        validateChanges(o.changes);
+      }
     }
     if (table.factions!==undefined) {
       assert(!table.setupCards || packs.some(e=>e.id===table.setupCards),'Unknown setup-card expansion');
