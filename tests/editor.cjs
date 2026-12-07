@@ -52,6 +52,26 @@ test('Sky Team resolves traffic at round start before crew actions', async t => 
   assert.match(await roundStart.innerText(), /leave the black traffic die in the box/);
 });
 
+test('Sky Team explains collisions and applies the selected approach’s landing checks', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/#sky-team');
+  const diagram = page.locator('figure').filter({hasText:'Un jeton Avion est en case 4'});
+  await diagram.locator('img').evaluate(img => img.decode());
+  await page.getByLabel(/J’ai l’extension.*Turbulences/).check();
+  const aid = page.locator('.table-view');
+  await page.goto('https://library.test/#/table/sky-team?option=yul-g&play=1');
+  assert.match(await aid.innerText(), /les cases 3 et 4 doivent donc être libres/);
+  assert.match(await aid.innerText(), /un voyant de train ou de volet reste éteint/);
+  await page.goto('https://library.test/#/table/sky-team?option=waw-y&play=1');
+  assert.match(await aid.innerText(), /train bloqué en position rentrée/);
+  assert.doesNotMatch(await aid.innerText(), /un voyant de train ou de volet reste éteint/);
+  await page.locator('[data-lang="en"]').click();
+  await page.goto('https://library.test/#/table/sky-team?option=ter-k&play=1');
+  assert.match(await aid.innerText(), /you collide and immediately lose/);
+  assert.match(await aid.innerText(), /if the axis is missing its blue or orange die/);
+  assert.doesNotMatch(await aid.innerText(), /either the axis or the engines are missing/);
+});
+
 test('Export preserves each guide and submission requires confirmation', async t => {
   const page = await library(t);
   await page.addInitScript(() => {

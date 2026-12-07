@@ -68,14 +68,6 @@
               "en": "If a plane is still on your current space, a 1 on radio can clear it before you advance."
             },
             {
-              "at": "end",
-              "players": [
-                2
-              ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker."
-            },
-            {
               "at": "setup.2",
               "players": [
                 2
@@ -115,14 +107,6 @@
               "en": "If a plane is still on your current space, a 1 on radio can clear it before you advance."
             },
             {
-              "at": "end",
-              "players": [
-                2
-              ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker."
-            },
-            {
               "at": "setup.2",
               "players": [
                 2
@@ -158,16 +142,8 @@
               "players": [
                 2
               ],
-              "fr": "Virages, case puis inclinaisons autorisées : 3 (-1/0), 5 (-2/-1), 6 (-2/-1/0). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Vérifiez chaque case quittée, même en avançant de deux.",
-              "en": "Turns, space followed by allowed tilts: 3 (-1/0), 5 (-2/-1), 6 (-2/-1/0). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Check every space you leave, even on a two-step move."
-            },
-            {
-              "at": "end",
-              "players": [
-                2
-              ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker."
+              "fr": "Virages, case puis inclinaisons autorisées : 3 (-1/0), 5 (-2/-1), 6 (-2/-1/0). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Si l’axe est mal orienté en quittant l’une de ces cases, vous perdez immédiatement. Vérifiez les deux cases quittées si vous avancez de deux.",
+              "en": "Turns, space followed by allowed tilts: 3 (-1/0), 5 (-2/-1), 6 (-2/-1/0). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Leaving any of these spaces at the wrong tilt immediately loses the game. Check both spaces you leave on a two-step move."
             },
             {
               "at": "setup.2",
@@ -213,8 +189,8 @@
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "setup.2",
@@ -260,8 +236,8 @@
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Le plateau Stagiaire doit être vide.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. The intern board must be empty."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Un seul jeton encore sur le plateau Stagiaire fait échouer la mission.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Even one token left on the intern board fails the mission."
             },
             {
               "at": "setup.2",
@@ -299,16 +275,16 @@
               "players": [
                 2
               ],
-              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage.  Virages, case puis inclinaisons autorisées : 2 (-1/0), 4 (+1/+2). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Vérifiez chaque case quittée, même en avançant de deux.",
-              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing.  Turns, space followed by allowed tilts: 2 (-1/0), 4 (+1/+2). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Check every space you leave, even on a two-step move."
+              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Virages, case puis inclinaisons autorisées : 2 (-1/0), 4 (+1/+2). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Si l’axe est mal orienté en quittant l’une de ces cases, vous perdez immédiatement. Vérifiez les deux cases quittées si vous avancez de deux.",
+              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Turns, space followed by allowed tilts: 2 (-1/0), 4 (+1/+2). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Leaving any of these spaces at the wrong tilt immediately loses the game. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "setup.2",
@@ -354,8 +330,8 @@
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Le plateau Stagiaire doit être vide.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. The intern board must be empty."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Un seul jeton encore sur le plateau Stagiaire fait échouer la mission.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Even one token left on the intern board fails the mission."
             },
             {
               "at": "setup.2",
@@ -395,14 +371,6 @@
               ],
               "fr": "À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour.",
               "en": "Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing."
-            },
-            {
-              "at": "end",
-              "players": [
-                2
-              ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker."
             },
             {
               "at": "setup.2",
@@ -448,8 +416,8 @@
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "setup.2",
@@ -487,16 +455,16 @@
               "players": [
                 2
               ],
-              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage.  Virages, case puis inclinaisons autorisées : 2 (-2/-1), 3 (-1/0), 4 (-2/-1). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Vérifiez chaque case quittée, même en avançant de deux.",
-              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing.  Turns, space followed by allowed tilts: 2 (-2/-1), 3 (-1/0), 4 (-2/-1). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Check every space you leave, even on a two-step move."
+              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Virages, case puis inclinaisons autorisées : 2 (-2/-1), 3 (-1/0), 4 (-2/-1). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Si l’axe est mal orienté en quittant l’une de ces cases, vous perdez immédiatement. Vérifiez les deux cases quittées si vous avancez de deux.",
+              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Turns, space followed by allowed tilts: 2 (-2/-1), 3 (-1/0), 4 (-2/-1). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Leaving any of these spaces at the wrong tilt immediately loses the game. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "setup.2",
@@ -542,8 +510,8 @@
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Le marqueur de frein doit aussi avoir dépassé le 5.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. The brake marker must also be past 5."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Vous perdez également si le marqueur de frein n’a pas dépassé le 5.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. You also lose if the brake marker has not passed 5."
             },
             {
               "at": "setup.2",
@@ -581,16 +549,16 @@
               "players": [
                 2
               ],
-              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage.  Virages, case puis inclinaisons autorisées : 2 (+1/+2), 4 (0/+1), 5 (+1/+2), 7 (+1/+2). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Vérifiez chaque case quittée, même en avançant de deux.",
-              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing.  Turns, space followed by allowed tilts: 2 (+1/+2), 4 (0/+1), 5 (+1/+2), 7 (+1/+2). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Check every space you leave, even on a two-step move."
+              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Virages, case puis inclinaisons autorisées : 2 (+1/+2), 4 (0/+1), 5 (+1/+2), 7 (+1/+2). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Si l’axe est mal orienté en quittant l’une de ces cases, vous perdez immédiatement. Vérifiez les deux cases quittées si vous avancez de deux.",
+              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Turns, space followed by allowed tilts: 2 (+1/+2), 4 (0/+1), 5 (+1/+2), 7 (+1/+2). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Leaving any of these spaces at the wrong tilt immediately loses the game. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "setup.2",
@@ -628,16 +596,16 @@
               "players": [
                 2
               ],
-              "fr": "À la résolution des réacteurs, dépensez la différence entre les deux dés plus 1. Exemple : 6 et 3 coûtent 4. Atteindre la case vide fait perdre immédiatement. Cette dépense remplace les règles habituelles du kérosène.  Virages, case puis inclinaisons autorisées : 3 (-1/0/+1), 7 (+1/+2). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Vérifiez chaque case quittée, même en avançant de deux.",
-              "en": "When engines resolve, spend the difference between their dice plus one. A 6 and a 3 cost 4. Reaching empty loses immediately. This replaces normal fuel use.  Turns, space followed by allowed tilts: 3 (-1/0/+1), 7 (+1/+2). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Check every space you leave, even on a two-step move."
+              "fr": "À la résolution des réacteurs, dépensez la différence entre les deux dés plus 1. Exemple : 6 et 3 coûtent 4. Atteindre la case vide fait perdre immédiatement. Cette dépense remplace les règles habituelles du kérosène. Virages, case puis inclinaisons autorisées : 3 (-1/0/+1), 7 (+1/+2). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Si l’axe est mal orienté en quittant l’une de ces cases, vous perdez immédiatement. Vérifiez les deux cases quittées si vous avancez de deux.",
+              "en": "When engines resolve, spend the difference between their dice plus one. A 6 and a 3 cost 4. Reaching empty loses immediately. This replaces normal fuel use. Turns, space followed by allowed tilts: 3 (-1/0/+1), 7 (+1/+2). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Leaving any of these spaces at the wrong tilt immediately loses the game. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "setup.2",
@@ -675,16 +643,16 @@
               "players": [
                 2
               ],
-              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Démarrez le minuteur juste après le lancer. À la sonnerie, arrêtez les poses et ignorez les dés inutilisés. Si les deux axes ou les deux réacteurs ne sont pas remplis, la partie est perdue.  Virages, case puis inclinaisons autorisées : 3 (-2/-1), 4 (-2/-1/0), 5 (+1/+2). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Vérifiez chaque case quittée, même en avançant de deux.",
-              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Start the timer immediately after rolling. At the alarm, stop placing dice and ignore unused ones. Lose if either axis or engine pair is incomplete.  Turns, space followed by allowed tilts: 3 (-2/-1), 4 (-2/-1/0), 5 (+1/+2). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Check every space you leave, even on a two-step move."
+              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Démarrez le minuteur juste après le lancer. À la sonnerie, arrêtez les poses et ignorez les dés inutilisés. Si les deux axes ou les deux réacteurs ne sont pas remplis, la partie est perdue. Virages, case puis inclinaisons autorisées : 3 (-2/-1), 4 (-2/-1/0), 5 (+1/+2). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Si l’axe est mal orienté en quittant l’une de ces cases, vous perdez immédiatement. Vérifiez les deux cases quittées si vous avancez de deux.",
+              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Start the timer immediately after rolling. At the alarm, stop placing dice and ignore unused ones. Lose if either axis or engine pair is incomplete. Turns, space followed by allowed tilts: 3 (-2/-1), 4 (-2/-1/0), 5 (+1/+2). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Leaving any of these spaces at the wrong tilt immediately loses the game. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "setup.2",
@@ -730,8 +698,8 @@
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "setup.2",
@@ -769,16 +737,16 @@
               "players": [
                 2
               ],
-              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour.  Virages, case puis inclinaisons autorisées : 2 (-2/-1), 3 (-1/0), 4 (-2/-1). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Vérifiez chaque case quittée, même en avançant de deux.",
-              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing.  Turns, space followed by allowed tilts: 2 (-2/-1), 3 (-1/0), 4 (-2/-1). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Check every space you leave, even on a two-step move."
+              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour. Virages, case puis inclinaisons autorisées : 2 (-2/-1), 3 (-1/0), 4 (-2/-1). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Si l’axe est mal orienté en quittant l’une de ces cases, vous perdez immédiatement. Vérifiez les deux cases quittées si vous avancez de deux.",
+              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing. Turns, space followed by allowed tilts: 2 (-2/-1), 3 (-1/0), 4 (-2/-1). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Leaving any of these spaces at the wrong tilt immediately loses the game. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "setup.2",
@@ -816,16 +784,16 @@
               "players": [
                 2
               ],
-              "fr": "Pour former le stagiaire, posez un dé sur votre case de formation. Sa valeur doit différer du jeton le plus proche de votre côté. Jouez ce jeton comme un dé de votre couleur, sauf sur Concentration. Le café ne modifie pas sa valeur.  Virages, case puis inclinaisons autorisées : 2 (-1/0), 4 (-2/-1), 5 (-1/0), 7 (-2/-1). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Vérifiez chaque case quittée, même en avançant de deux.",
-              "en": "To train, put a die on your training space. Its value must differ from the nearest token on your side. Play that token as a die of your colour, except on Concentration. Coffee cannot modify the token.  Turns, space followed by allowed tilts: 2 (-1/0), 4 (-2/-1), 5 (-1/0), 7 (-2/-1). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Check every space you leave, even on a two-step move."
+              "fr": "Pour former le stagiaire, posez un dé sur votre case de formation. Sa valeur doit différer du jeton le plus proche de votre côté. Jouez ce jeton comme un dé de votre couleur, sauf sur Concentration. Le café ne modifie pas sa valeur. Virages, case puis inclinaisons autorisées : 2 (-1/0), 4 (-2/-1), 5 (-1/0), 7 (-2/-1). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Si l’axe est mal orienté en quittant l’une de ces cases, vous perdez immédiatement. Vérifiez les deux cases quittées si vous avancez de deux.",
+              "en": "To train, put a die on your training space. Its value must differ from the nearest token on your side. Play that token as a die of your colour, except on Concentration. Coffee cannot modify the token. Turns, space followed by allowed tilts: 2 (-1/0), 4 (-2/-1), 5 (-1/0), 7 (-2/-1). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Leaving any of these spaces at the wrong tilt immediately loses the game. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Le plateau Stagiaire doit être vide.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. The intern board must be empty."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Un seul jeton encore sur le plateau Stagiaire fait échouer la mission.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Even one token left on the intern board fails the mission."
             },
             {
               "at": "setup.2",
@@ -871,8 +839,8 @@
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Le marqueur de frein doit aussi avoir dépassé le 5. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. The brake marker must also be past 5. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Vous perdez également si le marqueur de frein n’a pas dépassé le 5. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. You also lose if the brake marker has not passed 5. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "setup.2",
@@ -910,16 +878,16 @@
               "players": [
                 2
               ],
-              "fr": "À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour. Activez les freins de gauche à droite. À chaque palier, posez la paire demandée, un dé de même valeur de chaque côté, dans la même manche. Un dé isolé est récupéré sans effet. Plusieurs paliers peuvent être franchis en une manche.  Virages, case puis inclinaisons autorisées : 2 (-2/-1/0), 4 (0/+1/+2), 5 (-1/0/+1). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Vérifiez chaque case quittée, même en avançant de deux.",
-              "en": "Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing. Work left to right. At each step, place the required matching dice on opposite sides in the same round. An unmatched die returns without effect. You can complete several steps in a round.  Turns, space followed by allowed tilts: 2 (-2/-1/0), 4 (0/+1/+2), 5 (-1/0/+1). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Check every space you leave, even on a two-step move."
+              "fr": "À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour. Activez les freins de gauche à droite. À chaque palier, posez la paire demandée, un dé de même valeur de chaque côté, dans la même manche. Un dé isolé est récupéré sans effet. Plusieurs paliers peuvent être franchis en une manche. Virages, case puis inclinaisons autorisées : 2 (-2/-1/0), 4 (0/+1/+2), 5 (-1/0/+1). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Si l’axe est mal orienté en quittant l’une de ces cases, vous perdez immédiatement. Vérifiez les deux cases quittées si vous avancez de deux.",
+              "en": "Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing. Work left to right. At each step, place the required matching dice on opposite sides in the same round. An unmatched die returns without effect. You can complete several steps in a round. Turns, space followed by allowed tilts: 2 (-2/-1/0), 4 (0/+1/+2), 5 (-1/0/+1). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Leaving any of these spaces at the wrong tilt immediately loses the game. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Le marqueur de frein doit aussi avoir dépassé le 5.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. The brake marker must also be past 5."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Vous perdez également si le marqueur de frein n’a pas dépassé le 5.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. You also lose if the brake marker has not passed 5."
             },
             {
               "at": "setup.2",
@@ -957,16 +925,16 @@
               "players": [
                 2
               ],
-              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Démarrez le minuteur juste après le lancer. À la sonnerie, arrêtez les poses et ignorez les dés inutilisés. Si les deux axes ou les deux réacteurs ne sont pas remplis, la partie est perdue.  Virages, case puis inclinaisons autorisées : 2 (0/+1), 4 (-2), 5 (-1/0), 6 (0/+1), 7 (+1/+2). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Vérifiez chaque case quittée, même en avançant de deux.",
-              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Start the timer immediately after rolling. At the alarm, stop placing dice and ignore unused ones. Lose if either axis or engine pair is incomplete.  Turns, space followed by allowed tilts: 2 (0/+1), 4 (-2), 5 (-1/0), 6 (0/+1), 7 (+1/+2). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Check every space you leave, even on a two-step move."
+              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Démarrez le minuteur juste après le lancer. À la sonnerie, arrêtez les poses et ignorez les dés inutilisés. Si les deux axes ou les deux réacteurs ne sont pas remplis, la partie est perdue. Virages, case puis inclinaisons autorisées : 2 (0/+1), 4 (-2), 5 (-1/0), 6 (0/+1), 7 (+1/+2). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Si l’axe est mal orienté en quittant l’une de ces cases, vous perdez immédiatement. Vérifiez les deux cases quittées si vous avancez de deux.",
+              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Start the timer immediately after rolling. At the alarm, stop placing dice and ignore unused ones. Lose if either axis or engine pair is incomplete. Turns, space followed by allowed tilts: 2 (0/+1), 4 (-2), 5 (-1/0), 6 (0/+1), 7 (+1/+2). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Leaving any of these spaces at the wrong tilt immediately loses the game. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "setup.2",
@@ -1004,16 +972,16 @@
               "players": [
                 2
               ],
-              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Démarrez le minuteur juste après le lancer. À la sonnerie, arrêtez les poses et ignorez les dés inutilisés. Si les deux axes ou les deux réacteurs ne sont pas remplis, la partie est perdue.  Virages, case puis inclinaisons autorisées : 3 (-2/-1), 4 (-2/-1), 5 (+2). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Vérifiez chaque case quittée, même en avançant de deux.",
-              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Start the timer immediately after rolling. At the alarm, stop placing dice and ignore unused ones. Lose if either axis or engine pair is incomplete.  Turns, space followed by allowed tilts: 3 (-2/-1), 4 (-2/-1), 5 (+2). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Check every space you leave, even on a two-step move."
+              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Démarrez le minuteur juste après le lancer. À la sonnerie, arrêtez les poses et ignorez les dés inutilisés. Si les deux axes ou les deux réacteurs ne sont pas remplis, la partie est perdue. Virages, case puis inclinaisons autorisées : 3 (-2/-1), 4 (-2/-1), 5 (+2). Le signe − penche vers le pilote, + vers le copilote, 0 est horizontal. Si l’axe est mal orienté en quittant l’une de ces cases, vous perdez immédiatement. Vérifiez les deux cases quittées si vous avancez de deux.",
+              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Start the timer immediately after rolling. At the alarm, stop placing dice and ignore unused ones. Lose if either axis or engine pair is incomplete. Turns, space followed by allowed tilts: 3 (-2/-1), 4 (-2/-1), 5 (+2). Negative tilts towards the pilot, positive towards the co-pilot. Zero is level. Leaving any of these spaces at the wrong tilt immediately loses the game. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "setup.2",
@@ -1052,16 +1020,16 @@
               "players": [
                 2
               ],
-              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             }
           ]
         },
@@ -1092,16 +1060,8 @@
               "players": [
                 2
               ],
-              "fr": "Au début d’une manche sur un symbole Alarme, retournez un jeton caché. Sa commande ne produit plus d’effet. Pour la rétablir, dépensez un dé de la couleur et de la valeur du jeton. Des alarmes peuvent rester actives à l’arrivée. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "When the current position shows an alarm at round start, reveal a hidden alarm. Its control has no effect until someone spends a die matching the token’s colour and value. Unresolved alarms are allowed at landing. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
-            },
-            {
-              "at": "end",
-              "players": [
-                2
-              ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker."
+              "fr": "Au début d’une manche sur un symbole Alarme, retournez un jeton caché. Sa commande ne produit plus d’effet. Pour la rétablir, dépensez un dé de la couleur et de la valeur du jeton. Des alarmes peuvent rester actives à l’arrivée. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "When the current position shows an alarm at round start, reveal a hidden alarm. Its control has no effect until someone spends a die matching the token’s colour and value. Unresolved alarms are allowed at landing. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             }
           ]
         },
@@ -1132,16 +1092,8 @@
               "players": [
                 2
               ],
-              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
-            },
-            {
-              "at": "end",
-              "players": [
-                2
-              ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker."
+              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             }
           ]
         },
@@ -1172,16 +1124,8 @@
               "players": [
                 2
               ],
-              "fr": "Si votre case d’approche montre le symbole de silence en fin de manche, sautez la discussion avant le prochain lancer. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "If your current approach space shows the silence symbol at round end, skip the discussion before your next roll. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
-            },
-            {
-              "at": "end",
-              "players": [
-                2
-              ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker."
+              "fr": "Si votre case d’approche montre le symbole de silence en fin de manche, sautez la discussion avant le prochain lancer. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "If your current approach space shows the silence symbol at round end, skip the discussion before your next roll. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             }
           ]
         },
@@ -1212,24 +1156,32 @@
               "players": [
                 2
               ],
-              "fr": "Les réacteurs sont hors service. Lancez quatre dés chacun, mais ne jouez que trois dés chacun. En fin de manche, avancez automatiquement l’approche et l’altitude d’une case. Activez les freins de gauche à droite. À chaque palier, posez la paire demandée, un dé de même valeur de chaque côté, dans la même manche. Un dé isolé est récupéré sans effet. Plusieurs paliers peuvent être franchis en une manche. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "Engines are unavailable. Each player rolls four dice but places only three. At round end, advance both approach and altitude by one space. Work left to right. At each step, place the required matching dice on opposite sides in the same round. An unmatched die returns without effect. You can complete several steps in a round. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "Les réacteurs sont hors service. Lancez quatre dés chacun, mais ne jouez que trois dés chacun. En fin de manche, avancez automatiquement l’approche et l’altitude d’une case. Activez les freins de gauche à droite. À chaque palier, posez la paire demandée, un dé de même valeur de chaque côté, dans la même manche. Un dé isolé est récupéré sans effet. Plusieurs paliers peuvent être franchis en une manche. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "Engines are unavailable. Each player rolls four dice but places only three. At round end, advance both approach and altitude by one space. Work left to right. At each step, place the required matching dice on opposite sides in the same round. An unmatched die returns without effect. You can complete several steps in a round. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Atteignez la piste à la bonne altitude en vol plané. Pendant la manche finale, dégagez tout le trafic, centrez l’axe, déployez le train et les volets et terminez la piste de freinage sur glace. Les réacteurs restent condamnés.",
-              "en": "Glide to the runway at the required altitude. On the final round clear the traffic, level the plane, deploy gear and flaps and finish the ice-brakes track. Both engine spaces remain blocked."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche de vol plané. Vous perdez si un jeton Avion reste sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet est éteint, ou si vous n’avez pas terminé toute la piste de freinage sur glace. Les réacteurs restent hors service.",
+              "en": "At the airport and ground level, play the final round of your glide. You lose if any traffic remains, the axis is not level, any gear or flap light is off, or the ice-brake track is not complete. The engines stay out of use."
             },
             {
               "at": "turn.2",
               "players": [
                 2
               ],
-              "fr": "À Lajes, ne posez aucun dé sur les réacteurs. À la fin de chaque manche, avancez l’approche d’une case en respectant le virage et le trafic.",
-              "en": "At Lajes, leave the engines blocked. At round end advance one approach space, observing its turn and traffic."
+              "fr": "Les réacteurs sont bloqués. L’avance se fait en fin de manche. Si la case que vous devez quitter contient encore un avion, vous le percutez et perdez immédiatement. Utilisez la radio pendant la manche pour libérer la case avant cette avance automatique.",
+              "en": "The engines are blocked. You move at round end. If a plane is still on the space you must leave, you collide and immediately lose. Use the radio during the round to clear your space before the automatic advance."
+            },
+            {
+              "at": "turn.6",
+              "players": [
+                2
+              ],
+              "fr": "En fin de manche, vous perdez s’il manque un dé bleu ou orange sur l’axe. Avant la manche finale, avancez l’approche et l’altitude d’une case chacune. Si vous touchez le sol avant l’aéroport, vous perdez.",
+              "en": "At round end, you lose if the axis is missing its blue or orange die. Before the final round, advance the approach and altitude tracks one space each. Reaching the ground before the airport loses the game."
             }
           ]
         },
@@ -1260,16 +1212,16 @@
               "players": [
                 2
               ],
-              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. Pour former le stagiaire, posez un dé sur votre case de formation. Sa valeur doit différer du jeton le plus proche de votre côté. Jouez ce jeton comme un dé de votre couleur, sauf sur Concentration. Le café ne modifie pas sa valeur. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. To train, put a die on your training space. Its value must differ from the nearest token on your side. Play that token as a die of your colour, except on Concentration. Coffee cannot modify the token. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. Pour former le stagiaire, posez un dé sur votre case de formation. Sa valeur doit différer du jeton le plus proche de votre côté. Jouez ce jeton comme un dé de votre couleur, sauf sur Concentration. Le café ne modifie pas sa valeur. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. To train, put a die on your training space. Its value must differ from the nearest token on your side. Play that token as a die of your colour, except on Concentration. Coffee cannot modify the token. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Le plateau Stagiaire doit être vide.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. The intern board must be empty."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Un seul jeton encore sur le plateau Stagiaire fait échouer la mission.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Even one token left on the intern board fails the mission."
             }
           ]
         },
@@ -1300,16 +1252,16 @@
               "players": [
                 2
               ],
-              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. À la résolution des réacteurs, dépensez la différence entre les deux dés plus 1. Exemple : 6 et 3 coûtent 4. Atteindre la case vide fait perdre immédiatement. Cette dépense remplace les règles habituelles du kérosène. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. When engines resolve, spend the difference between their dice plus one. A 6 and a 3 cost 4. Reaching empty loses immediately. This replaces normal fuel use. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. À la résolution des réacteurs, dépensez la différence entre les deux dés plus 1. Exemple : 6 et 3 coûtent 4. Atteindre la case vide fait perdre immédiatement. Cette dépense remplace les règles habituelles du kérosène. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. When engines resolve, spend the difference between their dice plus one. A 6 and a 3 cost 4. Reaching empty loses immediately. This replaces normal fuel use. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             }
           ]
         },
@@ -1340,16 +1292,16 @@
               "players": [
                 2
               ],
-              "fr": "Pour former le stagiaire, posez un dé sur votre case de formation. Sa valeur doit différer du jeton le plus proche de votre côté. Jouez ce jeton comme un dé de votre couleur, sauf sur Concentration. Le café ne modifie pas sa valeur. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "To train, put a die on your training space. Its value must differ from the nearest token on your side. Play that token as a die of your colour, except on Concentration. Coffee cannot modify the token. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "Pour former le stagiaire, posez un dé sur votre case de formation. Sa valeur doit différer du jeton le plus proche de votre côté. Jouez ce jeton comme un dé de votre couleur, sauf sur Concentration. Le café ne modifie pas sa valeur. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "To train, put a die on your training space. Its value must differ from the nearest token on your side. Play that token as a die of your colour, except on Concentration. Coffee cannot modify the token. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Le plateau Stagiaire doit être vide.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. The intern board must be empty."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Un seul jeton encore sur le plateau Stagiaire fait échouer la mission.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Even one token left on the intern board fails the mission."
             }
           ]
         },
@@ -1380,16 +1332,16 @@
               "players": [
                 2
               ],
-              "fr": "Le train reste rentré, le seuil bleu ne bouge pas et les freins fonctionnent normalement. Une alarme révélée bloque sa commande jusqu’à ce qu’un dé de la couleur et de la valeur demandées la réinitialise. Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "Gear stays retracted, the blue speed threshold stays fixed and brakes work normally. A revealed alarm disables its control until a die of the specified colour and value resets it. To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "Le train reste rentré, le seuil bleu ne bouge pas et les freins fonctionnent normalement. Une alarme révélée bloque sa commande jusqu’à ce qu’un dé de la couleur et de la valeur demandées la réinitialise. Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "Gear stays retracted, the blue speed threshold stays fixed and brakes work normally. A revealed alarm disables its control until a die of the specified colour and value resets it. To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "À l’aéroport et au sol, terminez avec un axe centré, aucun trafic, tous les volets verts et une vitesse sous le frein. Le train reste rentré pour cet atterrissage sur le ventre. Gardez du kérosène jusqu’à la fin.",
-              "en": "On the final airport round, centre the axis, clear traffic, extend all flaps and finish below the brake marker. Keep the gear retracted for this belly landing. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche avec le train bloqué en position rentrée. Vous perdez si un avion reste sur la piste, si l’axe n’est pas horizontal, si un volet reste rentré ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Épuiser le kérosène fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round with the landing gear stuck up. You lose if any traffic remains, the axis is not level, any flap is still up, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "turn.4",
@@ -1428,16 +1380,16 @@
               "players": [
                 2
               ],
-              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Pour former le stagiaire, posez un dé sur votre case de formation. Sa valeur doit différer du jeton le plus proche de votre côté. Jouez ce jeton comme un dé de votre couleur, sauf sur Concentration. Le café ne modifie pas sa valeur. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. To train, put a die on your training space. Its value must differ from the nearest token on your side. Play that token as a die of your colour, except on Concentration. Coffee cannot modify the token. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Pour former le stagiaire, posez un dé sur votre case de formation. Sa valeur doit différer du jeton le plus proche de votre côté. Jouez ce jeton comme un dé de votre couleur, sauf sur Concentration. Le café ne modifie pas sa valeur. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. To train, put a die on your training space. Its value must differ from the nearest token on your side. Play that token as a die of your colour, except on Concentration. Coffee cannot modify the token. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Le plateau Stagiaire doit être vide. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. The intern board must be empty. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Un seul jeton encore sur le plateau Stagiaire fait échouer la mission. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Even one token left on the intern board fails the mission. Running out of fuel loses the game, even during this round."
             }
           ]
         },
@@ -1468,16 +1420,8 @@
               "players": [
                 2
               ],
-              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. Au début d’une manche sur un symbole Alarme, retournez un jeton caché. Sa commande ne produit plus d’effet. Pour la rétablir, dépensez un dé de la couleur et de la valeur du jeton. Des alarmes peuvent rester actives à l’arrivée. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. When the current position shows an alarm at round start, reveal a hidden alarm. Its control has no effect until someone spends a die matching the token’s colour and value. Unresolved alarms are allowed at landing. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
-            },
-            {
-              "at": "end",
-              "players": [
-                2
-              ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker."
+              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. Au début d’une manche sur un symbole Alarme, retournez un jeton caché. Sa commande ne produit plus d’effet. Pour la rétablir, dépensez un dé de la couleur et de la valeur du jeton. Des alarmes peuvent rester actives à l’arrivée. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. When the current position shows an alarm at round start, reveal a hidden alarm. Its control has no effect until someone spends a die matching the token’s colour and value. Unresolved alarms are allowed at landing. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             }
           ]
         },
@@ -1508,16 +1452,16 @@
               "players": [
                 2
               ],
-              "fr": "Le train reste rentré, le seuil bleu ne bouge pas et les freins fonctionnent normalement. Une alarme révélée bloque sa commande jusqu’à ce qu’un dé de la couleur et de la valeur demandées la réinitialise. Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "Gear stays retracted, the blue speed threshold stays fixed and brakes work normally. A revealed alarm disables its control until a die of the specified colour and value resets it. To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "Le train reste rentré, le seuil bleu ne bouge pas et les freins fonctionnent normalement. Une alarme révélée bloque sa commande jusqu’à ce qu’un dé de la couleur et de la valeur demandées la réinitialise. Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "Gear stays retracted, the blue speed threshold stays fixed and brakes work normally. A revealed alarm disables its control until a die of the specified colour and value resets it. To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "À l’aéroport et au sol, terminez avec un axe centré, aucun trafic, tous les volets verts et une vitesse sous le frein. Le train reste rentré pour cet atterrissage sur le ventre. Gardez du kérosène jusqu’à la fin.",
-              "en": "On the final airport round, centre the axis, clear traffic, extend all flaps and finish below the brake marker. Keep the gear retracted for this belly landing. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche avec le train bloqué en position rentrée. Vous perdez si un avion reste sur la piste, si l’axe n’est pas horizontal, si un volet reste rentré ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Épuiser le kérosène fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round with the landing gear stuck up. You lose if any traffic remains, the axis is not level, any flap is still up, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             },
             {
               "at": "turn.4",
@@ -1556,16 +1500,16 @@
               "players": [
                 2
               ],
-              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. À la résolution des réacteurs, dépensez la différence entre les deux dés plus 1. Exemple : 6 et 3 coûtent 4. Atteindre la case vide fait perdre immédiatement. Cette dépense remplace les règles habituelles du kérosène. Démarrez le minuteur juste après le lancer. À la sonnerie, arrêtez les poses et ignorez les dés inutilisés. Si les deux axes ou les deux réacteurs ne sont pas remplis, la partie est perdue. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. When engines resolve, spend the difference between their dice plus one. A 6 and a 3 cost 4. Reaching empty loses immediately. This replaces normal fuel use. Start the timer immediately after rolling. At the alarm, stop placing dice and ignore unused ones. Lose if either axis or engine pair is incomplete. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. À la résolution des réacteurs, dépensez la différence entre les deux dés plus 1. Exemple : 6 et 3 coûtent 4. Atteindre la case vide fait perdre immédiatement. Cette dépense remplace les règles habituelles du kérosène. Démarrez le minuteur juste après le lancer. À la sonnerie, arrêtez les poses et ignorez les dés inutilisés. Si les deux axes ou les deux réacteurs ne sont pas remplis, la partie est perdue. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. When engines resolve, spend the difference between their dice plus one. A 6 and a 3 cost 4. Reaching empty loses immediately. This replaces normal fuel use. Start the timer immediately after rolling. At the alarm, stop placing dice and ignore unused ones. Lose if either axis or engine pair is incomplete. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             }
           ]
         },
@@ -1596,16 +1540,16 @@
               "players": [
                 2
               ],
-              "fr": "À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour. Traitez chaque manchot comme un avion de trafic. Lisez la valeur du vent sur le module inversé. Activez les freins de gauche à droite. À chaque palier, posez la paire demandée, un dé de même valeur de chaque côté, dans la même manche. Un dé isolé est récupéré sans effet. Plusieurs paliers peuvent être franchis en une manche. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing. Treat each penguin as traffic. Read wind on the reversed module. Work left to right. At each step, place the required matching dice on opposite sides in the same round. An unmatched die returns without effect. You can complete several steps in a round. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour. Traitez chaque manchot comme un avion de trafic. Lisez la valeur du vent sur le module inversé. Activez les freins de gauche à droite. À chaque palier, posez la paire demandée, un dé de même valeur de chaque côté, dans la même manche. Un dé isolé est récupéré sans effet. Plusieurs paliers peuvent être franchis en une manche. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing. Treat each penguin as traffic. Read wind on the reversed module. Work left to right. At each step, place the required matching dice on opposite sides in the same round. An unmatched die returns without effect. You can complete several steps in a round. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Le marqueur de frein doit aussi avoir dépassé le 5.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. The brake marker must also be past 5."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un manchot sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Vous perdez également si le marqueur de frein n’a pas dépassé le 5.",
+              "en": "At the airport and ground level, play the final round. You lose if any penguin remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. You also lose if the brake marker has not passed 5."
             }
           ]
         },
@@ -1636,16 +1580,8 @@
               "players": [
                 2
               ],
-              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
-            },
-            {
-              "at": "end",
-              "players": [
-                2
-              ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker."
+              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             }
           ]
         },
@@ -1676,16 +1612,16 @@
               "players": [
                 2
               ],
-              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. Au début d’une manche sur un symbole Alarme, retournez un jeton caché. Sa commande ne produit plus d’effet. Pour la rétablir, dépensez un dé de la couleur et de la valeur du jeton. Des alarmes peuvent rester actives à l’arrivée. À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour. Pour former le stagiaire, posez un dé sur votre case de formation. Sa valeur doit différer du jeton le plus proche de votre côté. Jouez ce jeton comme un dé de votre couleur, sauf sur Concentration. Le café ne modifie pas sa valeur. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. When the current position shows an alarm at round start, reveal a hidden alarm. Its control has no effect until someone spends a die matching the token’s colour and value. Unresolved alarms are allowed at landing. Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing. To train, put a die on your training space. Its value must differ from the nearest token on your side. Play that token as a die of your colour, except on Concentration. Coffee cannot modify the token. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "Sur un symbole Turbulences, relancez vos dés restants après chacune de vos poses. En mauvaise visibilité, lancez deux dés seulement, puis remplacez chaque dé joué par un des deux dés réservés jusqu’à épuisement. Si les deux effets coïncident, relancez aussi le dé resté derrière l’écran. Au début d’une manche sur un symbole Alarme, retournez un jeton caché. Sa commande ne produit plus d’effet. Pour la rétablir, dépensez un dé de la couleur et de la valeur du jeton. Des alarmes peuvent rester actives à l’arrivée. À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour. Pour former le stagiaire, posez un dé sur votre case de formation. Sa valeur doit différer du jeton le plus proche de votre côté. Jouez ce jeton comme un dé de votre couleur, sauf sur Concentration. Le café ne modifie pas sa valeur. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "On a turbulence icon, reroll your remaining dice after each placement. In poor visibility, roll only two dice, then replace each played die by rolling one from the two held back until both enter play. With both effects, reroll your remaining available die as well. When the current position shows an alarm at round start, reveal a hidden alarm. Its control has no effect until someone spends a die matching the token’s colour and value. Unresolved alarms are allowed at landing. Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing. To train, put a die on your training space. Its value must differ from the nearest token on your side. Play that token as a die of your colour, except on Concentration. Coffee cannot modify the token. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Le plateau Stagiaire doit être vide.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. The intern board must be empty."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Un seul jeton encore sur le plateau Stagiaire fait échouer la mission.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Even one token left on the intern board fails the mission."
             }
           ]
         },
@@ -1716,16 +1652,16 @@
               "players": [
                 2
               ],
-              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Démarrez le minuteur juste après le lancer. À la sonnerie, arrêtez les poses et ignorez les dés inutilisés. Si les deux axes ou les deux réacteurs ne sont pas remplis, la partie est perdue. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Start the timer immediately after rolling. At the alarm, stop placing dice and ignore unused ones. Lose if either axis or engine pair is incomplete. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. Démarrez le minuteur juste après le lancer. À la sonnerie, arrêtez les poses et ignorez les dés inutilisés. Si les deux axes ou les deux réacteurs ne sont pas remplis, la partie est perdue. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Start the timer immediately after rolling. At the alarm, stop placing dice and ignore unused ones. Lose if either axis or engine pair is incomplete. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un avion sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any plane remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. Running out of fuel loses the game, even during this round."
             }
           ]
         },
@@ -1756,24 +1692,32 @@
               "players": [
                 2
               ],
-              "fr": "Les réacteurs sont hors service. Lancez quatre dés chacun, mais ne jouez que trois dés chacun. En fin de manche, avancez automatiquement l’approche et l’altitude d’une case. Activez les freins de gauche à droite. À chaque palier, posez la paire demandée, un dé de même valeur de chaque côté, dans la même manche. Un dé isolé est récupéré sans effet. Plusieurs paliers peuvent être franchis en une manche. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "Engines are unavailable. Each player rolls four dice but places only three. At round end, advance both approach and altitude by one space. Work left to right. At each step, place the required matching dice on opposite sides in the same round. An unmatched die returns without effect. You can complete several steps in a round. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "Les réacteurs sont hors service. Lancez quatre dés chacun, mais ne jouez que trois dés chacun. En fin de manche, avancez automatiquement l’approche et l’altitude d’une case. Activez les freins de gauche à droite. À chaque palier, posez la paire demandée, un dé de même valeur de chaque côté, dans la même manche. Un dé isolé est récupéré sans effet. Plusieurs paliers peuvent être franchis en une manche. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "Engines are unavailable. Each player rolls four dice but places only three. At round end, advance both approach and altitude by one space. Work left to right. At each step, place the required matching dice on opposite sides in the same round. An unmatched die returns without effect. You can complete several steps in a round. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Atteignez la piste à la bonne altitude en vol plané. Pendant la manche finale, dégagez tout le trafic, centrez l’axe, déployez le train et les volets et terminez la piste de freinage sur glace. Les réacteurs restent condamnés.",
-              "en": "Glide to the runway at the required altitude. On the final round clear the traffic, level the plane, deploy gear and flaps and finish the ice-brakes track. Both engine spaces remain blocked."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche de vol plané. Vous perdez si un jeton Avion reste sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet est éteint, ou si vous n’avez pas terminé toute la piste de freinage sur glace. Les réacteurs restent hors service.",
+              "en": "At the airport and ground level, play the final round of your glide. You lose if any traffic remains, the axis is not level, any gear or flap light is off, or the ice-brake track is not complete. The engines stay out of use."
             },
             {
               "at": "turn.2",
               "players": [
                 2
               ],
-              "fr": "À Lajes, ne posez aucun dé sur les réacteurs. À la fin de chaque manche, avancez l’approche d’une case en respectant le virage et le trafic.",
-              "en": "At Lajes, leave the engines blocked. At round end advance one approach space, observing its turn and traffic."
+              "fr": "Les réacteurs sont bloqués. L’avance se fait en fin de manche. Si la case que vous devez quitter contient encore un avion, vous le percutez et perdez immédiatement. Utilisez la radio pendant la manche pour libérer la case avant cette avance automatique.",
+              "en": "The engines are blocked. You move at round end. If a plane is still on the space you must leave, you collide and immediately lose. Use the radio during the round to clear your space before the automatic advance."
+            },
+            {
+              "at": "turn.6",
+              "players": [
+                2
+              ],
+              "fr": "En fin de manche, vous perdez s’il manque un dé bleu ou orange sur l’axe. Avant la manche finale, avancez l’approche et l’altitude d’une case chacune. Si vous touchez le sol avant l’aéroport, vous perdez.",
+              "en": "At round end, you lose if the axis is missing its blue or orange die. Before the final round, advance the approach and altitude tracks one space each. Reaching the ground before the airport loses the game."
             }
           ]
         },
@@ -1804,16 +1748,8 @@
               "players": [
                 2
               ],
-              "fr": "Si votre case d’approche montre le symbole de silence en fin de manche, sautez la discussion avant le prochain lancer. Au début d’une manche sur un symbole Alarme, retournez un jeton caché. Sa commande ne produit plus d’effet. Pour la rétablir, dépensez un dé de la couleur et de la valeur du jeton. Des alarmes peuvent rester actives à l’arrivée. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "If your current approach space shows the silence symbol at round end, skip the discussion before your next roll. When the current position shows an alarm at round start, reveal a hidden alarm. Its control has no effect until someone spends a die matching the token’s colour and value. Unresolved alarms are allowed at landing. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
-            },
-            {
-              "at": "end",
-              "players": [
-                2
-              ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker."
+              "fr": "Si votre case d’approche montre le symbole de silence en fin de manche, sautez la discussion avant le prochain lancer. Au début d’une manche sur un symbole Alarme, retournez un jeton caché. Sa commande ne produit plus d’effet. Pour la rétablir, dépensez un dé de la couleur et de la valeur du jeton. Des alarmes peuvent rester actives à l’arrivée. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "If your current approach space shows the silence symbol at round end, skip the discussion before your next roll. When the current position shows an alarm at round start, reveal a hidden alarm. Its control has no effect until someone spends a die matching the token’s colour and value. Unresolved alarms are allowed at landing. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             }
           ]
         },
@@ -1844,16 +1780,16 @@
               "players": [
                 2
               ],
-              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour. Traitez chaque manchot comme un avion de trafic. Lisez la valeur du vent sur le module inversé. Activez les freins de gauche à droite. À chaque palier, posez la paire demandée, un dé de même valeur de chaque côté, dans la même manche. Un dé isolé est récupéré sans effet. Plusieurs paliers peuvent être franchis en une manche. Pour former le stagiaire, posez un dé sur votre case de formation. Sa valeur doit différer du jeton le plus proche de votre côté. Jouez ce jeton comme un dé de votre couleur, sauf sur Concentration. Le café ne modifie pas sa valeur. Avant de quitter chaque case de virage, alignez l’axe sur une position autorisée, y compris lors d’un déplacement de deux cases.",
-              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing. Treat each penguin as traffic. Read wind on the reversed module. Work left to right. At each step, place the required matching dice on opposite sides in the same round. An unmatched die returns without effect. You can complete several steps in a round. To train, put a die on your training space. Its value must differ from the nearest token on your side. Play that token as a die of your colour, except on Concentration. Coffee cannot modify the token. Before leaving each turn space, match an allowed tilt, including both spaces left during a two-step move."
+              "fr": "Pour économiser du kérosène, l’un de vous peut poser un dé sur la jauge et dépenser sa valeur en carburant. Sans dé, perdez 6 unités en fin de manche. Atteindre la case vide fait immédiatement perdre, même à l’atterrissage. À chaque résolution de l’axe, tournez le petit avion dans le sens de l’inclinaison actuelle, d’autant de crans que l’axe est éloigné du centre. Ajoutez la valeur du vent à la somme des réacteurs, même au dernier tour. Traitez chaque manchot comme un avion de trafic. Lisez la valeur du vent sur le module inversé. Activez les freins de gauche à droite. À chaque palier, posez la paire demandée, un dé de même valeur de chaque côté, dans la même manche. Un dé isolé est récupéré sans effet. Plusieurs paliers peuvent être franchis en une manche. Pour former le stagiaire, posez un dé sur votre case de formation. Sa valeur doit différer du jeton le plus proche de votre côté. Jouez ce jeton comme un dé de votre couleur, sauf sur Concentration. Le café ne modifie pas sa valeur. Quitter une case de virage sans l’inclinaison indiquée fait immédiatement perdre. Si vous avancez de deux, vérifiez les deux cases quittées.",
+              "en": "To conserve fuel, either player may place a die on the fuel gauge and spend its value in fuel. Without a die, lose 6 at round end. Reaching empty loses immediately, even during landing. Each time axis resolves, turn the small plane in the direction of the current tilt by one mark per step from level. Add the resulting wind value to engine speed, including on landing. Treat each penguin as traffic. Read wind on the reversed module. Work left to right. At each step, place the required matching dice on opposite sides in the same round. An unmatched die returns without effect. You can complete several steps in a round. To train, put a die on your training space. Its value must differ from the nearest token on your side. Play that token as a die of your colour, except on Concentration. Coffee cannot modify the token. You immediately lose if you leave a turn space at a tilt it does not allow. Check both spaces you leave on a two-step move."
             },
             {
               "at": "end",
               "players": [
                 2
               ],
-              "fr": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein. Le marqueur de frein doit aussi avoir dépassé le 5. Le plateau Stagiaire doit être vide. Gardez du kérosène jusqu’à la fin.",
-              "en": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker. The brake marker must also be past 5. The intern board must be empty. Keep fuel through the end of landing."
+              "fr": "À l’aéroport et au sol, jouez la dernière manche. Vous perdez s’il reste un manchot sur la piste, si l’axe n’est pas horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale atteint ou dépasse le marqueur de frein rouge. Vous perdez également si le marqueur de frein n’a pas dépassé le 5. Un seul jeton encore sur le plateau Stagiaire fait échouer la mission. La panne sèche fait perdre, même pendant cette manche.",
+              "en": "At the airport and ground level, play the final round. You lose if any penguin remains on the approach, the axis is not level, any gear or flap light is off, or your final speed reaches or passes the red brake marker. You also lose if the brake marker has not passed 5. Even one token left on the intern board fails the mission. Running out of fuel loses the game, even during this round."
             }
           ]
         }
@@ -1866,6 +1802,12 @@
       "file": "sky-team-speed.svg",
       "fr": "Avec les seuils de départ, 3 + 4 = 7. Vous avancez d’une case.",
       "en": "At the starting thresholds, 3 + 4 = 7. Advance one space."
+    },
+    {
+      "at": "turn.2",
+      "file": "sky-team-collision.svg",
+      "fr": "Un jeton Avion est en case 4. De la case 3, vous pouvez avancer d’une case et vous arrêter en 4. Si vos réacteurs vous font avancer de deux cases, le second pas vous fait quitter la case 4 encore occupée et provoque une collision. Pour aller jusqu’en case 5, dégagez la case 4 avec un 2 à la radio avant de poser le deuxième dé Réacteur.",
+      "en": "A plane token is on space 4. From space 3, you can move one space and stop on 4. If the engines make you move two spaces, the second step takes you off occupied space 4 and you collide. To reach 5 safely, use a 2 on the radio to clear space 4 before placing the second engine die."
     }
   ],
   "icon": "sky-team-icon.svg",
@@ -1881,15 +1823,20 @@
     ],
     "flow": "Avant de lancer vos dés de pilotage, regardez la case visible dans la fenêtre Position actuelle. Lancez le dé noir de trafic une fois pour chaque symbole de dé noir. Montréal vert n’a aucun de ces symboles. Dans Ma partie, chaque autre approche précise les cases et le nombre de lancers.",
     "turn": [
-      "Discutez de vos priorités avant de lancer, sans convenir de valeurs de dés. Prenez la relance de l’altitude actuelle si elle s’y trouve. Lancez derrière les écrans puis gardez le silence. La flèche d’altitude indique qui joue en premier. Alternez un dé à la fois sur une case libre autorisée. Après les poses, descendez d’un cran et reprenez vos dés.",
-      "Axe obligatoire pour chacun. Au deuxième dé, inclinez le disque du côté de la plus forte valeur, d’un cran par point de différence. Deux valeurs égales laissent l’inclinaison actuelle. Atteindre ou dépasser une croix fait perdre.",
-      "Réacteurs obligatoires pour chacun, sauf panne indiquée. Au deuxième dé, additionnez. Sous le bleu, restez sur place. Entre les seuils, avancez de 1. Au-delà de l’orange, avancez de 2. Quitter une case occupée par du trafic, même la première de deux cases, ou dépasser l’aéroport fait perdre. Au dernier tour, comparez la vitesse au frein.",
+      "Discutez de vos priorités avant de lancer, sans convenir de valeurs de dés. Prenez la relance de l’altitude actuelle si elle s’y trouve. Lancez derrière les écrans puis gardez le silence. La flèche d’altitude indique qui joue en premier. Alternez un dé à la fois sur une case libre autorisée.",
+      "Chacun pose un dé sur l’axe. Dès le deuxième dé, inclinez l’avion vers la plus forte valeur, d’un cran par point de différence. Deux dés égaux conservent l’inclinaison actuelle. Si la flèche atteint ou dépasse l’une des deux croix, l’avion part en vrille et vous perdez immédiatement.",
+      "Chacun pose un dé sur les réacteurs. Dès le deuxième dé, additionnez les valeurs. Sous le marqueur bleu, restez sur place. Entre le bleu et l’orange, avancez d’une case. Au-delà de l’orange, avancez de deux cases, une par une. Avant chaque pas, regardez la case que vous quittez. S’il y reste un jeton Avion, il y a collision et vous perdez immédiatement. Vous pouvez vous arrêter sur une case occupée et la dégager à la radio avant de repartir. Pour passer de la case 3 à la case 5, les cases 3 et 4 doivent donc être libres avant le deuxième dé Réacteur. Avancer au-delà de l’aéroport fait aussi perdre. Pendant la manche finale, comparez la vitesse au frein rouge sans avancer.",
       "Radio : retirez un avion de la case indiquée par le dé en comptant la case actuelle comme 1. Une case Concentration donne un café, dans la limite des emplacements. Dépensez des cafés pour modifier de 1 par tasse un dé que vous posez, sans relier 1 et 6. Une relance commune permet à chacun de relancer les dés cachés de son choix.",
       "Le pilote déploie les trois trains dans l’ordre de son choix et avance le seuil bleu à chaque fois. Le copilote déploie les volets du haut vers le bas et avance le seuil orange. Respectez les valeurs inscrites. Le pilote prépare les freins dans l’ordre 2, 4, 6.",
-      "Suivez les modules et les conditions indiqués pour l’approche choisie."
+      "Suivez les modules et les conditions indiqués pour l’approche choisie.",
+      "En fin de manche, vérifiez les commandes avant de reprendre vos dés. Si l’axe ou les réacteurs n’ont pas chacun un dé bleu et un dé orange, vous perdez. Sauf à la manche finale, descendez ensuite d’un cran. Si la fenêtre Altitude montre l’avion au sol alors que la fenêtre Position ne montre pas encore l’aéroport, vous vous écrasez avant la piste."
     ],
-    "end": "Lorsque les fenêtres montrent simultanément l’aéroport et l’avion au sol, jouez la manche finale. Pour gagner, enlevez tout le trafic, centrez exactement l’axe, allumez tous les voyants du train et des volets, et gardez la vitesse finale strictement sous le marqueur de frein.",
+    "end": "Quand l’aéroport et l’avion au sol sont visibles ensemble, jouez la dernière manche. À la fin, vous perdez si un seul jeton Avion reste sur la piste, si l’axe n’est pas exactement horizontal, si un voyant de train ou de volet reste éteint, ou si la vitesse finale ne se trouve pas à gauche du marqueur de frein rouge. Si les quatre contrôles sont bons, vous avez atterri !",
     "faq": [
+      [
+        "Qu’est-ce qui peut nous faire perdre avant l’atterrissage ?",
+        "En vol, vous perdez immédiatement en quittant une case encore occupée par un avion, en dépassant l’aéroport ou si la flèche de l’axe atteint une croix ou va au-delà. En fin de manche, vérifiez les dés obligatoires, puis l’altitude. Une commande obligatoire incomplète ou l’arrivée au sol avant l’aéroport fait perdre la partie."
+      ],
       [
         "Nous sommes arrivés trop tôt. Peut-on attendre ?",
         "Oui. Restez à vitesse assez basse pour ne plus avancer. Si le sol apparaît avant l’aéroport, la partie est perdue."
@@ -1912,15 +1859,20 @@
     ],
     "flow": "Before rolling the crew dice, check the space in the current position window. Roll the black traffic die once per black die symbol. Green Montréal has none. For other approaches, My game lists the exact spaces and rolls.",
     "turn": [
-      "Discuss priorities before rolling without agreeing on die values. Collect a reroll if shown at the current altitude. Roll behind your screens and stay silent. The altitude arrow gives the first player. Alternate placing one die in a legal empty space. After placements, descend one step and retrieve your dice.",
-      "Both players must fill axis. On the second die, tilt towards the higher die by the difference. A tie preserves the current tilt. Reaching or passing a cross loses.",
-      "Both fill engines unless a failure blocks them. On the second die add the values. Below blue stay put, between markers advance one, above orange advance two. Leaving a traffic-occupied space, including the first of two steps, or passing the airport loses. On the final round compare speed to brakes.",
+      "Discuss priorities before rolling without agreeing on die values. Collect a reroll if shown at the current altitude. Roll behind your screens and stay silent. The altitude arrow gives the first player. Alternate placing one die in a legal empty space.",
+      "Each player places one die on the axis. As soon as the second die is down, tilt towards the higher die by one notch per point of difference. A tie keeps the current tilt. If the arrow reaches or passes either cross, the plane spins and you immediately lose.",
+      "Each player places one engine die. As soon as the second die is down, add the values. Below the blue marker, stay put. Between blue and orange, move one space. Above orange, move two spaces, one at a time. Before each step, check the space you are leaving. If any plane token remains there, you collide and immediately lose. You can stop on an occupied space and use the radio to clear it before moving again. To move from space 3 to space 5, clear spaces 3 and 4 before placing the second engine die. Moving past the airport also loses the game. In the final round, compare your speed with the red brake marker and stay put.",
       "Radio removes one plane at the die’s distance, counting the current space as 1. Concentration makes one coffee if a space is free. Spend coffee to change a die being placed by one per cup, without wrapping between 1 and 6. Spending a shared reroll lets both reroll any of their hidden dice.",
       "The pilot deploys the three gear switches in any order, moving blue each time. The co-pilot extends flaps top to bottom and moves orange. Use the printed die values. The pilot prepares brakes in order, 2, 4, 6.",
-      "Follow the modules and conditions of your chosen approach."
+      "Follow the modules and conditions of your chosen approach.",
+      "At round end, check the controls before taking back your dice. You lose if either the axis or the engines are missing a blue or an orange die. Except in the final round, then descend one space. If the altitude window shows the plane on the ground before the position window shows the airport, you crash short of the runway."
     ],
-    "end": "Play the final round when the airport and the landing plane are visible together. Clear all traffic, centre the axis exactly, turn every gear and flap light green, and finish with speed strictly below the brake marker.",
+    "end": "When the airport and the plane on the ground are both visible, play the final round. At its end, you lose if even one plane token remains on the approach, the axis is not exactly level, any gear or flap light is off, or your final speed is not to the left of the red brake marker. Pass all four checks and you land safely!",
     "faq": [
+      [
+        "How can we lose before landing?",
+        "During the approach, you lose immediately if you leave a space that still contains a plane, fly past the airport, or tilt the axis as far as either cross or beyond it. At round end, check the mandatory dice and then the altitude. You lose if any required die is missing or if you reach the ground before the airport."
+      ],
       [
         "Can we wait above the airport?",
         "Yes. Keep speed low enough to stay put. If ground level appears before the airport, you lose."
