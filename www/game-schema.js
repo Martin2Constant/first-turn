@@ -70,9 +70,16 @@ const validateGameData = (() => {
     if (table.choice!==undefined) {
       const c = table.choice;
       assert(c && counts(c.players) && uniqueIds(c.options) && langs.every(l=>nonempty(c[l])),'Invalid table choice');
+      if (c.downloads !== undefined) {
+        assert(c.downloads && typeof c.downloads === 'object' && !Array.isArray(c.downloads),'Invalid scenario downloads');
+        for (const [id, links] of Object.entries(c.downloads)) {
+          assert(packs.some(pack=>pack.id===id) && links && langs.every(l=>new URL(links[l]).protocol==='https:'),'Invalid scenario download');
+        }
+      }
       for (const o of c.options) {
         assert(langs.every(l=>nonempty(o[l])) && (!o.players || counts(o.players)) &&
           (!o.expansion || packs.some(e=>e.id===o.expansion)),'Invalid table option');
+        if (o.page !== undefined) assert(Number.isSafeInteger(o.page) && o.page > 0 && c.downloads && Object.hasOwn(c.downloads,o.expansion),'Invalid scenario page');
         validateChanges(o.changes);
       }
     }

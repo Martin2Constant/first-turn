@@ -127,13 +127,14 @@ function renderTable(game, params) {
     return;
   }
   const rules = tableRules(game,code,ownedHere,count,option);
-  const list = rows => '<ol>'+rows.map(s=>'<li>'+escapeText(s)+'</li>').join('')+'</ol>';
+  const list = rows => '<ol>'+rows.map(s=>'<li>'+ruleStep(s)+'</li>').join('')+'</ol>';
   const section = (heading,html) => '<section><h2>'+escapeText(heading)+'</h2>'+html+'</section>';
   const labelsHere = labels().sections;
   const parts = [];
   const extras = (game.expansions||[]).filter(e=>ownedHere.has(e.id)).map(e=>(e[code]||e.fr).name);
   const settings = [askCount?count+' '+(count===1?labels().player:labels().players):'',option?.[code]||option?.fr, ...selected.map(f=>(f[code]||f.fr)[0]),...extras].filter(Boolean);
   if (settings.length) parts.push('<p>'+settings.map(escapeText).join(' · ')+'</p>');
+  if (option?.page) parts.push(scenarioLink(game,game.expansions.find(e=>e.id===option.expansion),code,option.page));
   if (hasQuestions) { const edit = new URLSearchParams(params); edit.delete('play'); parts.push('<a href="'+url+'?'+escapeText(edit.toString())+'">'+tr('Modifier les choix','Change choices')+'</a>'); }
   let setup = [...rules.setup];
   let factionHelp = '';

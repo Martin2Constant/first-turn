@@ -72,6 +72,34 @@ test('Sky Team explains collisions and applies the selected approach’s landing
   assert.doesNotMatch(await aid.innerText(), /either the axis or the engines are missing/);
 });
 
+test('Sky Team opens the official sheet for the chosen language and flight', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/#sky-team');
+  assert.match(await page.getByRole('link',{name:'Ouvrir Imprimer & jouer (PDF)'}).getAttribute('href'),/Print&Play_FR\.pdf$/);
+  await page.getByLabel('Inclure Imprimer & jouer').check();
+  await page.getByLabel('Inclure Prêt à jouer').check();
+  await page.getByRole('link',{name:/Préparer ma partie/}).click();
+  const mission = page.locator('#table-option');
+  assert.equal(await mission.locator('option').count(), 40);
+  await mission.selectOption('p-dus-k');
+  await page.getByRole('button',{name:'Afficher l’aide de partie'}).click();
+  await page.getByRole('link',{name:'Modifier les choix'}).waitFor();
+  const aid = page.locator('.table-view');
+  assert.match(await aid.innerText(), /octobre 2023/);
+  assert.match(await aid.innerText(), /60 secondes/);
+  assert.match(await aid.getByRole('link',{name:/Ouvrir Imprimer/}).getAttribute('href'),/Print&Play_FR\.pdf#page=12$/);
+  await page.locator('[data-lang="en"]').click();
+  assert.match(await aid.getByRole('link',{name:/Open Print/}).getAttribute('href'),/Print&Play_EN\.pdf#page=12$/);
+  await page.goto('https://library.test/#/table/sky-team?option=ready-prg-r&play=1');
+  assert.match(await aid.innerText(), /green track at the clouds.*red\/black altitude/);
+  assert.match(await aid.innerText(), /extra traffic on spaces 1 and 2/);
+  assert.equal(await aid.locator('ul li').count(), 6);
+  assert.match(await aid.getByRole('link',{name:/Open Ready/}).getAttribute('href'),/ReadyToPlay_EN\.pdf#page=2$/);
+  await page.goto('https://library.test/#/table/sky-team?option=p-blq-g&play=1');
+  assert.equal(await aid.locator('ul li').count(), 0);
+  assert.match(await aid.innerText(), /Fuel leak/);
+});
+
 test('Export preserves each guide and submission requires confirmation', async t => {
   const page = await library(t);
   await page.addInitScript(() => {
@@ -202,8 +230,9 @@ test('Every published guide and game aid renders in both languages with the supp
           guide(game);
           const label = [game.id,lang,...selection].join('/');
           if (!selection.length) await Promise.all([...app.querySelectorAll('img')].map(img=>img.decode()));
+          const sources = new Set([...selection,...Object.keys(game.table?.choice?.downloads || {})]);
           if (app.querySelectorAll('.rules section').length < 6 ||
-              app.querySelectorAll('.source').length !== selection.length+1) throw Error(label);
+              app.querySelectorAll('.source').length !== sources.size+1) throw Error(label);
           const counts = playersWithExpansions(game,active);
           const table = game.table || {};
           for (const n of Array.isArray(counts) ? counts : [counts,counts+1,counts+2,12]) {

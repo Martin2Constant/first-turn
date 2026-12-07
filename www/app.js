@@ -141,6 +141,17 @@ function library() {
     document.querySelector('#search').focus();
   });
 }
+function ruleStep(text) {
+  const [intro,...bullets] = text.split(' • ');
+  return escapeText(intro) + (bullets.length ? '<ul>'+bullets.map(b=>'<li>'+escapeText(b)+'</li>').join('')+'</ul>' : '');
+}
+function scenarioLink(game, pack, code, page) {
+  const url = game.table?.choice?.downloads?.[pack.id]?.[code];
+  if (!url) return '';
+  const name = (pack[code] || pack.fr).name;
+  const label = (code === 'fr' ? 'Ouvrir ' : 'Open ') + name + ' (PDF)';
+  return '<a class="source" href="'+escapeText(url+(page?'#page='+page:''))+'" target="_blank" rel="noopener noreferrer">'+escapeText(label)+' '+icon('link')+'</a>';
+}
 function guide(game) {
   const t = labels(), code = contentLang(game), selected = owned.get(game.id);
   const g = selectedRules(game, code, selected);
@@ -148,13 +159,17 @@ function guide(game) {
   const expansionName = e => escapeText((e[code] || e.fr).name);
   const pickerTitle = lang === 'fr' ? 'Mes extensions' : 'My expansions';
   const checkboxes = expansions.length ? `<fieldset class="expansions"><legend>${pickerTitle}</legend>
-    ${expansions.map(e => `<label><input type="checkbox" value="${e.id}" ${selected.has(e.id) ? 'checked' : ''}>
-      <span>${lang === 'fr' ? 'J’ai l’extension' : 'I own'} <strong>${expansionName(e)}</strong></span></label>`).join('')}</fieldset>` : '';
+    ${expansions.map(e => {
+      const link = scenarioLink(game,e,code);
+      const label = link ? (lang === 'fr' ? 'Inclure' : 'Include') : (lang === 'fr' ? 'J’ai l’extension' : 'I own');
+      return `<div><label><input type="checkbox" value="${e.id}" ${selected.has(e.id) ? 'checked' : ''}>
+        <span>${label} <strong>${expansionName(e)}</strong></span></label>${link}</div>`;
+    }).join('')}</fieldset>` : '';
   const wasOpen = app.querySelector(`details[data-game="${game.id}"]`)?.open;
   const picker = expansions.length > 3 ? `<details class="expansion-menu" data-game="${game.id}" ${wasOpen ? 'open' : ''}>
     <summary>${pickerTitle} (${selected.size}/${expansions.length})</summary>${checkboxes}</details>` : checkboxes;
   const para = text => `<p>${escapeText(text)}</p>`;
-  const steps = (items, section) => `<ol>${items.map((x,i) => `<li>${escapeText(x)}${figuresAt(section + '.' + i)}</li>`).join('')}</ol>`;
+  const steps = (items, section) => `<ol>${items.map((x,i) => `<li>${ruleStep(x)}${figuresAt(section + '.' + i)}</li>`).join('')}</ol>`;
   const panels = entries => entries.map(([heading, ...paragraphs]) =>
     `<details><summary>${escapeText(heading)}</summary>${paragraphs.map(para).join('')}</details>`).join('');
   const headings = [...t.sections];
@@ -184,7 +199,7 @@ function guide(game) {
     ${headings.map((s,i) => `<button type="button" data-section="${i}">${s}</button>`).join('')}</nav>
     <div class="rules">${bodies.map((html,i) => `<section><h2 tabindex="-1" id="part-${i}">${headings[i]}</h2><div lang="${code}">${html}</div></section>`).join('')}
     <div class="sources"><a class="source" href="${escapeText(game.source)}" target="_blank" rel="noopener noreferrer">${icon('book')}${t.source} · ${escapeText(game.publisher)} ${icon('link')}</a>
-    ${expansions.filter(e => selected.has(e.id)).map(e => `<a class="source" href="${escapeText(e.source)}" target="_blank" rel="noopener noreferrer">${icon('book')}${expansionName(e)} ${icon('link')}</a>`).join('')}</div>
+    ${expansions.filter(e => selected.has(e.id) && !game.table?.choice?.downloads?.[e.id]).map(e => `<a class="source" href="${escapeText(e.source)}" target="_blank" rel="noopener noreferrer">${icon('book')}${expansionName(e)} ${icon('link')}</a>`).join('')}</div>
     </div></div>`;
   app.querySelector('.expansions')?.addEventListener('change', event => {
     const box = event.target;
