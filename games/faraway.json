@@ -83,7 +83,7 @@
     "pitch": "Posez votre voyage de gauche à droite. Vous compterez ses points au retour.",
     "goal": "Préparez une expédition de huit régions en posant vos cartes de gauche à droite. Les quêtes se résolvent au retour, de la dernière région à la première. Si votre première quête demande une corne, vous pouvez donc poser cette corne bien plus tard : elle sera déjà visible au retour. Régions et sanctuaires vous rapportent de la renommée. Le plus haut total gagne.",
     "setup": [
-      "Mélangez séparément régions et sanctuaires. Distribuez cinq régions à chacun. Gardez-en trois en secret, puis remélangez toutes les régions écartées dans la pioche avant de préparer l’offre.",
+      "Mélangez séparément régions et sanctuaires. Distribuez trois régions à chacun, face cachée.",
       "Révélez au centre une région de plus que le nombre de joueurs. Gardez de la place pour une rangée de huit cartes devant chacun."
     ],
     "flow": "Pendant huit tours, tout le monde ajoute simultanément une région à droite de son parcours. Son numéro détermine à la fois l’accès à un sanctuaire et la priorité pour choisir la prochaine carte.",
@@ -112,6 +112,10 @@
         "Décompter un trajet en sens inverse",
         "Vérifiez d’abord les prérequis figurant à côté de la quête : vous devez disposer simultanément de tous les symboles demandés parmi les cartes visibles. S’ils manquent, notez zéro pour cette quête. Sinon, appliquez sa récompense fixe, par symbole, couleur ou série complète selon l’illustration. Les pierres, cornes et végétaux servent à plusieurs quêtes sans être consommés.",
         "Exemple : votre deuxième région jouée demande une corne. La septième en fournit une. Au retour, la septième est déjà visible quand vous résolvez la deuxième : sa corne compte. Une corne uniquement sur la toute première région arriverait trop tard. Les symboles des sanctuaires comptent dès le début du retour, leurs propres quêtes se calculent à la fin."
+      ],
+      [
+        "Variante avancée",
+        "Recevez cinq régions au lieu de trois. Gardez-en trois secrètement. Remélangez les cartes écartées dans la pioche avant de révéler l’offre."
       ]
     ]
   },
@@ -121,7 +125,7 @@
     "pitch": "Lay out your journey forwards and score it on the way back.",
     "goal": "Plan an eight-region expedition by laying cards from left to right. You score quests on the way home, from the last region back to the first. If your first quest needs a horn, you can play one much later: it will already be visible when you return. Earn the most fame from regions and sanctuaries to win.",
     "setup": [
-      "Shuffle regions and sanctuaries separately. Deal five regions each. Secretly keep three, then shuffle all rejected regions back into the deck before revealing the market.",
+      "Shuffle Regions and Sanctuaries separately. Deal three Regions face down to each player.",
       "Reveal one more region than there are players. Leave space for a personal row of eight."
     ],
     "flow": "For eight rounds everyone adds a region to the right of their row. Its number controls both sanctuary access and priority for the next draft.",
@@ -150,6 +154,10 @@
         "Scoring the journey backwards",
         "First check the requirements beside the quest: you need every required symbol at once on visible cards. If short, score zero for that quest. Otherwise apply its fixed reward or its reward per symbol, colour or complete set as illustrated. Stone, horn and plant symbols may support several quests without being spent.",
         "Suppose the second region played needs a horn and the seventh provides one. On your return the seventh is already visible when you reach the second, so it counts. A horn only on your very first region arrives too late. Sanctuary symbols help from the start of the return and their own quests score last."
+      ],
+      [
+        "Advanced variant",
+        "Receive five Regions instead of three. Secretly keep three. Shuffle the rest back into the deck before revealing the offer."
       ]
     ]
   },

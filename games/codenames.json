@@ -49,7 +49,61 @@
         "fr": "Seul l’espion regarde la clé sur son support. Votre équipe prend la couleur des lumières sur le bord et la tuile Agent double de cette couleur. Cachez la clé au joueur qui devine. Vous avez neuf mots à trouver. Disposez aussi huit agents adverses, sept neutres et l’assassin.",
         "en": "Only the spymaster looks at the key. Take the colour of its edge lights and turn the double agent to that side. Keep the key hidden from the guesser. You have nine words to find. Also set out eight opposing agents, seven bystanders and the assassin."
       }
-    ]
+    ],
+    "choice": {
+      "fr": "Comment jouez-vous à trois ?",
+      "en": "Which three-player mode?",
+      "players": [
+        3
+      ],
+      "options": [
+        {
+          "id": "rivals",
+          "fr": "Deux espions adverses",
+          "en": "Rival spymasters",
+          "changes": []
+        },
+        {
+          "id": "coop",
+          "fr": "Ensemble contre le jeu",
+          "en": "Together against the game",
+          "changes": [
+            {
+              "players": [
+                3
+              ],
+              "at": "end",
+              "fr": "Vous gagnez ensemble si vous trouvez tous vos agents en premier. Comptez les agents adverses encore à poser pour votre score. Si tous les agents adverses sont recouverts ou si vous désignez l’assassin, vous perdez ensemble.",
+              "en": "Win together by finding all your agents first. Score one point per opposing agent tile still unused. You all lose if all opposing agents are covered or if you pick the assassin."
+            },
+            {
+              "players": [
+                3
+              ],
+              "at": "setup.0",
+              "fr": "Un espion donne les indices aux deux autres. Vous jouez ensemble contre le jeu. Disposez 25 mots en carré de 5 × 5.",
+              "en": "One spymaster gives clues to both other players. Play together against the game. Lay out 25 words in a 5 × 5 square."
+            },
+            {
+              "players": [
+                3
+              ],
+              "at": "flow",
+              "fr": "Choisissez la couleur qui commence sur la clé. Après chaque tour de votre équipe, l’espion couvre un agent adverse encore visible de son choix. Trouvez vos agents avant que toutes les cases adverses soient couvertes.",
+              "en": "Take the starting colour on the key. After each of your turns the spymaster covers one remaining opposing agent of their choice. Find all your agents before all opposing agents are covered."
+            },
+            {
+              "players": [
+                3
+              ],
+              "at": "setup.1",
+              "fr": "Seul l’espion regarde la clé sur son support. Votre équipe prend la couleur des lumières sur le bord et la tuile Agent double de cette couleur. Cachez la clé aux personnes qui devinent. Vous avez neuf mots à trouver. Disposez aussi huit agents adverses, sept neutres et l’assassin.",
+              "en": "Only the spymaster looks at the key. Take the colour of its edge lights and turn the double agent to that side. Keep the key hidden from both guessers. You have nine words to find. Also set out eight opposing agents, seven bystanders and the assassin."
+            }
+          ]
+        }
+      ]
+    }
   },
   "icon": "codenames-icon.webp",
   "illustrations": [
@@ -88,7 +142,7 @@
       ],
       [
         "Comment jouer à deux ou trois ?",
-        "À deux, faites équipe contre le jeu et commencez. Après chacun de vos tours, l’espion recouvre un agent adverse de son choix. Trouvez tous les vôtres avant que ceux de l’adversaire soient couverts, en évitant l’assassin. Votre score est le nombre de tuiles adverses restantes. À trois, deux espions peuvent s’affronter avec la troisième personne qui devine tour à tour pour chacun."
+        "À deux, faites équipe contre le jeu et commencez. Après chacun de vos tours, l’espion recouvre un agent adverse de son choix. Trouvez tous les vôtres avant que ceux de l’adversaire soient couverts, en évitant l’assassin. Votre score est le nombre de tuiles adverses restantes. À trois, deux espions peuvent s’affronter avec la troisième personne qui devine tour à tour pour chacun. Vous pouvez aussi jouer à trois en coopération avec un espion et deux personnes qui devinent."
       ]
     ],
     "reference": [
@@ -127,7 +181,7 @@
       ],
       [
         "How do two or three people play?",
-        "With two, play together and go first. After each of your turns the spymaster covers one enemy agent of their choice. Find all your agents before the enemy agents are covered and avoid the assassin. Score the number of unused enemy agent tiles. With three, use two rival spymasters and one guesser, who guesses for each side in turn."
+        "With two, play together and go first. After each of your turns the spymaster covers one enemy agent of their choice. Find all your agents before the enemy agents are covered and avoid the assassin. Score the number of unused enemy agent tiles. With three, use two rival spymasters and one guesser, who guesses for each side in turn. Three can also cooperate with one spymaster and two guessers."
       ]
     ],
     "reference": [

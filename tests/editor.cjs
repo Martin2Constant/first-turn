@@ -121,6 +121,7 @@ test('Sky Team opens the official sheet for the chosen language and flight', asy
   await page.getByLabel('Inclure Prêt à jouer').check();
   await page.getByRole('link',{name:/Préparer ma partie/}).click();
   const mission = page.locator('#table-option');
+  await mission.waitFor();
   assert.equal(await mission.locator('option').count(), 40);
   await mission.selectOption('p-dus-k');
   await page.getByRole('button',{name:'Afficher l’aide de partie'}).click();
@@ -261,7 +262,7 @@ test('Every published guide and game aid renders in both languages with the supp
     await page.locator('[data-lang="'+code+'"]').click();
     total += await page.evaluate(async () => {
       let checked = 0;
-      for (const game of games) {
+      for (const game of games.flatMap(g=>[g,...(g.editions||[]).map(e=>editionOf(g,e.id))])) {
         const ids = (game.expansions || []).map(e=>e.id);
         const packs = [[], ...ids.map(id=>[id])];
         if (ids.length > 1) packs.push(ids);
@@ -269,7 +270,7 @@ test('Every published guide and game aid renders in both languages with the supp
           const active = new Set(selection);
           owned.set(game.id,active);
           guide(game);
-          const label = [game.id,lang,...selection].join('/');
+          const label = [game.id,game.editionId,lang,...selection].join('/');
           if (!selection.length) await Promise.all([...app.querySelectorAll('img')].map(img=>img.decode()));
           const sources = new Set([...selection,...Object.keys(game.table?.choice?.downloads || {})]);
           if (app.querySelectorAll('.rules section').length < 6 ||
@@ -326,8 +327,21 @@ test('Root orders only chosen factions and keeps advanced draft order on reload'
   assert.equal(await page.getByRole('combobox',{name:'Choix 1',exact:true}).inputValue(),'company');
   await page.getByLabel('Combien de joueurs ?').selectOption('2');
   assert.equal(await page.locator('select[name=faction] option[value=company]').count(),0);
-  await page.goto('https://library.test/#/table/trio?players=3&play=1');
+  await page.goto('https://library.test/#/table/trio?players=3&option=simple&play=1');
+  await page.getByText(/trois trios quelconques/).waitFor();
   assert.doesNotMatch(await page.locator('.table-view').innerText(),/partenaire|équipe adverse|binôme/i);
+});
+
+test('Standard setups stay distinct from variants at the same player count', async t => {
+  const page = await library(t);
+  for (const [id,option,expected] of [
+    ['trio','simple',/7 cartes par personne/], ['trio','teams-picante',/9 cartes à chacun/],
+    ['6-qui-prend','normal',/104 cartes/], ['6-qui-prend','pro',/1 à 44/],
+    ['obscurio','beginner',/15 jetons/], ['obscurio','expert',/10 jetons/]
+  ]) {
+    await page.goto('https://library.test/#/table/'+id+'?players=4&option='+option+'&play=1');
+    await page.locator('.table-view').getByText(expected).first().waitFor();
+  }
 });
 
 test('The Jungle Speed expansion keeps two-hand scoring and only shows colour duels from four players', async t => {

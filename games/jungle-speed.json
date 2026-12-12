@@ -1,9 +1,24 @@
 {
   "table": {
-    "turnPlayers": {"3": [3], "4": [4, 5, 6, 7, 8, 9, 10]},
+    "turnPlayers": {
+      "3": [
+        3
+      ],
+      "4": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
     "changes": [
       {
-        "players": [2],
+        "players": [
+          2
+        ],
         "at": "end",
         "expansion": "extension-80-cartes",
         "fr": "Pour une main qui retourne sa dernière carte Flèches vers l’intérieur, saisissez le totem pour vider sa défausse. En cas d’échec, ou pour toute autre dernière carte Flèches, ramassez toutes les cartes visibles. Arrêtez la partie quand chacun a vidé une main ou quand un joueur a vidé les deux. Le moins de cartes restantes l’emporte.",
@@ -194,6 +209,75 @@
           "Hands In: stack hands on top of the totem without knocking it down. The lowest hand wins. The top hand takes its own discard pile, the winner’s pile and the pot.",
           "Arrows Right: put this card beside your pile. Play for the shape showing to your left while risking your own pile. Another right arrow shifts the watched shape one seat further. A different arrow, the totem falling or a grab cancels the shift."
         ]
+      }
+    }
+  ],
+  "edition": "80 cartes · EN",
+  "editions": [
+    {
+      "id": "eco",
+      "edition": "Éco · 70 cartes · FR",
+      "publisher": "Asmodee",
+      "source": "https://assets-idkids.keepeek.com/pm_10541_1261_1261792-5hhou6w8yy.pdf",
+      "expansions": [],
+      "table": {
+        "turnPlayers": {
+          "3": [
+            3
+          ]
+        },
+        "changes": [
+          {
+            "players": [
+              2
+            ],
+            "at": "flow",
+            "fr": "Jouez dans l’ordre droite A, droite B, gauche A, gauche B. Seules les mains en duel peuvent saisir le totem. Les deux mains d’une même personne ne s’affrontent pas.",
+            "en": "Play right hand A, right hand B, left hand A, left hand B. Only the hands involved in a duel may grab the totem. Your own hands never duel each other."
+          },
+          {
+            "players": [
+              2
+            ],
+            "at": "end",
+            "fr": "Arrêtez dès que chacun a vidé une main ou qu’une personne a vidé les deux. Comptez les cartes restantes : le plus petit total gagne.",
+            "en": "Stop once each player has emptied one hand or one player has emptied both. Whoever has fewer cards left wins."
+          },
+          {
+            "at": "setup.0",
+            "players": [
+              2
+            ],
+            "fr": "Formez quatre réserves aussi égales que possible, une par main. Placez le totem au centre.",
+            "en": "Make four piles as equal as possible, one per hand. Place the totem in the middle."
+          }
+        ]
+      },
+      "fr": {
+        "setup": [
+          "Posez le totem au centre. Répartissez les 70 cartes face cachée aussi équitablement que possible. Cette boîte n’a pas de flèches de couleur.",
+          "Gardez vos réserves face cachée. Laissez devant chacune une place pour sa défausse visible."
+        ],
+        "turn": [
+          "Avec une seule main, retournez la carte vers les autres. Deux dessins identiques, quelle que soit leur couleur, déclenchent un duel entre leurs propriétaires. Eux seuls essaient de saisir le totem.",
+          "Le perdant place sous sa réserve, face cachée, sa défausse, celle du gagnant et le pot. Puis il relance. Si quelqu’un saisit ou fait tomber le totem à tort, il ramasse toutes les défausses et le pot.",
+          "Flèches vers l’intérieur : tout le monde peut saisir le totem. Le gagnant glisse sa défausse dans le pot et relance. Flèches vers l’extérieur : tous retournent une carte ensemble ; résolvez le duel éventuel. Sans duel, la personne qui avait révélé les flèches relance.",
+          "À trois, dès que les trois défausses montrent des symboles de la même couleur, appliquez les flèches vers l’intérieur : les trois peuvent saisir le totem."
+        ],
+        "end": "Gagnez en vidant réserve et défausse. Une dernière carte ordinaire reste en jeu. Des flèches vers l’extérieur en dernière carte font gagner immédiatement. Pour des flèches vers l’intérieur, saisissez le totem pour gagner ou ramassez toutes les défausses et continuez."
+      },
+      "en": {
+        "setup": [
+          "Put the totem in the middle. Divide the 70 cards face down as evenly as possible. This box does not include coloured arrows.",
+          "Keep piles face down. Leave room in front of each pile for its face-up discard pile."
+        ],
+        "turn": [
+          "Use one hand and flip away from yourself. Identical shapes in any colours trigger a duel between their two owners. Only they may grab.",
+          "The loser puts both involved face-up piles and the pot face down under their supply, then restarts play. Anyone grabbing or knocking over the totem by mistake takes everyone’s face-up piles and the pot.",
+          "Inward arrows: everyone may grab. The winner puts their own face-up pile in the pot and restarts. Outward arrows: everyone reveals a card together. Resolve any duel. With none, the player who showed the arrows restarts.",
+          "With three players, if all three discard piles show symbols of the same colour, resolve inward arrows: all three may grab the totem."
+        ],
+        "end": "Empty both your draw pile and discard pile to win. A last ordinary card remains in play. Last-card outward arrows win immediately. For inward arrows grab the totem to win, otherwise take every discard pile and keep playing."
       }
     }
   ]

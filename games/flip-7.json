@@ -20,12 +20,12 @@
     "goal": "Chaque nouveau numéro augmente votre score de manche, mais un doublon peut le ramener à zéro. À chaque passage, choisissez de vous arrêter pour garder vos points ou de tenter une carte de plus. Réunir sept numéros différents rapporte un bonus de 15 points. Dès que quelqu’un atteint 200 en fin de manche, le meilleur total gagne, avec départage si nécessaire.",
     "setup": [
       "Mélangez tout le paquet. Prévoyez de quoi noter les scores. Il y a douze 12, onze 11… mais un seul 1 et un seul 0.",
-      "Tirez au sort le donneur. En partant de sa gauche, il propose une carte à chaque personne encore en jeu, lui compris. Sans carte devant vous, acceptez la première. Résolvez immédiatement toute action avant de poursuivre."
+      "Désignez un donneur au hasard. Sans distribution préalable, il propose Stop ou Encore dès le premier passage, en commençant à sa gauche et en terminant par lui-même."
     ],
     "flow": "À tour de rôle, chaque personne encore en jeu choisit de continuer ou de s’arrêter. La manche finit quand tout le monde est sorti ou dès qu’une personne réunit sept numéros différents.",
     "turn": [
       "Stop : gardez vos points et quittez la manche. Encore : recevez une carte. Un numéro déjà devant vous fait perdre tous vos points de la manche.",
-      "Stop imposé et Trois à la suite ciblent un joueur encore en jeu, vous compris. Le premier lui fait garder ses points ; le second lui fait retourner jusqu’à trois cartes, en s’arrêtant au doublon non sauvé ou au septième numéro. Seconde chance annule un doublon : défaussez les deux cartes concernées.",
+      "Stop imposé et Trois à la suite ciblent un joueur encore en jeu, vous compris. Le premier lui fait garder ses points ; le second lui fait retourner jusqu’à trois cartes, en s’arrêtant au doublon non sauvé ou au septième numéro. Seconde chance annule un doublon : défaussez les deux cartes concernées. Si vous sautez pendant un Trois à la suite, appliquez quand même les Stop et Trois à la suite en attente à une autre personne encore en jeu.",
       "Additionnez les numéros, appliquez ×2 aux numéros, puis ajoutez les bonus fixes. Sept numéros rapportent 15 points de plus. Les autres joueurs encore en jeu comptent aussi leurs points."
     ],
     "end": "Passez la pioche restante à gauche pour la manche suivante. Dès qu’un total atteint 200 en fin de manche, le meilleur score gagne. En cas d’égalité en tête, tout le monde rejoue jusqu’à ce qu’une personne termine seule en tête.",
@@ -46,12 +46,12 @@
     "reference": [
       [
         "Distribution et joueurs actifs",
-        "Distribuez la première carte de chacun face visible dans l’ordre, y compris au donneur. Une action s’applique avant de continuer la distribution. Une personne déjà sortie par un Stop imposé est ignorée. Une fois le premier passage terminé, chaque personne encore active décide à son tour : une carte de plus ou s’arrêter. Une carte Bonus seule suffit pour avoir le droit de s’arrêter.",
+        "Dès le premier tour, demandez à chaque personne active si elle veut une carte. Résolvez son effet avant de poursuivre. Sautez les personnes qui ont déjà quitté la manche.",
         "Un doublon non sauvé annule tout votre score de la manche, bonus compris. Après un doublon non sauvé, retournez vos cartes face cachée devant vous. Elles rejoindront la défausse à la fin de la manche. Si la pioche se vide, mélangez seulement les cartes des manches précédentes, en laissant sur table celles de la manche en cours."
       ],
       [
         "Trois à la suite, Seconde chance et septième numéro",
-        "Toutes les cartes tirées comptent pour les trois, même une action ou un bonus. Une Seconde chance reçue peut servir dès le tirage suivant. Mettez de côté tout nouveau Trois à la suite ou Stop imposé, et résolvez-les après les trois tirages si la cible n’a pas sauté. Un septième numéro distinct termine aussitôt la manche pour tout le monde.",
+        "Chaque carte compte dans les trois tirages. Mettez les actions en attente. Après le troisième tirage ou si vous sautez, appliquez les actions. Si vous avez sauté, ciblez une autre personne encore en jeu. Un septième numéro distinct termine immédiatement la manche.",
         "Si vous avez déjà une Seconde chance, donnez la nouvelle à une autre personne active qui n’en a pas, si possible. Sinon défaussez-la. Exemple : avec un 8 et une Seconde chance, recevoir un autre 8 défausse le nouveau 8 et la protection. Le premier 8 continue de compter. Les protections inutilisées expirent en fin de manche."
       ]
     ]
@@ -63,12 +63,12 @@
     "goal": "Every new number adds to your round score, but a duplicate can wipe it out. Each time play comes to you, bank your points or take another card. Collect seven different numbers to earn a 15-point bonus. Once someone reaches 200 at the end of a round, the highest total wins, with a tiebreak if needed.",
     "setup": [
       "Shuffle the whole deck and prepare a scorepad. There are twelve 12s, eleven 11s and so on, but only one 1 and one 0.",
-      "Choose a random dealer. Starting on their left, the dealer offers a card to each active player, including themselves. If you have no cards yet, accept the first one. Resolve actions immediately before continuing."
+      "Choose a random dealer. Without an initial deal, ask each player to stay or hit starting on the dealer’s left and ending with the dealer."
     ],
     "flow": "Go around the active players until everyone is out or someone collects seven different numbers.",
     "turn": [
       "Stay to bank and leave the round, or hit for one card. A repeat of a number you already have busts your entire round.",
-      "When dealt Freeze or Flip Three, choose an active player, including yourself. Freeze banks their points. Flip Three deals up to three cards, stopping on an unprotected bust or seventh number. A Second Chance saves a duplicate: discard the protection and the new duplicate.",
+      "When dealt Freeze or Flip Three, choose an active player, including yourself. Freeze banks their points. Flip Three deals up to three cards, stopping on an unprotected bust or seventh number. A Second Chance saves a duplicate: discard the protection and the new duplicate. If you bust during Flip Three, still apply pending Freeze and Flip Three cards to another active player.",
       "Add your numbers, apply ×2 to that subtotal, then add flat bonuses. Seven different numbers earn an extra 15. The other active players still score their hands."
     ],
     "end": "Pass the remaining deck left for the next deal. Once someone reaches 200 at round end, highest total wins. If leaders tie, everyone plays on until one player finishes a round alone in the lead.",
@@ -89,14 +89,69 @@
     "reference": [
       [
         "Dealing and active players",
-        "Deal the opening card face up in order, including to the dealer. Resolve an action before continuing the deal. Skip anyone already removed by a Freeze. After the first pass each active player takes one card or stays when their turn comes. A modifier alone is enough to allow staying.",
+        "Offer a card to each active player from the very first turn. Resolve the effect before moving on. Skip anyone who has already left the round.",
         "An unsaved duplicate wipes out all your round points including modifiers. After a bust, turn your cards face down in front of you. They go to the discard pile at the end of the round. If the deck empties, reshuffle previous-round discards, keeping all cards from the current round on the table."
       ],
       [
         "Flip Three, Second Chance and the seventh number",
-        "All draws count towards the three, even actions and modifiers. A Second Chance gained can protect the very next draw. Set any new Flip Three or Freeze aside and resolve them after the three draws if the target did not bust. A seventh distinct number immediately ends the round for everyone.",
+        "Every card counts toward the three draws. Queue actions until the third draw or a bust. If you bust, apply the queued actions to another active player. A seventh distinct number ends the round immediately.",
         "If you already have a Second Chance, give the new one to another active player who lacks one if possible. Otherwise discard it. For example, drawing a second 8 with an 8 and Second Chance discards the new 8 and the protection. The original 8 still counts. Unused protections expire at round end."
       ]
     ]
-  }
+  },
+  "edition": "Catch Up Games · FR",
+  "editions": [
+    {
+      "id": "the-op",
+      "edition": "The Op · EN",
+      "publisher": "The Op Games",
+      "source": "https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2025/12/FLIP_7-RULES.pdf",
+      "fr": {
+        "setup": [
+          "Mélangez tout le paquet. Prévoyez de quoi noter les scores. Il y a douze 12, onze 11… mais un seul 1 et un seul 0.",
+          "Tirez le donneur au sort. Distribuez une carte visible à chacun, donneur compris. Interrompez la donne pour résoudre chaque action, puis reprenez. Les choix Stop ou Encore commencent ensuite."
+        ],
+        "turn": [
+          "Stop : gardez vos points et quittez la manche. Encore : recevez une carte. Un numéro déjà devant vous fait perdre tous vos points de la manche.",
+          "Stop imposé et Trois à la suite ciblent un joueur encore en jeu, vous compris. Le premier lui fait garder ses points ; le second lui fait retourner jusqu’à trois cartes, en s’arrêtant au doublon non sauvé ou au septième numéro. Seconde chance annule un doublon : défaussez les deux cartes concernées. Pendant les trois tirages, Seconde chance est utilisable immédiatement. Attendez la fin pour les autres actions. Elles sont annulées si vous sautez.",
+          "Additionnez les numéros, appliquez ×2 aux numéros, puis ajoutez les bonus fixes. Sept numéros rapportent 15 points de plus. Les autres joueurs encore en jeu comptent aussi leurs points."
+        ],
+        "reference": [
+          [
+            "Distribution et joueurs actifs",
+            "Distribuez la première carte de chacun face visible dans l’ordre, y compris au donneur. Une action s’applique avant de continuer la distribution. Une personne déjà sortie par un Stop imposé est ignorée. Une fois le premier passage terminé, chaque personne encore active décide à son tour : une carte de plus ou s’arrêter. Une carte Bonus seule suffit pour avoir le droit de s’arrêter.",
+            "Un doublon non sauvé annule tout votre score de la manche, bonus compris. Après un doublon non sauvé, retournez vos cartes face cachée devant vous. Elles rejoindront la défausse à la fin de la manche. Si la pioche se vide, mélangez seulement les cartes des manches précédentes, en laissant sur table celles de la manche en cours."
+          ],
+          [
+            "Trois à la suite, Seconde chance et septième numéro",
+            "Toutes les cartes tirées comptent pour les trois, même une action ou un bonus. Une Seconde chance reçue peut servir dès le tirage suivant. Mettez de côté tout nouveau Trois à la suite ou Stop imposé, et résolvez-les après les trois tirages si la cible n’a pas sauté. Un septième numéro distinct termine aussitôt la manche pour tout le monde.",
+            "Si vous avez déjà une Seconde chance, donnez la nouvelle à une autre personne active qui n’en a pas, si possible. Sinon défaussez-la. Exemple : avec un 8 et une Seconde chance, recevoir un autre 8 défausse le nouveau 8 et la protection. Le premier 8 continue de compter. Les protections inutilisées expirent en fin de manche."
+          ]
+        ]
+      },
+      "en": {
+        "setup": [
+          "Shuffle the whole deck and prepare a scorepad. There are twelve 12s, eleven 11s and so on, but only one 1 and one 0.",
+          "Pick a dealer at random. Deal one face-up card to each player, dealer included. Pause for each action, resolve it and resume dealing. Only then start asking players to hit or stay."
+        ],
+        "turn": [
+          "Stay to bank and leave the round, or hit for one card. A repeat of a number you already have busts your entire round.",
+          "When dealt Freeze or Flip Three, choose an active player, including yourself. Freeze banks their points. Flip Three deals up to three cards, stopping on an unprotected bust or seventh number. A Second Chance saves a duplicate: discard the protection and the new duplicate. During Flip Three you can use Second Chance immediately. Queue other actions until all three draws are complete. Cancel them if you bust.",
+          "Add your numbers, apply ×2 to that subtotal, then add flat bonuses. Seven different numbers earn an extra 15. The other active players still score their hands."
+        ],
+        "reference": [
+          [
+            "Dealing and active players",
+            "Deal the opening card face up in order, including to the dealer. Resolve an action before continuing the deal. Skip anyone already removed by a Freeze. After the first pass each active player takes one card or stays when their turn comes. A modifier alone is enough to allow staying.",
+            "An unsaved duplicate wipes out all your round points including modifiers. After a bust, turn your cards face down in front of you. They go to the discard pile at the end of the round. If the deck empties, reshuffle previous-round discards, keeping all cards from the current round on the table."
+          ],
+          [
+            "Flip Three, Second Chance and the seventh number",
+            "All draws count towards the three, even actions and modifiers. A Second Chance gained can protect the very next draw. Set any new Flip Three or Freeze aside and resolve them after the three draws if the target did not bust. A seventh distinct number immediately ends the round for everyone.",
+            "If you already have a Second Chance, give the new one to another active player who lacks one if possible. Otherwise discard it. For example, drawing a second 8 with an 8 and Second Chance discards the new 8 and the protection. The original 8 still counts. Unused protections expire at round end."
+          ]
+        ]
+      }
+    }
+  ]
 }

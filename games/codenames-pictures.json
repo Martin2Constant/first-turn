@@ -49,7 +49,61 @@
         "fr": "Seul l’espion regarde la clé. Gardez l’orientation de la grille et prenez la couleur des lumières sur le bord. Vous avez huit images à trouver. Disposez sept agents adverses, quatre neutres et l’assassin.",
         "en": "Only the spymaster looks at the key. Match its orientation to the grid and take the colour shown by its edge lights. You have eight pictures to find. Set out seven opposing agents, four bystanders and the assassin."
       }
-    ]
+    ],
+    "choice": {
+      "fr": "Comment jouez-vous à trois ?",
+      "en": "Which three-player mode?",
+      "players": [
+        3
+      ],
+      "options": [
+        {
+          "id": "rivals",
+          "fr": "Deux espions adverses",
+          "en": "Rival spymasters",
+          "changes": []
+        },
+        {
+          "id": "coop",
+          "fr": "Ensemble contre le jeu",
+          "en": "Together against the game",
+          "changes": [
+            {
+              "players": [
+                3
+              ],
+              "at": "end",
+              "fr": "Vous gagnez ensemble si vous trouvez tous vos agents en premier. Comptez les agents adverses encore à poser pour votre score. Si tous les agents adverses sont recouverts ou si vous désignez l’assassin, vous perdez ensemble.",
+              "en": "Win together by finding all your agents first. Score one point per opposing agent tile still unused. You all lose if all opposing agents are covered or if you pick the assassin."
+            },
+            {
+              "players": [
+                3
+              ],
+              "at": "setup.0",
+              "fr": "Un espion donne les indices aux deux autres. Vous jouez ensemble contre le jeu. Disposez 20 images en quatre rangées de cinq.",
+              "en": "One spymaster gives clues to both other players. Play together against the game. Lay out 20 pictures in four rows of five."
+            },
+            {
+              "players": [
+                3
+              ],
+              "at": "flow",
+              "fr": "Choisissez la couleur qui commence sur la clé. Après chaque tour de votre équipe, l’espion couvre un agent adverse encore visible de son choix. Trouvez vos agents avant que toutes les cases adverses soient couvertes.",
+              "en": "Take the starting colour on the key. After each of your turns the spymaster covers one remaining opposing agent of their choice. Find all your agents before all opposing agents are covered."
+            },
+            {
+              "players": [
+                3
+              ],
+              "at": "setup.1",
+              "fr": "Seul l’espion regarde la clé. Gardez l’orientation de la grille et prenez la couleur des lumières sur le bord. Vous avez huit images à trouver. Disposez sept agents adverses, quatre neutres et l’assassin.",
+              "en": "Only the spymaster looks at the key. Match its orientation to the grid and take the colour shown by its edge lights. You have eight pictures to find. Set out seven opposing agents, four bystanders and the assassin."
+            }
+          ]
+        }
+      ]
+    }
   },
   "icon": "codenames-pictures-icon.webp",
   "illustrations": [
@@ -69,7 +123,7 @@
     "name": "Codenames Images",
     "type": "Association d’images",
     "pitch": "Un pingouin sur une fusée peut évoquer le froid, l’espace ou quelque chose que seul votre groupe verra.",
-    "goal": "Chaque image est un lieu de rendez-vous. Seuls les deux espions connaissent la répartition des lieux entre les équipes. Un espion peut relier plusieurs images par un seul indice, même si les détails qui les rapprochent sont très différents. En équipes rivales, retrouvez tous les lieux de votre couleur, puis désignez l’assassin pour gagner.",
+    "goal": "Chaque image est un lieu de rendez-vous. Seuls les deux espions connaissent la répartition des lieux entre les équipes. Un espion peut relier plusieurs images par un seul indice, même si les détails qui les rapprochent sont très différents. Découvrez tous vos lieux avant vos adversaires en évitant l’assassin.",
     "setup": [
       "Formez deux équipes. Les deux espions s’assoient ensemble, face aux joueurs qui devinent. Disposez 20 images en quatre rangées de cinq. Orientez leurs repères dans le même sens.",
       "Placez une clé au hasard sur son support, visible uniquement des espions. L’équipe indiquée par les lumières commence et prend la tuile supplémentaire de sa couleur. Elle a huit images à trouver, l’autre sept. Quatre images sont neutres et une cache l’assassin."
@@ -80,7 +134,7 @@
       "L’équipe doit tenter au moins une réponse en touchant une carte. Consultez la clé et recouvrez cette carte. Un agent de votre couleur permet de continuer ou de s’arrêter. Une carte neutre ou adverse termine le tour ; un agent adverse reste acquis à l’autre équipe.",
       "Pour un indice chiffré ordinaire, vous avez au plus le nombre annoncé plus un essai. L’essai supplémentaire permet de revenir sur un indice précédent. Avec « zéro », le mot exclut les cartes auxquelles il fait penser. Avec « illimité », le nombre de cartes visées est secret. Dans ces deux cas, le nombre d’essais est libre jusqu’à l’arrêt ou à l’erreur."
     ],
-    "end": "En équipes rivales, une fois toutes vos images couvertes, désignez l’assassin pour gagner. Si vous le touchez trop tôt, votre équipe doit retrouver immédiatement toutes ses images restantes, sans nouvel indice et sans aucune erreur. Si elle échoue, l’adversaire gagne.",
+    "end": "La première équipe dont toutes les images sont couvertes gagne, même si l’adversaire a révélé la dernière. Désigner l’assassin fait perdre immédiatement.",
     "faq": [
       [
         "Puis-je demander si mon indice est autorisé ?",
@@ -88,7 +142,7 @@
       ],
       [
         "Comment jouer à deux ou trois ?",
-        "À deux, faites équipe contre le jeu et commencez. Après chacun de vos tours, l’espion recouvre un lieu adverse de son choix. Trouvez tous les vôtres avant que ceux de l’adversaire soient couverts, en évitant l’assassin. Votre score est le nombre de tuiles adverses restantes. À trois, deux espions peuvent s’affronter avec la troisième personne qui devine tour à tour pour chacun."
+        "À deux, faites équipe contre le jeu et commencez. Après chacun de vos tours, l’espion recouvre un lieu adverse de son choix. Trouvez tous les vôtres avant que ceux de l’adversaire soient couverts, en évitant l’assassin. Votre score est le nombre de tuiles adverses restantes. À trois, deux espions peuvent s’affronter avec la troisième personne qui devine tour à tour pour chacun. Vous pouvez aussi jouer à trois en coopération avec un espion et deux personnes qui devinent."
       ]
     ],
     "reference": [
@@ -99,8 +153,12 @@
       ],
       [
         "Combien de tentatives et comment finir ?",
-        "Pour un indice de deux, la première bonne image donne le choix de s’arrêter ou de continuer. Après la deuxième, une troisième tentative est possible. Une mauvaise image met immédiatement fin à ce tour. Si c’est une image adverse, elle reste couverte pour l’adversaire.",
-        "Dans la partie en équipes décrite ici, si votre dernière image est trouvée, il vous reste à localiser l’assassin. Exemple : il vous reste deux images et vous touchez d’abord l’assassin. Sans nouvel indice, désignez vos deux images. Deux succès vous sauvent et vous font gagner ; une seule erreur donne la victoire à l’autre équipe. Pour la partie contre le jeu, utilisez la condition distincte de la FAQ."
+        "Pour un indice de deux, la première bonne image donne le choix de s’arrêter ou de continuer. Après la deuxième, une troisième tentative est possible. Une mauvaise image met immédiatement fin à ce tour. Si c’est une image adverse, elle reste couverte pour l’adversaire."
+      ],
+      [
+        "Variante · Terminer par l’assassin",
+        "En équipes rivales, une fois toutes vos images couvertes, désignez l’assassin pour gagner. Si vous le touchez trop tôt, votre équipe doit retrouver immédiatement toutes ses images restantes, sans nouvel indice et sans aucune erreur. Si elle échoue, l’adversaire gagne.",
+        "Dans cette variante, si votre dernière image est trouvée, il vous reste à localiser l’assassin. Exemple : il vous reste deux images et vous touchez d’abord l’assassin. Sans nouvel indice, désignez vos deux images. Deux succès vous sauvent et vous font gagner ; une seule erreur donne la victoire à l’autre équipe. Pour la partie contre le jeu, utilisez la condition distincte de la FAQ."
       ]
     ]
   },
@@ -108,7 +166,7 @@
     "name": "Codenames: Pictures",
     "type": "Picture association",
     "pitch": "A penguin riding a rocket could suggest ice, space or something only your team would notice.",
-    "goal": "Each picture is a meeting place. Only the two spymasters know which places belong to which team. One clue can link several pictures, even when the connection comes from a different detail in each. In rival teams, uncover all your own meeting places, then identify the assassin to win.",
+    "goal": "Each picture is a meeting place. Only the two spymasters know which places belong to which team. One clue can link several pictures, even when the connection comes from a different detail in each. Find all your locations before your rivals and avoid the assassin.",
     "setup": [
       "Form two teams. The spymasters sit together facing the guessers. Deal 20 pictures in four rows of five, with their orientation marks aligned.",
       "Place a random key in the stand, visible only to the spymasters. The edge lights identify the starting team, which takes the extra tile in its colour. It has eight pictures to find and the other team seven. Four pictures hide bystanders and one hides the assassin."
@@ -119,7 +177,7 @@
       "The team must make at least one guess by touching a card. Check the key and cover the card. A friendly agent lets the team continue or stop. A bystander or enemy ends the turn, and an enemy agent stays covered for the other team.",
       "For a normal numbered clue, the team may make at most that number plus one guesses. The extra guess can revisit an earlier clue. With “zero”, the clue tells the team what to avoid. With “unlimited”, its intended number is hidden. Both allow guessing until the team stops or makes a mistake."
     ],
-    "end": "With rival teams, once all your pictures are covered, identify the assassin to win. If you touch the assassin early, your team must immediately find every remaining friendly picture without another clue or a single mistake. If you fail, the other team wins.",
+    "end": "The first team with every picture covered wins, even if the other team revealed its last picture. Pointing at the assassin loses immediately.",
     "faq": [
       [
         "Can I check whether my clue is legal?",
@@ -127,7 +185,7 @@
       ],
       [
         "How do two or three people play?",
-        "With two, play together and go first. After each of your turns the spymaster covers one enemy agent of their choice. Find all your agents before the enemy agents are covered and avoid the assassin. Score the number of unused enemy tiles. With three, use two rival spymasters and one guesser, who guesses for each side in turn."
+        "With two, play together and go first. After each of your turns the spymaster covers one enemy agent of their choice. Find all your agents before the enemy agents are covered and avoid the assassin. Score the number of unused enemy tiles. With three, use two rival spymasters and one guesser, who guesses for each side in turn. Three can also cooperate with one spymaster and two guessers."
       ]
     ],
     "reference": [
@@ -138,8 +196,12 @@
       ],
       [
         "How many guesses, and how to finish?",
-        "For a clue of two, one correct picture lets you stop or continue. A second success allows one more attempt. A wrong picture ends this turn immediately. An opposing agent stays covered for that team.",
-        "In the team game described here, after finding your last picture you still need to locate the assassin. Suppose you have two pictures left and touch the assassin first. Choose both remaining pictures without another clue. Two successes win the game; one error gives it to your opponents. For the game against an imaginary rival use the distinct FAQ victory condition."
+        "For a clue of two, one correct picture lets you stop or continue. A second success allows one more attempt. A wrong picture ends this turn immediately. An opposing agent stays covered for that team."
+      ],
+      [
+        "Variant · Find the assassin last",
+        "With rival teams, once all your pictures are covered, identify the assassin to win. If you touch the assassin early, your team must immediately find every remaining friendly picture without another clue or a single mistake. If you fail, the other team wins.",
+        "In this variant, after finding your last picture you still need to locate the assassin. Suppose you have two pictures left and touch the assassin first. Choose both remaining pictures without another clue. Two successes win the game; one error gives it to your opponents. For the game against an imaginary rival use the distinct FAQ victory condition."
       ]
     ]
   },
