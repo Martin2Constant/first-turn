@@ -80,10 +80,10 @@ function gameMeta(game) {
   return `<p class="meta">${icon('players')}<span>${countPlayers(game)}</span><span title="${timeLabel}"><span class="sr-only">${timeLabel} </span>≈ ${game.minutes} min</span><span title="${labels().level}">${labels().levels[game.complexity]}</span></p>`;
 }
 function card(game) {
-  return `<a class="card" href="#${game.id}">
+  return `<a class="card" href="#${game.id}${game.editionId?'?edition='+game.editionId:''}">
     <div class="cover">${gameIcon(game)}</div>
     <div class="card-copy"><div class="genre" lang="${contentLang(game)}">${escapeText(copy(game).type)}</div>
-    <h3 lang="${contentLang(game)}">${title(game)}</h3>${gameMeta(game)}
+    <h3 lang="${contentLang(game)}">${title(game)}</h3>${game.editionId?'<div>'+escapeText(game.edition)+'</div>':''}${gameMeta(game)}
     <span class="go">${icon('arrow')}</span></div></a>`;
 }
 function listing() {
@@ -99,8 +99,9 @@ function listing() {
     document.getElementById('list').replaceChildren();
     return;
   }
-  const list = games.filter(g => [g.fr, g.en].some(tr => tr && normal(tr.name).includes(term))
-    && matchesFilters(g, playersWithExpansions(g, owned.get(g.id)), filters))
+  const matches = g => [g.fr, g.en].some(tr => tr && normal(tr.name).includes(term))
+    && matchesFilters(g, playersWithExpansions(g, owned.get(g.id)), filters);
+  const list = games.map(g => matches(g) ? g : g.editions?.map(e=>editionOf(g,e.id)).find(matches)).filter(Boolean)
     .sort((a,b) => copy(a).name.localeCompare(copy(b).name, lang));
   feedback.textContent = active ? `${list.length} ${list.length === 1 ? t.game : t.games}` : '';
   const first = !active && (list.find(g => g.id === lastGame) || list.find(g => g.featured) || list[0]);
@@ -152,16 +153,16 @@ function scenarioLink(game, pack, code, page) {
   const label = (code === 'fr' ? 'Ouvrir ' : 'Open ') + name + ' (PDF)';
   return '<a class="source" href="'+escapeText(url+(page?'#page='+page:''))+'" target="_blank" rel="noopener noreferrer">'+escapeText(label)+' '+icon('link')+'</a>';
 }
-function editionTabs(game, editionId, table = false) {
+function editionTabs(game, table = false) {
   if (!game.editions) return '';
   const base = games.find(g => g.id === game.id);
   const label = lang === 'fr' ? 'Édition de la boîte' : 'Box edition';
   const url = (table ? '#/table/' : '#') + game.id;
   const tabs = [{id:'',edition:base.edition}, ...base.editions].map(e =>
-    `<a href="${url}${e.id ? '?edition='+e.id : ''}"${e.id===editionId?' aria-current="page"':''}>${escapeText(e.edition)}</a>`).join('');
+    `<a href="${url}${e.id ? '?edition='+e.id : ''}"${e.id===(game.editionId||'')?' aria-current="page"':''}>${escapeText(e.edition)}</a>`).join('');
   return `<nav class="editions" aria-label="${label}"><strong>${label}</strong>${tabs}</nav>`;
 }
-function guide(game, editionId = '') {
+function guide(game) {
   const t = labels(), code = contentLang(game), selected = owned.get(game.id);
   const g = selectedRules(game, code, selected);
   const expansions = game.expansions || [];
@@ -200,8 +201,8 @@ function guide(game, editionId = '') {
   app.innerHTML = `<a class="back" href="#">${icon('back')}${t.back}</a>
     <div class="guide-title">${game.icon ? gameIcon(game) : ''}<div class="genre" lang="${code}">${escapeText(g.type)}</div>
     <h1 tabindex="-1" lang="${code}">${title(game)}</h1>${gameMeta(game)}
-    ${editionTabs(game,editionId)}
-    <div class="guide-actions"><a class="cta" href="#/table/${game.id}${editionId?'?edition='+editionId:''}">${lang==='fr'?'Préparer ma partie':'Set up my game'} ${icon('arrow')}</a>
+    ${editionTabs(game)}
+    <div class="guide-actions"><a class="cta" href="#/table/${game.id}${game.editionId?'?edition='+game.editionId:''}">${lang==='fr'?'Préparer ma partie':'Set up my game'} ${icon('arrow')}</a>
     <a href="#/edit/${game.id}">${lang==='fr'?'Modifier cette fiche':'Edit this guide'}</a></div></div>
     ${code !== lang ? para(t.fallback) : ''}
     ${picker}
@@ -218,7 +219,7 @@ function guide(game, editionId = '') {
     try {
       if (box.checked) localStorage.setItem(key, '1'); else localStorage.removeItem(key);
     } catch {}
-    guide(game, editionId);
+    guide(game);
     app.querySelector('.expansions input[value="' + box.value + '"]').focus({ preventScroll: true });
   });
   document.querySelector('.contents').addEventListener('click', e => {
@@ -234,15 +235,14 @@ function render(rememberGame = false) {
   const route = /^#(\/table\/)?([a-z0-9-]+)(?:\?(.*))?$/.exec(location.hash);
   const base = games.find(g => g.id === route?.[2]);
   const params = new URLSearchParams(route?.[3]);
-  const editionId = base?.editions?.find(e=>e.id===params.get('edition'))?.id || '';
-  const game = base && editionOf(base, editionId);
-  if (game && route[1]) { renderTable(game, params, editionId); return; }
+  const game = base && editionOf(base, params.get('edition'));
+  if (game && route[1]) { renderTable(game, params); return; }
   document.title = (game ? copy(game).name : labels().library) + ' · Premier Tour';
   if (game && rememberGame) {
     lastGame = game.id;
     try { localStorage.setItem('lastGame', lastGame); } catch {}
   }
-  if (game) guide(game,editionId); else library();
+  if (game) guide(game); else library();
 }
 for (const b of document.querySelectorAll('[data-lang]')) b.addEventListener('click', () => {
   if (lang === b.dataset.lang) return;

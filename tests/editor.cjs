@@ -33,6 +33,26 @@ test('Rebel Princess keeps the chosen edition in the guide and game aid', async 
   assert.doesNotMatch(await page.locator('.rules').innerText(), /−10/);
 });
 
+test('A search can reach a different box and each edition uses its own rules', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/');
+  await page.locator('[data-filter=min]').fill('5');
+  await page.locator('[data-filter=max]').fill('5');
+  await page.locator('.card[href="#agricola?edition=original"]').click();
+  await page.locator('.rules').getByText(/six cartes vertes/).waitFor();
+  for (const [id,edition,match,absent] of [
+    ['skull-king','schmidt',/50 pour le Skull King/,/Barbe Grise|Kraken|14 jaune/],
+    ['dixit','six',/jeton désignant/,/cadran/],
+    ['codenames','iello-2025',/livret 2025/,/jouez ensemble contre le jeu/]
+  ]) {
+    await page.goto('https://library.test/#'+id+'?edition='+edition);
+    await page.waitForFunction(id=>document.querySelector('.guide-actions .cta')?.hash.startsWith('#/table/'+id),id);
+    const rules = await page.locator('.rules').textContent();
+    assert.match(rules,match);
+    assert.doesNotMatch(rules,absent);
+  }
+});
+
 test('Mission setup follows the selected flight, expansion, language and crew size', async t => {
   const page = await library(t);
   await page.goto('https://library.test/#/table/sky-team');

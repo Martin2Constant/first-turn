@@ -27,7 +27,8 @@ function tableRules(game, code, owned, count, option) {
   return selectedRules({...game,[code]:base,expansions}, code, owned, excluded);
 }
 
-function renderTable(game, params, editionId = '') {
+function renderTable(game, params) {
+  const editionId = game.editionId;
   const tr = (fr,en) => lang === 'fr' ? fr : en;
   const code = contentLang(game), ownedHere = owned.get(game.id);
   const table = game.table || {};
@@ -58,7 +59,7 @@ function renderTable(game, params, editionId = '') {
   const mode = tr('Ma partie','My game');
   document.title = mode+' · '+copy(game).name;
   const back = '<a class="back" href="#'+game.id+(editionId?'?edition='+editionId:'')+'">'+icon('back')+tr('Fiche du jeu','Game guide')+'</a>';
-  const shell = body => { app.innerHTML = '<div class="table-view">'+back+'<div class="genre">'+mode+'</div><h1 tabindex="-1">'+title(game)+'</h1>'+editionTabs(game,editionId,true)+body+'</div>'; };
+  const shell = body => { app.innerHTML = '<div class="table-view">'+back+'<div class="genre">'+mode+'</div><h1 tabindex="-1">'+title(game)+'</h1>'+editionTabs(game,true)+body+'</div>'; };
   const check = (key,id,label,checked) => '<label><input type="checkbox" name="'+key+'" value="'+escapeText(id)+'" '+(checked?'checked':'')+'>'+escapeText(label)+'</label>';
   if (!playing) {
     const countLabel = tr('Combien de joueurs ?','How many players?');

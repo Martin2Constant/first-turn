@@ -64,7 +64,7 @@
   "minutes": 15,
   "complexity": 1,
   "publisher": "Czech Games Edition / IELLO",
-  "source": "https://filemanager.czechgames.com/storage/files/codenames/rules/codenames-rules-en.pdf",
+  "source": "https://iello.fr/wp-content/uploads/2016/10/Codenames_rulebook_FR-web_2018.pdf",
   "fr": {
     "name": "Codenames",
     "type": "Association de mots",
@@ -173,6 +173,83 @@
         "name": "Fairy Tales",
         "setup": [
           "Before laying out the grid, shuffle in the word cards from the selected packs. Each pack adds 50 themed codenames. You can use the matching red and blue agent tiles in place of the originals."
+        ]
+      }
+    }
+  ],
+  "edition": "IELLO · 2018",
+  "editions": [
+    {
+      "id": "iello-2025",
+      "edition": "IELLO · 2025",
+      "publisher": "Czech Games Edition / IELLO",
+      "source": "https://iello.fr/wp-content/uploads/2025/08/Codenames_Nouvelle_Edition_Rulebook_FR_Light.pdf",
+      "players": 4,
+      "table": {},
+      "fr": {
+        "setup": [
+          "Pour la règle en équipes du livret 2025, comptez au moins deux personnes par équipe. Formez deux équipes et choisissez un espion dans chacune. Les deux espions s’assoient du même côté de la table. Étalez 25 mots en carré de 5 × 5.",
+          "Tirez une clé au hasard, placez-la dans le support et gardez son orientation fixe. Seuls les espions la voient. La couleur sur les bords commence avec neuf agents à retrouver, contre huit pour l’autre équipe. Préparez aussi les sept tuiles neutres et l’assassin."
+        ],
+        "turn": [
+          "Dites un seul mot lié au sens des cartes visées, puis leur nombre. Par exemple, « orbite, deux » peut faire penser à LUNE et SATELLITE. Aucun geste, commentaire, indice de position ou mot encore visible sur la table (ni dérivé de ce mot).",
+          "L’équipe doit tenter au moins une réponse en touchant une carte. Consultez la clé et recouvrez cette carte. Un agent de votre couleur permet de continuer ou de s’arrêter. Une carte neutre ou adverse termine le tour ; un agent adverse reste acquis à l’autre équipe.",
+          "Pour un indice chiffré ordinaire, vous avez au plus le nombre annoncé plus un essai. L’essai supplémentaire permet de revenir sur un indice précédent. Avec « zéro », le mot exclut les cartes auxquelles il fait penser. Avec « illimité », le nombre de cartes visées est secret. Dans ces deux cas, le nombre d’essais est libre jusqu’à l’arrêt ou à l’erreur.",
+          "Un indice invalide arrête le tour sans tentative. L’espion adverse recouvre un de ses mots avant de jouer, sauf s’il accepte l’indice. Ne revenez pas sur un indice des tours précédents qui n’a pas été contesté."
+        ],
+        "faq": [
+          [
+            "Puis-je demander si mon indice est autorisé ?",
+            "Avant de l’annoncer, consultez discrètement l’espion adverse. Évitez toute discussion qui renseignerait les joueurs qui devinent."
+          ],
+          [
+            "Et à deux ou trois ?",
+            "Ouvrez l’onglet 2018 pour les variantes à effectif réduit."
+          ]
+        ],
+        "reference": [
+          [
+            "Utiliser la clé sans orienter les réponses",
+            "Les 25 cases de la clé correspondent aux 25 positions du carré. Gardez-la dans la même orientation jusqu’à la fin. Les lumières du bord indiquent la couleur qui commence. Prenez la tuile d’agent bicolore du côté de cette couleur. Après chaque désignation, les espions cherchent la position exacte sur la clé et la couvrent avec l’identité indiquée. Les cartes couvertes sortent des choix futurs.",
+            "Les enquêteurs peuvent proposer plusieurs idées à voix haute. C’est toucher un mot qui engage l’équipe. L’espion peut répéter ou épeler l’indice, mais ne confirme aucune hypothèse et ne prévient pas lorsque quelqu’un se rapproche de l’assassin."
+          ],
+          [
+            "Indice contesté",
+            "Un indice invalide arrête le tour sans tentative. L’espion adverse recouvre un de ses mots avant de jouer, sauf s’il accepte l’indice. Ne revenez pas sur un indice des tours précédents qui n’a pas été contesté."
+          ]
+        ]
+      },
+      "en": {
+        "setup": [
+          "The team rules in the 2025 booklet use at least two players per team. Form two teams and choose one spymaster per team. Sit the two spymasters on the same side. Lay out 25 words in a 5 × 5 square.",
+          "Take a random key and fix its orientation in the stand. Only the spymasters see it. The colour around the edge goes first and has nine agents to find. The other team has eight. Prepare the seven bystanders and the assassin."
+        ],
+        "turn": [
+          "Give one word about the meanings of the cards and the number it connects. For example, “orbit, two” might point to MOON and SATELLITE. Do not gesture, comment, refer to a position, or use a visible word or a form of it.",
+          "The team must make at least one guess by touching a card. Check the key and cover the card. A friendly agent lets the team continue or stop. A bystander or enemy ends the turn, and an enemy agent stays covered for the other team.",
+          "For a normal numbered clue, the team may make at most that number plus one guesses. The extra guess can revisit an earlier clue. With “zero”, the clue tells the team what to avoid. With “unlimited”, its intended number is hidden. Both allow guessing until the team stops or makes a mistake.",
+          "An invalid clue ends the turn without guesses. The other spymaster covers one of their own words before playing unless they accept the clue. Do not revisit unchallenged clues from earlier turns."
+        ],
+        "faq": [
+          [
+            "Can I check whether my clue is legal?",
+            "Ask the opposing spymaster privately before giving it. Avoid revealing anything to the guessers while checking."
+          ],
+          [
+            "What about two or three players?",
+            "Open the 2018 tab for the smaller group variants."
+          ]
+        ],
+        "reference": [
+          [
+            "Using the key without steering guesses",
+            "The 25 key squares correspond to the 25 board positions. Keep its orientation fixed. Edge lights give the starting colour. Turn the double agent to that colour. After each choice, check the exact key position and cover it with the depicted identity. Covered cards are out of future choices.",
+            "Operatives can suggest several ideas aloud. Touching a word commits the team. A spymaster may repeat or spell the clue, but does not confirm reasoning or react when someone approaches the assassin."
+          ],
+          [
+            "Disputed clue",
+            "An invalid clue ends the turn without guesses. The other spymaster covers one of their own words before playing unless they accept the clue. Do not revisit unchallenged clues from earlier turns."
+          ]
         ]
       }
     }

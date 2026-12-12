@@ -13,26 +13,6 @@
         "players": [
           1
         ],
-        "at": "setup.2",
-        "fr": "Piochez sept savoir-faire pour un joueur et sept aménagements mineurs. Gardez ces cartes pour votre partie et préparez les réserves de ressources et d’animaux.",
-        "en": "Draw seven occupations eligible for solo play and seven minor improvements. Keep these as your hand and prepare the resource and animal supplies."
-      },
-      {
-        "players": [
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "at": "setup.2",
-        "fr": "Distribuez sept savoir-faire adaptés à votre effectif à chacun. Gardez une carte, passez les autres à gauche et répétez jusqu’à en avoir choisi sept. Recommencez avec les aménagements mineurs. Préparez ressources et animaux.",
-        "en": "Deal seven occupations eligible for your player count to each player. Keep one and pass the remainder left until everyone has chosen seven. Repeat with minor improvements and prepare the resource and animal supplies."
-      },
-      {
-        "players": [
-          1
-        ],
         "at": "end",
         "fr": "Après la dernière récolte, notez votre score de ferme sur la feuille. Comptez champs, pâturages, cultures, animaux, bâtiments, famille et cartes. Déduisez les cases inutilisées et la mendicité.",
         "en": "After the final harvest, record your farm score. Count fields, pastures, crops, animals, buildings, family and cards, then deduct unused spaces and begging penalties."
@@ -143,7 +123,7 @@
     "setup": [
       "Prenez une ferme et placez une personne dans chacune des deux pièces en bois. À plusieurs, le premier joueur reçoit deux nourritures, les autres trois.",
       "Posez le grand plateau au centre. En solo ou à deux, emboîtez la bande de score étroite sur son bord gauche. À trois ou quatre, emboîtez à cet endroit la rallonge large de la boîte de base, avec le nombre de joueurs de votre groupe visible.",
-      "Donnez sept savoir-faire adaptés à l’effectif à chacun. À plusieurs, gardez-en un, passez le reste à gauche et répétez jusqu’à avoir sept cartes choisies. Faites de même avec sept aménagements mineurs chacun. En solo, gardez les cartes distribuées. Préparez ressources et animaux.",
+      "Distribuez à chacun sept savoir-faire adaptés à l’effectif et sept aménagements mineurs. Gardez votre main. Préparez les réserves de ressources et d’animaux.",
       "Placez le présentoir des aménagements majeurs près du plateau. Posez les dix cartes rouges face visible à leurs emplacements. Repérez les deux foyers (2 et 3 argiles) et les deux fourneaux (4 et 5 argiles).",
       "Triez les 14 cartes Action par numéro de période au dos. Les périodes 1 à 6 comptent respectivement 4, 3, 2, 2, 2 et 1 cartes. Mélangez chaque paquet séparément. Posez la période 6 face cachée, puis empilez dessus les périodes 5, 4, 3, 2 et 1. Au début du premier tour, retournez la carte du dessus sur la case 1 du plateau. Son action est disponible dès ce tour."
     ],
@@ -153,7 +133,7 @@
       "Pour cultiver, obtenez d’abord du grain puis utilisez une action Semer sur un champ labouré. Pour agrandir la famille avec l’action ordinaire, prévoyez une pièce libre. Le nouveau-né travaillera dès le tour suivant.",
       "À la récolte, prenez un produit par champ semé, puis payez deux nourritures par personne, une par nouveau-né de ce tour. Chaque nourriture manquante coûte une carte Mendicité de −3 points. Enfin, chaque espèce dont vous hébergez au moins deux animaux donne un petit si vous avez de la place."
     ],
-    "end": "Après la dernière récolte, utilisez le barème du plateau : champs, pâturages, cultures, animaux, maison, famille, étables clôturées et cartes. Retirez un point par case inutilisée et les pénalités. Le meilleur total gagne ; à égalité, comparez les matériaux de construction en réserve.",
+    "end": "Après la dernière récolte, utilisez le barème du plateau : champs, pâturages, cultures, animaux, maison, famille, étables clôturées et cartes. Retirez un point par case inutilisée et les pénalités. Le meilleur total gagne ; à égalité, comparez les matériaux de construction en réserve. Si l’égalité persiste, partagez le rang.",
     "faq": [
       [
         "Un animal peut-il nourrir ma famille directement ?",
@@ -200,7 +180,7 @@
     "setup": [
       "Take a farm with one person in each of its two wooden rooms. In multiplayer the starting player gets two food and the others get three.",
       "Lay out the main board. Solo or with two players, fit the narrow scoring strip to its left edge. With three or four, use the wider base-game extension there and turn it so your player count is showing.",
-      "Deal seven occupations suitable for the player count to each player. With others, keep one, pass the rest left and repeat until you have seven chosen cards. Repeat separately with seven minor improvements each. Solo, keep the dealt cards. Set out resources and animals.",
+      "Deal each player seven occupations allowed at this player count and seven minor improvements. Keep the dealt cards. Prepare the resource and animal supplies.",
       "Place the major improvement board beside the main board. Lay the ten red cards face up in their printed spaces. Match the two Fireplaces to the 2- and 3-clay spaces and the two Cooking Hearths to the 4- and 5-clay spaces.",
       "Sort the 14 action space cards by the stage number on their backs. Stages 1 through 6 contain 4, 3, 2, 2, 2 and 1 cards respectively. Shuffle each group separately. Put stage 6 face down, then stack stages 5, 4, 3, 2 and 1 on top in that order. At the start of round 1, turn the top card face up on round space 1. You can use its action this round."
     ],
@@ -210,7 +190,7 @@
       "To farm grain, obtain grain and then use Sow with a ploughed field. For ordinary family growth, first have a spare room. The newborn starts working next round.",
       "At harvest, take one crop from each sown field. Pay two food per person, one per newborn from this round. Each missing food gives a −3 begging card. Then each species with at least two animals produces one offspring if you can house it."
     ],
-    "end": "After the last harvest use the board’s scoring table for fields, pastures, crops, animals, house, family, fenced stables and cards. Deduct one per unused space and apply penalties. Highest total wins, with remaining building resources breaking ties.",
+    "end": "After the last harvest use the board’s scoring table for fields, pastures, crops, animals, house, family, fenced stables and cards. Deduct one per unused space and apply penalties. Highest total wins, with remaining building resources breaking ties. Share the rank if still tied.",
     "faq": [
       [
         "Can I eat an animal directly?",
@@ -440,6 +420,71 @@
         "setup": [
           "Before dealing, sort the selected card packs by back: occupations and minor improvements. Set aside occupations requiring a higher player count. Shuffle each type into its matching deck to form starting hands."
         ]
+      }
+    }
+  ],
+  "edition": "Révisée / Revised · 1–4",
+  "editions": [
+    {
+      "id": "original",
+      "edition": "Original · 1–5",
+      "publisher": "Lookout Games",
+      "source": "https://www.lookout-spiele.de/upload/en_agricola.html_Rules_Agricola_EN.pdf",
+      "players": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "expansions": [],
+      "table": {
+        "changes": [
+          {
+            "players": [
+              1
+            ],
+            "at": "turn.2",
+            "fr": "À la récolte, prenez un produit par champ semé. Payez trois nourritures par adulte et une pour chaque nouveau-né de ce tour. Prenez une carte Mendicité (−3 points) par nourriture manquante. Chaque espèce dont vous possédez au moins deux animaux donne un petit si vous pouvez le loger.",
+            "en": "At harvest, take one crop from each sown field. Pay three food per adult and one per newborn from this round. Take a begging card (−3 points) per missing food. Each species with at least two animals produces one offspring if you can house it."
+          },
+          {
+            "players": [
+              1
+            ],
+            "at": "end",
+            "fr": "Après la dernière récolte, notez votre score de ferme sur la feuille. Comptez champs, pâturages, cultures, animaux, bâtiments, famille et cartes. Déduisez les cases inutilisées et la mendicité.",
+            "en": "After the final harvest, record your farm score. Count fields, pastures, crops, animals, buildings, family and cards, then deduct unused spaces and begging penalties."
+          },
+          {
+            "players": [
+              1
+            ],
+            "at": "setup.0",
+            "fr": "Installez deux adultes dans les pièces de votre ferme et commencez sans nourriture. En solo, la forêt reçoit deux bois par tour et chaque adulte demande trois nourritures à la récolte.",
+            "en": "Place two adults in your farmhouse and start with no food. In solo play the forest gains two wood each round and each adult needs three food at harvest."
+          }
+        ]
+      },
+      "fr": {
+        "setup": [
+          "Placez deux personnes dans vos deux pièces en bois. Le premier joueur reçoit deux nourritures, les autres trois. Seul, commencez sans nourriture et ajoutez deux bois par tour à la forêt au lieu de trois.",
+          "Alignez les trois plateaux, face du jeu complet visible. À un ou deux, laissez les emplacements de gauche vides. À trois, posez les quatre cartes Action vertes prévues pour trois. À quatre ou cinq, posez les six cartes vertes correspondant à votre effectif.",
+          "Distribuez à chacun sept savoir-faire adaptés à l’effectif et sept aménagements mineurs. Gardez votre main. Préparez les réserves de ressources et d’animaux.",
+          "Exposez les dix aménagements majeurs sur leur plateau. Placez les cartes Mendicité à côté.",
+          "Triez les 14 cartes Action par numéro de période au dos. Les périodes 1 à 6 comptent respectivement 4, 3, 2, 2, 2 et 1 cartes. Mélangez chaque paquet séparément. Posez la période 6 face cachée, puis empilez dessus les périodes 5, 4, 3, 2 et 1. Au début du premier tour, retournez la carte du dessus sur la case 1 du plateau. Son action est disponible dès ce tour."
+        ],
+        "end": "Après la dernière récolte du tour 14, additionnez les points de la ferme, des personnes et des cartes, en déduisant les cases inutilisées et la mendicité. Le meilleur total gagne. À égalité, partagez la victoire."
+      },
+      "en": {
+        "setup": [
+          "Place two people in your wooden rooms. Give the starting player two food and the others three each. Solo, start without food and add two wood per round instead of three.",
+          "Line up the three boards for the full game. Leave the spaces on the left empty for one or two players. At three use the four green three-player action cards. At four or five use the six green cards for that player count.",
+          "Deal each player seven occupations allowed at this player count and seven minor improvements. Keep the dealt cards. Prepare the resource and animal supplies.",
+          "Display all ten major improvements on their board. Place the begging cards nearby.",
+          "Sort the 14 action space cards by the stage number on their backs. Stages 1 through 6 contain 4, 3, 2, 2, 2 and 1 cards respectively. Shuffle each group separately. Put stage 6 face down, then stack stages 5, 4, 3, 2 and 1 on top in that order. At the start of round 1, turn the top card face up on round space 1. You can use its action this round."
+        ],
+        "end": "After the final harvest in round 14, add farm, family and card points, subtracting for unused spaces and begging. Highest score wins. Share victory on a tie."
       }
     }
   ]

@@ -1,7 +1,7 @@
 function editionOf(game, id) {
   const edition = game.editions?.find(item => item.id === id);
   if (!edition) return game;
-  const result = {...game, ...edition, id:game.id, fr:{...game.fr,...edition.fr}};
+  const result = {...game, ...edition, id:game.id, editionId:id, fr:{...game.fr,...edition.fr}};
   if (game.en) result.en = {...game.en,...edition.en};
   return result;
 }
@@ -170,6 +170,7 @@ const validateGameData = (() => {
   return function validateGameData(game) {
     const files = validateGuide(game);
     if (game.edition !== undefined) assert(nonempty(game.edition), 'Invalid edition label');
+    assert(!Object.hasOwn(game,'editionId'), 'editionId is reserved');
     if (game.editions === undefined) return files;
     assert(game.edition && Array.isArray(game.editions) && game.editions.length, 'Missing edition label or alternatives');
     const ids = new Set();
