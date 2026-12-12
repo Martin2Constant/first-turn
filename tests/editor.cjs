@@ -51,8 +51,22 @@ test('Switching boxes keeps the player count when possible and remembers the box
   await page.reload();
   assert.equal(await page.locator('.hero .cta').getAttribute('href'),'#rebel-princess?edition=deluxe');
   await page.goto('https://library.test/#/table/dixit?players=8&play=1');
-  await page.locator('.editions a').filter({hasText:'3–6'}).click();
+  await page.locator('.editions a').filter({hasText:'3–6 · FR · 30'}).click();
   assert.equal(await page.locator('#table-count').inputValue(),'');
+});
+
+test('Dixit keeps the three different six-player endings separate', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/#/table/dixit?players=3&edition=six&play=1');
+  const aid = page.locator('.table-view');
+  assert.match(await aid.innerText(),/mélangez la défausse/);
+  await page.locator('.editions a').filter({hasText:'Pioche'}).click();
+  await aid.getByText(/ne met pas fin/).waitFor();
+  assert.doesNotMatch(await aid.innerText(),/mélangez la défausse/);
+  await page.locator('.editions a').filter({hasText:'US'}).click();
+  await aid.getByText(/ou dès que la dernière carte/).waitFor();
+  await page.locator('[data-lang=en]').click();
+  await aid.getByText(/or when the last card/).waitFor();
 });
 
 test('A search can reach a different box and each edition uses its own rules', async t => {
