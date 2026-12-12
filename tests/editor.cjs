@@ -5,7 +5,7 @@ const { resolve } = require('node:path');
 const { chromium } = require('playwright');
 
 async function library(t, platform) {
-  const browser = await chromium.launch({channel:'chrome'});
+  const browser = await chromium.launch(process.env.CI ? {} : {channel:'chrome'});
   t.after(() => browser.close());
   const page = await browser.newPage({viewport:{width:390,height:844}});
   if (platform) await page.addInitScript(platform => { window.Capacitor={getPlatform:()=>platform}; },platform);
@@ -381,7 +381,7 @@ test('Root orders only chosen factions and keeps advanced draft order on reload'
   await page.getByLabel('Combien de joueurs ?').selectOption('2');
   assert.equal(await page.locator('select[name=faction] option[value=company]').count(),0);
   await page.goto('https://library.test/#/table/trio?players=3&option=simple&play=1');
-  await page.getByText(/trois trios quelconques/).waitFor();
+  await page.getByText(/^Gagnez immédiatement avec trois trios quelconques/).waitFor();
   assert.doesNotMatch(await page.locator('.table-view').innerText(),/partenaire|équipe adverse|binôme/i);
 });
 

@@ -30,6 +30,26 @@ test('Every table configuration validates and broken faction steps are rejected'
   assert.throws(()=>schema.validateGameData(root),/faction/);
   const princess = games.find(g=>g.id==='rebel-princess');
   assert.deepEqual(princess.table.changes.filter(r=>r.at==='setup.0').flatMap(r=>r.players), princess.players);
+  const spicy = games.find(g=>g.id==='spicy');
+  spicy.fr.specialRules.pop();
+  assert.throws(()=>schema.validateGameData(spicy), /special cards/);
+});
+
+test('Each edition retains its defining rule in both languages', async () => {
+  const games = await readCatalog('games','www/art');
+  const find = id => games.find(g=>g.id===id);
+  for(const l of ['fr','en']) {
+    const pirate=find('skull-king');
+    assert.match(pirate[l].end,/40/);
+    assert.match(schema.editionOf(pirate,'schmidt')[l].end,/50/);
+    assert.deepEqual(schema.editionOf(find('dixit'),'six').players,[3,4,5,6]);
+    const flip=find('flip-7');
+    assert.match(flip[l].turn[1],/autre personne|another active player/);
+    assert.match(schema.editionOf(flip,'the-op')[l].turn[1],/annulées|Cancel/);
+    const eco=schema.editionOf(find('jungle-speed'),'eco');
+    assert.equal(eco[l].turn.length,4);
+    assert.deepEqual(eco.expansions,[]);
+  }
 });
 
 test('Filters combine supported player counts, duration and complexity, including expansions', async () => {
