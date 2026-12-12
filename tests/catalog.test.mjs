@@ -8,6 +8,23 @@ import expansions from '../www/expansions.js';
 import schema from '../www/game-schema.js';
 const { selectedRules, playersWithExpansions } = expansions;
 
+test('Editions inherit shared rules and validate all overrides', async () => {
+  const g = (await readCatalog('games','www/art')).find(g => g.id === 'rebel-princess');
+  const deluxe = schema.editionOf(g,'deluxe');
+  assert.equal(deluxe.id, g.id);
+  assert.equal(deluxe.fr.goal, g.fr.goal);
+  assert.match(deluxe.fr.turn.join(' '), /−10/);
+  assert.doesNotMatch(JSON.stringify(g.table), /−10/);
+  assert.equal(schema.editionOf(g,'unknown'), g);
+  const bad = structuredClone(g);
+  bad.editions[0].source = 'http://example.org';
+  assert.throws(() => schema.validateGameData(bad), /HTTPS/);
+  bad.editions[0] = {...g.editions[0],edition:' '+g.edition};
+  assert.throws(() => schema.validateGameData(bad), /Duplicate edition label/);
+  bad.editions[0] = bad.editions[1];
+  assert.throws(() => schema.validateGameData(bad), /duplicate edition/);
+});
+
 test('Every table configuration validates and broken faction steps are rejected', async () => {
   const games = await readCatalog('games','www/art');
   const root = structuredClone(games.find(g=>g.id==='root'));
@@ -15,6 +32,36 @@ test('Every table configuration validates and broken faction steps are rejected'
   assert.throws(()=>schema.validateGameData(root),/faction/);
   const princess = games.find(g=>g.id==='rebel-princess');
   assert.deepEqual(princess.table.changes.filter(r=>r.at==='setup.0').flatMap(r=>r.players), princess.players);
+  const spicy = games.find(g=>g.id==='spicy');
+  spicy.fr.specialRules.pop();
+  assert.throws(()=>schema.validateGameData(spicy), /special cards/);
+});
+
+test('Table overrides stay reachable and unique within their mode', async () => {
+  const trio = (await readCatalog('games','www/art')).find(g=>g.id==='trio');
+  const teams = trio.table.choice.options.find(o=>o.id==='teams');
+  teams.changes.push({...teams.changes[0],players:[3]});
+  assert.throws(()=>schema.validateGameData(trio),/Unreachable table rule/);
+  teams.changes.at(-1).players = [teams.changes[0].players[0]];
+  assert.throws(()=>schema.validateGameData(trio),/Duplicate table rule/);
+});
+
+test('Each edition retains its defining rule in both languages', async () => {
+  const games = await readCatalog('games','www/art');
+  const find = id => games.find(g=>g.id===id);
+  for(const l of ['fr','en']) {
+    const pirate=find('skull-king');
+    assert.match(pirate[l].end,/40/);
+    assert.match(schema.editionOf(pirate,'schmidt')[l].end,/50/);
+    assert.deepEqual(schema.editionOf(find('dixit'),'six').players,[3,4,5,6]);
+    const flip=find('flip-7');
+    assert.match(flip[l].turn[1],/autre personne|another active player/);
+    assert.match(schema.editionOf(flip,'the-op')[l].turn[1],/annulées|Cancel/);
+    assert.match(schema.editionOf(flip,'the-op')[l].end,/pas de départage|no tiebreaker/);
+    const eco=schema.editionOf(find('jungle-speed'),'eco');
+    assert.equal(eco[l].turn.length,4);
+    assert.deepEqual(eco.expansions,[]);
+  }
 });
 
 test('Filters combine supported player counts, duration and complexity, including expansions', async () => {
@@ -24,7 +71,9 @@ test('Filters combine supported player counts, duration and complexity, includin
     playersWithExpansions(game, new Set(owned)), filters);
   assert.equal(matches(find('quoridor'), { min: '3', max: '3' }), false);
   assert.equal(matches(find('quoridor'), { min: '2', max: '2' }), true);
-  assert.equal(expansions.matchesFilters({}, [1], { max: '2' }), false);
+  assert.equal(expansions.matchesFilters({}, [1], { max: '2' }), true);
+  assert.equal(matches(find('agricola'), { min: '1', max: '1' }), true);
+  assert.equal(matches(find('quoridor'), { max:'1' }), false);
   assert.equal(matches(find('quoridor'), { min: '3', max: '4' }), true);
   assert.equal(matches(find('flip-7'), { min: '15' }), true);
   assert.equal(matches(find('faraway'), { min: '7', max: '7' }), false);

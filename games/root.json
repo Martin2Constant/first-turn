@@ -12,30 +12,14 @@
       },
       {
         "players": [
-          2
-        ],
-        "at": "setup.0",
-        "fr": "À deux joueurs sans automate, retirez les quatre cartes Domination. Marquise et Canopée forment une paire conseillée avec la boîte de base. Sur la carte Hiver, attribuez les couleurs de clairière au hasard.",
-        "en": "With two players and no bots, remove the four dominance cards. Cats and Eyrie make a good base-box pairing. On the winter map, assign clearing suits at random."
-      },
-      {
-        "players": [
           3,
           4,
           5,
           6
         ],
-        "at": "setup.0",
-        "fr": "Gardez les cartes Domination dans le paquet commun. Sur la carte Hiver, attribuez les couleurs de clairière au hasard.",
-        "en": "Leave the dominance cards in the shared deck. On the winter map, assign clearing suits at random."
-      },
-      {
-        "players": [
-          1
-        ],
-        "at": "setup.0",
-        "fr": "Installez aussi au moins un automate adverse selon sa fiche. Cochez uniquement votre faction humaine. Sur la carte Hiver, attribuez les couleurs de clairière au hasard.",
-        "en": "Set up at least one opposing bot using its board. Select only your human faction. On the winter map, assign clearing suits at random."
+        "at": "end",
+        "fr": "La première faction à atteindre 30 points gagne immédiatement. Dès 10 points, vous pouvez jouer une Domination de votre main pendant votre Jour et retirer votre marqueur de score. Pour gagner ainsi, contrôlez trois clairières de la couleur indiquée, ou deux coins opposés pour la carte Oiseau, au début de votre Aurore.",
+        "en": "The first faction to reach 30 points wins immediately. At 10 or more points, you may play a dominance card from your hand during Daylight and remove your score marker. To win this way, rule three clearings of the printed suit, or two opposite corners for bird dominance, at the start of your Birdsong."
       }
     ],
     "factions": [

@@ -5,7 +5,7 @@ const { pathToFileURL } = require('node:url');
 const { chromium } = require('playwright');
 
 test('The last guide opened stays featured after a reload', async t => {
-  const browser = await chromium.launch({ channel: 'chrome' });
+  const browser = await chromium.launch(process.env.CI ? {} : { channel: 'chrome' });
   t.after(() => browser.close());
   const page = await browser.newPage();
   const home = pathToFileURL(resolve('dist/premier-tour.html')).href;

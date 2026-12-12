@@ -1,79 +1,123 @@
 {
   "table": {
-    "changes": [
-      {
-        "players": [
-          2
-        ],
-        "at": "setup.0",
-        "fr": "Prenez les cartes 1 à 24 incluses et étalez-les face visible pour le choix des mains.",
-        "en": "Lay out cards 1 through 24 face up to draft hands."
-      },
-      {
-        "players": [
-          3
-        ],
-        "at": "setup.0",
-        "fr": "Prenez les cartes 1 à 34 incluses et étalez-les face visible pour le choix des mains.",
-        "en": "Lay out cards 1 through 34 face up to draft hands."
-      },
-      {
-        "players": [
-          4
-        ],
-        "at": "setup.0",
-        "fr": "Prenez les cartes 1 à 44 incluses et étalez-les face visible pour le choix des mains.",
-        "en": "Lay out cards 1 through 44 face up to draft hands."
-      },
-      {
-        "players": [
-          5
-        ],
-        "at": "setup.0",
-        "fr": "Prenez les cartes 1 à 54 incluses et étalez-les face visible pour le choix des mains.",
-        "en": "Lay out cards 1 through 54 face up to draft hands."
-      },
-      {
-        "players": [
-          6
-        ],
-        "at": "setup.0",
-        "fr": "Prenez les cartes 1 à 64 incluses et étalez-les face visible pour le choix des mains.",
-        "en": "Lay out cards 1 through 64 face up to draft hands."
-      },
-      {
-        "players": [
-          7
-        ],
-        "at": "setup.0",
-        "fr": "Prenez les cartes 1 à 74 incluses et étalez-les face visible pour le choix des mains.",
-        "en": "Lay out cards 1 through 74 face up to draft hands."
-      },
-      {
-        "players": [
-          8
-        ],
-        "at": "setup.0",
-        "fr": "Prenez les cartes 1 à 84 incluses et étalez-les face visible pour le choix des mains.",
-        "en": "Lay out cards 1 through 84 face up to draft hands."
-      },
-      {
-        "players": [
-          9
-        ],
-        "at": "setup.0",
-        "fr": "Prenez les cartes 1 à 94 incluses et étalez-les face visible pour le choix des mains.",
-        "en": "Lay out cards 1 through 94 face up to draft hands."
-      },
-      {
-        "players": [
-          10
-        ],
-        "at": "setup.0",
-        "fr": "Prenez les cartes 1 à 104 incluses et étalez-les face visible pour le choix des mains.",
-        "en": "Lay out cards 1 through 104 face up to draft hands."
-      }
-    ]
+    "choice": {
+      "fr": "Quelle distribution ?",
+      "en": "How will you deal?",
+      "players": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "options": [
+        {
+          "id": "normal",
+          "fr": "Classique · donne au hasard",
+          "en": "Standard · random deal",
+          "changes": []
+        },
+        {
+          "id": "pro",
+          "fr": "Pro · choix des cartes visibles",
+          "en": "Pro · choose face-up cards",
+          "changes": [
+            {
+              "players": [
+                2
+              ],
+              "at": "setup.0",
+              "fr": "Prenez les cartes 1 à 24 incluses et étalez-les face visible pour le choix des mains.",
+              "en": "Lay out cards 1 through 24 face up to draft hands."
+            },
+            {
+              "players": [
+                3
+              ],
+              "at": "setup.0",
+              "fr": "Prenez les cartes 1 à 34 incluses et étalez-les face visible pour le choix des mains.",
+              "en": "Lay out cards 1 through 34 face up to draft hands."
+            },
+            {
+              "players": [
+                4
+              ],
+              "at": "setup.0",
+              "fr": "Prenez les cartes 1 à 44 incluses et étalez-les face visible pour le choix des mains.",
+              "en": "Lay out cards 1 through 44 face up to draft hands."
+            },
+            {
+              "players": [
+                5
+              ],
+              "at": "setup.0",
+              "fr": "Prenez les cartes 1 à 54 incluses et étalez-les face visible pour le choix des mains.",
+              "en": "Lay out cards 1 through 54 face up to draft hands."
+            },
+            {
+              "players": [
+                6
+              ],
+              "at": "setup.0",
+              "fr": "Prenez les cartes 1 à 64 incluses et étalez-les face visible pour le choix des mains.",
+              "en": "Lay out cards 1 through 64 face up to draft hands."
+            },
+            {
+              "players": [
+                7
+              ],
+              "at": "setup.0",
+              "fr": "Prenez les cartes 1 à 74 incluses et étalez-les face visible pour le choix des mains.",
+              "en": "Lay out cards 1 through 74 face up to draft hands."
+            },
+            {
+              "players": [
+                8
+              ],
+              "at": "setup.0",
+              "fr": "Prenez les cartes 1 à 84 incluses et étalez-les face visible pour le choix des mains.",
+              "en": "Lay out cards 1 through 84 face up to draft hands."
+            },
+            {
+              "players": [
+                9
+              ],
+              "at": "setup.0",
+              "fr": "Prenez les cartes 1 à 94 incluses et étalez-les face visible pour le choix des mains.",
+              "en": "Lay out cards 1 through 94 face up to draft hands."
+            },
+            {
+              "players": [
+                10
+              ],
+              "at": "setup.0",
+              "fr": "Prenez les cartes 1 à 104 incluses et étalez-les face visible pour le choix des mains.",
+              "en": "Lay out cards 1 through 104 face up to draft hands."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "fr": "À tour de rôle, prenez une carte parmi celles qui restent. Continuez jusqu’à avoir dix cartes chacun. Les quatre cartes restantes forment le début de quatre rangées distinctes. Prévoyez une feuille pour les scores.",
+              "en": "Take turns picking one of the remaining cards until everyone has ten. Use the four cards left over to start four separate rows. Have a score sheet ready."
+            }
+          ]
+        }
+      ]
+    }
   },
   "icon": "6-qui-prend-icon.webp",
   "illustrations": [
@@ -111,8 +155,8 @@
     "pitch": "Vous avez choisi le 28 pour le poser après le 23. Qui pourrait bien y glisser son 25 avant vous ?",
     "goal": "Essayez de finir avec le moins de têtes de bœuf. Tout le monde choisit une carte en secret, puis les numéros déterminent dans quel ordre et dans quelle rangée elles arrivent. Si la vôtre arrive en sixième position, vous ramassez les cinq cartes précédentes et leurs pénalités. Une rangée presque vide au moment de votre choix peut donc se remplir avant vous.",
     "setup": [
-      "Gardez les cartes numérotées de 1 jusqu’à dix fois le nombre de joueurs plus quatre. À quatre, par exemple, utilisez les cartes 1 à 44. Étalez-les face visible.",
-      "À tour de rôle, prenez une carte parmi celles qui restent. Continuez jusqu’à avoir dix cartes chacun. Les quatre cartes restantes forment le début de quatre rangées distinctes. Prévoyez une feuille pour les scores."
+      "Mélangez les 104 cartes et distribuez-en dix à chacun, face cachée. Regardez votre main en secret.",
+      "Retournez quatre autres cartes, chacune débute une rangée. Écartez le reste pour cette manche et préparez une feuille de score."
     ],
     "flow": "Une manche dure dix tours. À chaque tour, tout le monde choisit une carte en secret. Révélez ensemble, puis placez les cartes de la plus petite à la plus grande. Chaque pose peut changer la destination de la suivante.",
     "turn": [
@@ -144,6 +188,10 @@
       [
         "Compter les têtes imprimées",
         "Un nombre ordinaire coûte une tête. Un multiple de 5 qui ne finit pas par 0 en coûte deux, un multiple de 10 en coûte trois, un multiple de 11 en coûte cinq. Le 55 est le cas particulier à sept. Les valeurs ne s’additionnent pas sur une carte. Par exemple, ramasser 7, 15 et 22 coûte 1 + 2 + 5 = 8 points. Seules les cartes ramassées sont à vous."
+      ],
+      [
+        "Variante pro avec choix visible",
+        "Prenez les cartes de 1 à dix fois le nombre de joueurs plus quatre. À quatre, ce sont les cartes 1 à 44. Étalez-les face visible. À tour de rôle, prenez-en une jusqu’à avoir dix cartes chacun. Les quatre restantes démarrent les rangées."
       ]
     ]
   },
@@ -153,8 +201,8 @@
     "pitch": "You picked 28 to follow 23. Who might slip a 25 in first?",
     "goal": "Finish with the fewest bullheads. Everyone secretly picks a card, then the numbers determine the order of play and which row each card joins. If yours lands sixth, you take the five cards already there and score their bullheads as penalties. A row that looked safe when you chose your card can fill up before your turn.",
     "setup": [
-      "Keep the numbered cards from 1 through ten times the player count plus four. For example, at four players use 1 through 44. Spread them face up.",
-      "Take turns picking one of the remaining cards until everyone has ten. Use the four cards left over to start four separate rows. Have a score sheet ready."
+      "Shuffle all 104 cards and deal ten face down to each player. Look at your own hand privately.",
+      "Turn over four more cards to start four separate rows. Set the remaining deck aside for this round and prepare a score sheet."
     ],
     "flow": "A round lasts ten turns. Everyone secretly chooses one card each turn. Reveal together, then place the cards from lowest to highest. Each placement can change where the next card will go.",
     "turn": [
@@ -186,6 +234,10 @@
       [
         "Counting the printed heads",
         "An ordinary card costs one head. A multiple of 5 not ending in zero costs two, a multiple of 10 costs three, and a multiple of 11 costs five. The 55 is the exception worth seven. Do not add several values for one card. For example, taking 7, 15 and 22 costs 1 + 2 + 5 = 8 points. Only cards you took count against you."
+      ],
+      [
+        "Face-up pro variant",
+        "Use numbers 1 through ten times the player count plus four. With four players use 1–44. Lay them face up and take turns choosing one until everyone has ten. The four left over start the rows."
       ]
     ]
   },

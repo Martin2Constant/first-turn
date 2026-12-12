@@ -28,21 +28,24 @@ function tableRules(game, code, owned, count, option) {
 }
 
 function renderTable(game, params) {
+  const editionId = game.editionId;
   const tr = (fr,en) => lang === 'fr' ? fr : en;
   const code = contentLang(game), ownedHere = owned.get(game.id);
   const table = game.table || {};
   const counts = playersWithExpansions(game, ownedHere);
   const factions = (table.factions || []).filter(f => !f.expansion || ownedHere.has(f.expansion));
   const askCount = Boolean(factions.length || table.changes?.some(row => !row.expansion || ownedHere.has(row.expansion)) ||
-    (table.choice && !(Array.isArray(counts) && counts.length===1)));
+    ((table.choice || table.turnPlayers) && !(Array.isArray(counts) && counts.length===1)));
   const cards = table.specialCards ? copy(game).specialRules.slice(1) : [];
   const choice = table.choice;
-  const hasQuestions = askCount || cards.length > 0 || Boolean(choice);
   const fixedCount = !askCount && Array.isArray(counts) && counts.length===1 ? counts[0] : 0;
   const count = fixedCount || Number(params.get('players'));
-  const askChoice = choice?.players.includes(count);
   const options = (choice?.options || []).filter(item=>!item.expansion || ownedHere.has(item.expansion));
-  const option = askChoice ? options.find(item=>item.id===params.get('option') && (!item.players || item.players.includes(count))) : null;
+  const available = (item,n) => !item.players || item.players.includes(n);
+  const needsChoice = n => choice?.players.includes(n) && options.some(item=>available(item,n));
+  const askChoice = needsChoice(count);
+  const hasQuestions = askCount || cards.length > 0 || Boolean(askChoice);
+  const option = askChoice ? options.find(item=>item.id===params.get('option') && available(item,count)) : null;
   const chosen = new Set(params.getAll('faction'));
   const canDraft = Boolean(table.setupCardPacks?.some(id=>ownedHere.has(id)) && count>1);
   const draft = canDraft && params.get('method')==='draft';
@@ -57,8 +60,8 @@ function renderTable(game, params) {
   const url = '#/table/'+game.id;
   const mode = tr('Ma partie','My game');
   document.title = mode+' · '+copy(game).name;
-  const back = '<a class="back" href="#'+game.id+'">'+icon('back')+tr('Fiche du jeu','Game guide')+'</a>';
-  const shell = body => { app.innerHTML = '<div class="table-view">'+back+'<div class="genre">'+mode+'</div><h1 tabindex="-1">'+title(game)+'</h1>'+body+'</div>'; };
+  const back = '<a class="back" href="#'+guidePath(game)+'">'+icon('back')+tr('Fiche du jeu','Game guide')+'</a>';
+  const shell = body => { app.innerHTML = '<div class="table-view">'+back+'<div class="genre">'+mode+'</div><h1 tabindex="-1">'+title(game)+'</h1>'+editionTabs(game,params)+body+'</div>'; };
   const check = (key,id,label,checked) => '<label><input type="checkbox" name="'+key+'" value="'+escapeText(id)+'" '+(checked?'checked':'')+'>'+escapeText(label)+'</label>';
   if (!playing) {
     const countLabel = tr('Combien de joueurs ?','How many players?');
@@ -72,6 +75,7 @@ function renderTable(game, params) {
       (cards.length?'<fieldset><legend>'+escapeText(table.specialCards[code][0])+'</legend><p>'+tr('Pour une partie classique, laissez toutes les cases vides.','For a standard game, leave all boxes empty.')+'</p>'+cards.map(([name],i)=>check('card',String(i),name,params.getAll('card').includes(String(i)))).join('')+'</fieldset>':'')+
       '<p role="alert"></p><button class="cta" type="submit">'+tr('Afficher l’aide de partie','Show game aid')+'</button></form>');
     const form = app.querySelector('form');
+    if (editionId) form.insertAdjacentHTML('afterbegin','<input type="hidden" name="edition" value="'+editionId+'">');
     if (form.elements.method) {
       const box = form.querySelector('#table-factions');
       const updateSeats = () => {
@@ -93,17 +97,27 @@ function renderTable(game, params) {
       form.elements.method.addEventListener('change',updateSeats);
     }
     if (choice) {
+      const caption = document.createElement('small');
+      caption.setAttribute('aria-hidden','true');
+      form.querySelector('#table-choice').append(caption);
+      const describe = () => {
+        const field = form.elements.option;
+        const text = field.selectedOptions[0]?.text || '';
+        caption.textContent = field.value && text.length > 30 ? text : '';
+      };
+      form.elements.option.addEventListener('change',describe);
       const update = () => {
         const seats = fixedCount || Number(form.elements.players?.value);
-        const show = choice.players.includes(seats);
+        const show = needsChoice(seats);
         for (const [i,item] of options.entries()) {
           const entry = form.elements.option.options[i+1];
-          entry.hidden = entry.disabled = Boolean(item.players && !item.players.includes(seats));
+          entry.hidden = entry.disabled = !available(item,seats);
           if (entry.disabled && entry.selected) form.elements.option.value = '';
         }
         form.querySelector('#table-choice').hidden = !show;
         form.elements.option.disabled = !show;
         form.elements.option.required = show;
+        describe();
       };
       form.elements.players?.addEventListener('change',update);
       update();
@@ -111,6 +125,7 @@ function renderTable(game, params) {
     form.addEventListener('change', () => {
       const answers = new URLSearchParams(new FormData(form));
       history.replaceState(null,'',url+'?'+answers);
+      if (game.editions) app.querySelector('.editions').outerHTML = editionTabs(game,answers);
       form.querySelector('[role=alert]').textContent='';
     });
     form.onsubmit = e => {
@@ -136,6 +151,7 @@ function renderTable(game, params) {
   if (settings.length) parts.push('<p>'+settings.map(escapeText).join(' · ')+'</p>');
   if (option?.page) parts.push(scenarioLink(game,game.expansions.find(e=>e.id===option.expansion),code,option.page));
   if (hasQuestions) { const edit = new URLSearchParams(params); edit.delete('play'); parts.push('<a href="'+url+'?'+escapeText(edit.toString())+'">'+tr('Modifier les choix','Change choices')+'</a>'); }
+  parts.push('<details class="aid-goal"><summary>'+labelsHere[0]+'</summary><p>'+escapeText(rules.goal)+'</p></details>');
   let setup = [...rules.setup];
   let factionHelp = '';
   let factionTurns = '';
@@ -162,9 +178,8 @@ function renderTable(game, params) {
     if (detailed) {
       const guide = rootSetup(game,code,ownedHere,count,selected,draft);
       setup = guide.shared;
-      if (count>=3) {
-        rules.end = tr('La première faction à atteindre 30 points gagne immédiatement. Dès 10 points, vous pouvez jouer une Domination de votre main pendant votre Jour et retirer votre marqueur de score. Pour gagner ainsi, contrôlez trois clairières de la couleur indiquée, ou deux coins opposés pour la carte Oiseau, au début de votre Aurore.','The first faction to reach 30 points wins immediately. At 10 or more points, you may play a dominance card from your hand during Daylight and remove your score marker. To win this way, rule three clearings of the printed suit, or two opposite corners for bird dominance, at the start of your Birdsong.');
-        if (chosen.has('vagabond')) rules.end += count===3 ? tr(' À trois, le Vagabond vise les 30 points.',' With three players, the Vagabond plays to 30 points.') : tr(' Dès 10 points, le Vagabond peut utiliser une Domination pour former une coalition avec une faction éligible au score le plus bas. Il gagne alors si elle gagne.',' From 10 points, the Vagabond may use dominance to form a coalition with an eligible faction tied for the lowest score. The Vagabond then wins if that faction wins.');
+      if (count>=3 && chosen.has('vagabond')) {
+        rules.end += count===3 ? tr(' À trois, le Vagabond vise les 30 points.',' With three players, the Vagabond plays to 30 points.') : tr(' Dès 10 points, le Vagabond peut utiliser une Domination pour former une coalition avec une faction éligible au score le plus bas. Il gagne alors si elle gagne.',' From 10 points, the Vagabond may use dominance to form a coalition with an eligible faction tied for the lowest score. The Vagabond then wins if that faction wins.');
       }
       factionHelp = section(tr('Installation des factions','Faction setup'),'<p>'+escapeText(guide.order)+'</p>'+guide.factions.map(({name,steps},i)=>'<h3>'+(i+1)+'. '+escapeText(name)+'</h3>'+list(steps)).join('')+'<p>'+escapeText(guide.finish)+'</p>');
     }

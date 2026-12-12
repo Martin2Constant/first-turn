@@ -15,7 +15,11 @@ public class MainActivity extends BridgeActivity {
                 String url = bridge == null ? null : bridge.getWebView().getUrl();
                 String guide = url == null ? null : Uri.parse(url).getFragment();
                 if (guide != null && !guide.isEmpty()) {
-                    bridge.getWebView().evaluateJavascript("location.replace('#')", null);
+                    if (bridge.getWebView().canGoBack()) {
+                        bridge.getWebView().goBack();
+                    } else {
+                        bridge.getWebView().evaluateJavascript("location.replace('#')", null);
+                    }
                 } else {
                     setEnabled(false);
                     getOnBackPressedDispatcher().onBackPressed();

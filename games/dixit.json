@@ -117,7 +117,7 @@
   "minutes": 30,
   "complexity": 1,
   "publisher": "Libellud",
-  "source": "https://www.libellud.com/fr/game/dixit/",
+  "source": "https://cdn.svc.asmodee.net/production-libelludv2/uploads/2026/08/DIXIT_REFRESH_RULES_FR_HD_compressed.pdf",
   "fr": {
     "name": "Dixit",
     "type": "Images et imagination",
@@ -341,6 +341,267 @@
         "setup": [
           "Before dealing, shuffle the pictures from the selected expansions into the base pictures to make a shared deck."
         ]
+      }
+    }
+  ],
+  "edition": "3–8 · 30 pts",
+  "editions": [
+    {
+      "id": "six",
+      "edition": "3–6 · FR · 30 pts",
+      "publisher": "Libellud",
+      "source": "https://cdn.svc.asmodee.net/staging-unboxnowcom/uploads/sites/2/2022/04/DIXIT_RULES_FR.pdf",
+      "players": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "table": {
+        "changes": [
+          {
+            "players": [
+              3
+            ],
+            "at": "turn.0",
+            "fr": "Le conteur choisit une image, donne son indice et pose sa carte face cachée. Chaque autre joueur lui remet deux images de sa main, face cachée.",
+            "en": "The storyteller gives a clue and plays their chosen card face down. Each other player hands over two cards face down from their hand."
+          },
+          {
+            "players": [
+              3
+            ],
+            "at": "turn.3",
+            "fr": "Défaussez les images jouées. Le conteur repioche une image et les deux autres joueurs en repiochent deux chacun. Si nécessaire, mélangez la défausse pour reformer la pioche. Le voisin de gauche devient conteur.",
+            "en": "Discard the played images. The storyteller draws one card. Each of the other two players draws two. If needed, shuffle the discard pile to refill the deck. The next player clockwise becomes storyteller."
+          },
+          {
+            "players": [
+              4,
+              5,
+              6
+            ],
+            "at": "turn.0",
+            "fr": "Le conteur choisit une image, donne son indice et pose sa carte face cachée. Chaque autre joueur lui remet une image de sa main, face cachée.",
+            "en": "The storyteller gives a clue and plays their chosen card face down. Each other player hands over one card face down from their hand."
+          },
+          {
+            "players": [
+              4,
+              5,
+              6
+            ],
+            "at": "turn.3",
+            "fr": "Défaussez les images jouées. Chacun repioche une image. Si nécessaire, mélangez la défausse pour reformer la pioche. Le voisin de gauche devient conteur.",
+            "en": "Discard the played images. Each player draws one card. If needed, shuffle the discard pile to refill the deck. The next player clockwise becomes storyteller."
+          }
+        ]
+      },
+      "fr": {
+        "setup": [
+          "Placez les lapins sur 0. Mélangez les images. Donnez six cartes à chacun, sept à trois joueurs. Prenez les jetons de vote de votre couleur numérotés de 1 au nombre de cartes à exposer (cinq à trois joueurs, sinon une par joueur).",
+          "Regardez vos images en secret. La première personne qui trouve un indice devient conteur."
+        ],
+        "turn": [
+          "Le conteur choisit une image, énonce un indice et pose la carte face cachée. Les autres lui remettent une image chacun, deux à trois joueurs. Vous pouvez convenir de la variante avec mimes et chansons.",
+          "Mélangez toutes les propositions avec votre image et alignez-les face visible. Chaque personne sauf le conteur pose face cachée un jeton désignant une image qui n’est pas la sienne. Révélez ensemble.",
+          "Si certains votants seulement ont trouvé, le conteur et chaque bon votant gagnent 3 points. Si tous ou aucun ont trouvé, le conteur marque 0 et chaque autre joueur marque 2. Dans les deux cas, chacun hors conteur gagne aussi 1 point par vote reçu sur ses propres cartes.",
+          "Défaussez les images jouées et complétez les mains. À trois, le conteur repioche une image et chacun des deux autres en repioche deux. Si la pioche est insuffisante, mélangez le reste avec la défausse. Le voisin de gauche devient conteur."
+        ],
+        "reference": [
+          [
+            "Voter avec les jetons",
+            "Numérotez les images de gauche à droite. À trois, chacun des deux votants propose deux images, mais ne vote qu’une fois et jamais pour les siennes."
+          ],
+          [
+            "Décompte complet, y compris les leurres",
+            "À cinq, Alice raconte. Benoît et Chloé trouvent sa carte, David et Emma votent pour celle de Chloé. Alice et Benoît gagnent chacun 3. Chloé gagne 5 (3 pour avoir trouvé et 2 pour son leurre). David et Emma marquent 0. Si personne n’avait trouvé, chacun hors Alice aurait marqué 2, plus ses votes de leurre.",
+            "Appliquez tous les points du tour avant de vérifier 30. Un lapin qui atteint 30 ne bloque pas le décompte des autres. Rangez ensuite les cartes jouées ensemble dans la défausse pour qu’aucune ne revienne immédiatement dans une main tant qu’il reste assez de pioche."
+          ]
+        ]
+      },
+      "en": {
+        "setup": [
+          "Start the rabbits at zero. Shuffle the pictures and deal six each, seven with three players. Take voting tokens in your colour from 1 to the number of pictures to display (five at three players, otherwise one per player).",
+          "Look at your hand in secret. The first player with a clue becomes the storyteller."
+        ],
+        "turn": [
+          "The storyteller chooses a picture, says a clue and places the card face down. Everyone else submits one picture, or two each with three players. You can agree to use the mime and song variant.",
+          "Shuffle all submissions with your picture and display them face up in a row. Everyone except the storyteller places a token face down for a picture other than their own. Reveal together.",
+          "If some but not all voters find the storyteller’s picture, the storyteller and every correct voter earn 3. If all or none find it, the storyteller earns 0 and everyone else earns 2. In either case, each non-storyteller also gets 1 per vote on their own pictures.",
+          "Discard the played pictures and refill hands. At three, the storyteller draws one and the others draw two each. If the deck runs short, shuffle the remaining cards with the discards. The player to the left tells the next story."
+        ],
+        "reference": [
+          [
+            "Voting with tokens",
+            "Number the pictures from left to right. With three players both voters offer two pictures but vote only once and never for their own."
+          ],
+          [
+            "A full scoring example including decoys",
+            "With five players Alice tells the story. Ben and Chloe find her card; Dan and Emma vote for Chloe’s. Alice and Ben each get 3. Chloe gets 5 (3 for finding it and 2 for her decoy). Dan and Emma get 0. If nobody had found it, everyone except Alice would get 2 plus their decoy votes.",
+            "Award all points before checking 30. One rabbit reaching 30 does not stop the others from scoring. Set all played cards together in the discards, where none returns immediately to a hand while the deck can still supply a refill."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pioche",
+      "edition": "3–6 · FR · Pioche",
+      "publisher": "Libellud",
+      "source": "https://www.provincedeliege.be/sites/default/files/media/15553/Dixit%20-%20R%C3%A8gle.pdf",
+      "players": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "table": {
+        "changes": [
+          {
+            "players": [
+              3
+            ],
+            "at": "turn.0",
+            "fr": "Le conteur choisit une image, donne son indice et pose sa carte face cachée. Chaque autre joueur lui remet deux images de sa main, face cachée.",
+            "en": "The storyteller gives a clue and plays their chosen card face down. Each other player hands over two cards face down from their hand."
+          },
+          {
+            "players": [
+              4,
+              5,
+              6
+            ],
+            "at": "turn.0",
+            "fr": "Le conteur choisit une image, donne son indice et pose sa carte face cachée. Chaque autre joueur lui remet une image de sa main, face cachée.",
+            "en": "The storyteller gives a clue and plays their chosen card face down. Each other player hands over one card face down from their hand."
+          },
+          {
+            "players": [
+              3
+            ],
+            "at": "turn.3",
+            "fr": "Défaussez les images jouées. Le conteur repioche une carte et les autres en repiochent deux chacun. Stoppez à la dernière carte. Sinon, le voisin de gauche devient conteur.",
+            "en": "Discard the played pictures. The storyteller draws one card and each voter draws two. Stop at the last card. Otherwise, the player on the left tells the next story."
+          }
+        ]
+      },
+      "fr": {
+        "setup": [
+          "Placez les lapins sur 0. Mélangez les images. Donnez six cartes à chacun, sept à trois joueurs. Prenez les jetons de vote de votre couleur numérotés de 1 au nombre de cartes à exposer (cinq à trois joueurs, sinon une par joueur).",
+          "Regardez vos images en secret. La première personne qui trouve un indice devient conteur."
+        ],
+        "turn": [
+          "Le conteur choisit une image, énonce un indice et pose la carte face cachée. Les autres lui remettent une image chacun, deux à trois joueurs. Vous pouvez convenir de la variante avec mimes et chansons.",
+          "Mélangez toutes les propositions avec votre image et alignez-les face visible. Chaque personne sauf le conteur pose face cachée un jeton désignant une image qui n’est pas la sienne. Révélez ensemble.",
+          "Si certains votants seulement ont trouvé, le conteur et chaque bon votant gagnent 3 points. Si tous ou aucun ont trouvé, le conteur marque 0 et chaque autre joueur marque 2. Dans les deux cas, chacun hors conteur gagne aussi 1 point par vote reçu sur ses propres cartes.",
+          "Défaussez les images jouées. Chacun complète sa main à six cartes, sept à trois joueurs. Si la pioche est vide, arrêtez la partie. Sinon, le voisin de gauche devient conteur."
+        ],
+        "reference": [
+          [
+            "Voter avec les jetons",
+            "Numérotez les images de gauche à droite. À trois, chacun des deux votants propose deux images, mais ne vote qu’une fois et jamais pour les siennes."
+          ]
+        ],
+        "end": "La partie s’arrête quand la dernière carte de la pioche est tirée. Le meilleur score gagne. Atteindre 30 points ne met pas fin à la partie."
+      },
+      "en": {
+        "setup": [
+          "Start the rabbits at zero. Shuffle the pictures and deal six each, seven with three players. Take voting tokens in your colour from 1 to the number of pictures to display (five at three players, otherwise one per player).",
+          "Look at your hand in secret. The first player with a clue becomes the storyteller."
+        ],
+        "turn": [
+          "The storyteller chooses a picture, says a clue and places the card face down. Everyone else submits one picture, or two each with three players. You can agree to use the mime and song variant.",
+          "Shuffle all submissions with your picture and display them face up in a row. Everyone except the storyteller places a token face down for a picture other than their own. Reveal together.",
+          "If some but not all voters find the storyteller’s picture, the storyteller and every correct voter earn 3. If all or none find it, the storyteller earns 0 and everyone else earns 2. In either case, each non-storyteller also gets 1 per vote on their own pictures.",
+          "Discard the played pictures. Refill hands to six cards, or seven with three players. Stop if the deck runs out. Otherwise, the player on the left tells the next story."
+        ],
+        "reference": [
+          [
+            "Voting with tokens",
+            "Number the pictures from left to right. With three players both voters offer two pictures but vote only once and never for their own."
+          ]
+        ],
+        "end": "Stop when the last card is drawn. The highest score wins. Reaching 30 points does not end the game."
+      }
+    },
+    {
+      "id": "us",
+      "edition": "3–6 · US · 30 pts / Deck",
+      "publisher": "Libellud",
+      "source": "https://www.rulespal.com/dixit/rulebook",
+      "players": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "table": {
+        "changes": [
+          {
+            "players": [
+              3
+            ],
+            "at": "turn.0",
+            "fr": "Le conteur choisit une image, donne son indice et pose sa carte face cachée. Chaque autre joueur lui remet deux images de sa main, face cachée.",
+            "en": "The storyteller gives a clue and plays their chosen card face down. Each other player hands over two cards face down from their hand."
+          },
+          {
+            "players": [
+              4,
+              5,
+              6
+            ],
+            "at": "turn.0",
+            "fr": "Le conteur choisit une image, donne son indice et pose sa carte face cachée. Chaque autre joueur lui remet une image de sa main, face cachée.",
+            "en": "The storyteller gives a clue and plays their chosen card face down. Each other player hands over one card face down from their hand."
+          },
+          {
+            "players": [
+              3
+            ],
+            "at": "turn.3",
+            "fr": "Défaussez les images jouées. Le conteur repioche une carte et les autres en repiochent deux chacun. Stoppez à la dernière carte. Sinon, le voisin de gauche devient conteur.",
+            "en": "Discard the played pictures. The storyteller draws one card and each voter draws two. Stop at the last card. Otherwise, the player on the left tells the next story."
+          }
+        ]
+      },
+      "fr": {
+        "setup": [
+          "Placez les lapins sur 0. Mélangez les images. Donnez six cartes à chacun, sept à trois joueurs. Prenez les jetons de vote de votre couleur numérotés de 1 au nombre de cartes à exposer (cinq à trois joueurs, sinon une par joueur).",
+          "Regardez vos images en secret. La première personne qui trouve un indice devient conteur."
+        ],
+        "turn": [
+          "Le conteur choisit une image et dit son indice à voix haute. Les autres lui remettent une image face cachée, deux chacun à trois joueurs.",
+          "Mélangez toutes les propositions avec votre image et alignez-les face visible. Chaque personne sauf le conteur pose face cachée un jeton désignant une image qui n’est pas la sienne. Révélez ensemble.",
+          "Si certains votants seulement ont trouvé, le conteur et chaque bon votant gagnent 3 points. Si tous ou aucun ont trouvé, le conteur marque 0 et chaque autre joueur marque 2. Dans les deux cas, chacun hors conteur gagne aussi 1 point par vote reçu sur ses propres cartes.",
+          "Défaussez les images jouées. Chacun complète sa main à six cartes, sept à trois joueurs. Si la pioche est vide, arrêtez la partie. Sinon, le voisin de gauche devient conteur."
+        ],
+        "reference": [
+          [
+            "Voter avec les jetons",
+            "Numérotez les images de gauche à droite. À trois, chacun des deux votants propose deux images, mais ne vote qu’une fois et jamais pour les siennes."
+          ]
+        ],
+        "end": "Arrêtez-vous dès qu’un lapin atteint ou dépasse 30 points après le décompte, ou dès que la dernière carte est piochée. Le meilleur score gagne."
+      },
+      "en": {
+        "setup": [
+          "Start the rabbits at zero. Shuffle the pictures and deal six each, seven with three players. Take voting tokens in your colour from 1 to the number of pictures to display (five at three players, otherwise one per player).",
+          "Look at your hand in secret. The first player with a clue becomes the storyteller."
+        ],
+        "turn": [
+          "The active player chooses a picture and gives a clue aloud. Everyone else hands over one picture face down, or two each with three players.",
+          "Shuffle all submissions with your picture and display them face up in a row. Everyone except the storyteller places a token face down for a picture other than their own. Reveal together.",
+          "If some but not all voters find the storyteller’s picture, the storyteller and every correct voter earn 3. If all or none find it, the storyteller earns 0 and everyone else earns 2. In either case, each non-storyteller also gets 1 per vote on their own pictures.",
+          "Discard the played pictures. Refill hands to six cards, or seven with three players. Stop if the deck runs out. Otherwise, the player on the left tells the next story."
+        ],
+        "reference": [
+          [
+            "Voting with tokens",
+            "Number the pictures from left to right. With three players both voters offer two pictures but vote only once and never for their own."
+          ]
+        ],
+        "end": "Stop when a player reaches or passes 30 points after scoring, or when the last card is drawn. Highest score wins."
       }
     }
   ]

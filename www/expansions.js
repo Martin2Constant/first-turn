@@ -30,7 +30,7 @@ function playersWithExpansions(game, selected) {
 }
 
 function matchesFilters(game, players, filters) {
-  const min = Number(filters.min) || (filters.max ? 2 : 1);
+  const min = Number(filters.min) || 1;
   const max = Number(filters.max) || Infinity;
   const fits = Array.isArray(players)
     ? players.some(count => count >= min && count <= max)

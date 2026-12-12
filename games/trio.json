@@ -3,60 +3,6 @@
     "changes": [
       {
         "players": [
-          3,
-          5
-        ],
-        "at": "turn.2",
-        "fr": "Si les trois numéros sont identiques, gardez le trio face visible devant vous. Sinon remettez les cartes à leur place. C’est ensuite au voisin de gauche.",
-        "en": "Keep three matching numbers face up in front of you. If they do not match, return the cards to their places. Play passes to your left."
-      },
-      {
-        "players": [
-          3,
-          5
-        ],
-        "at": "flow",
-        "fr": "Jouez dans le sens horaire. À votre tour, essayez de révéler trois exemplaires du même numéro en utilisant les mains et les cartes du centre.",
-        "en": "Take turns clockwise. Try to reveal three cards of the same number using players’ hands and the cards in the centre."
-      },
-      {
-        "players": [
-          4,
-          6
-        ],
-        "at": "turn.0",
-        "fr": "Pour révéler une carte, demandez à quelqu’un sa plus petite ou sa plus grande carte, ou montrez une de ces deux cartes de votre propre main. Posez-la face visible.",
-        "en": "Ask another player to show their smallest or largest card, or reveal either end of your own hand. Lay the card face up."
-      },
-      {
-        "players": [
-          4,
-          6
-        ],
-        "at": "turn.1",
-        "fr": "Cherchez deux autres exemplaires du premier numéro. Vous pouvez changer de personne ou redemander la même extrémité. Dès qu’un numéro diffère, rendez toutes les cartes révélées à leurs propriétaires.",
-        "en": "Find two more copies of the first number. You may ask different people or ask for the same end again. As soon as the numbers differ, return all revealed cards to their owners."
-      },
-      {
-        "players": [
-          3,
-          5
-        ],
-        "at": "end",
-        "fr": "Une personne gagne immédiatement avec le trio de 7 ou avec deux trios dont les numéros sont liés sur les cartes.",
-        "en": "A player wins immediately with the trio of sevens or with two trios whose numbers are linked on the cards."
-      },
-      {
-        "players": [
-          4,
-          6
-        ],
-        "at": "end",
-        "fr": "Un binôme gagne immédiatement avec le trio de 7 ou avec deux trios dont les numéros sont liés sur les cartes.",
-        "en": "A team wins immediately with the trio of sevens or with two trios whose numbers are linked on the cards."
-      },
-      {
-        "players": [
           3
         ],
         "at": "setup.0",
@@ -64,44 +10,12 @@
         "en": "Shuffle all 36 cards. Deal 9 to each player. Lay the remaining 9 face down in the centre."
       },
       {
-        "players": [
-          3
-        ],
-        "at": "setup.1",
-        "fr": "Jouez individuellement. Les cartes du centre peuvent être révélées pendant un tour. ",
-        "en": "Play individually. Centre cards can be revealed during a turn."
-      },
-      {
-        "players": [
-          3
-        ],
-        "at": "setup.2",
-        "fr": "Triez votre main et gardez-la cachée. La dernière personne à avoir mangé de l’avocat commence.",
-        "en": "Sort your hand and keep it hidden. Whoever last ate avocado starts."
-      },
-      {
-        "players": [
-          4
-        ],
         "at": "setup.0",
-        "fr": "Mélangez les 36 cartes. Distribuez 9 cartes à chacun. Le centre reste vide.",
-        "en": "Shuffle all 36 cards. Deal 9 to each player. Leave the centre empty."
-      },
-      {
         "players": [
           4
         ],
-        "at": "setup.1",
-        "fr": "Formez des binômes. Asseyez-vous face à votre partenaire.",
-        "en": "Form pairs and sit opposite your partner."
-      },
-      {
-        "players": [
-          4
-        ],
-        "at": "setup.2",
-        "fr": "Triez votre main et gardez-la cachée. Chaque binôme peut échanger une carte simultanément, en secret. La dernière personne à avoir mangé de l’avocat commence.",
-        "en": "Sort your hand and keep it hidden. Partners may swap one card simultaneously in secret. Whoever last ate avocado starts."
+        "fr": "Mélangez les 36 cartes. Distribuez 7 cartes par personne et étalez les 8 autres face cachée au centre.",
+        "en": "Shuffle all 36 cards. Deal 7 each and lay the other 8 face down in the centre."
       },
       {
         "players": [
@@ -112,16 +26,52 @@
         "en": "Shuffle all 36 cards. Deal 6 to each player. Lay the remaining 6 face down in the centre."
       },
       {
+        "at": "setup.0",
         "players": [
-          5
+          6
+        ],
+        "fr": "Mélangez les 36 cartes. Distribuez 5 cartes par personne et étalez les 6 autres face cachée au centre.",
+        "en": "Shuffle all 36 cards. Deal 5 each and lay the other 6 face down in the centre."
+      },
+      {
+        "players": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "at": "turn.2",
+        "fr": "Si les trois numéros sont identiques, gardez le trio face visible devant vous. Sinon remettez les cartes à leur place. C’est ensuite au voisin de gauche.",
+        "en": "Keep three matching numbers face up in front of you. If they do not match, return the cards to their places. Play passes to your left."
+      },
+      {
+        "players": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "at": "flow",
+        "fr": "Jouez dans le sens horaire. À votre tour, essayez de révéler trois exemplaires du même numéro en utilisant les mains et les cartes du centre.",
+        "en": "Take turns clockwise. Try to reveal three cards of the same number using players’ hands and the cards in the centre."
+      },
+      {
+        "players": [
+          3,
+          4,
+          5,
+          6
         ],
         "at": "setup.1",
-        "fr": "Jouez individuellement. Les cartes du centre peuvent être révélées pendant un tour. ",
+        "fr": "Jouez individuellement. Les cartes du centre peuvent être révélées pendant un tour.",
         "en": "Play individually. Centre cards can be revealed during a turn."
       },
       {
         "players": [
-          5
+          3,
+          4,
+          5,
+          6
         ],
         "at": "setup.2",
         "fr": "Triez votre main et gardez-la cachée. La dernière personne à avoir mangé de l’avocat commence.",
@@ -129,29 +79,260 @@
       },
       {
         "players": [
+          3,
+          4,
+          5,
           6
         ],
-        "at": "setup.0",
-        "fr": "Mélangez les 36 cartes. Distribuez 6 cartes à chacun. Le centre reste vide.",
-        "en": "Shuffle all 36 cards. Deal 6 to each player. Leave the centre empty."
-      },
-      {
-        "players": [
-          6
-        ],
-        "at": "setup.1",
-        "fr": "Formez des binômes. Asseyez-vous face à votre partenaire.",
-        "en": "Form pairs and sit opposite your partner."
-      },
-      {
-        "players": [
-          6
-        ],
-        "at": "setup.2",
-        "fr": "Triez votre main et gardez-la cachée. Chaque binôme peut échanger une carte simultanément, en secret. La dernière personne à avoir mangé de l’avocat commence.",
-        "en": "Sort your hand and keep it hidden. Partners may swap one card simultaneously in secret. Whoever last ate avocado starts."
+        "at": "end",
+        "fr": "Gagnez immédiatement avec trois trios quelconques ou le trio de 7.",
+        "en": "Win immediately with any three trios or the trio of sevens."
       }
-    ]
+    ],
+    "choice": {
+      "players": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "fr": "Quel mode jouez-vous ?",
+      "en": "Which mode are you playing?",
+      "options": [
+        {
+          "id": "simple",
+          "fr": "Simple · individuel",
+          "en": "Simple · individual",
+          "changes": []
+        },
+        {
+          "id": "picante",
+          "fr": "Picante · individuel",
+          "en": "Picante · individual",
+          "changes": [
+            {
+              "players": [
+                3,
+                4,
+                5,
+                6
+              ],
+              "at": "end",
+              "fr": "Une personne gagne immédiatement avec le trio de 7 ou avec deux trios dont les numéros sont liés sur les cartes.",
+              "en": "A player wins immediately with the trio of sevens or with two trios whose numbers are linked on the cards."
+            }
+          ]
+        },
+        {
+          "id": "teams",
+          "players": [
+            4,
+            6
+          ],
+          "fr": "Simple · équipes",
+          "en": "Simple · teams",
+          "changes": [
+            {
+              "players": [
+                4,
+                6
+              ],
+              "at": "turn.0",
+              "fr": "Pour révéler une carte, demandez à quelqu’un sa plus petite ou sa plus grande carte, ou montrez une de ces deux cartes de votre propre main. Posez-la face visible.",
+              "en": "Ask another player to show their smallest or largest card, or reveal either end of your own hand. Lay the card face up."
+            },
+            {
+              "players": [
+                4,
+                6
+              ],
+              "at": "turn.1",
+              "fr": "Cherchez deux autres exemplaires du premier numéro. Vous pouvez changer de personne ou redemander la même extrémité. Dès qu’un numéro diffère, rendez toutes les cartes révélées à leurs propriétaires.",
+              "en": "Find two more copies of the first number. You may ask different people or ask for the same end again. As soon as the numbers differ, return all revealed cards to their owners."
+            },
+            {
+              "players": [
+                4
+              ],
+              "at": "setup.0",
+              "fr": "Mélangez les 36 cartes. Distribuez 9 cartes à chacun. Le centre reste vide.",
+              "en": "Shuffle all 36 cards. Deal 9 to each player. Leave the centre empty."
+            },
+            {
+              "players": [
+                4
+              ],
+              "at": "setup.1",
+              "fr": "Formez des binômes. Asseyez-vous face à votre partenaire.",
+              "en": "Form pairs and sit opposite your partner."
+            },
+            {
+              "players": [
+                4
+              ],
+              "at": "setup.2",
+              "fr": "Triez votre main et gardez-la cachée. Chaque binôme peut échanger une carte simultanément, en secret. La dernière personne à avoir mangé de l’avocat commence.",
+              "en": "Sort your hand and keep it hidden. Partners may swap one card simultaneously in secret. Whoever last ate avocado starts."
+            },
+            {
+              "players": [
+                6
+              ],
+              "at": "setup.0",
+              "fr": "Mélangez les 36 cartes. Distribuez 6 cartes à chacun. Le centre reste vide.",
+              "en": "Shuffle all 36 cards. Deal 6 to each player. Leave the centre empty."
+            },
+            {
+              "players": [
+                6
+              ],
+              "at": "setup.1",
+              "fr": "Formez des binômes. Asseyez-vous face à votre partenaire.",
+              "en": "Form pairs and sit opposite your partner."
+            },
+            {
+              "players": [
+                6
+              ],
+              "at": "setup.2",
+              "fr": "Triez votre main et gardez-la cachée. Chaque binôme peut échanger une carte simultanément, en secret. La dernière personne à avoir mangé de l’avocat commence.",
+              "en": "Sort your hand and keep it hidden. Partners may swap one card simultaneously in secret. Whoever last ate avocado starts."
+            },
+            {
+              "players": [
+                4,
+                6
+              ],
+              "at": "end",
+              "fr": "Mettez vos trios en commun. Trois trios quelconques ou le trio de 7 font gagner votre équipe immédiatement.",
+              "en": "Pool your trios. Your team immediately wins with any three trios or the trio of sevens."
+            },
+            {
+              "players": [
+                4,
+                6
+              ],
+              "at": "turn.2",
+              "fr": "Si les trois numéros sont identiques, gardez le trio face visible. En équipe, si la partie continue, chaque équipe adverse peut alors faire un échange secret entre partenaires. Dans tous les cas, c’est ensuite au voisin de gauche.",
+              "en": "If all three numbers match, keep the trio face up. If play continues, each opposing team may now make a secret exchange between partners. Whether you succeeded or missed, the player on your left goes next."
+            },
+            {
+              "players": [
+                4,
+                6
+              ],
+              "at": "flow",
+              "fr": "Jouez dans le sens horaire. Chaque personne tente de découvrir un trio, carte après carte. Retenez les numéros révélés, leur emplacement et ce qui a quitté chaque main. En équipe, mettez vos trios en commun.",
+              "en": "Play clockwise. Each player tries to uncover one trio, a card at a time. Remember which numbers appeared, where they were and which cards have left each hand. Partners share the trios they win."
+            }
+          ]
+        },
+        {
+          "id": "teams-picante",
+          "players": [
+            4,
+            6
+          ],
+          "fr": "Picante · équipes",
+          "en": "Picante · teams",
+          "changes": [
+            {
+              "players": [
+                4,
+                6
+              ],
+              "at": "turn.0",
+              "fr": "Pour révéler une carte, demandez à quelqu’un sa plus petite ou sa plus grande carte, ou montrez une de ces deux cartes de votre propre main. Posez-la face visible.",
+              "en": "Ask another player to show their smallest or largest card, or reveal either end of your own hand. Lay the card face up."
+            },
+            {
+              "players": [
+                4,
+                6
+              ],
+              "at": "turn.1",
+              "fr": "Cherchez deux autres exemplaires du premier numéro. Vous pouvez changer de personne ou redemander la même extrémité. Dès qu’un numéro diffère, rendez toutes les cartes révélées à leurs propriétaires.",
+              "en": "Find two more copies of the first number. You may ask different people or ask for the same end again. As soon as the numbers differ, return all revealed cards to their owners."
+            },
+            {
+              "players": [
+                4
+              ],
+              "at": "setup.0",
+              "fr": "Mélangez les 36 cartes. Distribuez 9 cartes à chacun. Le centre reste vide.",
+              "en": "Shuffle all 36 cards. Deal 9 to each player. Leave the centre empty."
+            },
+            {
+              "players": [
+                4
+              ],
+              "at": "setup.1",
+              "fr": "Formez des binômes. Asseyez-vous face à votre partenaire.",
+              "en": "Form pairs and sit opposite your partner."
+            },
+            {
+              "players": [
+                4
+              ],
+              "at": "setup.2",
+              "fr": "Triez votre main et gardez-la cachée. Chaque binôme peut échanger une carte simultanément, en secret. La dernière personne à avoir mangé de l’avocat commence.",
+              "en": "Sort your hand and keep it hidden. Partners may swap one card simultaneously in secret. Whoever last ate avocado starts."
+            },
+            {
+              "players": [
+                6
+              ],
+              "at": "setup.0",
+              "fr": "Mélangez les 36 cartes. Distribuez 6 cartes à chacun. Le centre reste vide.",
+              "en": "Shuffle all 36 cards. Deal 6 to each player. Leave the centre empty."
+            },
+            {
+              "players": [
+                6
+              ],
+              "at": "setup.1",
+              "fr": "Formez des binômes. Asseyez-vous face à votre partenaire.",
+              "en": "Form pairs and sit opposite your partner."
+            },
+            {
+              "players": [
+                6
+              ],
+              "at": "setup.2",
+              "fr": "Triez votre main et gardez-la cachée. Chaque binôme peut échanger une carte simultanément, en secret. La dernière personne à avoir mangé de l’avocat commence.",
+              "en": "Sort your hand and keep it hidden. Partners may swap one card simultaneously in secret. Whoever last ate avocado starts."
+            },
+            {
+              "players": [
+                4,
+                6
+              ],
+              "at": "end",
+              "fr": "Un binôme gagne immédiatement avec le trio de 7 ou avec deux trios dont les numéros sont liés sur les cartes.",
+              "en": "A team wins immediately with the trio of sevens or with two trios whose numbers are linked on the cards."
+            },
+            {
+              "players": [
+                4,
+                6
+              ],
+              "at": "turn.2",
+              "fr": "Si les trois numéros sont identiques, gardez le trio face visible. En équipe, si la partie continue, chaque équipe adverse peut alors faire un échange secret entre partenaires. Dans tous les cas, c’est ensuite au voisin de gauche.",
+              "en": "If all three numbers match, keep the trio face up. If play continues, each opposing team may now make a secret exchange between partners. Whether you succeeded or missed, the player on your left goes next."
+            },
+            {
+              "players": [
+                4,
+                6
+              ],
+              "at": "flow",
+              "fr": "Jouez dans le sens horaire. Chaque personne tente de découvrir un trio, carte après carte. Retenez les numéros révélés, leur emplacement et ce qui a quitté chaque main. En équipe, mettez vos trios en commun.",
+              "en": "Play clockwise. Each player tries to uncover one trio, a card at a time. Remember which numbers appeared, where they were and which cards have left each hand. Partners share the trios they win."
+            }
+          ]
+        }
+      ]
+    }
   },
   "icon": "trio-icon.webp",
   "illustrations": [
@@ -176,22 +357,22 @@
     "name": "Trio",
     "type": "Mémoire et déduction",
     "pitch": "Vous savez où se cachent deux 5. Comment faire apparaître le troisième ?",
-    "goal": "Retrouvez trois cartes de même numéro en mémorisant ce que chacun révèle. Les mains sont triées et vous ne pouvez en demander que le plus petit ou le plus grand numéro. Un 7 inaccessible aujourd’hui peut donc apparaître quand une autre carte quitte la main. Gagnez avec le trio de 7 ou deux trios liés, comme les 2 et les 9. Les petits chiffres indiquent ces liens.",
+    "goal": "Retrouvez trois cartes de même numéro en mémorisant ce que chacun révèle. Les mains sont triées et vous ne pouvez en demander que le plus petit ou le plus grand numéro. Un 7 inaccessible aujourd’hui peut donc apparaître quand une autre carte quitte la main. En mode Simple, cherchez trois trios quelconques. En Picante, deux trios liés suffisent. Le trio de 7 gagne dans les deux modes.",
     "setup": [
-      "Mélangez les 36 cartes, numérotées de 1 à 12 en trois exemplaires. À trois, donnez neuf cartes à chacun et étalez les neuf autres face cachée au centre. À cinq, donnez-en six à chacun et étalez les six restantes.",
-      "À quatre ou six, formez des équipes de deux. Asseyez-vous face à votre partenaire et distribuez toutes les cartes. Chacun en reçoit neuf à quatre joueurs, six à six joueurs. Le centre reste vide.",
+      "Pour jouer individuellement, mélangez les 36 cartes. À 3, 4, 5 ou 6, distribuez respectivement 9, 7, 6 ou 5 cartes par personne. Étalez le reste face cachée au centre.",
+      "Variante par équipes. À quatre ou six, formez des équipes de deux. Asseyez-vous face à votre partenaire et distribuez toutes les cartes. Chacun en reçoit neuf à quatre joueurs, six à six joueurs. Le centre reste vide.",
       "Classez votre main du plus petit au plus grand, à l’abri des regards. Les partenaires peuvent alors choisir une carte chacun et se les échanger simultanément face cachée. Rangez la carte reçue sans montrer sa position. La dernière personne à avoir mangé de l’avocat commence."
     ],
     "flow": "Jouez dans le sens horaire. Chaque personne tente de découvrir un trio, carte après carte. Retenez les numéros révélés, leur emplacement et ce qui a quitté chaque main. En équipe, mettez vos trios en commun.",
     "turn": [
       "Pour révéler une carte, retournez une carte cachée du centre s’il y en a, ou demandez à une personne de montrer la plus petite ou la plus grande carte de sa main. Vous pouvez aussi montrer l’une des deux extrémités de votre propre main. Posez la carte face visible.",
       "Cherchez deux autres exemplaires du premier numéro. Vous pouvez changer de source ou redemander la même extrémité de la même main. Dès qu’un numéro diffère, arrêtez : remettez les cartes centrales face cachée à leur place et rendez les autres à leurs propriétaires.",
-      "Si les trois numéros sont identiques, gardez le trio face visible. Si la partie continue, chaque équipe adverse peut alors faire un échange secret entre partenaires. Dans tous les cas, c’est ensuite au voisin de gauche."
+      "Si les trois numéros sont identiques, gardez le trio face visible. En équipe, si la partie continue, chaque équipe adverse peut alors faire un échange secret entre partenaires. Dans tous les cas, c’est ensuite au voisin de gauche."
     ],
-    "end": "Arrêtez immédiatement dès qu’une personne ou une équipe possède le trio de 7 ou deux trios dont les numéros sont liés. Même plusieurs trios accumulés ne suffisent pas tant qu’aucune de ces conditions n’est remplie.",
+    "end": "Seul ou en binôme, gagnez avec le trio de 7 ou en remplissant la condition choisie. Simple : trois trios quelconques. Picante : deux trios liés par les petits numéros imprimés.",
     "faq": [
       [
-        "J’ai gagné les trois 2. Comment viser la victoire ?",
+        "Picante · J’ai gagné les trois 2. Comment viser la victoire ?",
         "Regardez les petits numéros au bas d’un 2 : un trio de 5 ou un trio de 9 complète votre paire gagnante. Un seul 5 ou 9 ne suffit pas."
       ],
       [
@@ -211,7 +392,7 @@
       [
         "Échec, échange et victoire liée",
         "Si la troisième carte de cet exemple est un 6, personne ne garde les deux 2. Remettez chaque carte en main ou face cachée à sa place au centre. En équipe, un essai raté ne déclenche aucun échange. Après un trio adverse, chaque équipe autorisée peut échanger une seule carte par partenaire, simultanément et sans en discuter.",
-        "Pour vérifier la victoire, comparez les petits numéros imprimés sur un trio déjà gagné au grand numéro d’un autre trio de votre équipe. Les cartes simplement vues ou encore en main ne comptent pas. Les trois 7 mettent fin immédiatement à la partie."
+        "Picante · Pour vérifier la victoire, comparez les petits numéros imprimés sur un trio déjà gagné au grand numéro d’un autre trio de votre équipe. Les cartes simplement vues ou encore en main ne comptent pas. Les trois 7 mettent fin immédiatement à la partie."
       ]
     ]
   },
@@ -219,10 +400,10 @@
     "name": "Trio",
     "type": "Memory and deduction",
     "pitch": "You know where two 5s are hiding. How can you reveal the third?",
-    "goal": "Find three copies of a number by remembering what everyone reveals. Hands are sorted, and you can ask only for the lowest or highest number. A 7 you cannot reach now might become available once another card leaves that hand. Win with the trio of 7s or two linked trios, such as the 2s and 9s. The small printed numbers show the links.",
+    "goal": "Find three copies of a number by remembering what everyone reveals. Hands are sorted, and you can ask only for the lowest or highest number. A 7 you cannot reach now might become available once another card leaves that hand. In Simple mode collect any three trios. In Picante collect two linked trios. Three sevens win in either mode.",
     "setup": [
-      "Shuffle all 36 cards, three copies of each number from 1 to 12. With three players, deal nine each and lay the remaining nine face down in the middle. With five, deal six each and lay out the remaining six.",
-      "With four or six, form teams of two and sit opposite your partner. Deal all the cards: nine each with four players or six each with six. Leave the middle empty.",
+      "For individual play shuffle all 36 cards. With 3, 4, 5 or 6 players deal 9, 7, 6 or 5 each respectively. Lay the rest face down in the centre.",
+      "Team variant. With four or six, form teams of two and sit opposite your partner. Deal all the cards: nine each with four players or six each with six. Leave the middle empty.",
       "Sort your hand from lowest to highest without showing anyone. Partners may now secretly choose one card each and exchange them simultaneously face down. Keep the new card’s position hidden. Whoever last ate avocado goes first."
     ],
     "flow": "Play clockwise. Each player tries to uncover one trio, a card at a time. Remember which numbers appeared, where they were and which cards have left each hand. Partners share the trios they win.",
@@ -231,10 +412,10 @@
       "Look for two more copies of the first number. You may switch sources or ask for the same end of the same hand again. As soon as a number differs, stop. Turn central cards face down in their original spots and return hand cards to their owners.",
       "If all three numbers match, keep the trio face up. If play continues, each opposing team may now make a secret exchange between partners. Whether you succeeded or missed, the player on your left goes next."
     ],
-    "end": "Stop as soon as a player or team owns the trio of 7s or two trios with linked numbers. Collecting several trios without a link does not trigger victory.",
+    "end": "Win alone or as a team with three sevens or by meeting the chosen condition. Simple: any three trios. Picante: two trios linked by their small printed numbers.",
     "faq": [
       [
-        "I claimed the 2s. What should I look for next?",
+        "Picante · I claimed the 2s. What should I look for next?",
         "The small numbers on a 2 point to 5 and 9. A complete trio of either wins you the game. A single 5 or 9 is not enough."
       ],
       [
@@ -254,7 +435,7 @@
       [
         "Misses, exchanges and linked victory",
         "If the third card above is a 6, nobody keeps the two 2s. Return every card to its hand or face down to its original central spot. In teams, a miss triggers no exchange. After an opposing trio, each eligible pair may exchange one card per partner simultaneously without discussion.",
-        "To check a win, compare the small numbers on a claimed trio to the large number of another trio your side has already claimed. Cards merely revealed or still in hand do not count. Three 7s end play immediately."
+        "Picante · To check a win, compare the small numbers on a claimed trio to the large number of another trio your side has already claimed. Cards merely revealed or still in hand do not count. Three 7s end play immediately."
       ]
     ]
   }

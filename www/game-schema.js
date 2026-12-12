@@ -1,3 +1,11 @@
+function editionOf(game, id) {
+  const edition = game.editions?.find(item => item.id === id);
+  if (!edition) return game;
+  const result = {...game, ...edition, id:game.id, editionId:id, fr:{...game.fr,...edition.fr}};
+  if (game.en) result.en = {...game.en,...edition.en};
+  return result;
+}
+
 const validateGameData = (() => {
   const assert = (condition, message) => { if (!condition) throw new Error(message); };
   const nonempty = value => typeof value === 'string' && value.trim().length > 0;
@@ -53,11 +61,18 @@ const validateGameData = (() => {
     const allCounts = [...(Array.isArray(game.players)?game.players:[]),...packs.flatMap(e=>e.extraPlayers||[])];
     const counts = ns => Array.isArray(ns) && ns.length && ns.every(n=>Number.isSafeInteger(n) && (allCounts.includes(n) || (!Array.isArray(game.players) && n>=game.players)));
     const uniqueIds = rows => Array.isArray(rows) && rows.length && rows.every(x=>x && nonempty(x.id) && slug.test(x.id)) && new Set(rows.map(x=>x.id)).size===rows.length;
-    function validateChanges(rows) {
+    function validateChanges(rows, available) {
       assert(Array.isArray(rows),'Invalid table changes');
+      const targets = new Set();
       for (const row of rows) {
         assert(row && counts(row.players) && /^(flow|end|(setup|turn)\.(0|[1-9]\d*))$/.test(row.at),'Invalid table rule target');
         assert(!row.expansion || packs.some(e=>e.id===row.expansion),'Unknown table expansion');
+        for (const count of row.players) {
+          assert(!available || available.includes(count),'Unreachable table rule for '+count+' players');
+          const target = [row.expansion,count,row.at].join('/');
+          assert(!targets.has(target),'Duplicate table rule at '+target);
+          targets.add(target);
+        }
         const [key,index] = row.at.split('.');
         assert(langs.every(l=>nonempty(row[l]) && (index===undefined || index<game[l][key].length)),'Invalid table rule');
       }
@@ -77,10 +92,10 @@ const validateGameData = (() => {
         }
       }
       for (const o of c.options) {
-        assert(langs.every(l=>nonempty(o[l])) && (!o.players || counts(o.players)) &&
+        assert(langs.every(l=>nonempty(o[l])) && (!o.players || (counts(o.players) && o.players.every(n=>c.players.includes(n)))) &&
           (!o.expansion || packs.some(e=>e.id===o.expansion)),'Invalid table option');
         if (o.page !== undefined) assert(Number.isSafeInteger(o.page) && o.page > 0 && c.downloads && Object.hasOwn(c.downloads,o.expansion),'Invalid scenario page');
-        validateChanges(o.changes);
+        validateChanges(o.changes,o.players || c.players);
       }
     }
     if (table.factions!==undefined) {
@@ -107,11 +122,12 @@ const validateGameData = (() => {
     if (table.specialCards!==undefined) {
       const cards = table.specialCards;
       assert(cards && Number.isInteger(cards.step) && cards.step>=0 && langs.every(l=>cards.step<game[l].setup.length &&
-        game[l].specialRules?.length>1 && Array.isArray(cards[l]) && cards[l].length===2 && cards[l].every(nonempty)), 'Invalid special cards');
+        game[l].specialRules?.length>1 && game[l].specialRules.length===game.fr.specialRules.length &&
+        Array.isArray(cards[l]) && cards[l].length===2 && cards[l].every(nonempty)), 'Invalid special cards');
     }
   }
 
-  function validateGameData(game) {
+  function validateGuide(game) {
     const imageFiles = [];
     assert(Number.isSafeInteger(game.minutes) && game.minutes > 0, 'minutes must be a positive integer');
     assert([1, 2, 3].includes(game.complexity), 'complexity must be 1, 2 or 3');
@@ -159,6 +175,27 @@ const validateGameData = (() => {
     validateTable(game);
     return imageFiles;
   }
-  return validateGameData;
+  return function validateGameData(game) {
+    const files = validateGuide(game);
+    if (game.edition !== undefined) assert(nonempty(game.edition), 'Invalid edition label');
+    assert(!Object.hasOwn(game,'editionId'), 'editionId is reserved');
+    if (game.editions === undefined) return files;
+    assert(game.edition && Array.isArray(game.editions) && game.editions.length, 'Missing edition label or alternatives');
+    const ids = new Set();
+    const labels = new Set([game.edition.trim()]);
+    for (const e of game.editions) {
+      assert(e && nonempty(e.id) && slug.test(e.id) && !ids.has(e.id), 'Invalid or duplicate edition ID');
+      ids.add(e.id);
+      assert(nonempty(e.edition) && nonempty(e.publisher) && nonempty(e.source), 'Missing edition details');
+      assert(!labels.has(e.edition.trim()),'Duplicate edition label');
+      labels.add(e.edition.trim());
+      assert(Object.keys(e).every(k => ['id','edition','publisher','source','players','minutes','complexity','fr','en','table','expansions','illustrations','icon'].includes(k)), 'Unknown edition field');
+      for (const l of ['fr','en']) if (e[l] !== undefined) {
+        assert(game[l] && e[l] && typeof e[l] === 'object' && !Array.isArray(e[l]), 'Invalid edition language');
+      }
+      files.push(...validateGuide(editionOf(game,e.id)));
+    }
+    return files;
+  };
 })();
-if (typeof module !== 'undefined') module.exports = { validateGameData };
+if (typeof module !== 'undefined') module.exports = { validateGameData, editionOf };
