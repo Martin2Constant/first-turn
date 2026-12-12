@@ -4,6 +4,8 @@ Premier Tour helps people play their first game with the box open on the table. 
 
 ## Ajouter ou corriger un jeu
 
+Consultez les [points de règles et livrets vérifiés par jeu](REGLES.md) pour identifier l’édition avant de proposer une correction.
+
 1. Dans la ludothèque, choisissez **Créer une fiche** ou **Modifier une fiche**. Sur une fiche ouverte, **Modifier cette fiche** se trouve sous le titre. Si plusieurs éditions existent, vérifiez d’abord la boîte et le livret utilisés. Les boutons FR et EN changent uniquement la langue de lecture.
 2. Rédigez en français. Saisissez les effectifs possibles séparés par des virgules (`2, 4` exclut 3), ou un minimum suivi de `+`. Écrivez une étape par ligne et au moins une question avec sa réponse. Pour une traduction, vérifiez aussi les légendes, les cartes spéciales et les extensions.
 3. Le formulaire modifie la fiche de base, y compris les textes communs à plusieurs éditions. Pour une règle propre à une autre boîte, une mission ou un changement d’ordre des étapes, modifiez le [fichier JSON du jeu](games/) sur GitHub. Les renvois utilisent la position des étapes.
@@ -60,6 +62,8 @@ Make your changes on a new branch and open a pull request against `main`. Includ
 Include new images in `www/art/` in the same pull request. Use lowercase letters, digits and hyphens followed by `.png`, `.jpg`, `.webp` or `.svg`. Use your own artwork or an image licensed for redistribution and include any required attribution. An illustration targets `goal`, `setup` (after the whole section), `flow`, `turn.0` or another numbered turn step, or `end`. See [Skull King](games/skull-king.json) and [Faraway](games/faraway.json).
 
 ### Editions and numbered rules
+
+See the [rulebook index](REGLES.md) for sources and differences between boxes. The library remembers the last box selected for each game on this device. Search also matches edition labels.
 
 Use edition tabs when French or English boxes have different rules. Use `table.choice` for a mode within a box and `expansions` for add-ons. Check the publisher’s booklet, setup, scoring and tie-breaks. Include a visible box identifier such as the card range. Keep the base edition at the top level and add an `edition` label. Each entry in `editions` needs its own stable `id`, `edition`, `publisher` and HTTPS `source`. See [Rebel Princess](games/rebel-princess.json) and [Dixit](games/dixit.json).
 
