@@ -61,11 +61,18 @@ const validateGameData = (() => {
     const allCounts = [...(Array.isArray(game.players)?game.players:[]),...packs.flatMap(e=>e.extraPlayers||[])];
     const counts = ns => Array.isArray(ns) && ns.length && ns.every(n=>Number.isSafeInteger(n) && (allCounts.includes(n) || (!Array.isArray(game.players) && n>=game.players)));
     const uniqueIds = rows => Array.isArray(rows) && rows.length && rows.every(x=>x && nonempty(x.id) && slug.test(x.id)) && new Set(rows.map(x=>x.id)).size===rows.length;
-    function validateChanges(rows) {
+    function validateChanges(rows, available) {
       assert(Array.isArray(rows),'Invalid table changes');
+      const targets = new Set();
       for (const row of rows) {
         assert(row && counts(row.players) && /^(flow|end|(setup|turn)\.(0|[1-9]\d*))$/.test(row.at),'Invalid table rule target');
         assert(!row.expansion || packs.some(e=>e.id===row.expansion),'Unknown table expansion');
+        for (const count of row.players) {
+          assert(!available || available.includes(count),'Unreachable table rule for '+count+' players');
+          const target = [row.expansion,count,row.at].join('/');
+          assert(!targets.has(target),'Duplicate table rule at '+target);
+          targets.add(target);
+        }
         const [key,index] = row.at.split('.');
         assert(langs.every(l=>nonempty(row[l]) && (index===undefined || index<game[l][key].length)),'Invalid table rule');
       }
@@ -85,10 +92,10 @@ const validateGameData = (() => {
         }
       }
       for (const o of c.options) {
-        assert(langs.every(l=>nonempty(o[l])) && (!o.players || counts(o.players)) &&
+        assert(langs.every(l=>nonempty(o[l])) && (!o.players || (counts(o.players) && o.players.every(n=>c.players.includes(n)))) &&
           (!o.expansion || packs.some(e=>e.id===o.expansion)),'Invalid table option');
         if (o.page !== undefined) assert(Number.isSafeInteger(o.page) && o.page > 0 && c.downloads && Object.hasOwn(c.downloads,o.expansion),'Invalid scenario page');
-        validateChanges(o.changes);
+        validateChanges(o.changes,o.players || c.players);
       }
     }
     if (table.factions!==undefined) {
@@ -175,10 +182,13 @@ const validateGameData = (() => {
     if (game.editions === undefined) return files;
     assert(game.edition && Array.isArray(game.editions) && game.editions.length, 'Missing edition label or alternatives');
     const ids = new Set();
+    const labels = new Set([game.edition.trim()]);
     for (const e of game.editions) {
       assert(e && nonempty(e.id) && slug.test(e.id) && !ids.has(e.id), 'Invalid or duplicate edition ID');
       ids.add(e.id);
       assert(nonempty(e.edition) && nonempty(e.publisher) && nonempty(e.source), 'Missing edition details');
+      assert(!labels.has(e.edition.trim()),'Duplicate edition label');
+      labels.add(e.edition.trim());
       assert(Object.keys(e).every(k => ['id','edition','publisher','source','players','minutes','complexity','fr','en','table','expansions','illustrations','icon'].includes(k)), 'Unknown edition field');
       for (const l of ['fr','en']) if (e[l] !== undefined) {
         assert(game[l] && e[l] && typeof e[l] === 'object' && !Array.isArray(e[l]), 'Invalid edition language');

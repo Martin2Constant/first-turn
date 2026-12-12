@@ -289,6 +289,11 @@ const renderEditor = (() => {
               invalid(inputs[section],t('Des règles ou illustrations dépendent du numéro des étapes. Conservez leur ordre ou mettez à jour les renvois sur GitHub.','Rules or illustrations use step numbers. Keep their order or update the references on GitHub.'));
             }
           }
+          const cards = baseline[language]?.specialRules;
+          if (data.table?.specialCards && cards && cards.some(([name],i)=>
+            !part.specialRules?.[i] || (part.specialRules[i][0]!==name && part.specialRules.some(([title])=>title===name)))) {
+            throw Error(t('Les cartes spéciales sont sélectionnées par numéro. Gardez leur ordre dans les deux langues ou adaptez la fiche sur GitHub.','Special cards are selected by number. Keep their order in both languages or update the guide on GitHub.'));
+          }
           if(!part.faq.length||part.faq.some(pair=>pair.some(s=>!s))) throw Error(t('Ajoutez au moins une question et sa réponse, et complétez chaque paire.','Add at least one question and answer, and complete every pair.'));
         }
         for(const expansion of data.expansions||[]) if(!validLink(expansion.source)) throw Error(t('Ajoutez le lien vers la règle de chaque extension.','Add a rules link for each expansion.'));

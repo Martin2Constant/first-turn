@@ -19,6 +19,8 @@ test('Editions inherit shared rules and validate all overrides', async () => {
   const bad = structuredClone(g);
   bad.editions[0].source = 'http://example.org';
   assert.throws(() => schema.validateGameData(bad), /HTTPS/);
+  bad.editions[0] = {...g.editions[0],edition:' '+g.edition};
+  assert.throws(() => schema.validateGameData(bad), /Duplicate edition label/);
   bad.editions[0] = bad.editions[1];
   assert.throws(() => schema.validateGameData(bad), /duplicate edition/);
 });
@@ -33,6 +35,15 @@ test('Every table configuration validates and broken faction steps are rejected'
   const spicy = games.find(g=>g.id==='spicy');
   spicy.fr.specialRules.pop();
   assert.throws(()=>schema.validateGameData(spicy), /special cards/);
+});
+
+test('Table overrides stay reachable and unique within their mode', async () => {
+  const trio = (await readCatalog('games','www/art')).find(g=>g.id==='trio');
+  const teams = trio.table.choice.options.find(o=>o.id==='teams');
+  teams.changes.push({...teams.changes[0],players:[3]});
+  assert.throws(()=>schema.validateGameData(trio),/Unreachable table rule/);
+  teams.changes.at(-1).players = [teams.changes[0].players[0]];
+  assert.throws(()=>schema.validateGameData(trio),/Duplicate table rule/);
 });
 
 test('Each edition retains its defining rule in both languages', async () => {

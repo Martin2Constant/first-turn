@@ -283,6 +283,17 @@ test('Spicy separates optional cards and its edit button opens the current langu
   }
 });
 
+test('An edit cannot silently reassign a Spicy card number', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/#/edit/spicy');
+  const titles = page.getByRole('group',{name:'Règles spéciales',exact:true}).getByLabel('Titre',{exact:true});
+  const a = await titles.nth(1).inputValue();
+  await titles.nth(1).fill(await titles.nth(2).inputValue());
+  await titles.nth(2).fill(a);
+  await page.getByText('Télécharger ma fiche').click();
+  assert.match(await page.locator('[role=status]').innerText(),/cartes spéciales/);
+});
+
 test('My game adapts to the group and opens fixed games without questions', async t => {
   const page = await library(t);
   async function configure(id, count) {
