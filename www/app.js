@@ -9,7 +9,7 @@ const words = {
     filters: 'Filtrer les jeux', min: 'Joueurs min.', max: 'Joueurs max.', level: 'Complexité',
     duration: 'Durée moyenne', allDurations: 'Toutes les durées', upTo: 'Jusqu’à', levels: ['Toutes', 'Facile', 'Intermédiaire', 'Avancée'],
     clear: 'Tout effacer', band: 'Effectif possible dans cet intervalle. Pour un nombre précis, entrez deux fois le même nombre.',
-    invalid: 'Indiquez au moins 2 joueurs par champ, en nombres entiers. Le minimum doit être inférieur ou égal au maximum.'
+    invalid: 'Entrez des nombres entiers à partir de 1. Le minimum doit être inférieur ou égal au maximum.'
   },
   en: {
     library: 'Game library', intro: 'Keep the rules to hand for your first play.',
@@ -21,7 +21,7 @@ const words = {
     filters: 'Filter games', min: 'Min. players', max: 'Max. players', level: 'Complexity',
     duration: 'Average play time', allDurations: 'Any duration', upTo: 'Up to', levels: ['All levels', 'Easy', 'Intermediate', 'Advanced'],
     clear: 'Clear all', band: 'Matches a player count within this range. For an exact count, enter the same number twice.',
-    invalid: 'Enter whole numbers of 2 or more players. The minimum must be less than or equal to the maximum.'
+    invalid: 'Enter whole numbers starting at 1. The minimum must be less than or equal to the maximum.'
   }
 };
 const paths = {
@@ -118,7 +118,7 @@ function listing() {
 }
 function library() {
   const t = labels();
-  const field = key => `<label>${t[key]}<input data-filter="${key}" type="number" min="2" step="1" inputmode="numeric" placeholder="2+" value="${escapeText(filters[key])}"></label>`;
+  const field = key => `<label>${t[key]}<input data-filter="${key}" type="number" min="1" step="1" inputmode="numeric" placeholder="1+" value="${escapeText(filters[key])}"></label>`;
   app.innerHTML = `<div class="intro"><div><h1 tabindex="-1">${t.library}</h1><p>${t.intro}</p></div>
     <label class="search">${icon('search')}<input id="search" type="search" aria-label="${t.search}" placeholder="${t.search}" value="${escapeText(query)}"></label></div>
     <fieldset class="filters"><legend>${t.filters}</legend><div class="filter-fields">
@@ -261,8 +261,7 @@ syncMobileCatalog(snapshot => {
   games.splice(0,games.length,...snapshot.games);
   globalThis.premierTourArtwork = snapshot.artwork;
   games.forEach(loadExpansions);
-  if (document.getElementById('list')) {
-    if (games.some(game => '#' + game.id === location.hash) || location.hash.startsWith('#/table/')) render(true);
-    else listing();
-  }
+  // An open guide's handlers still reference the selections from the previous catalog.
+  if (document.getElementById('list') && !location.hash) listing();
+  else if (!app.querySelector('.game-editor')) render(true);
 });

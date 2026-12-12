@@ -35,15 +35,17 @@ function renderTable(game, params) {
   const counts = playersWithExpansions(game, ownedHere);
   const factions = (table.factions || []).filter(f => !f.expansion || ownedHere.has(f.expansion));
   const askCount = Boolean(factions.length || table.changes?.some(row => !row.expansion || ownedHere.has(row.expansion)) ||
-    (table.choice && !(Array.isArray(counts) && counts.length===1)));
+    ((table.choice || table.turnPlayers) && !(Array.isArray(counts) && counts.length===1)));
   const cards = table.specialCards ? copy(game).specialRules.slice(1) : [];
   const choice = table.choice;
-  const hasQuestions = askCount || cards.length > 0 || Boolean(choice);
   const fixedCount = !askCount && Array.isArray(counts) && counts.length===1 ? counts[0] : 0;
   const count = fixedCount || Number(params.get('players'));
-  const askChoice = choice?.players.includes(count);
   const options = (choice?.options || []).filter(item=>!item.expansion || ownedHere.has(item.expansion));
-  const option = askChoice ? options.find(item=>item.id===params.get('option') && (!item.players || item.players.includes(count))) : null;
+  const available = (item,n) => !item.players || item.players.includes(n);
+  const needsChoice = n => choice?.players.includes(n) && options.some(item=>available(item,n));
+  const askChoice = needsChoice(count);
+  const hasQuestions = askCount || cards.length > 0 || Boolean(askChoice);
+  const option = askChoice ? options.find(item=>item.id===params.get('option') && available(item,count)) : null;
   const chosen = new Set(params.getAll('faction'));
   const canDraft = Boolean(table.setupCardPacks?.some(id=>ownedHere.has(id)) && count>1);
   const draft = canDraft && params.get('method')==='draft';
@@ -95,17 +97,27 @@ function renderTable(game, params) {
       form.elements.method.addEventListener('change',updateSeats);
     }
     if (choice) {
+      const caption = document.createElement('small');
+      caption.setAttribute('aria-hidden','true');
+      form.querySelector('#table-choice').append(caption);
+      const describe = () => {
+        const field = form.elements.option;
+        const text = field.selectedOptions[0]?.text || '';
+        caption.textContent = field.value && text.length > 30 ? text : '';
+      };
+      form.elements.option.addEventListener('change',describe);
       const update = () => {
         const seats = fixedCount || Number(form.elements.players?.value);
-        const show = choice.players.includes(seats);
+        const show = needsChoice(seats);
         for (const [i,item] of options.entries()) {
           const entry = form.elements.option.options[i+1];
-          entry.hidden = entry.disabled = Boolean(item.players && !item.players.includes(seats));
+          entry.hidden = entry.disabled = !available(item,seats);
           if (entry.disabled && entry.selected) form.elements.option.value = '';
         }
         form.querySelector('#table-choice').hidden = !show;
         form.elements.option.disabled = !show;
         form.elements.option.required = show;
+        describe();
       };
       form.elements.players?.addEventListener('change',update);
       update();
@@ -138,6 +150,7 @@ function renderTable(game, params) {
   if (settings.length) parts.push('<p>'+settings.map(escapeText).join(' · ')+'</p>');
   if (option?.page) parts.push(scenarioLink(game,game.expansions.find(e=>e.id===option.expansion),code,option.page));
   if (hasQuestions) { const edit = new URLSearchParams(params); edit.delete('play'); parts.push('<a href="'+url+'?'+escapeText(edit.toString())+'">'+tr('Modifier les choix','Change choices')+'</a>'); }
+  parts.push('<details class="aid-goal"><summary>'+labelsHere[0]+'</summary><p>'+escapeText(rules.goal)+'</p></details>');
   let setup = [...rules.setup];
   let factionHelp = '';
   let factionTurns = '';

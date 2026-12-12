@@ -39,7 +39,9 @@ test('Filters combine supported player counts, duration and complexity, includin
     playersWithExpansions(game, new Set(owned)), filters);
   assert.equal(matches(find('quoridor'), { min: '3', max: '3' }), false);
   assert.equal(matches(find('quoridor'), { min: '2', max: '2' }), true);
-  assert.equal(expansions.matchesFilters({}, [1], { max: '2' }), false);
+  assert.equal(expansions.matchesFilters({}, [1], { max: '2' }), true);
+  assert.equal(matches(find('agricola'), { min: '1', max: '1' }), true);
+  assert.equal(matches(find('quoridor'), { max:'1' }), false);
   assert.equal(matches(find('quoridor'), { min: '3', max: '4' }), true);
   assert.equal(matches(find('flip-7'), { min: '15' }), true);
   assert.equal(matches(find('faraway'), { min: '7', max: '7' }), false);

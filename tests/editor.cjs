@@ -124,6 +124,7 @@ test('Sky Team opens the official sheet for the chosen language and flight', asy
   await mission.waitFor();
   assert.equal(await mission.locator('option').count(), 40);
   await mission.selectOption('p-dus-k');
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),390);
   await page.getByRole('button',{name:'Afficher l’aide de partie'}).click();
   await page.getByRole('link',{name:'Modifier les choix'}).waitFor();
   const aid = page.locator('.table-view');
@@ -382,6 +383,44 @@ test('Create a complete French guide and export its JSON', async t => {
   const data=JSON.parse(await fs.readFile(await saved.path(),'utf8'));
   assert.deepEqual(data.fr.turn,['Piochez.','Jouez.']);assert.equal(data.en,undefined);
   assert.equal(data.illustrations[0].at,'turn.1'); assert.equal(data.source,'https://example.org/rules');
+});
+
+test('A late mobile update keeps expansion choices usable in the open guide', async t=>{
+  const page=await library(t,'android');
+  const feed=JSON.parse(await fs.readFile('dist/catalog-v1.json','utf8'));
+  feed.games.find(g=>g.id==='faraway').fr.name='Faraway II';
+  let release;
+  const delay=new Promise(resolve=>{release=resolve;});
+  await page.route('**/catalog-v1.json',async route=>{
+    await delay;
+    await route.fulfill({json:feed,headers:{'Access-Control-Allow-Origin':'*'}});
+  });
+  await page.goto('https://library.test/#faraway');
+  await page.getByRole('heading',{name:'Faraway',exact:true}).waitFor();
+  release();
+  await page.getByRole('heading',{name:'Faraway II'}).waitFor();
+  await page.getByLabel(/Peuple du dessous/i).check();
+  await page.locator('.guide-actions .cta').click();
+  await page.locator('#table-count').selectOption('7');
+});
+
+test('Solo games and conditional steps work without extra setup data', async t=>{
+  const page=await library(t);
+  await page.goto('https://library.test/');
+  await page.locator('[data-filter=max]').fill('1');
+  assert.deepEqual(await page.locator('.card h3').allTextContents(),['Agricola','Endeavor : Eaux profondes']);
+  assert.deepEqual(await page.evaluate(()=>{
+    const jungle=structuredClone(games.find(g=>g.id==='jungle-speed'));
+    delete jungle.table.changes;
+    validateGameData(jungle);
+    renderTable(jungle,new URLSearchParams());
+    const asks = !!app.querySelector('#table-count');
+    const sky=structuredClone(games.find(g=>g.id==='sky-team'));
+    sky.table.choice.options=sky.table.choice.options.filter(o=>o.expansion);
+    validateGameData(sky);
+    renderTable(sky,new URLSearchParams());
+    return [asks,!!app.querySelector('.table-view section')];
+  }),[true,true]);
 });
 
 for (const platform of ['android','ios']) test(platform+' retains the catalog after restarting offline',async t=>{
