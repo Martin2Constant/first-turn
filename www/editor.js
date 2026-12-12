@@ -118,6 +118,7 @@ const renderEditor = (() => {
       });
     }
     if (game.table || game.editions) el(meta,'p',t('Pour changer les missions, les effectifs liés à des règles ou l’ordre des étapes, modifiez le fichier sur GitHub.','Use GitHub to change missions, player-specific rules or the order of steps.'));
+    if (id==='root') el(meta,'p',t('Dans Root, les champs de mise en place et de victoire décrivent la fiche générale. Pour corriger « Ma partie », vérifiez aussi games/root.json, www/root-setup.js et www/table.js.','In Root, setup and victory fields describe the general guide. To correct “My game”, also check games/root.json, www/root-setup.js and www/table.js.'));
     const publisher = field(meta, t('Éditeur', 'Publisher'), game.publisher);
     const edition = field(meta, t('Édition de la boîte (facultative)', 'Box edition (optional)'), game.edition);
     if (game.editions) el(meta,'p',t('Ce formulaire modifie la fiche de base. Les autres éditions héritent des règles communes. Pour modifier leurs différences, utilisez GitHub.','This form edits the base guide. Other editions inherit shared rules. Edit their differences on GitHub.'));

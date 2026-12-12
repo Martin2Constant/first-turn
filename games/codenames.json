@@ -123,7 +123,7 @@
     "name": "Codenames",
     "type": "Association de mots",
     "pitch": "Quel mot peut relier plusieurs de vos agents sans faire penser à l’assassin ?",
-    "goal": "Deux équipes voient les mêmes mots, mais seuls leurs espions savent lesquels cachent quels agents. À vous de relier plusieurs mots de votre couleur avec un seul indice, ou de deviner ce qui les relie quand votre espion parle. Retrouvez tous vos agents en premier. Désigner un agent adverse aide l’autre équipe, et toucher l’assassin vous fait perdre sur-le-champ.",
+    "goal": "Tout le monde voit les mêmes mots. Seuls les espions ont accès à la clé. À vous de relier plusieurs mots de votre couleur avec un seul indice, ou de deviner ce qui les relie quand votre espion parle. Retrouvez tous vos agents en premier. Désigner un agent adverse aide l’autre équipe, et toucher l’assassin vous fait perdre sur-le-champ.",
     "setup": [
       "Formez deux équipes et choisissez un espion dans chacune. Les deux espions s’assoient du même côté de la table. Étalez 25 mots en carré de 5 × 5.",
       "Tirez une clé au hasard, placez-la dans le support et gardez son orientation fixe. Seuls les espions la voient. La couleur sur les bords commence avec neuf agents à retrouver, contre huit pour l’autre équipe. Préparez aussi les sept tuiles neutres et l’assassin."
@@ -162,7 +162,7 @@
     "name": "Codenames",
     "type": "Word association",
     "pitch": "Which word links several of your agents without pointing your teammates towards the assassin?",
-    "goal": "Both teams see the same words, but only their spymasters know which ones stand for which agents. As spymaster, link several of your words with a single clue. As a guesser, work out what your spymaster saw in common. Find all your agents first. Pointing to an enemy agent helps the other team, and touching the assassin loses the game immediately.",
+    "goal": "Everyone sees the same words. Only spymasters can see the key. As spymaster, link several of your words with a single clue. As a guesser, work out what your spymaster saw in common. Find all your agents first. Pointing to an enemy agent helps the other team, and touching the assassin loses the game immediately.",
     "setup": [
       "Form two teams and choose one spymaster per team. Sit the two spymasters on the same side. Lay out 25 words in a 5 × 5 square.",
       "Take a random key and fix its orientation in the stand. Only the spymasters see it. The colour around the edge goes first and has nine agents to find. The other team has eight. Prepare the seven bystanders and the assassin."

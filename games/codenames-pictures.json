@@ -123,7 +123,7 @@
     "name": "Codenames Images",
     "type": "Association d’images",
     "pitch": "Un pingouin sur une fusée peut évoquer le froid, l’espace ou quelque chose que seul votre groupe verra.",
-    "goal": "Chaque image est un lieu de rendez-vous. Seuls les deux espions connaissent la répartition des lieux entre les équipes. Un espion peut relier plusieurs images par un seul indice, même si les détails qui les rapprochent sont très différents. Découvrez tous vos lieux avant vos adversaires en évitant l’assassin.",
+    "goal": "Chaque image est un lieu de rendez-vous. En tant qu’espion, vous savez quels lieux sont de votre couleur. Un espion peut relier plusieurs images par un seul indice, même si les détails qui les rapprochent sont très différents. Découvrez tous vos lieux avant vos adversaires en évitant l’assassin.",
     "setup": [
       "Formez deux équipes. Les deux espions s’assoient ensemble, face aux joueurs qui devinent. Disposez 20 images en quatre rangées de cinq. Orientez leurs repères dans le même sens.",
       "Placez une clé au hasard sur son support, visible uniquement des espions. L’équipe indiquée par les lumières commence et prend la tuile supplémentaire de sa couleur. Elle a huit images à trouver, l’autre sept. Quatre images sont neutres et une cache l’assassin."
@@ -166,7 +166,7 @@
     "name": "Codenames: Pictures",
     "type": "Picture association",
     "pitch": "A penguin riding a rocket could suggest ice, space or something only your team would notice.",
-    "goal": "Each picture is a meeting place. Only the two spymasters know which places belong to which team. One clue can link several pictures, even when the connection comes from a different detail in each. Find all your locations before your rivals and avoid the assassin.",
+    "goal": "Each picture is a meeting place. As a spymaster, you know which places belong to your team. One clue can link several pictures, even when the connection comes from a different detail in each. Find all your locations before your rivals and avoid the assassin.",
     "setup": [
       "Form two teams. The spymasters sit together facing the guessers. Deal 20 pictures in four rows of five, with their orientation marks aligned.",
       "Place a random key in the stand, visible only to the spymasters. The edge lights identify the starting team, which takes the extra tile in its colour. It has eight pictures to find and the other team seven. Four pictures hide bystanders and one hides the assassin."

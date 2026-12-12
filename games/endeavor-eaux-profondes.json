@@ -114,7 +114,7 @@
     "name": "Endeavor : Eaux profondes",
     "type": "Exploration et gestion",
     "pitch": "Quel spécialiste envoyer, et où placer votre submersible pour qu’il puisse agir ?",
-    "goal": "Vous dirigez un institut océanographique pendant six manches. Envoyez vos submersibles sur les sites où vous voulez plonger, publier des recherches ou protéger les fonds marins. Recruter des spécialistes vous donne de nouvelles actions, mais il faut encore des disques disponibles pour les activer. En compétition, choisissez vos expéditions selon les objectifs de la mission pour finir avec le plus de points.",
+    "goal": "Vous dirigez un institut océanographique pendant six manches à plusieurs ou sept en solo. Envoyez vos submersibles sur les sites où vous voulez plonger, publier des recherches ou protéger les fonds marins. Recruter des spécialistes vous donne de nouvelles actions, mais il faut encore des disques disponibles pour les activer. En compétition, choisissez vos expéditions selon les objectifs de la mission pour finir avec le plus de points. En coopération ou en solo, atteignez le nombre d’objectifs demandé par votre niveau de difficulté.",
     "setup": [
       "Pour une première partie, prenez L’Appel de l’océan (mission 1). Reproduisez le plan imprimé sur la fiche et préparez L’Étoile des Mers comme zone de lancement. Triez les tuiles par profondeur.",
       "Chacun prend son plateau, un chef d’équipe, 30 disques, 5 cubes, 20 pions Impact et 3 submersibles de sa couleur. Placez les cinq cubes sur les cases 0 et un disque sur le chef. Gardez les autres disques en réserve, à distance de la zone de transit. Seuls les disques du transit sont disponibles.",
@@ -191,7 +191,7 @@
     "name": "Endeavor: Deep Sea",
     "type": "Exploration and management",
     "pitch": "Which specialist can work here, and where does your vessel need to be?",
-    "goal": "Run an ocean research institute over six rounds. Send submersibles to the sites where you want to dive, publish research or conserve marine habitats. Recruiting specialists gives you new actions, but you still need available discs to activate them. In competitive play, choose expeditions that fit the mission objectives and finish with the most points.",
+    "goal": "Run an ocean research institute over six rounds with others or seven rounds solo. Send submersibles to the sites where you want to dive, publish research or conserve marine habitats. Recruiting specialists gives you new actions, but you still need available discs to activate them. In competitive play, choose expeditions that fit the mission objectives and finish with the most points. In cooperative or solo play, meet the number of goals required by your difficulty level.",
     "setup": [
       "For your first game take Mission 1. Copy the map on its sheet and use The Sea Star as the launch zone. Sort tiles by depth.",
       "Each player takes a board, a Team Leader, 30 discs, 5 cubes, 20 Impact markers and 3 vessels in their colour. Put the five cubes on the zero spaces and one disc on the leader. Keep the remaining discs in supply, separate from staging. Only staged discs are available to spend.",

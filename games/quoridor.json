@@ -69,7 +69,7 @@
     ],
     "flow": "Tirez au sort qui commence puis jouez à tour de rôle. À chaque tour, choisissez entre avancer et modifier le parcours. Une fois vos barrières épuisées, déplacez votre pion.",
     "turn": [
-      "Pour avancer, allez sur une case voisine par un côté libre. Vous pouvez aussi reculer.",
+      "Pour avancer, allez sur une case voisine par un côté libre. Vous pouvez aussi reculer. Face à un pion voisin sans barrière entre vous, vous pouvez sauter juste derrière. Si une barrière ou le bord bloque le saut, passez sur un côté accessible de ce pion. Ne sautez jamais deux pions.",
       "Pour poser une barrière, glissez-la entre deux paires de cases. Les barrières restent en place et ne peuvent ni se croiser ni se chevaucher.",
       "Vérifiez que chaque pion garde au moins un chemin vers son bord d’arrivée."
     ],
@@ -107,7 +107,7 @@
     ],
     "flow": "Pick a starting player at random and take turns. Move or change the route on each turn. Once you run out of fences, you must move.",
     "turn": [
-      "To move, step to a neighbouring square through an open side. Stepping backwards is fine.",
+      "To move, step to a neighbouring square through an open side. Stepping backwards is fine. If an adjacent pawn is across an open edge, you may jump directly over it. If a fence or the board edge blocks the jump, move to an open square to either side of that pawn instead. Never jump two pawns.",
       "To place a fence, block two adjacent passages. Fences stay put and cannot cross or overlap.",
       "Make sure everyone still has a route to their finishing edge."
     ],

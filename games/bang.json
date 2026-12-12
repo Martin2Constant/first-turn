@@ -6,9 +6,27 @@
           3
         ],
         "at": "setup.0",
-        "fr": "Un adjoint, un renégat et un hors-la-loi, face visible. L’adjoint commence.",
-        "en": "One deputy, one renegade and one outlaw, face up. The deputy starts.",
+        "fr": "Distribuez au hasard un adjoint, un renégat et un hors-la-loi. Gardez les rôles visibles.",
+        "en": "Deal the Deputy, Renegade and Outlaw roles at random. Keep them face up.",
         "expansion": "dodge-city"
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "setup.1",
+        "expansion": "dodge-city",
+        "fr": "Distribuez un personnage face visible à chacun. Lisez son pouvoir. Chaque balle imprimée vaut un point de vie. Personne ne reçoit de point supplémentaire.",
+        "en": "Give each player a face-up character and read its ability. Each printed bullet gives one life point. Nobody gets an extra life point."
+      },
+      {
+        "players": [
+          3
+        ],
+        "at": "flow",
+        "expansion": "dodge-city",
+        "fr": "L’adjoint commence. Jouez dans le sens horaire. La Prison peut viser tout le monde. Si vous éliminez vous-même un adversaire, piochez trois cartes, quel que soit son rôle. Si la pioche est vide, mélangez la défausse.",
+        "en": "The Deputy starts. Play clockwise. Jail can target anyone. Draw three cards if you personally eliminate another player, whatever their role. Shuffle the discard pile when the deck runs out."
       },
       {
         "players": [
@@ -116,7 +134,7 @@
     7
   ],
   "publisher": "DV Games",
-  "source": "https://www.dvgiochi.com/giochi/lapallottola/download/Bang_TheBullet_rules_FRA.pdf",
+  "source": "https://bang.dvgiochi.com/content/1/docs/01_bang_rules_EN.pdf",
   "fr": {
     "name": "BANG! (Wanted!)",
     "type": "Cartes et rôles cachés",

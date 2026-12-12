@@ -362,6 +362,7 @@ test('Root orders only chosen factions and keeps advanced draft order on reload'
   assert.deepEqual(await setup().locator('h3').allTextContents(),['1. Marquise de Chat','2. Dynasties de la Canopée','3. Alliance de la Forêt','4. Vagabond']);
   assert.match(await setup().innerText(),/coin diagonalement opposé au donjon/);
   assert.match(await setup().innerText(),/objet marqué R par ruine/);
+  assert.match(await page.locator('.table-view').innerText(),/trois clairières.*coalition/);
   await page.locator('[data-lang="en"]').click();
   await page.getByText(/three supporters.*face down/i).waitFor();
   await page.locator('[data-lang="fr"]').click();
@@ -395,6 +396,18 @@ test('Standard setups stay distinct from variants at the same player count', asy
     await page.goto('https://library.test/#/table/'+id+'?players=4&option='+option+'&play=1');
     await page.locator('.table-view').getByText(expected).first().waitFor();
   }
+});
+
+test('Player-specific aids explain the three-player bounty and solo duration', async t => {
+  const page = await library(t);
+  await page.addInitScript(()=>localStorage.setItem('expansion/bang/dodge-city','1'));
+  await page.goto('https://library.test/#/table/bang?players=3&play=1');
+  const rules = page.locator('.table-view section');
+  assert.match((await rules.allInnerTexts()).join(' '),/L’adjoint commence.*piochez trois cartes/s);
+  assert.doesNotMatch((await rules.allInnerTexts()).join(' '),/shérif/i);
+  await page.goto('https://library.test/#/table/endeavor-eaux-profondes?players=1&play=1');
+  await page.locator('.aid-goal summary').click();
+  await page.getByText(/sept en solo/).waitFor();
 });
 
 test('The Jungle Speed expansion keeps two-hand scoring and only shows colour duels from four players', async t => {
