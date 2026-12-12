@@ -60,8 +60,8 @@ function renderTable(game, params) {
   const url = '#/table/'+game.id;
   const mode = tr('Ma partie','My game');
   document.title = mode+' · '+copy(game).name;
-  const back = '<a class="back" href="#'+game.id+(editionId?'?edition='+editionId:'')+'">'+icon('back')+tr('Fiche du jeu','Game guide')+'</a>';
-  const shell = body => { app.innerHTML = '<div class="table-view">'+back+'<div class="genre">'+mode+'</div><h1 tabindex="-1">'+title(game)+'</h1>'+editionTabs(game,true)+body+'</div>'; };
+  const back = '<a class="back" href="#'+guidePath(game)+'">'+icon('back')+tr('Fiche du jeu','Game guide')+'</a>';
+  const shell = body => { app.innerHTML = '<div class="table-view">'+back+'<div class="genre">'+mode+'</div><h1 tabindex="-1">'+title(game)+'</h1>'+editionTabs(game,params)+body+'</div>'; };
   const check = (key,id,label,checked) => '<label><input type="checkbox" name="'+key+'" value="'+escapeText(id)+'" '+(checked?'checked':'')+'>'+escapeText(label)+'</label>';
   if (!playing) {
     const countLabel = tr('Combien de joueurs ?','How many players?');
@@ -125,6 +125,7 @@ function renderTable(game, params) {
     form.addEventListener('change', () => {
       const answers = new URLSearchParams(new FormData(form));
       history.replaceState(null,'',url+'?'+answers);
+      if (game.editions) app.querySelector('.editions').outerHTML = editionTabs(game,answers);
       form.querySelector('[role=alert]').textContent='';
     });
     form.onsubmit = e => {

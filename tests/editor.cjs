@@ -33,6 +33,28 @@ test('Rebel Princess keeps the chosen edition in the guide and game aid', async 
   assert.doesNotMatch(await page.locator('.rules').innerText(), /−10/);
 });
 
+test('Switching boxes keeps the player count when possible and remembers the box in the library', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/');
+  await page.locator('#search').fill('Deluxe');
+  await page.locator('.card[href="#rebel-princess?edition=deluxe"]').click();
+  await page.locator('.guide-actions .cta').click();
+  await page.locator('#table-count').selectOption('4');
+  await page.locator('.editions a').filter({hasText:'Gigamic'}).click();
+  await page.locator('.editions [aria-current]').filter({hasText:'Gigamic'}).waitFor();
+  assert.equal(await page.locator('#table-count').inputValue(),'4');
+  await page.locator('form .cta').click();
+  await page.locator('section').first().waitFor();
+  await page.locator('.editions a').filter({hasText:'Deluxe'}).click();
+  await page.getByText(/Wedding Gift/).waitFor();
+  await page.goto('https://library.test/');
+  await page.reload();
+  assert.equal(await page.locator('.hero .cta').getAttribute('href'),'#rebel-princess?edition=deluxe');
+  await page.goto('https://library.test/#/table/dixit?players=8&play=1');
+  await page.locator('.editions a').filter({hasText:'3–6'}).click();
+  assert.equal(await page.locator('#table-count').inputValue(),'');
+});
+
 test('A search can reach a different box and each edition uses its own rules', async t => {
   const page = await library(t);
   await page.goto('https://library.test/');
