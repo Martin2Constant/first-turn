@@ -127,7 +127,8 @@
             "Toutes les cartes tirées comptent pour les trois, même une action ou un bonus. Une Seconde chance reçue peut servir dès le tirage suivant. Mettez de côté tout nouveau Trois à la suite ou Stop imposé, et résolvez-les après les trois tirages si la cible n’a pas sauté. Un septième numéro distinct termine aussitôt la manche pour tout le monde.",
             "Si vous avez déjà une Seconde chance, donnez la nouvelle à une autre personne active qui n’en a pas, si possible. Sinon défaussez-la. Exemple : avec un 8 et une Seconde chance, recevoir un autre 8 défausse le nouveau 8 et la protection. Le premier 8 continue de compter. Les protections inutilisées expirent en fin de manche."
           ]
-        ]
+        ],
+        "end": "Passez le reste de la pioche à gauche pour la donne suivante. Dès qu’une personne atteint ou dépasse 200 points à la fin d’une manche, le meilleur total gagne. Ce livret ne précise pas de départage."
       },
       "en": {
         "setup": [
@@ -150,7 +151,8 @@
             "All draws count towards the three, even actions and modifiers. A Second Chance gained can protect the very next draw. Set any new Flip Three or Freeze aside and resolve them after the three draws if the target did not bust. A seventh distinct number immediately ends the round for everyone.",
             "If you already have a Second Chance, give the new one to another active player who lacks one if possible. Otherwise discard it. For example, drawing a second 8 with an 8 and Second Chance discards the new 8 and the protection. The original 8 still counts. Unused protections expire at round end."
           ]
-        ]
+        ],
+        "end": "Pass the remaining deck to the left for the next deal. When anyone ends a round on 200 points or more, the highest total wins. This booklet gives no tiebreaker."
       }
     }
   ]

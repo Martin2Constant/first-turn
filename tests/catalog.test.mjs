@@ -57,6 +57,7 @@ test('Each edition retains its defining rule in both languages', async () => {
     const flip=find('flip-7');
     assert.match(flip[l].turn[1],/autre personne|another active player/);
     assert.match(schema.editionOf(flip,'the-op')[l].turn[1],/annulées|Cancel/);
+    assert.match(schema.editionOf(flip,'the-op')[l].end,/pas de départage|no tiebreaker/);
     const eco=schema.editionOf(find('jungle-speed'),'eco');
     assert.equal(eco[l].turn.length,4);
     assert.deepEqual(eco.expansions,[]);
