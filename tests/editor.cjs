@@ -33,6 +33,25 @@ test('Rebel Princess keeps the chosen edition in the guide and game aid', async 
   assert.doesNotMatch(await page.locator('.rules').innerText(), /−10/);
 });
 
+test('Happily Never After stays in Deluxe and Standard deals six princesses differently', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/#rebel-princess?edition=deluxe');
+  const extra = page.getByRole('checkbox',{name:/Happily Never After/});
+  await extra.check();
+  await page.reload();
+  assert.equal(await extra.isChecked(),true);
+  await page.locator('.editions a').filter({hasText:'Standard'}).click();
+  await page.getByText(/Reconnaître la Standard/).waitFor();
+  assert.equal(await extra.count(),0);
+  await page.locator('.guide-actions .cta').click();
+  await page.locator('#table-count').selectOption('6');
+  await page.locator('form .cta').click();
+  await page.getByText(/la sixième choisit parmi les cinq/).waitFor();
+  await page.locator('.editions a').filter({hasText:'Deluxe'}).click();
+  await page.getByText(/deux nouvelles princesses/).waitFor();
+  assert.doesNotMatch(await page.locator('.table-view').innerText(),/la sixième choisit/);
+});
+
 test('Switching boxes keeps the player count when possible and remembers the box in the library', async t => {
   const page = await library(t);
   await page.goto('https://library.test/');

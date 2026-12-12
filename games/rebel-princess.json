@@ -321,6 +321,184 @@
             "en": "Deal two princesses each, secretly keep one and reveal together. Use all the cards in each suit (1–12). Allow 8 cards each."
           }
         ]
+      },
+      "expansions": [
+        {
+          "id": "happily-never-after",
+          "source": "https://cdn.shopify.com/s/files/1/0740/4855/files/RPHNA_Expansion_Online_Rules_1.5.pdf?v=1744732947",
+          "fr": {
+            "name": "Happily Never After",
+            "setup": [
+              "Avant la distribution de la Deluxe, mélangez les deux nouvelles princesses aux douze de base. Vous pouvez inclure tout ou partie des six nouvelles cartes Manche dans votre sélection. Gardez le même nombre de manches."
+            ],
+            "reference": [
+              [
+                "Happily Never After · α, β et γ",
+                "α · Gardez deux cartes face cachée, passez le reste à gauche et recommencez jusqu’à épuisement. Ne repassez jamais les cartes gardées.",
+                "β · Après l’échange, cachez une carte autre qu’un Prince ou la Grenouille sous votre princesse. Si sa valeur correspond au nombre de plis remportés, remplacez vos demandes par −1 par pli.",
+                "γ · Après le dernier pli, la personne qui l’a gagné donne tous ses plis à gauche. Vérifiez ensuite si quelqu’un a réuni tous les Princes et la Grenouille."
+              ],
+              [
+                "Happily Never After · δ, ε et ζ",
+                "δ · Chaque Prince compte pour −1, la Grenouille pour +5.",
+                "ε · Après l’échange, chacun écarte secrètement une carte inférieure à 8. Si quelqu’un ne le peut pas, remélangez et redonnez. Additionnez les cartes écartées. Dans chaque pli, la première carte qui fait dépasser ce seuil gagne. Sinon, appliquez la règle normale.",
+                "ζ · La personne qui entame annonce sa famille mais joue face cachée. Révélez sa carte quand tout le monde a joué."
+              ],
+              [
+                "Happily Never After · princesses",
+                "Le Petit Chaperon rouge demande pendant son tour une carte précise, sauf la Grenouille. Sa propriétaire l’échange contre une carte de même famille. Une demande sans réponse consomme le pouvoir.",
+                "La Princesse Cygne peut jouer en dernier. Si elle devait entamer, la personne à sa gauche commence. Ce pouvoir est indisponible si Pocahontas a déjà désigné qui entame ce pli."
+              ]
+            ]
+          },
+          "en": {
+            "name": "Happily Never After",
+            "setup": [
+              "Before dealing in Deluxe, shuffle the two new princesses into the original twelve. You may use any of the six new round cards in your selection. Play the usual number of rounds."
+            ],
+            "reference": [
+              [
+                "Happily Never After · α, β and γ",
+                "α · Keep two cards face down and pass the rest left. Repeat until all cards are kept. Never pass a card you kept.",
+                "β · After passing, hide one card other than a Prince or the Frog under your princess. If its value matches the number of tricks you took, replace your proposals with −1 per trick.",
+                "γ · The winner of the last trick gives all their tricks to the player on their left. Then check for Rebel of the Ball."
+              ],
+              [
+                "Happily Never After · δ, ε and ζ",
+                "δ · Each Prince scores −1 and the Frog still scores +5.",
+                "ε · After passing, everyone secretly sets aside a card below 8. If anyone cannot, shuffle and redeal. Add the set-aside values. In each trick the first play that brings the total above this sum wins. Otherwise score the trick as usual.",
+                "ζ · The leader announces the suit but leads face down. Turn the card over once everyone has played."
+              ],
+              [
+                "Happily Never After · princesses",
+                "On your turn Red Riding Hood can request a specific card other than the Frog. Exchange a card of the same suit with its owner. An unsuccessful request still spends the power.",
+                "Swan Maiden can play last. If she was to lead, the player to her left leads instead. She cannot do this if Pocahontas already chose the leader for this trick."
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "standard",
+      "edition": "Bézier Standard · EN",
+      "publisher": "Bézier Games",
+      "source": "https://www.brdgmz.nl/wp-content/uploads/Spelregels-Rebel-Princess-English.pdf",
+      "fr": {
+        "setup": [
+          "De trois à cinq, distribuez deux princesses à chacun, gardez-en une et révélez ensemble. À six, donnez deux princesses à chacune des cinq premières personnes. Elles en gardent une et la sixième choisit parmi les cinq écartées. Révélez ensemble. À trois, retirez les 1, 11 et 12 de chaque famille. À quatre ou cinq, retirez les 11 et 12. À six, gardez tout.",
+          "Tirez au sort le donneur. Il distribue toutes les cartes à parts égales. La personne à sa gauche commence. Préparez cinq cartes Manche face cachée (A à E pour débuter). Réservez les sabliers noirs pour la dernière manche."
+        ],
+        "turn": [
+          "Ouvrez le pli avec une carte. Vous ne pouvez ouvrir avec un Prince que si un Prince a déjà été défaussé faute de pouvoir fournir dans cette manche, ou s’il ne vous reste que des Princes. La Grenouille ne débloque pas les Princes. Dans le sens horaire, fournissez la famille demandée si possible, sinon jouez une carte de votre choix.",
+          "La plus forte valeur dans la famille demandée ramasse le pli et ouvre le suivant. Un Prince défaussé sur une autre famille peut donc donner au gagnant du pli un point sans remporter le pli.",
+          "Comptez une demande par Prince ramassé et cinq pour la Grenouille (8 des Animaux). Avant les effets de manche, cela représente 14 demandes à trois, 15 à quatre ou cinq, et 17 à six.",
+          "Rebel of the Ball : si vous avez ramassé tous les Princes et la Grenouille, inscrivez uniquement −10 pour cette manche, quels que soient vos autres effets de score. Les autres comptent normalement. Exception : ce bonus est impossible en manche O (Wedding Gift).",
+          "Notez les scores, redistribuez et réactivez les pouvoirs. Le total cumulé le plus bas ouvre la manche suivante. En cas d’égalité, partez à gauche de la personne qui avait ouvert la manche précédente et prenez la première personne à égalité dans le sens horaire."
+        ],
+        "end": "Après cinq manches, le total le plus bas gagne. En cas d’égalité, comparez le nombre de manches à zéro ou moins. Encore à égalité ? Tout le monde joue une manche supplémentaire avec un sablier noir tiré au hasard. Même une autre personne peut alors gagner.",
+        "reference": [
+          [
+            "Reconnaître la Standard de Bézier",
+            "10 princesses et 20 cartes Manche de A à T. Faites les échanges indiqués sur votre carte. Pour raccourcir la partie, jouez trois manches au lieu de cinq."
+          ],
+          [
+            "A à E · première partie",
+            "A conserve les règles ordinaires. B : après l’échange, réservez une carte face cachée pour le dernier pli. C : jouez seulement la plus haute ou la plus basse carte de la famille jouée, même à l’entame.",
+            "D : chaque 3 retire trois demandes, donc le 3 Prince vaut −2 au total. E : sans aucun pli, ajoutez cinq demandes."
+          ],
+          [
+            "F à K",
+            "F : les Reines sont atout. G : la deuxième plus haute de la famille demandée gagne, ou l’entame si personne ne fournit. H : après l’échange, exposez tous en même temps une famille de votre main.",
+            "I : seule l’entame est visible avant la révélation collective. J : chaque Animal ajoute une demande, la Grenouille vaut donc six. K : après chaque pli, passez une carte à droite."
+          ],
+          [
+            "L à P",
+            "L : dans la famille demandée, cherchez la valeur la plus éloignée de l’entame. Si personne ne fournit, comparez les défausses. À égalité, priorité à la plus haute, puis à la première. M : séparez votre main en deux, jouez une moitié puis l’autre. N : comptez vos trois dernières cartes comme gagnées sans les jouer.",
+            "O : chacun dépose une carte cachée avant chaque pli, le gagnant prend aussi ces cadeaux. Pas de bonus −10. P : en gagnant un pli, vous pouvez échanger une carte montrée de votre main contre une carte du pli autre que la vôtre."
+          ],
+          [
+            "Q à T",
+            "Q : jouez une moitié de main puis passez l’autre à droite et jouez la moitié reçue. R : les défausses l’emportent, la plus haute gagne, la première à égalité. S : fournissez famille et parité si possible, famille en priorité, parité à défaut de la famille.",
+            "T : chaque Fée gagnée retire une demande."
+          ]
+        ]
+      },
+      "en": {
+        "setup": [
+          "With three to five players deal two princesses each, secretly keep one and reveal together. With six players, deal two princesses to each of the first five. Each keeps one. The sixth chooses from their five rejects. Reveal together. With three players remove all 1s, 11s and 12s. At four or five remove all 11s and 12s. At six use the entire deck.",
+          "Pick a random dealer to deal the whole deck evenly. The player on their left leads. Lay out five round cards face down (A through E to learn). Save black hourglasses for the final round."
+        ],
+        "turn": [
+          "Lead one card. You may lead a Prince only after someone has discarded a Prince because they could not follow suit this round, or when your hand contains only Princes. The Frog does not unlock Princes. Going clockwise, follow the led suit if possible. Otherwise play any card.",
+          "Highest card in the led suit takes the trick and leads next. A Prince discarded onto a different suit can give someone a point without winning the trick.",
+          "Score one proposal per Prince you took and five for the Frog (8 of Pets). Before round effects, the total is 14 at three players, 15 at four or five and 17 at six.",
+          "Rebel of the Ball: take every Prince and the Frog to score exactly −10 this round instead of your usual score, regardless of scoring modifiers. Others still score normally. Round O (Wedding Gift) disables this bonus.",
+          "Record scores, redeal and refresh powers. Lowest running total leads next round. For ties, go clockwise from the previous starting player’s left to the first tied player."
+        ],
+        "end": "Lowest total after five rounds wins. Break ties by most rounds scoring zero or less. Still tied? Everyone plays an extra round with a random black hourglass card. Anyone can now win.",
+        "reference": [
+          [
+            "Identifying the Bézier Standard edition",
+            "Look for 10 princesses and 20 round cards A to T. Follow the exchange printed on the card. For a short game play three rounds instead of five."
+          ],
+          [
+            "A to E · first game",
+            "A plays normally. B: after passing cards set one aside face down for the last trick. C: play only the highest or lowest of the suit you play, even when leading.",
+            "D: subtract three proposals per 3, so the Prince 3 nets −2. E: taking no tricks adds five proposals."
+          ],
+          [
+            "F to K",
+            "F: Queens are trumps. G: second highest in suit wins, or the leader if nobody follows. H: after passing, simultaneously reveal all your cards of one suit.",
+            "I: only the lead is visible until everyone reveals. J: add one proposal per Pet, making the Frog worth six. K: pass a card right after each trick."
+          ],
+          [
+            "L to P",
+            "L: in the led suit, find the value furthest from the lead. Compare discards if nobody follows. Break ties by higher number, then earlier play. M: split your hand and play one half, then the other. N: count your final three cards as winnings without playing them.",
+            "O: each player puts down a hidden card before each trick. The winner also takes these gifts. No −10 bonus. P: after winning, you may show a card in hand and swap it for a card in the trick other than yours."
+          ],
+          [
+            "Q to T",
+            "Q: play half your hand, pass the reserved half right and play what you get. R: highest off-suit discard wins, earliest on a tie. S: match suit and parity if possible. Suit takes priority. Match parity if void.",
+            "T: subtract one per Fairy taken."
+          ]
+        ]
+      },
+      "table": {
+        "changes": [
+          {
+            "players": [
+              3
+            ],
+            "at": "setup.0",
+            "fr": "Donnez deux princesses à chacun. Gardez-en une secrètement puis révélez ensemble. Retirez les 1, 11 et 12 dans chaque famille (2–10). Prévoyez 12 cartes par personne.",
+            "en": "Deal two princesses each, secretly keep one and reveal together. Remove the 1s, 11s and 12s in each suit (2–10). Allow 12 cards each."
+          },
+          {
+            "players": [
+              4
+            ],
+            "at": "setup.0",
+            "fr": "Donnez deux princesses à chacun. Gardez-en une secrètement puis révélez ensemble. Retirez les 11 et 12 dans chaque famille (1–10). Prévoyez 10 cartes par personne.",
+            "en": "Deal two princesses each, secretly keep one and reveal together. Remove the 11s and 12s in each suit (1–10). Allow 10 cards each."
+          },
+          {
+            "players": [
+              5
+            ],
+            "at": "setup.0",
+            "fr": "Donnez deux princesses à chacun. Gardez-en une secrètement puis révélez ensemble. Retirez les 11 et 12 dans chaque famille (1–10). Prévoyez 8 cartes par personne.",
+            "en": "Deal two princesses each, secretly keep one and reveal together. Remove the 11s and 12s in each suit (1–10). Allow 8 cards each."
+          },
+          {
+            "players": [
+              6
+            ],
+            "at": "setup.0",
+            "fr": "À six, donnez deux princesses à chacune des cinq premières personnes. Elles en gardent une et la sixième choisit parmi les cinq écartées. Révélez ensemble. Conservez toutes les cartes de chaque famille. Chacun reçoit huit cartes.",
+            "en": "With six players, deal two princesses to each of the first five. Each keeps one. The sixth chooses from their five rejects. Reveal together. Keep all the cards in every suit. Deal eight cards per person."
+          }
+        ]
       }
     }
   ]
