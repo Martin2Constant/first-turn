@@ -175,6 +175,58 @@ test('Export preserves each guide and submission requires confirmation', async t
   assert.equal(await confirmation.getAttribute('href'),'https://martinconstant.com/jeux/proposer.php?draft='+'a'.repeat(48));
 });
 
+test('Drafts survive reload without changing raw input or losing English', async t => {
+  const page=await library(t);
+  await page.goto('https://library.test/#/edit/quoridor');
+  const players=page.getByLabel(/Joueurs \(ex/);
+  await players.fill('2, ');
+  await page.getByLabel('Inclure la traduction anglaise').uncheck();
+  await page.reload();
+  assert.equal(await players.inputValue(),'2, ');
+  await page.getByLabel('Inclure la traduction anglaise').check();
+  assert.equal(await page.getByLabel('Nom du jeu',{exact:true}).last().inputValue(),'Quoridor');
+  await players.fill('2');
+  await page.getByText('Télécharger ma fiche').click();
+  assert.match(await page.locator('[role=status]').innerText(),/effectifs/);
+  await page.getByLabel('Durée moyenne (minutes)').fill('0');
+  await page.locator('form summary').first().click();
+  await page.getByText('Télécharger ma fiche').click();
+  assert.equal(await page.locator('input[type=number]').isVisible(),true);
+  assert.match(await page.locator('[role=status]').innerText(),/durée/);
+});
+
+test('An older response cannot confirm changed content and indexed steps cannot silently move', async t=>{
+  const page=await library(t);
+  let release;
+  const delay=new Promise(resolve=>{release=resolve;});
+  await page.route('**/proposer.php',async route=>{
+    await delay;
+    await route.fulfill({json:{draft:'a'.repeat(48)},headers:{'Access-Control-Allow-Origin':'*'}});
+  });
+  await page.goto('https://library.test/#/edit/faraway');
+  const request=page.waitForRequest('**/proposer.php');
+  await page.getByText('Proposer ma fiche').click();
+  await request;
+  const setup=page.getByLabel(/Mise en place \(une étape/).first();
+  await setup.fill('Nouvelle étape.\n'+await setup.inputValue());
+  release();
+  await page.locator('.editor-submit button[type=button]:enabled').waitFor();
+  assert.equal(await page.locator('.editor-submit a').last().isVisible(),false);
+  await page.getByText('Télécharger ma fiche').click();
+  assert.match(await page.locator('[role=status]').innerText(),/numéro des étapes/);
+});
+
+test('Duplicate replacements stay editable but cannot be exported', async t=>{
+  const page=await library(t);
+  await page.goto('https://library.test/#/edit/skull-king');
+  await page.getByText('Illustrations et extensions',{exact:true}).click();
+  await page.getByText('Ajouter · Règles remplacées',{exact:true}).first().click();
+  const targets=page.getByLabel('Quelle règle change ?');
+  await targets.nth(1).selectOption(await targets.first().inputValue());
+  await page.getByText('Télécharger ma fiche').click();
+  assert.match(await page.locator('[role=status]').innerText(),/deux fois/);
+});
+
 test('Spicy separates optional cards and its edit button opens the current language first', async t => {
   const page = await library(t);
   for (const [code, current, next, special, edit] of [

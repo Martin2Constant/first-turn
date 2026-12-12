@@ -115,7 +115,8 @@ const validateGameData = (() => {
     if (table.specialCards!==undefined) {
       const cards = table.specialCards;
       assert(cards && Number.isInteger(cards.step) && cards.step>=0 && langs.every(l=>cards.step<game[l].setup.length &&
-        game[l].specialRules?.length>1 && Array.isArray(cards[l]) && cards[l].length===2 && cards[l].every(nonempty)), 'Invalid special cards');
+        game[l].specialRules?.length>1 && game[l].specialRules.length===game.fr.specialRules.length &&
+        Array.isArray(cards[l]) && cards[l].length===2 && cards[l].every(nonempty)), 'Invalid special cards');
     }
   }
 
