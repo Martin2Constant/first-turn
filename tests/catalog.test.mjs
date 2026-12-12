@@ -8,6 +8,21 @@ import expansions from '../www/expansions.js';
 import schema from '../www/game-schema.js';
 const { selectedRules, playersWithExpansions } = expansions;
 
+test('Editions inherit shared rules and validate all overrides', async () => {
+  const g = (await readCatalog('games','www/art')).find(g => g.id === 'rebel-princess');
+  const deluxe = schema.editionOf(g,'deluxe');
+  assert.equal(deluxe.id, g.id);
+  assert.equal(deluxe.fr.goal, g.fr.goal);
+  assert.match(deluxe.fr.turn.join(' '), /−10/);
+  assert.doesNotMatch(JSON.stringify(g.table), /−10/);
+  assert.equal(schema.editionOf(g,'unknown'), g);
+  const bad = structuredClone(g);
+  bad.editions[0].source = 'http://example.org';
+  assert.throws(() => schema.validateGameData(bad), /HTTPS/);
+  bad.editions[0] = bad.editions[1];
+  assert.throws(() => schema.validateGameData(bad), /duplicate edition/);
+});
+
 test('Every table configuration validates and broken faction steps are rejected', async () => {
   const games = await readCatalog('games','www/art');
   const root = structuredClone(games.find(g=>g.id==='root'));

@@ -1,3 +1,11 @@
+function editionOf(game, id) {
+  const edition = game.editions?.find(item => item.id === id);
+  if (!edition) return game;
+  const result = {...game, ...edition, id:game.id, fr:{...game.fr,...edition.fr}};
+  if (game.en) result.en = {...game.en,...edition.en};
+  return result;
+}
+
 const validateGameData = (() => {
   const assert = (condition, message) => { if (!condition) throw new Error(message); };
   const nonempty = value => typeof value === 'string' && value.trim().length > 0;
@@ -111,7 +119,7 @@ const validateGameData = (() => {
     }
   }
 
-  function validateGameData(game) {
+  function validateGuide(game) {
     const imageFiles = [];
     assert(Number.isSafeInteger(game.minutes) && game.minutes > 0, 'minutes must be a positive integer');
     assert([1, 2, 3].includes(game.complexity), 'complexity must be 1, 2 or 3');
@@ -159,6 +167,23 @@ const validateGameData = (() => {
     validateTable(game);
     return imageFiles;
   }
-  return validateGameData;
+  return function validateGameData(game) {
+    const files = validateGuide(game);
+    if (game.edition !== undefined) assert(nonempty(game.edition), 'Invalid edition label');
+    if (game.editions === undefined) return files;
+    assert(game.edition && Array.isArray(game.editions) && game.editions.length, 'Missing edition label or alternatives');
+    const ids = new Set();
+    for (const e of game.editions) {
+      assert(e && nonempty(e.id) && slug.test(e.id) && !ids.has(e.id), 'Invalid or duplicate edition ID');
+      ids.add(e.id);
+      assert(nonempty(e.edition) && nonempty(e.publisher) && nonempty(e.source), 'Missing edition details');
+      assert(Object.keys(e).every(k => ['id','edition','publisher','source','players','minutes','complexity','fr','en','table','expansions','illustrations','icon'].includes(k)), 'Unknown edition field');
+      for (const l of ['fr','en']) if (e[l] !== undefined) {
+        assert(game[l] && e[l] && typeof e[l] === 'object' && !Array.isArray(e[l]), 'Invalid edition language');
+      }
+      files.push(...validateGuide(editionOf(game,e.id)));
+    }
+    return files;
+  };
 })();
-if (typeof module !== 'undefined') module.exports = { validateGameData };
+if (typeof module !== 'undefined') module.exports = { validateGameData, editionOf };

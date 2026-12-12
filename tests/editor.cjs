@@ -12,6 +12,27 @@ async function library(t, platform) {
   await page.route('https://library.test/', route => route.fulfill({path:resolve('dist/premier-tour.html'),contentType:'text/html'}));
   return page;
 }
+test('Rebel Princess keeps the chosen edition in the guide and game aid', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/#rebel-princess');
+  assert.doesNotMatch(await page.locator('.rules').innerText(), /−10/);
+  await page.locator('.editions a').filter({hasText:'Deluxe'}).click();
+  await page.getByText(/Rebel of the Ball/).first().waitFor();
+  await page.locator('.guide-actions .cta').click();
+  await page.locator('#table-count').selectOption('4');
+  await page.locator('form .cta').click();
+  await page.getByText(/Wedding Gift/).waitFor();
+  await page.reload();
+  await page.locator('[data-lang=en]').click();
+  await page.getByText(/Lowest running total/).waitFor();
+  await page.locator('.back').click();
+  await page.locator('.rules').waitFor();
+  assert.match(await page.locator('.source').getAttribute('href'), /RPDX/);
+  await page.locator('.editions a').filter({hasText:'Gigamic'}).click();
+  await page.getByText(/winner of the last trick/i).waitFor();
+  assert.doesNotMatch(await page.locator('.rules').innerText(), /−10/);
+});
+
 test('Mission setup follows the selected flight, expansion, language and crew size', async t => {
   const page = await library(t);
   await page.goto('https://library.test/#/table/sky-team');

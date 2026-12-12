@@ -158,6 +158,11 @@ details p{padding:0 0 10px}
 .editor-submit p{flex-basis:100%}.editor-submit [role=status]:empty{display:none}
 .guide-actions{display:flex;align-items:baseline;gap:8px 18px;flex-wrap:wrap}
 .guide-actions a:last-child{color:var(--ink)}
+.editions{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0;font-size:15px}
+.editions strong{flex-basis:100%}
+.editions a{padding:10px 14px;border-radius:8px;border:1px solid #abb8aa;text-decoration:none;background:#fffdf8}
+.editions a:hover{text-decoration:underline}
+.editions [aria-current]{background:#214e40;color:#fff;border-color:#214e40;font-weight:600}
 .table-view{max-width:750px;margin:0 auto 48px}
 .table-view h1{margin:0 0 12px}.table-view h2{margin:24px 0 8px}
 .table-form{display:grid;gap:18px;margin:24px 0;justify-items:start}

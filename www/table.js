@@ -27,7 +27,7 @@ function tableRules(game, code, owned, count, option) {
   return selectedRules({...game,[code]:base,expansions}, code, owned, excluded);
 }
 
-function renderTable(game, params) {
+function renderTable(game, params, editionId = '') {
   const tr = (fr,en) => lang === 'fr' ? fr : en;
   const code = contentLang(game), ownedHere = owned.get(game.id);
   const table = game.table || {};
@@ -57,8 +57,8 @@ function renderTable(game, params) {
   const url = '#/table/'+game.id;
   const mode = tr('Ma partie','My game');
   document.title = mode+' · '+copy(game).name;
-  const back = '<a class="back" href="#'+game.id+'">'+icon('back')+tr('Fiche du jeu','Game guide')+'</a>';
-  const shell = body => { app.innerHTML = '<div class="table-view">'+back+'<div class="genre">'+mode+'</div><h1 tabindex="-1">'+title(game)+'</h1>'+body+'</div>'; };
+  const back = '<a class="back" href="#'+game.id+(editionId?'?edition='+editionId:'')+'">'+icon('back')+tr('Fiche du jeu','Game guide')+'</a>';
+  const shell = body => { app.innerHTML = '<div class="table-view">'+back+'<div class="genre">'+mode+'</div><h1 tabindex="-1">'+title(game)+'</h1>'+editionTabs(game,editionId,true)+body+'</div>'; };
   const check = (key,id,label,checked) => '<label><input type="checkbox" name="'+key+'" value="'+escapeText(id)+'" '+(checked?'checked':'')+'>'+escapeText(label)+'</label>';
   if (!playing) {
     const countLabel = tr('Combien de joueurs ?','How many players?');
@@ -72,6 +72,7 @@ function renderTable(game, params) {
       (cards.length?'<fieldset><legend>'+escapeText(table.specialCards[code][0])+'</legend><p>'+tr('Pour une partie classique, laissez toutes les cases vides.','For a standard game, leave all boxes empty.')+'</p>'+cards.map(([name],i)=>check('card',String(i),name,params.getAll('card').includes(String(i)))).join('')+'</fieldset>':'')+
       '<p role="alert"></p><button class="cta" type="submit">'+tr('Afficher l’aide de partie','Show game aid')+'</button></form>');
     const form = app.querySelector('form');
+    if (editionId) form.insertAdjacentHTML('afterbegin','<input type="hidden" name="edition" value="'+editionId+'">');
     if (form.elements.method) {
       const box = form.querySelector('#table-factions');
       const updateSeats = () => {

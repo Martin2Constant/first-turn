@@ -100,6 +100,8 @@ const renderEditor = (() => {
     };
     const meta = section(form, t('Le jeu', 'Game details'), true);
     const publisher = field(meta, t('Éditeur', 'Publisher'), game.publisher);
+    const edition = field(meta, t('Édition de la boîte (facultative)', 'Box edition (optional)'), game.edition);
+    if (game.editions) el(meta,'p',t('Ce formulaire modifie la fiche de base. Les autres éditions héritent des règles communes. Pour modifier leurs différences, utilisez GitHub.','This form edits the base guide. Other editions inherit shared rules. Edit their differences on GitHub.'));
     const source = field(meta, t('Lien vers la règle officielle', 'Link to the official rules'), game.source);
     const players = field(meta, t('Joueurs (ex. 2, 3, 4 ou 3+)', 'Players (e.g. 2, 3, 4 or 3+)'),
       Array.isArray(game.players) ? game.players.join(', ') : game.players ? game.players + '+' : '');
@@ -209,6 +211,7 @@ const renderEditor = (() => {
       const result = {...game, publisher:publisher.value.trim(),source:ruleLink(source.value),complexity:Number(complexity.value),minutes:Number(minutes.value),
         players:/^\d+\+$/.test(players.value.trim()) ? Number(players.value.trim().slice(0,-1)) : players.value.split(',').map(Number),fr:french.read()};
       delete result.id;
+      if (edition.value.trim()) result.edition = edition.value.trim(); else delete result.edition;
       if(english.checked) result.en=translation.read(); else delete result.en;
       if(iconFile()) result.icon=iconFile(); else delete result.icon;
       for(const [key,items] of [['illustrations',figures()],['expansions',exts()]]) {
