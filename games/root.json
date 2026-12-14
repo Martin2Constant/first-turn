@@ -59,7 +59,7 @@
           },
           {
             "fr": "Remplissez vos trois pistes avec les bâtiments restants, en laissant la première case de chaque piste visible. Le bois reste dans votre réserve jusqu’à l’Aurore.",
-            "en": "Fill the three tracks with your remaining buildings, leaving the first space of each exposed. Your wood stays in supply until Birdsong."
+            "en": "Fill the three tracks with your remaining buildings. The first space on each track should be empty. Keep your wood in the supply until Birdsong."
           }
         ],
         "militant": true
@@ -222,7 +222,7 @@
           },
           {
             "fr": "Choisissez la couleur initiale des Parias. Placez le marqueur côté Parias. Remplissez les pistes avec les quatorze jardins restants en laissant visible la case du jardin déjà posé.",
-            "en": "Choose the initial outcast suit and place the marker outcast side up. Fill the tracks with the other fourteen gardens, leaving the placed garden’s space exposed."
+            "en": "Choose the initial Outcast suit and put the marker Outcast side up. Fill the tracks with the other fourteen gardens. Leave the space for the garden you’ve already placed empty."
           }
         ]
       },
@@ -536,7 +536,7 @@
     "name": "Root",
     "type": "Stratégie asymétrique",
     "pitch": "Quelle clairière contrôler, et pourquoi ? Votre plateau de faction donne à chaque action un but différent.",
-    "goal": "Plusieurs factions se disputent les mêmes clairières, mais chacune a sa façon d’atteindre les 30 points de victoire. La Marquise construit, la Canopée entretient ses perchoirs, l’Alliance étend la sympathie et le Vagabond utilise ses objets pour explorer, aider ou accomplir des quêtes. Regardez ce qui fait marquer la faction en tête pour savoir où intervenir avant son prochain tour.",
+    "goal": "Vous vous disputez les mêmes clairières, mais chaque faction a sa façon d’atteindre les 30 points de victoire. La Marquise construit des bâtiments. La Canopée marque grâce à ses perchoirs et l’Alliance en étendant la sympathie. Le Vagabond utilise ses objets pour explorer, aider les autres ou accomplir des quêtes. Avant le prochain tour de la faction en tête, repérez ce qui va lui rapporter des points pour savoir où intervenir.",
     "setup": [
       "Choisissez une faction par personne. Avec les seules factions de base, Marquise et Canopée forment une paire jouable à deux. À deux, écartez les quatre cartes Domination. Sur la carte Hiver, attribuez les couleurs de clairière à l’aide des marqueurs mélangés face cachée.",
       "Tirez le premier joueur au sort. Scores à zéro, trois cartes chacun. Disposez les objets à fabriquer et les ruines. Installez les factions choisies dans l’ordre des lettres de leur plateau."
@@ -548,11 +548,11 @@
       "Alliance : dépensez des partisans de la bonne couleur pour vous révolter ou étendre la sympathie à l’aurore. Exemple de premier tour : posez votre première sympathie, puis mobilisez une carte de votre main de jour pour préparer le prochain tour.",
       "Vagabond : rafraîchissez des objets, puis vous pouvez vous faufiler. De jour, épuisez les objets appropriés : une botte pour un déplacement ordinaire, une torche pour explorer une ruine. Au crépuscule, suivez la pioche et les limites de votre plateau."
     ],
-    "end": "Dès qu’une faction atteint 30 points, elle gagne immédiatement. À partir de trois joueurs, une carte Domination peut remplacer cette course à partir de 10 points ; suivez son objectif et le cas particulier du Vagabond.",
+    "end": "Une faction gagne dès qu’elle atteint 30 points. Si vous jouez à trois ou plus, vous pouvez changer d’objectif dès que vous avez 10 points. Suivez alors la condition de victoire de votre carte Domination. Pour le Vagabond, appliquez la règle de coalition.",
     "faq": [
       [
         "Qui contrôle une clairière pour se déplacer ?",
-        "Comptez guerriers et bâtiments, pas les jetons. Il faut être seul en tête ; la Canopée l’emporte à égalité si elle y a au moins une pièce. Pour un déplacement ordinaire, contrôlez le départ ou l’arrivée. Le Vagabond se déplace sans cette contrainte."
+        "Dans chaque clairière, additionnez vos guerriers et vos bâtiments. Les jetons ne comptent pas. Vous contrôlez la clairière si votre total dépasse celui de chaque adversaire. À égalité en tête, la Canopée l’emporte si elle a une pièce sur place. Pour vous déplacer, vous devez contrôler la clairière de départ ou celle d’arrivée. Le Vagabond fait exception."
       ],
       [
         "Comment se résout un combat ?",
@@ -583,7 +583,7 @@
       [
         "Canopée · programmer et résoudre le Décret",
         "Sans carte en main à l’aurore, piochez-en une. Ajoutez obligatoirement une carte, éventuellement deux, dont au plus un oiseau. Chaque carte reste au Décret de manche en manche. Sans perchoir, appliquez le Nouveau perchoir de votre plateau. Fabriquez avec vos perchoirs puis résolvez toutes les cartes de chaque colonne, dans l’ordre de votre choix à l’intérieur de la colonne.",
-        "Recruter exige un perchoir de la couleur demandée. Déplacer exige un départ de cette couleur. Combattre exige un adversaire dans cette couleur. Construire exige une clairière de cette couleur que vous contrôlez, avec place et sans perchoir. Un oiseau autorise toute couleur. En crise, perdez un point par oiseau du Décret (vizirs compris), défaussez tout sauf les vizirs, remplacez le dirigeant, réaffectez ses vizirs et passez au crépuscule : vous marquez encore pour les perchoirs."
+        "La couleur de la carte indique où agir. Pour recruter, il vous faut un perchoir dans une clairière de cette couleur. Pour vous déplacer, c’est la clairière de départ qui doit correspondre. Pour combattre, il faut un adversaire dans une clairière de cette couleur. Pour construire, choisissez une clairière de cette couleur que vous contrôlez, avec un emplacement libre et sans perchoir. Un oiseau vous laisse choisir la couleur. En cas de crise, perdez un point par oiseau du Décret, vizirs compris. Gardez les vizirs et défaussez les autres cartes. Changez de dirigeant, réaffectez ses vizirs et passez directement au crépuscule. Vous marquez quand même les points de vos perchoirs."
       ],
       [
         "Alliance · payer avec les partisans et utiliser les officiers",
@@ -606,27 +606,27 @@
     "name": "Root",
     "type": "Asymmetric strategy",
     "pitch": "Which clearing should you rule, and why? Your faction board gives each action a different purpose.",
-    "goal": "Several factions share one woodland, but each has its own route to 30 victory points. The Marquise builds, the Eyrie maintains roosts, the Alliance spreads sympathy, and the Vagabond uses items to explore, aid others or complete quests. Watch what scores points for the leading faction to decide where you can intervene before its next turn.",
+    "goal": "You’re competing over the same clearings, but each faction has its own way of reaching 30 victory points. The Marquise builds. The Eyrie scores for roosts and the Alliance for spreading sympathy. The Vagabond uses items to explore, help others or complete quests. To decide where to intervene, look at how the leading faction is likely to score on its next turn.",
     "setup": [
       "Pick one faction each. Of the base factions, Marquise and Eyrie make a playable pair at two. Remove all four dominance cards at two. On the winter map, assign clearing suits by shuffling the clearing markers face down.",
       "Randomly choose the starting player. Begin at zero points with three cards each. Set out the craftable items and ruins. Set up the selected factions in the letter order on their boards."
     ],
-    "flow": "Going clockwise, take a whole turn each: Birdsong, Daylight, Evening. Read your board from top to bottom. Another faction may have different actions and even score at a different time.",
+    "flow": "Take a full turn each, going clockwise. Start at the top of your faction board and work down through Birdsong, Daylight and Evening. The player next to you may get different actions or score at a different point in their turn.",
     "turn": [
       "Marquise: produce wood at sawmills. In Daylight you may craft, then take up to three actions. For example, build in an open slot in a clearing you rule using wood connected through clearings you rule.",
       "Eyrie: add one or two cards to the Decree, at most one bird. In Daylight resolve every column from left to right respecting suits. A mandatory action you cannot perform triggers turmoil. In Evening score for roosts.",
       "Alliance: spend matching supporters to revolt or spread sympathy in Birdsong. For an opening, place your first sympathy, then mobilise a hand card in Daylight to prepare the next turn.",
       "Vagabond: refresh items, then you may slip. In Daylight exhaust appropriate items: a boot for an ordinary move, a torch to explore a ruin. In Evening follow the draw and capacity steps on your board."
     ],
-    "end": "The first faction to reach 30 wins immediately. With three or more players a dominance card may replace this goal once you have 10 points. Follow its condition and the Vagabond’s special coalition rule.",
+    "end": "A faction wins as soon as it reaches 30 points. If at least three people are playing, you can change your objective once you have 10 points. Follow the victory condition on your dominance card. If you’re the Vagabond, use the special coalition rule.",
     "faq": [
       [
         "Who rules a clearing for movement?",
-        "Count warriors and buildings, ignoring tokens. You need an outright lead; the Eyrie wins ties if it has a piece there. For an ordinary move rule the origin or destination. The Vagabond ignores that restriction."
+        "Add up your warriors and buildings in the clearing. Tokens don’t count. You rule the clearing if your total is higher than anyone else’s. Ties for the lead are won by the Eyrie if they have a piece there. To move, you must rule either the clearing you leave or the one you enter. The Vagabond is exempt."
       ],
       [
         "How do battles work?",
-        "Choose an enemy present. Resolve any ambush, then roll both dice. Attacker gets high, defender low; a defending Alliance reverses that. Rolled hits are capped by your warriors (the Vagabond’s undamaged swords). Apply bonuses, including +1 against a defenceless target. Choose your own losses, warriors first. Removing an enemy building or token scores 1 point."
+        "Choose an enemy in your clearing. Once any ambush is resolved, roll both dice. The higher roll goes to the attacker, the lower to the defender. Swap them if the Alliance is defending. Your hits from the dice are limited by how many warriors you have there, or how many undamaged swords you have as the Vagabond. Apply bonuses, including +1 against a defenceless target. Each side chooses its own losses. Warriors are removed first. You score 1 point for each enemy building or token you remove."
       ],
       [
         "How do I craft an item?",
@@ -643,7 +643,7 @@
       [
         "Movement, ambush and casualties",
         "Move any number of your warriors from one clearing along a path to one adjacent clearing. Rule either end. For example, a warrior may leave an enemy clearing for one you rule. Moving through a second clearing would take another move.",
-        "In battle the defender may first discard an Ambush matching the clearing (a bird is wild). The attacker can cancel it with a matching Ambush. Otherwise deal two hits to the attacker before rolling. If no attacking warriors remain, stop. Dice hits are simultaneous. After warriors, each owner chooses which of their buildings and tokens to lose. Removing a warrior normally earns no points."
+        "Before you roll, the defender may discard an Ambush that matches the clearing. A bird is wild. Unless the ambush is cancelled by a matching Ambush from the attacker, the attacker takes two hits right away. If no attacking warriors remain, the battle ends here. Otherwise, roll the dice. Hits from the dice are dealt simultaneously. Once your warriors are gone, you choose which of your buildings and tokens to lose. You usually score nothing for removing a warrior."
       ],
       [
         "Marquise · wood, recruiting and actions",
@@ -652,8 +652,8 @@
       ],
       [
         "Eyrie · programming and resolving the Decree",
-        "If empty-handed at Birdsong, draw one. Add one card, optionally two, with at most one bird. Cards stay from round to round. If you lack a roost, use the board’s emergency roost instruction. Craft with roosts, then resolve every card in each column, in any order within that column.",
-        "Recruit needs a roost of the specified suit. Move needs a starting clearing of that suit. Battle needs an opponent in that suit. Build needs a ruled clearing of that suit with room and no roost. Birds allow any suit. In turmoil, lose one point per bird in the Decree including Viziers. Discard all but the Viziers, replace the leader, assign its Viziers and go straight to Evening, still scoring for roosts."
+        "If you have no cards in hand at Birdsong, draw one. Add one or two cards to the Decree, at most one of them a bird. Cards stay in the Decree from round to round. If you have no roosts, follow the emergency roost instruction on your board. Craft with your roosts, then work through the Decree one column at a time. All the cards in a column must be resolved before you move on, but you choose their order within the column.",
+        "The card’s suit tells you where to act. To recruit, you need a roost in a matching clearing. When you move, it’s the clearing you leave that has to match. To battle, find an opponent in a matching clearing. To build, you need to rule a matching clearing with an open slot and no roost. A bird lets you choose any suit. If you fall into turmoil, lose one point per bird in the Decree, including the Viziers. Keep the Viziers and discard the other cards. Replace your leader, assign the new leader’s Viziers and go straight to Evening. You still score for your roosts."
       ],
       [
         "Alliance · paying supporters and using officers",
@@ -698,7 +698,7 @@
           [
             "Culte · choisir le Paria et payer une conspiration",
             "Comptez les couleurs des Âmes perdues en ignorant les oiseaux. La couleur seule en tête devient Paria. Si c’est déjà la couleur en vigueur ou qu’il y a égalité en tête, conservez la couleur actuelle et rendez-la Haïe. Videz les Âmes perdues avant de conspirer. Une croisade coûte deux acolytes : combattez sur place ou partez de la couleur Paria et combattez à destination. Convertir coûte deux pour remplacer un guerrier ennemi ; sanctifier coûte trois pour remplacer un bâtiment ennemi par un jardin. Si le Paria est Haï, chaque coût baisse d’un.",
-            "Pendant le Jour, révélez une carte par rituel. Les cartes révélées ne sont plus disponibles pour un autre rituel de ce tour. Dépenser pour marquer dans une couleur et simplement révéler pour y recruter sont deux opérations distinctes. Le soir, suivez le retour des cartes et la fabrication de votre plateau."
+            "Pendant le Jour, révélez une carte par rituel. Les cartes révélées ne sont plus disponibles pour un autre rituel de ce tour. Pour marquer des points dans une couleur, dépensez la carte. Pour y recruter, il suffit de la révéler. Le soir, suivez le retour des cartes et la fabrication de votre plateau."
           ]
         ]
       },
@@ -720,7 +720,7 @@
           [
             "Cult · selecting the Outcast and paying for conspiracies",
             "Count Lost Souls by suit, ignoring birds. A sole leading suit becomes Outcast. If it was already Outcast or if no suit leads, keep the current suit and make it Hated. Empty Lost Souls before conspiring. Crusade costs two acolytes to battle in an Outcast clearing or move from one and battle at destination. Convert costs two to replace an enemy warrior; Sanctify costs three to replace an enemy building with a garden. Each costs one fewer if Hated.",
-            "In Daylight reveal a card per ritual. A revealed card cannot pay for another ritual this turn. Spending to score a suit and revealing to recruit there are distinct. Follow the board for returning cards and crafting in Evening."
+            "In Daylight reveal a card per ritual. A revealed card cannot pay for another ritual this turn. To score in a suit, spend a card. To recruit there, just reveal it. Follow the board for returning cards and crafting in Evening."
           ]
         ]
       }

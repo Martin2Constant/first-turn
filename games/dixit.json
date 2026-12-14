@@ -121,8 +121,8 @@
   "fr": {
     "name": "Dixit",
     "type": "Images et imagination",
-    "pitch": "Quel indice ferait penser à votre image à une personne autour de la table, mais pas à toutes ?",
-    "goal": "À votre tour de raconter, faites deviner une illustration de votre main avec un indice. Les autres glissent une de leurs images parmi les réponses possibles. Votre indice doit mettre au moins une personne sur la piste sans convaincre tout le monde. Quand vous écoutez, vous marquez en retrouvant la carte du conteur et en attirant des votes sur la vôtre. Le plus haut score gagne.",
+    "pitch": "Quel indice aiderait au moins une personne à trouver votre image sans la révéler à tout le monde ?",
+    "goal": "Le conteur choisit une image dans sa main et donne un indice. Chacun des autres joueurs ajoute une de ses propres images pour brouiller les pistes. Si vous êtes le conteur, il faut qu’au moins une personne retrouve votre carte, mais pas tout le monde. Quand un autre joueur raconte, vous cherchez la carte du conteur et vous essayez d’attirer des votes sur la vôtre. Les deux vous rapportent des points. Le plus haut score gagne.",
     "setup": [
       "Chacun prend un lapin et le cadran de vote de sa couleur. Placez les lapins sur 0. Mélangez les 84 images et distribuez-en six par personne, sept à trois joueurs. Gardez la pioche face cachée.",
       "Regardez vos images en secret. La première personne qui trouve un indice devient conteur."
@@ -162,7 +162,7 @@
     "name": "Dixit",
     "type": "Images and imagination",
     "pitch": "What clue would point one player towards your picture without giving it away to everyone?",
-    "goal": "As storyteller, give a clue for one picture in your hand. The other players slip their own pictures in among the possible answers. Aim for a clue that someone will recognise but that won’t give your card away to everyone. When guessing, score by finding the storyteller’s picture and by drawing votes to your own decoy. Highest score wins.",
+    "goal": "As storyteller, choose a picture from your hand and give a clue. Everyone else slips in a picture of their own to throw the others off. You want at least one person to find your picture without giving it away to everyone. When someone else tells the story, you earn points both for finding their card and for getting others to vote for yours. Whoever scores the most points wins.",
     "setup": [
       "Take a rabbit and voting dial of the same colour and start at 0. Shuffle the 84 pictures. Deal six each, or seven with three players. Leave the deck face down.",
       "Look at your hand in secret. The first player with a clue becomes the storyteller."

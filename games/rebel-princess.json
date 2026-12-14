@@ -83,12 +83,12 @@
     "name": "Rebelles Princesses",
     "type": "Jeu de plis",
     "pitch": "La grenouille paraît inoffensive. À elle seule, elle vaut cinq demandes en mariage.",
-    "goal": "Traversez les cinq journées du bal en recevant le moins de demandes en mariage. Chaque personne joue une carte et la plus forte de la famille demandée ramasse le pli entier, y compris les Princes que les autres ont pu y glisser. Un Prince vaut une demande et la Grenouille en vaut cinq à elle seule. Choisissez donc quand prendre la main et quand la laisser filer.",
+    "goal": "Pendant les cinq journées du bal, essayez de recevoir le moins de demandes en mariage. Chacun joue une carte. Si la vôtre est la plus forte de la famille demandée, vous ramassez le pli entier, y compris les Princes que les autres y ont glissés. Chaque Prince en vaut une et la Grenouille en vaut cinq à elle seule. Tenez-en compte pour décider quand prendre la main et quand la laisser filer.",
     "setup": [
       "À trois, retirez les 1, 11 et 12 des quatre familles. À quatre ou cinq, retirez les 11 et 12. À six, gardez tout. Mélangez et distribuez toutes les cartes à parts égales.",
       "Chacun choisit une princesse. La première personne à choisir commence. Si vous distribuez les princesses au hasard, la dernière personne à avoir assisté à un mariage commence. Préparez cinq cartes Manche face cachée, par exemple A, C, B, D et M pour débuter."
     ],
-    "flow": "Au début de chaque manche, lisez sa règle spéciale : elle prime sur la règle habituelle. Échangez simultanément les cartes indiquées avant de regarder ce que vous recevez. Votre pouvoir de princesse est disponible une fois par manche.",
+    "flow": "Commencez par lire la règle de la manche. Si elle contredit la règle habituelle, c’est elle qui s’applique. Passez les cartes indiquées tous en même temps. Attendez que chacun ait donné ses cartes avant de regarder celles que vous recevez. Chaque princesse peut utiliser son pouvoir une fois par manche.",
     "turn": [
       "Ouvrez le pli avec une carte. Vous ne pouvez ouvrir avec un Prince que si un Prince a déjà été défaussé faute de pouvoir fournir dans cette manche, ou s’il ne vous reste que des Princes. La Grenouille ne débloque pas les Princes. Dans le sens horaire, fournissez la famille demandée si possible, sinon jouez une carte de votre choix.",
       "La plus forte valeur dans la famille demandée ramasse le pli et ouvre le suivant. Un Prince défaussé sur une autre famille peut donc donner au gagnant du pli un point sans remporter le pli.",
@@ -135,24 +135,24 @@
     "name": "Rebel Princess",
     "type": "Trick-taking",
     "pitch": "That innocent frog brings five marriage proposals in a single trick.",
-    "goal": "Get through five days at the ball with the fewest marriage proposals. Everyone plays one card. The highest card in the suit led takes the whole trick, including any Princes the others slipped in. Each Prince brings one proposal, and the Frog brings five on its own. Choose when to take the lead and when to let a trick go.",
+    "goal": "Try to receive the fewest marriage proposals over five days at the ball. Each of you plays one card. If yours is the highest in the suit led, you take the entire trick, including any Princes the others slipped in. Each Prince brings one proposal. The Frog alone brings five. Keep that in mind when you decide whether to take the lead or let the trick go.",
     "setup": [
       "For three players remove 1, 11 and 12 from every suit. For four or five remove 11 and 12. For six use everything. Shuffle and deal evenly.",
       "Choose a princess each. The first to choose leads. If you deal princesses randomly, whoever most recently attended a wedding leads. Lay out five round cards face down. Try A, C, B, D and M for your first game."
     ],
-    "flow": "Reveal the round rule before playing. It overrides the usual rules. Pass the indicated cards simultaneously before looking at incoming cards. You may use your princess power once per round.",
+    "flow": "Read the rule for this round first. If it conflicts with the usual rule, follow the one for this round. Everyone passes the indicated cards at the same time. Wait until the cards have been passed before you look at what you received. You can use your princess power once per round.",
     "turn": [
       "Lead one card. You may lead a Prince only after someone has discarded a Prince because they could not follow suit this round, or when your hand contains only Princes. The Frog does not unlock Princes. Going clockwise, follow the led suit if possible. Otherwise play any card.",
       "Highest card in the led suit takes the trick and leads next. A Prince discarded onto a different suit can give someone a point without winning the trick.",
       "Score one proposal per Prince you took and five for the Frog (8 of Pets). Before round effects, the total is 14 at three players, 15 at four or five and 17 at six.",
-      "Record scores, shuffle, redeal and refresh powers.",
+      "Write down the scores. Shuffle and deal again. Everyone gets their princess power back.",
       "The winner of the last trick opens the next round."
     ],
     "end": "Lowest total after five rounds wins. Break ties in favour of whoever had more zero-proposal rounds, then share victory if still tied.",
     "faq": [
       [
         "Can I lead a Prince?",
-        "Only after someone has discarded a Prince when unable to follow suit, or if your entire hand is Princes. Discarding the Frog does not unlock the Prince suit."
+        "You can lead a Prince once a Prince has been discarded by someone who couldn’t follow suit. If you have nothing but Princes, you can lead one anyway. Discarding the Frog doesn’t open the Prince suit."
       ]
     ],
     "reference": [

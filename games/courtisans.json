@@ -109,7 +109,7 @@
     "name": "Courtisans",
     "type": "Influence",
     "pitch": "Qui sera encore dans les bonnes grâces de la reine à la fin du banquet ?",
-    "goal": "À la table de la reine, vous décidez quelles familles seront en faveur ou en disgrâce. Dans les domaines personnels, ce sont les membres de ces familles qui feront gagner ou perdre des points. À chaque tour, placez donc vos trois cartes en pensant à la fois à la cour, à votre domaine et à celui d’un adversaire. Les deux missions secrètes peuvent faire basculer le score final.",
+    "goal": "À chaque tour, vous jouez trois cartes. L’une va à la table de la reine, une autre dans votre domaine et une autre dans celui d’un adversaire. À la table de la reine se décide le sort de chaque famille. Si elle est en faveur, ses membres rapportent des points dans les domaines. Si elle est en disgrâce, ils en font perdre. Vos deux missions secrètes peuvent encore faire basculer le score.",
     "setup": [
       "Déroulez la table de la reine. Mélangez les courtisans. À 2, 3 ou 4 joueurs, retirez respectivement 30, 18 ou 6 cartes au hasard sans les voir. À 5, gardez tout.",
       "Distribuez trois courtisans et deux missions secrètes à chacun, une bleue et une blanche. Tirez le premier joueur au sort, puis jouez dans le sens horaire."
@@ -117,7 +117,7 @@
     "flow": "À tour de rôle, jouez toute votre main, puis piochez trois nouvelles cartes. Chaque pose change soit l’opinion de la reine, soit le domaine personnel qui marquera des points.",
     "turn": [
       "Placez exactement une carte à la table, une devant vous et une devant un adversaire, dans l’ordre de votre choix.",
-      "À la table, alignez la carte avec sa famille, au-dessus pour la favoriser ou au-dessous pour la discréditer. Dans un domaine, regroupez simplement les cartes par famille.",
+      "À la table, alignez la carte avec sa famille, au-dessus pour la favoriser ou au-dessous pour la discréditer. Dans un domaine, regroupez les cartes par famille.",
       "Un noble compte double. Un espion se pose face cachée, à la table dans la colonne de la reine du côté choisi. Un assassin peut éliminer un autre courtisan de sa zone de pose. Un garde est protégé."
     ],
     "end": "Quand toutes les mains sont vides et la pioche épuisée, révélez les espions. Pour chaque famille, comparez le haut et le bas de la table. Chaque membre dans votre domaine vaut +1 si le haut l’emporte, −1 si le bas l’emporte, zéro à égalité. Comptez les nobles deux fois. Ajoutez 3 par mission réussie. Le meilleur total gagne, à égalité la victoire est partagée.",
@@ -148,7 +148,7 @@
     "name": "Courtisans",
     "type": "Influence",
     "pitch": "Which families will still enjoy the Queen’s favour when the banquet ends?",
-    "goal": "At the Queen’s table you influence which families will end up in favour or in disgrace. In each player’s domain, members of those same families will be worth positive or negative points. Each turn, use your three cards to shape the court, your own domain and an opponent’s. Your two secret missions can tip the final score in your favour.",
+    "goal": "Each turn you play three cards, one at the Queen’s table, one in your domain and one in an opponent’s. The cards at the Queen’s table decide each family’s standing. A family in favour earns points for anyone who has its members in their domain. A family in disgrace costs them points. Your two secret missions can still tip the final score.",
     "setup": [
       "Lay out the Queen’s table. Shuffle the courtiers. With 2, 3 or 4 players remove 30, 18 or 6 unseen cards respectively. With 5, use all of them.",
       "Deal each player three courtiers and two secret missions, one blue and one white. Choose the first player at random, then play clockwise."
@@ -156,7 +156,7 @@
     "flow": "Take turns playing your whole hand and drawing three more. Each placement changes the Queen’s opinion or the collection someone will score.",
     "turn": [
       "Place one card at the table, one in your domain and one in an opponent’s domain, in any order.",
-      "At the table, put a card in its family column, above to favour it or below to undermine it. In a domain simply group cards by family.",
+      "At the table, put a card in its family column, above to favour it or below to undermine it. In a domain, group cards by family.",
       "A noble counts twice. Play a spy face down, in the Queen’s column on your chosen side if at the table. An assassin may remove another courtier in the area it enters. Guards are immune."
     ],
     "end": "Once the deck and hands are empty, reveal spies. Compare each family above and below the table. In your domain each member scores +1 if above wins, −1 if below wins and zero on a tie. Count nobles twice. Add 3 per completed mission. Highest score wins, with tied winners sharing victory.",

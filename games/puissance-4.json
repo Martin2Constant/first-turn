@@ -25,7 +25,7 @@
     "name": "Puissance 4",
     "type": "Alignement",
     "pitch": "Laissez tomber un jeton et construisez une ligne de quatre.",
-    "goal": "Soyez le premier à former une ligne de quatre jetons de votre couleur, à l’horizontale, à la verticale ou en diagonale. Vous choisissez la colonne, puis le jeton tombe jusqu’à la case libre la plus basse. Avant de préparer votre ligne, regardez aussi si votre jeton va servir de support au quatrième jeton adverse.",
+    "goal": "Vous choisissez la colonne. Votre jeton tombe dans la case libre la plus basse et peut servir d’appui au prochain jeton adverse. Pour gagner, alignez quatre jetons de votre couleur avant votre adversaire, à l’horizontale, à la verticale ou en diagonale.",
     "setup": [
       "Installez la grille debout et fermez la glissière du bas.",
       "Prenez chacun les 21 jetons d’une couleur. Choisissez qui commence."
@@ -62,7 +62,7 @@
     "name": "Connect 4",
     "type": "Alignment",
     "pitch": "Drop a disc and build an unbroken line of four.",
-    "goal": "Be the first to line up four of your discs horizontally, vertically or diagonally. You choose the column, then the disc drops into its lowest empty space. Before building your own line, check whether your disc will give your opponent a place to land their winning fourth disc.",
+    "goal": "You choose the column. Your disc drops to the lowest empty space, so it may give your opponent a place to play right on top of it. Be the first to line up four discs of your colour horizontally, vertically or diagonally.",
     "setup": [
       "Stand the empty grid upright and close the release bar at the bottom.",
       "Take all 21 discs of one colour each. Agree who starts."

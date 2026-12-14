@@ -1,0 +1,1120 @@
+{
+  "players": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "minutes": 105,
+  "complexity": 3,
+  "publisher": "FryxGames · Intrafin",
+  "source": "https://media.play-in.com/pdf/rules_games/terraforming_mars_vf_regles_fr.pdf",
+  "icon": "terraforming-mars-icon.svg",
+  "illustrations": [
+    {
+      "at": "turn.1",
+      "file": "terraforming-mars-payment.svg",
+      "fr": "Pour jouer un projet Bâtiment à 11 M€, dépensez 3 aciers (6 M€) et 5 M€. Les 3 M€ versés pour garder la carte ont déjà été dépensés.",
+      "en": "To play an 11 M€ Building project, spend 3 steel (6 M€) and 5 M€. The 3 M€ you paid to keep the card was a separate purchase."
+    },
+    {
+      "at": "turn.5",
+      "file": "terraforming-mars-oceans.svg",
+      "fr": "Vous posez la verdure au centre. Elle touche deux océans déjà en place, ce qui rapporte 4 M€. Le troisième océan est trop loin. Prenez aussi le bonus de la case recouverte.",
+      "en": "Place the central greenery. Two existing oceans share an edge with it, so you collect 4 M€. The third ocean is too far away. Take the covered space’s bonus too."
+    },
+    {
+      "at": "end",
+      "file": "terraforming-mars-city.svg",
+      "fr": "Votre cité bleue touche trois verdures, dont une orange. Vous marquez 3 points pour la cité et 2 pour vos propres verdures. Orange marque 1 point pour la sienne.",
+      "en": "Your blue city touches three greeneries, including an orange one. You score 3 points for the city and 2 for your own greeneries. Orange scores 1 for theirs."
+    }
+  ],
+  "fr": {
+    "name": "Terraforming Mars",
+    "type": "Stratégie · Gestion de ressources",
+    "pitch": "Faites pousser la première forêt de Mars, puis construisez la cité qui en profitera.",
+    "goal": "Vous dirigez une corporation et cherchez à marquer le plus de points. Pour rendre Mars habitable, vous posez ensemble des océans et faites monter la température et le taux d’oxygène. Chaque fois que vous faites avancer un paramètre d’un cran, vous gagnez 1 niveau de terraformation (NT). Ce niveau vaut 1 point en fin de partie et vous rapporte 1 M€ à chaque production. Prévoyez de quoi payer vos projets, puis surveillez ce qu’il reste à terraformer. Le choix de l’emplacement compte aussi. Une verdure peut vous rapporter un point et en donner un autre à la cité voisine d’un rival. Dans le défi solo, il faut terminer la terraformation dans le temps imparti.",
+    "setup": [
+      "Sur le plateau de base, Tharsis, placez les marqueurs blancs sur la génération 1, −30 °C et 0 % d’oxygène. Empilez 9 océans sur leur réserve. Mars sera prête à +8 °C, 14 % d’oxygène et 9 océans posés. Laissez libres les cases réservées, dont celle de la cité de Noctis.",
+      "Chacun prend un plateau et les cubes de sa couleur. Placez un cube sur le zéro de chacune des six productions, y compris celle des M€. Les cubes métalliques servent de monnaie et de ressources selon la case où ils sont posés. Bronze = 1, argent = 5, or = 10. Triez les tuiles à portée de tous.",
+      "Incluez les projets et les corporations de l’Ère des Corporations, reconnaissables au symbole rouge et blanc en bas à gauche. Rangez les corporations Débutant. Mélangez séparément les corporations et les projets. Prévoyez une défausse face cachée.",
+      "À plusieurs, chacun place un cube sur 20 NT. La dernière personne à avoir gagné à Terraforming Mars commence. Pour une première partie, tirez au sort. Pour le défi solo contre la montre, commencez à 14 NT et installez deux cités neutres et leurs verdures avant la donne, comme expliqué dans « Règles détaillées ».",
+      "Distribuez à chacun 2 corporations et 10 projets. Regardez les deux lots ensemble. Choisissez en secret une corporation et les projets que vous pourrez acheter à 3 M€ chacun. Un projet en main coûtera encore son prix imprimé pour être joué.",
+      "Dans l’ordre du tour, révélez votre corporation, prenez son capital et ses ressources, ajustez vos productions puis payez vos cartes conservées. Défaussez les projets refusés face cachée et écartez l’autre corporation. Avec 40 M€ et quatre projets achetés, il reste 28 M€ pour agir.",
+      "Commencez directement par les actions. Si votre corporation impose une première action, elle occupe la première action de votre premier tour. Vous pourrez encore en faire une deuxième."
+    ],
+    "flow": "Une génération comprend plusieurs tours de table. À la première, passez directement aux actions. Dès la deuxième, avancez la génération, passez le marqueur Premier joueur à gauche, puis chacun pioche 4 projets et en achète de 0 à 4 à 3 M€ pièce. Défaussez le reste face cachée. Jouez dans le sens horaire jusqu’à ce que tout le monde ait passé, puis produisez ensemble.",
+    "turn": [
+      "À votre tour, faites 1 ou 2 actions, dans l’ordre de votre choix, ou passez. Vous pouvez répéter une action si elle le permet. Faire une seule action vous laisse rejouer au tour suivant. Passer vous retire de toute la génération.",
+      "Avant de jouer un projet, vérifiez que vous remplissez ses prérequis et que vous pouvez appliquer les baisses de production demandées. Le prix figure en haut à gauche. Pour une carte Bâtiment, chaque acier vaut 2 M€. Pour une carte Espace, chaque titane vaut 3 M€. Complétez en M€ si besoin. Vous ne récupérez pas de monnaie sur les métaux. Une fois le projet payé, appliquez les effets immédiats en bas de la carte.",
+      "Activer une flèche rouge. Sur une carte bleue ou votre corporation, payez ce qui figure à gauche de la flèche et faites ce qui est indiqué à droite. Posez un cube de votre couleur sur la flèche. Chaque action de carte s’utilise une fois par génération, y compris celle où vous la jouez. Un effet permanent se déclenche chaque fois que sa condition se réalise.",
+      "Réaliser un projet standard. Choisissez une ligne du plateau pour une action, même si vous l’avez déjà utilisée. • Vente de brevets — défaussez une ou plusieurs cartes de votre main, gagnez 1 M€ par carte. • Centrale — 11 M€ pour +1 production d’énergie. • Astéroïde — 14 M€ pour +2 °C. • Aquifère — 18 M€ pour placer un océan. • Verdure — 23 M€ pour poser une verdure. • Cité — 25 M€ pour poser une cité et augmenter votre production de M€ de 1.",
+      "Convertir vos stocks. Dépensez 8 plantes pour poser une verdure OU 8 chaleurs pour augmenter la température de 2 °C. Chaque conversion coûte une action. Rendez les cubes de ressources à la réserve et laissez les marqueurs de production en place.",
+      "Quand une action pose une tuile, résolvez le placement dans cette même action. Prenez les bonus imprimés sur la case et 2 M€ par océan déjà posé qui partage un côté avec elle. • Océan — sur une case bleue réservée, sans cube de propriétaire. • Verdure — à côté d’une de vos tuiles si une case légale existe, sinon sur toute case libre autorisée. Marquez-la à votre couleur et augmentez l’oxygène de 1 %. • Cité — jamais sur une case qui partage un côté avec une autre cité, sauf indication contraire d’une carte. Marquez-la à votre couleur. Marquez aussi vos tuiles spéciales.",
+      "À chaque cran de température ou d’oxygène gagné et à chaque océan posé, gagnez 1 NT. Appliquez aussi les bonus atteints ou franchis, y compris ceux qu’ils déclenchent. • À −24 °C et −20 °C, gagnez à chaque fois 1 production de chaleur. • À 8 % d’oxygène, montez la température de 2 °C. • À 0 °C, placez gratuitement un océan s’il en reste. • Une piste au maximum ne monte plus et ne rapporte plus de NT.",
+      "À plusieurs, deux autres actions sont possibles. • Acquérir un objectif déjà rempli en payant 8 M€. Marquez-le à votre couleur pour 5 points garantis. • Financer une récompense encore libre. Le premier financement coûte 8 M€, le deuxième 14 M€, le troisième 20 M€, tous joueurs confondus. Tout le monde pourra marquer les points. • On peut acquérir au total trois objectifs différents et financer trois récompenses différentes.",
+      "Sur Tharsis, comparez votre situation à chacun des cinq objectifs. • Terraformeur — atteignez le seuil indiqué (35 NT sur le plateau d’origine). • Maire — possédez 3 cités. • Jardinier — possédez 3 verdures. • Constructeur — réunissez 8 badges Bâtiment en jeu. • Planificateur — ayez 16 cartes en main au moment de payer. • Les récompenses vont aux meilleurs totaux de tuiles possédées (Propriétaire), de production de M€ (Banquier), de badges Science (Scientifique), de chaleur en stock (Thermaliste) et d’acier et titane en stock, additionnés (Mineur).",
+      "Quand tout le monde a passé, produisez une fois. • Déplacez toute l’énergie restante vers la chaleur. • Encaissez votre NT actuel plus votre production de M€, même négative. • Recevez l’acier, le titane, les plantes, l’énergie et la chaleur indiqués par vos productions. L’énergie fraîche reste disponible. • Retirez les cubes qui couvrent les flèches d’action. Gardez les stocks et les ressources accumulées sur les cartes."
+    ],
+    "end": "À plusieurs, terminez la génération où les trois paramètres martiens atteignent leur maximum, production comprise. Dans l’ordre du tour, chacun peut encore convertir ses plantes en verdures, avec les bonus de pose. Additionnez votre NT, les récompenses financées (5 points au premier, 2 au deuxième à partir de trois joueurs), 5 par objectif acquis, 1 par verdure à vous, 1 par verdure voisine de chacune de vos cités quel que soit son propriétaire, puis les points positifs et négatifs des cartes jouées, événements compris. Le meilleur total gagne. À égalité, comparez les M€ en stock. Pour le défi solo contre la montre, vérifiez la terraformation avant les verdures finales.",
+    "reference": [
+      [
+        "Lire une carte sans confondre coût, condition et gain",
+        "En haut à gauche, le prix se paie pour jouer la carte. Le bandeau à côté indique les prérequis. « Max. 6 % » inclut 6 %. Les icônes en haut à droite sont les badges, aussi appelés indicateurs. Par exemple, l’icône Bâtiment vous permet de dépenser de l’acier et compte pour l’objectif Constructeur une fois la carte en jeu. Vérifiez les conditions avant d’ajouter la nouvelle carte à votre jeu.",
+        "Une case brune change votre production pour les générations suivantes, y compris la prochaine production. Une ressource seule change le stock immédiatement. Seule la production de M€ peut descendre sous zéro, jusqu’à −5. Pour représenter 13, marquez 10 et 3.",
+        "Après résolution, gardez les cartes vertes et bleues visibles, badges compris. Retournez les événements rouges face cachée. Leurs badges servent pendant leur résolution. Gardez ces cartes pour leurs points de fin de partie. Les animaux et microbes se stockent sur les cartes correspondantes."
+      ],
+      [
+        "Que faire si un effet semble impossible ?",
+        "Respectez les conditions et les coûts. Vous devez notamment appliquer une baisse de production, y compris à vous-même si vous êtes la seule cible autorisée. Un cadre rouge permet de viser n’importe quel joueur, vous compris. Retirer les ressources en stock d’une cible au choix est facultatif et peut être partiel, sur une seule cible.",
+        "Vous pouvez jouer un projet si un paramètre qu’il augmente est déjà au maximum ou s’il accorde une ressource impossible à stocker sur une carte. Appliquez tout le reste. Posez une tuile demandée dès qu’une case légale existe. Une condition de placement inscrite parmi les prérequis reste impérative. En cas d’effets simultanés, le joueur actif choisit l’ordre."
+      ],
+      [
+        "Deux actions qui s’enchaînent",
+        "Vous avez 6 plantes. Payez 18 M€ pour un aquifère et choisissez une case océan qui offre 2 plantes. Empochez les plantes et gagnez 1 NT. Vous pouvez immédiatement dépenser vos 8 plantes pour une verdure en deuxième action. Si elle borde ce nouvel océan, gagnez 2 M€ et, si l’oxygène peut encore monter, 1 NT de plus.",
+        "Après avoir passé, attendez la fin des actions de tous les autres avant de produire. Si votre NT est passé de 20 à 22 et que votre production de M€ est à −2, vous touchez 20 M€. La génération suivante, acheter deux des quatre nouvelles cartes vous laissera 14 M€ de ce revenu pour agir."
+      ],
+      [
+        "Compter les points d’une récompense",
+        "La personne qui finance choisit ce qui sera comparé à la fin. Un objectif se vérifie au moment de l’achat et reste acquis. Pour une récompense, on compare à la fin, après la production et les dernières verdures. Utilisez le NT de fin de partie avant d’y ajouter les points.",
+        "Deux premiers ex æquo gagnent chacun 5 points et personne ne marque en deuxième position. Avec un seul premier, tous les deuxièmes ex æquo reçoivent 2 points, sauf en duel. À deux, seul le premier rang rapporte des points."
+      ],
+      [
+        "Installer le solo et vérifier sa victoire",
+        "Avant de distribuer les cartes, révélez puis défaussez 4 projets. Utilisez leurs coûts imprimés comme compteurs en sautant les cases interdites. Premier coût — comptez les cases depuis le haut à gauche, ligne par ligne, et posez une cité neutre. Deuxième coût — repartez du bas à droite en sens inverse pour la deuxième cité. Troisième et quatrième coûts — autour de chaque cité, comptez depuis le voisin en haut à gauche, dans le sens horaire, en refaisant le tour si nécessaire. Placez une verdure neutre sur la case atteinte. Ces tuiles ne rapportent ni bonus de pose, ni oxygène, ni NT. La République de Tharsis gagne tout de même 2 productions de M€ pour ces cités.",
+        "Commencez à 14 NT et jouez 14 générations avant les ajustements d’extension. Ignorez objectifs et récompenses. Les effets visant un adversaire peuvent voler ou réduire les ressources et productions d’un rival fictif. Si la terraformation reste incomplète à l’échéance, vous perdez. La dernière conversion de plantes n’augmente pas l’oxygène."
+      ]
+    ],
+    "faq": [
+      [
+        "Les 3 M€ payés pour garder une carte réduisent-ils son prix ?",
+        "Non. Une carte de 12 M€ coûte 3 M€ à l’achat, puis encore 12 M€ quand vous la jouez. Une pioche offerte par un effet est gratuite, sauf indication contraire."
+      ],
+      [
+        "Puis-je poser une cité juste après une verdure ?",
+        "Oui, si vous avez encore une action et de quoi la payer. Vous pouvez construire près d’une verdure adverse. Une cité normale ne peut pas toucher une autre cité, quelle que soit sa couleur."
+      ],
+      [
+        "Que devient mon énergie inutilisée ?",
+        "Si vous avez 3 énergies et une production de 2, déplacez les 3 en chaleur avant de recevoir les 2 nouvelles. Vous commencez la génération suivante avec 2 énergies."
+      ],
+      [
+        "Puis-je rejouer si tout le monde a déjà passé ?",
+        "Oui. Enchaînez les tours tant que vous avez des actions à faire. Dès que vous passez aussi, la production commence. Une personne ayant passé profite toujours de ses effets déclenchés."
+      ],
+      [
+        "L’oxygène est au maximum. Puis-je planter ?",
+        "Oui. Posez la verdure, prenez les bonus de placement et comptez ses points à la fin. Le NT reste où il est pour cette pose."
+      ],
+      [
+        "Y a-t-il une limite de main ? Et si la pioche s’épuise ?",
+        "Gardez autant de cartes que vous voulez. Mélangez la défausse face cachée pour reformer la pioche. Les événements déjà joués restent chez leurs propriétaires."
+      ]
+    ]
+  },
+  "en": {
+    "name": "Terraforming Mars",
+    "type": "Strategy · Resource management",
+    "pitch": "Grow a forest on Mars, then build the city that will benefit from it.",
+    "goal": "You run a corporation and want to score the most points. Everyone helps make Mars habitable by placing oceans and raising the temperature and oxygen level. Each time you raise a parameter by one step, you gain 1 terraform rating (TR). That’s worth 1 point at the end and 1 M€ every production phase. Set aside enough to pay for your projects and watch how close Mars is to completion. Think about where you place a greenery, too. You can score a point for it and give a rival a point for their neighbouring city. In the solo challenge, finish terraforming before time runs out.",
+    "setup": [
+      "On the base map, Tharsis, put white markers on generation 1, −30°C and 0% oxygen. Stack 9 oceans on their supply space. Mars is ready at +8°C, 14% oxygen and 9 oceans placed. Keep reserved spaces clear, including the site for Noctis City.",
+      "Take a player board and the cubes of one colour. Mark zero on all six production tracks, including M€. The metallic cubes represent whatever resource box they occupy. Bronze = 1, silver = 5, gold = 10. Sort the tiles within reach.",
+      "Include the Corporate Era projects and corporations marked with a red and white symbol at bottom left. Set the beginner corporations aside. Shuffle corporations and projects separately. Leave room for a face-down discard pile.",
+      "With other players, mark 20 TR each. The most recent Terraforming Mars winner starts. Choose randomly if everyone is new. In the timed solo game, start at 14 TR and place two neutral cities and their greeneries before dealing, as explained in Rules in detail.",
+      "Deal each player 2 corporations and 10 projects. Look at both sets together. Secretly choose a corporation and the projects you can afford to buy at 3 M€ each. You will still pay a project’s printed price to play it from your hand.",
+      "In turn order, reveal your corporation, collect its cash and resources, adjust production, then pay for the projects you kept. Discard rejected projects face down and set aside the other corporation. Starting with 40 M€ and buying four projects leaves 28 M€ to spend.",
+      "Go straight to actions. If your corporation specifies a first action, it takes up the first action of your first turn. You may still take a second action."
+    ],
+    "flow": "A generation lasts several trips around the table. Start the first one with actions. From the second onward, advance the generation, pass the first-player marker clockwise, then each draw 4 projects and buy 0 to 4 at 3 M€ each. Discard the rest face down. Take clockwise turns until everyone has passed, then produce together.",
+    "turn": [
+      "On your turn, take 1 or 2 actions in any order, or pass. You can repeat an action where allowed. Taking just one action lets you act again next turn. Passing takes you out for the rest of this generation.",
+      "Before playing a project, check its requirements and make sure you can afford any production cuts. Look at the price in the top left corner. Each steel is worth 2 M€ on a Building card. Each titanium is worth 3 M€ on a Space card. Pay any balance in cash. You don’t get change for metals. Once you’ve paid, resolve the immediate effects at the bottom of the card.",
+      "Use a red arrow. On a blue card or your corporation, pay what is left of the arrow and resolve the right side. Mark the arrow with your colour. Each card action is available once per generation, including the one when you played it. An ongoing effect triggers whenever its condition is met.",
+      "Use a standard project. Each use of one line on the board costs one action. You may repeat it. • Sell patents — discard one or more cards from your hand for 1 M€ each. • Power plant — 11 M€ for +1 energy production. • Asteroid — 14 M€ for +2°C. • Aquifer — 18 M€ to place an ocean. • Greenery — 23 M€ to place a greenery. • City — 25 M€ to place a city and gain 1 M€ production.",
+      "Convert resources. Spend 8 plants to place a greenery OR 8 heat to raise the temperature by 2°C. Each conversion costs an action. Return the resource cubes to the supply and leave the production markers in place.",
+      "When an action places a tile, resolve placement as part of that action. Take the printed space bonuses and 2 M€ per existing ocean sharing an edge with it. • Ocean — on a reserved blue space, with no owner. • Greenery — next to one of your own tiles if legal, otherwise on any available land space. Mark it with your colour and raise oxygen by 1%. • City — never adjacent to another city unless a card permits it. Mark it with your colour. Mark your special tiles too.",
+      "Gain 1 TR per temperature or oxygen step you raise and per ocean you place. Resolve every bonus reached or crossed, including any it triggers. • At −24°C and −20°C, gain 1 heat production each time. • At 8% oxygen, raise temperature by 2°C. • At 0°C, place a free ocean if any remain. • A full track cannot advance or earn further TR.",
+      "Two more actions are available in competitive play. • Claim a milestone you already meet for 8 M€. Mark it with your colour for a guaranteed 5 points. • Fund an available award. The first funded costs 8 M€, the second 14 M€, the third 20 M€ across the table. Anyone can score it. • At most three different milestones and three different awards can be taken in total.",
+      "On Tharsis, check your progress against each of the five milestones. • Terraformer — reach the printed threshold (35 TR on the original board). • Mayor — own 3 cities. • Gardener — own 3 greeneries. • Builder — have 8 Building tags in play. • Planner — hold 16 cards when you pay. • Awards compare the most tiles owned (Landlord), M€ production (Banker), Science tags (Scientist), heat in stock (Thermalist), and steel and titanium in stock added together (Miner).",
+      "Once everyone has passed, produce once. • Move all leftover energy into heat. • Collect your current TR plus your M€ production, even if negative. • Collect steel, titanium, plants, energy and heat according to production. The new energy stays available. • Clear the markers covering action arrows. Keep stored resources, including those on cards."
+    ],
+    "end": "In multiplayer, finish the generation when all three Martian parameters are full, including production. In turn order, each player may still convert plants to greeneries, including placement bonuses. Add your TR, funded awards (5 points for first, 2 for second with at least three players), 5 per milestone claimed, 1 per greenery you own, 1 per greenery next to each of your cities regardless of owner, and positive and negative points on played cards, including events. Highest total wins. Break ties with cash remaining. In the timed solo game, check terraforming before final greenery conversions.",
+    "reference": [
+      [
+        "Reading the cost, requirement and reward",
+        "The top-left price is the cost to play. The strip beside it shows requirements. “Max 6%” includes 6%. The top-right icons are tags. A Building tag lets you pay with steel and counts towards Builder once the card is in play. Check requirements before adding the new card to your tableau.",
+        "A brown box changes production, starting with the next production phase. A plain resource changes your stock immediately. Only M€ production may go below zero, down to −5. Mark 13 by placing cubes on 10 and 3.",
+        "Keep green and blue cards face up with tags visible. Turn red events face down after resolving them. Their tags apply while being played. Keep them for endgame points. Animals and microbes live on the appropriate cards."
+      ],
+      [
+        "What if part of a card seems impossible?",
+        "Meet the requirements and pay the costs. A production cut is compulsory, even against yourself if you are the only eligible target. Red borders allow any player, including you. Removing stored resources from a player of your choice is optional and can be partial, from one player.",
+        "You may play a project even if a parameter it raises is full or you have nowhere to store a card resource it grants. Resolve everything else. Place a required tile if a legal space exists. A placement condition printed as a requirement is still binding. The active player orders simultaneous effects."
+      ],
+      [
+        "Two actions in a single turn",
+        "You have 6 plants. Spend 18 M€ on an aquifer and pick an ocean space showing 2 plants. Take the plants and gain 1 TR. Spend all 8 plants on a greenery as your second action. If it touches the new ocean, gain 2 M€ and, if oxygen can still rise, another TR.",
+        "After you pass, wait until the other players finish their actions before producing. If your TR rose from 20 to 22 and your M€ production is −2, collect 20 M€. Buying two of the four new cards next generation will leave 14 M€ of that income for actions."
+      ],
+      [
+        "Scoring an award",
+        "The funder chooses what everyone will compare at the end. Check a milestone when claimed and keep it even if you later fall below its threshold. Evaluate awards after final production and greenery. Use endgame TR before you add points to the track.",
+        "Two tied leaders get 5 points each and nobody scores second. With a single winner, all tied runners-up gain 2 points unless this is a two-player game. In a duel only first place scores."
+      ],
+      [
+        "Setting up and winning solo",
+        "Before dealing, reveal and discard 4 projects. Count their printed costs, skipping illegal spaces. First cost — count from the top left in reading order and place a neutral city. Second cost — count backwards from the bottom right for the other city. Third and fourth costs — for each city, count clockwise around it from its upper-left neighbour, looping as needed. Place a neutral greenery on the indicated space. These tiles give no placement bonus, oxygen or TR. Tharsis Republic still gains 2 M€ production for the cities.",
+        "Start at 14 TR and play 14 generations before expansion adjustments. Ignore milestones and awards. You can steal from or reduce the resources and production of a fictional rival. If terraforming is incomplete at the deadline, you lose. Final plant conversions do not raise oxygen."
+      ]
+    ],
+    "faq": [
+      [
+        "Do the 3 M€ I paid to keep a card reduce its price?",
+        "No. A 12 M€ card costs 3 M€ to keep, then another 12 M€ to play. Drawing from an effect is free unless it says otherwise."
+      ],
+      [
+        "May I place a city right after a greenery?",
+        "Yes, if you have an action left and can afford it. You may build next to a rival’s greenery. A normal city cannot touch another city of any colour."
+      ],
+      [
+        "What happens to leftover energy?",
+        "With 3 energy left and energy production of 2, move the 3 to heat before gaining the new 2. Start the next generation with 2 energy."
+      ],
+      [
+        "Can I keep playing if everyone else passed?",
+        "Yes. Keep taking turns while you have actions to take. Once you pass too, production starts. A player who passed still resolves triggered effects."
+      ],
+      [
+        "May I plant at maximum oxygen?",
+        "Yes. Place the greenery, take placement bonuses and score it at the end. You gain no TR for that placement."
+      ],
+      [
+        "Is there a hand limit? What if the deck runs out?",
+        "Keep any number of cards. Shuffle the discard pile into a new deck. Played events stay with their owners."
+      ]
+    ]
+  },
+  "expansions": [
+    {
+      "id": "prelude",
+      "source": "https://fryxgames.se/wp-content/uploads/2023/07/TM_PRELUDE_ENG_RULESi.pdf",
+      "fr": {
+        "name": "Prélude",
+        "setup": [
+          "Prélude — mélangez les 7 projets et les 5 corporations à leurs paquets respectifs. Mélangez les 35 Préludes à part."
+        ],
+        "replace": {
+          "setup.4": "Donnez à chacun 2 corporations, 10 projets et 4 Préludes. Choisissez en secret, en même temps, une corporation, les projets à acheter à 3 M€ pièce et 2 Préludes gratuits. Défaussez les deux autres Préludes.",
+          "setup.6": "Quand tout le monde a payé ses cartes, chacun joue ses deux Préludes à la suite, dans l’ordre du tour. Résolvez-les l’un après l’autre et laissez leurs badges visibles. Passez ensuite aux actions. Une première action imposée par la corporation se fait à votre premier tour, après tous les Préludes."
+        },
+        "reference": [
+          [
+            "Préludes et badge joker",
+            "La mise en place fait partie de la première génération. Un badge joker en jeu prend le type de votre choix quand vous effectuez une action, par exemple pour atteindre un objectif. Il ne déclenche rien à sa pose et ne compte pas au décompte. Pour le défi solo, remplacez 14 générations par 12."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Prelude",
+        "setup": [
+          "Prelude — shuffle the 7 projects and 5 corporations into their respective decks. Shuffle the 35 Preludes separately."
+        ],
+        "replace": {
+          "setup.4": "Deal each player 2 corporations, 10 projects and 4 Preludes. Secretly choose a corporation, projects to buy at 3 M€ each and 2 free Preludes at the same time. Discard the other two Preludes.",
+          "setup.6": "After everyone pays for their cards, take turns playing both your Preludes back to back. Resolve them one at a time and leave their tags visible. Then start actions. A mandatory first action from a corporation takes place on your first turn, after all Preludes."
+        },
+        "reference": [
+          [
+            "Preludes and the wild tag",
+            "Setup is part of generation one. A wild tag already in play can take a type of your choice when performing an action, such as claiming a milestone. It triggers nothing when played and does not count in final scoring. For the solo challenge, replace 14 generations with 12."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prelude-2",
+      "source": "https://fryxgames.se/wp-content/uploads/2024/09/TM_PRELUDE2_RULES_ENGi.pdf",
+      "fr": {
+        "name": "Prélude 2 (nécessite Prélude)",
+        "setup": [
+          "Prélude — mélangez les 7 projets et les 5 corporations à leurs paquets respectifs. Mélangez les 35 Préludes à part.",
+          "Prélude 2 — ajoutez ses trois types de cartes aux paquets correspondants. Filtrez les cartes d’après les symboles des extensions utilisées. Gardez une défausse par paquet, à remélanger si ce paquet s’épuise. Si vous ne pouvez pas résoudre un Prélude au moment de le jouer, révélez-le, défaussez-le et recevez 15 M€."
+        ],
+        "replace": {
+          "setup.4": "Donnez à chacun 2 corporations, 10 projets et 4 Préludes. Choisissez en secret, en même temps, une corporation, les projets à acheter à 3 M€ pièce et 2 Préludes gratuits. Défaussez les deux autres Préludes.",
+          "setup.6": "Quand tout le monde a payé ses cartes, chacun joue ses deux Préludes à la suite, dans l’ordre du tour. Résolvez-les l’un après l’autre et laissez leurs badges visibles. Passez ensuite aux actions. Une première action imposée par la corporation se fait à votre premier tour, après tous les Préludes.",
+          "turn.2": "Activer une flèche rouge. Sur une carte bleue ou votre corporation, payez ce qui figure à gauche de la flèche et faites ce qui est indiqué à droite. Posez un cube de votre couleur sur la flèche. Chaque action de carte s’utilise une fois par génération, y compris celle où vous la jouez. Un effet permanent se déclenche chaque fois que sa condition se réalise. Les Préludes peuvent aussi avoir une action ou un effet. Les Préludes et les corporations ne comptent pas comme cartes bleues."
+        },
+        "reference": [
+          [
+            "Prélude 2 et les autres boîtes",
+            "Il faut le premier Prélude. Même avec les deux boîtes, distribuez seulement 4 Préludes par personne et gardez-en 2. Si vous piochez une carte incompatible, défaussez-la et piochez-en une autre. En solo classique, l’échéance reste à 12 générations sur Tharsis."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Prelude 2 (requires Prelude)",
+        "setup": [
+          "Prelude — shuffle the 7 projects and 5 corporations into their respective decks. Shuffle the 35 Preludes separately.",
+          "Prelude 2 — mix cards into their matching decks. Check expansion icons and remove cards requiring expansions you are not using. Use separate discard piles and reshuffle each when its deck runs out. If you cannot resolve a Prelude when you must play it, reveal and discard it for 15 M€."
+        ],
+        "replace": {
+          "setup.4": "Deal each player 2 corporations, 10 projects and 4 Preludes. Secretly choose a corporation, projects to buy at 3 M€ each and 2 free Preludes at the same time. Discard the other two Preludes.",
+          "setup.6": "After everyone pays for their cards, take turns playing both your Preludes back to back. Resolve them one at a time and leave their tags visible. Then start actions. A mandatory first action from a corporation takes place on your first turn, after all Preludes.",
+          "turn.2": "Use a red arrow. On a blue card or your corporation, pay what is left of the arrow and resolve the right side. Mark the arrow with your colour. Each card action is available once per generation, including the one when you played it. An ongoing effect triggers whenever its condition is met. Prelude cards can also have actions and effects. Neither Preludes nor corporations count as blue cards."
+        },
+        "reference": [
+          [
+            "Prelude 2 and other boxes",
+            "The first Prelude set is required. Even with both sets, deal just 4 Preludes per player and keep 2. Discard and replace any incompatible card you draw. The standard Tharsis solo deadline with Preludes is 12 generations."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "venus-next",
+      "source": "https://fryxgames.se/wp-content/uploads/2023/07/TM_VENUS_ENG_RULESi.pdf",
+      "fr": {
+        "name": "Venus Next",
+        "setup": [
+          "Vénus — placez la piste à 0 % et ajoutez projets et corporations à leurs pioches. À plusieurs, ajoutez Aéronaute (7 flotteurs) aux objectifs et Vénuphile (le plus de badges Vénus) aux récompenses. La limite reste de trois de chaque."
+        ],
+        "turn": [
+          "Après la production, vérifiez la fin de partie. Contre MarsBot, sa carte Intervention gouvernementale remplace l’étape qui suit. Si la partie continue, le premier joueur fait avancer gratuitement d’un cran un paramètre incomplet, Vénus comprise, ou place un océan. Le Gouvernement mondial reçoit les gains de cette hausse. Aucun joueur ne prend de NT ni de bonus de placement pour elle. Les effets de cartes déclenchés s’appliquent. En solo contre la montre, il faut aussi terminer la piste de Vénus. À plusieurs, seule Mars détermine la fin."
+        ],
+        "reference": [
+          [
+            "Quand faut-il terminer Vénus ?",
+            "Sur la piste habituelle, Vénus s’arrête à 30 %. En multijoueur, seuls les trois paramètres martiens fixent la fin. En solo contre la montre, il faut aussi terminer Vénus. Le Gouvernement mondial n’intervient jamais après la dernière production."
+          ]
+        ],
+        "replace": {
+          "turn.4": "Convertir vos stocks. Dépensez 8 plantes pour poser une verdure OU 8 chaleurs pour augmenter la température de 2 °C. Chaque conversion coûte une action. Rendez les cubes de ressources à la réserve et laissez les marqueurs de production en place. Vénus — pour une action, le projet standard à 15 M€ fait avancer Vénus de 2 % et vous rapporte 1 NT. À 8 %, piochez une carte. À 16 %, gagnez 1 NT supplémentaire. Stockez les flotteurs sur les cartes qui les acceptent."
+        }
+      },
+      "en": {
+        "name": "Venus Next",
+        "setup": [
+          "Venus — set the track to 0% and shuffle in the projects and corporations. In competitive play add Hoverlord (7 floaters) to the milestones and Venuphile (most Venus tags) to the awards. The limit is still three of each."
+        ],
+        "turn": [
+          "After production, check for game end. Against MarsBot, its Government Intervention card replaces the following step. If play continues, the current first player raises an unfinished parameter one step for free, including Venus, or places an ocean. The World Government takes the rewards. No player gains TR or placement bonuses from this step. Triggered card effects still apply. In a timed solo game you must also finish the Venus track. In multiplayer, check Mars alone."
+        ],
+        "reference": [
+          [
+            "When must Venus be complete?",
+            "The usual Venus track ends at 30%. In multiplayer, only Mars determines the end. In timed solo, finish Venus as well. There is no World Government step after final production."
+          ]
+        ],
+        "replace": {
+          "turn.4": "Convert resources. Spend 8 plants to place a greenery OR 8 heat to raise the temperature by 2°C. Each conversion costs an action. Return the resource cubes to the supply and leave the production markers in place. Venus — as one action, pay 15 M€ for the Air Scrapping standard project to raise Venus by 2% and gain 1 TR. At 8% draw a card. At 16% gain an extra TR. Store floaters on cards that can hold them."
+        }
+      }
+    },
+    {
+      "id": "colonies",
+      "source": "https://fryxgames.se/wp-content/uploads/2023/07/TM_COLONIES_ENG_RULESi.pdf",
+      "fr": {
+        "name": "Colonies",
+        "setup": [
+          "Colonies — mélangez les corporations et projets de l’extension dans leurs paquets. Donnez à chacun une flotte à sa couleur sur la tuile des flottes. Après le tirage des tuiles, posez les cubes blancs sur les deuxièmes cases surlignées. Sur Titan, Encelade et Miranda, laissez-le sur l’astre tant qu’aucune carte en jeu ne peut recevoir respectivement flotteurs, microbes ou animaux. Dès que c’est possible, activez la tuile en mettant le cube sur la deuxième case."
+        ],
+        "replace": {
+          "setup.2": "Incluez les projets et les corporations de l’Ère des Corporations, reconnaissables au symbole rouge et blanc en bas à gauche. Rangez les corporations Débutant. Mélangez séparément les corporations et les projets. Prévoyez une défausse face cachée. Posez au hasard deux tuiles Colonie de plus que de joueurs, avec un minimum de cinq à plusieurs. En solo, piochez-en quatre, gardez-en trois au choix de votre corporation et baissez votre production de M€ de 2.",
+          "turn.3": "Réaliser un projet standard. Choisissez une ligne du plateau pour une action, même si vous l’avez déjà utilisée. • Vente de brevets — défaussez une ou plusieurs cartes de votre main, gagnez 1 M€ par carte. • Centrale — 11 M€ pour +1 production d’énergie. • Astéroïde — 14 M€ pour +2 °C. • Aquifère — 18 M€ pour placer un océan. • Verdure — 23 M€ pour poser une verdure. • Cité — 25 M€ pour poser une cité et augmenter votre production de M€ de 1. • Colonies — pendant votre tour, vous pouvez faire l’une de ces actions sur une tuile active. • Construire pour 17 M€ — placez un cube sur la première case libre à gauche, décalez le cube blanc si nécessaire et recevez le bonus de construction. Trois colonies au maximum sur la tuile, une par joueur sauf effet contraire. • Commercer — payez 9 M€, 3 énergies ou 3 titanes. Envoyez une flotte libre sur une tuile sans flotte, même sans y avoir de colonie. Prenez le revenu sous le cube blanc. Chaque propriétaire présent, vous compris, reçoit le bonus de colonie. Ramenez le cube blanc le plus à gauche possible, juste après les colonies construites."
+        },
+        "turn": [
+          "Après la production, si la partie continue, rapatriez les flottes et avancez chaque cube blanc actif d’une case vers la droite, sans dépasser la dernière. Faites-le après le Gouvernement mondial s’il intervient."
+        ],
+        "faq": [
+          [
+            "Puis-je construire là où une flotte est déjà posée ?",
+            "Oui. La flotte bloque le commerce des autres flottes jusqu’à son retour. La construction reste possible sur une case de colonie disponible."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Colonies",
+        "setup": [
+          "Colonies — shuffle the corporations and projects into their decks. Give each player a marked fleet on the Trade Fleets tile. Once the tiles have been drawn, put a white cube on the highlighted second space of each colony track. On Titan, Enceladus and Miranda, keep it on the moon until a card in play can collect floaters, microbes or animals respectively. Immediately activate that tile by moving its cube to the second space."
+        ],
+        "replace": {
+          "setup.2": "Include the Corporate Era projects and corporations marked with a red and white symbol at bottom left. Set the beginner corporations aside. Shuffle corporations and projects separately. Leave room for a face-down discard pile. Draw two more Colony tiles than players, with a minimum of five in multiplayer. In solo draw four, keep three when choosing your corporation and reduce your M€ production by 2.",
+          "turn.3": "Use a standard project. Each use of one line on the board costs one action. You may repeat it. • Sell patents — discard one or more cards from your hand for 1 M€ each. • Power plant — 11 M€ for +1 energy production. • Asteroid — 14 M€ for +2°C. • Aquifer — 18 M€ to place an ocean. • Greenery — 23 M€ to place a greenery. • City — 25 M€ to place a city and gain 1 M€ production. • Colonies — take either action on an active tile during your turn. • Build for 17 M€ — put a cube on the leftmost open slot, shifting the white marker if necessary. Collect the placement bonus. Each tile holds at most three colonies, one per player unless a card allows otherwise. • Trade — pay 9 M€, 3 energy or 3 titanium. Send an unused fleet to a tile with no fleet, even if you own no colony there. Take the income under the white marker. Each owner there, including you, receives the colony bonus. Slide the marker all the way left, stopping just after any colonies."
+        },
+        "turn": [
+          "After production, if play continues, bring the fleets home and advance each active white marker one step to the right, up to the last space. Do this after any World Government step."
+        ],
+        "faq": [
+          [
+            "Can I build where a fleet is already docked?",
+            "Yes. The docked fleet blocks other fleets from trading until it returns. A colony can still be built in an available slot."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "turmoil",
+      "source": "https://fryxgames.se/wp-content/uploads/2023/07/TM_TURMOIL_ENG_RULESi.pdf",
+      "fr": {
+        "name": "Turmoil",
+        "setup": [
+          "Turmoil — installez le Comité de terraformation et le plateau des événements. Mélangez les nouvelles cartes à leurs paquets. Chacun place un délégué dans le hall et six en réserve. La présidence revient à un délégué neutre. Mettez la politique des Verts au-dessus de la pile, sans bonus initial. Sur Tharsis, remplacez le seuil de 35 NT de Terraformeur par la tuile à 26 NT.",
+          "Mélangez les événements. Révélez l’événement à venir, placez un neutre à la tête du parti indiqué en haut à gauche et donnez-lui la dominance. Révélez l’événement lointain sur la pioche et ajoutez le neutre indiqué en haut à gauche. Il dirige son parti si celui-ci est vide. L’emplacement actuel reste vide à la première génération."
+        ],
+        "turn": [
+          "Si la partie continue après la production, faites cette étape en dernier, après les autres extensions. • Chacun perd 1 NT. Résolvez l’événement actuel. Limitez chaque quantité comptée à 5 avant de la modifier par l’influence. Comptez 1 pour la présidence, 1 pour la direction du parti dominant et 1 si vous y avez au moins un autre délégué non dirigeant. • Le parti dominant gouverne. Changez sa politique et appliquez son bonus pour tous. Renvoyez en réserve l’ancien président et les délégués de ce parti sauf son chef. Celui-ci devient président et gagne 1 NT pour son propriétaire. • Redonnez la dominance au parti le plus nombreux. À égalité, prenez le premier en sens horaire après le nouveau gouvernement. Complétez le hall de chacun à un délégué si possible. • L’événement à venir devient actuel, ajoutez son neutre du milieu à droite. Avancez le lointain puis révélez son remplaçant et ajoutez son neutre du haut à gauche."
+        ],
+        "reference": [
+          [
+            "Politique active et bonus de prise de pouvoir",
+            "La politique s’applique durant la phase d’action. Le bonus est versé une fois à l’arrivée au pouvoir. Les Verts versent 4 M€ par verdure posée. Leur bonus est de 1 M€ par badge Plante, Microbe ou Animal. Mars d’abord donne un acier par tuile posée sur Mars. Son bonus est de 1 M€ par badge Bâtiment.",
+            "Les Scientifiques permettent de payer 10 M€ pour piocher 3 cartes, une fois par génération et par joueur. Bonus de 1 M€ par badge Science. Les Kelvinistes permettent de payer 10 M€ pour augmenter de 1 les productions d’énergie et de chaleur, autant de fois que souhaité, une action par achat. Bonus de 1 M€ par production de chaleur.",
+            "L’Unité augmente la valeur du titane de 1 M€. Bonus de 1 M€ par badge Terre, Vénus ou Jovien. Les Rouges imposent de payer 3 M€ par NT gagné. On doit pouvoir payer avant de monter. Leur bonus donne 1 NT au plus faible NT, ex æquo compris, ou au joueur solo s’il a au plus 20 NT."
+          ]
+        ],
+        "scoring": "Sautez la phase Turmoil après la dernière production. Chaque chef de parti et chaque président de votre couleur vaut 1 point.",
+        "replace": {
+          "turn.0": "À votre tour, faites 1 ou 2 actions, dans l’ordre de votre choix, ou passez. Vous pouvez répéter une action si elle le permet. Faire une seule action vous laisse rejouer au tour suivant. Passer vous retire de toute la génération. Turmoil — pendant les actions, appliquez la politique au sommet de la pile. Avec les Verts, chaque verdure posée rapporte 4 M€. Pour une action de lobbying, envoyez un délégué dans un parti, gratuitement depuis le hall ou pour 5 M€ depuis la réserve. • Le premier délégué devient chef. Pour remplacer le chef, il faut strictement plus de délégués de sa couleur, chef compris. Les neutres forment une couleur. • Un parti doit dépasser le nombre de délégués du parti dominant pour lui prendre la dominance. • Un prérequis de parti est rempli si ce parti gouverne ou si vous y avez au moins deux délégués."
+        }
+      },
+      "en": {
+        "name": "Turmoil",
+        "setup": [
+          "Turmoil — set out the Terraforming Committee and Global Event boards. Mix the new cards into their decks. Put one delegate per player in the Lobby and six in reserve. Give the chair to a neutral delegate. Put the Greens policy on top with no initial ruling bonus. On Tharsis, replace Terraformer’s 35 TR threshold with the 26 TR tile.",
+          "Shuffle events. Reveal the coming event, put a neutral leader in the party at top left and give that party dominance. Reveal the distant event on the deck and add the top-left neutral delegate. It leads if that party is empty. Leave the current event slot empty in generation one."
+        ],
+        "turn": [
+          "If the game continues after production, do this step last, after the other expansions. • Everyone loses 1 TR. Resolve the current event. Cap each count at 5 before adjusting for influence. Count 1 for chairing, 1 for leading the dominant party and 1 if you have any non-leader delegate in that party. • The dominant party takes office. Switch policies and pay its ruling bonus to all. Return the old chair and all non-leaders in that party to reserve. Its leader becomes chair, earning its owner 1 TR. • The largest remaining party takes dominance. Break ties clockwise from the new ruling party. Refill each Lobby to one delegate if possible. • Move the coming event to current and add the neutral shown at middle right. Move distant to coming, reveal a new distant event and add its top-left neutral."
+        ],
+        "reference": [
+          [
+            "Active policy and one-off ruling bonus",
+            "Policies apply during actions. The bonus is paid once when the party takes office. Greens pay 4 M€ per greenery placed. Their bonus is 1 M€ per Plant, Microbe or Animal tag. Mars First gives a steel per tile placed on Mars. Its bonus is 1 M€ per Building tag.",
+            "Scientists let each player pay 10 M€ to draw 3 cards once per generation. Bonus of 1 M€ per Science tag. Kelvinists let you pay 10 M€ to increase energy and heat production by 1 each, repeatedly at one action per purchase. Bonus of 1 M€ per heat production.",
+            "Unity increases the value of titanium by 1 M€. Bonus of 1 M€ per Earth, Venus or Jovian tag. Reds require 3 M€ per TR gained. You must be able to pay to raise it. Their bonus gives 1 TR to everyone tied for lowest TR, or to a solo player at 20 TR or less."
+          ]
+        ],
+        "scoring": "Skip the final Turmoil step. Score 1 point per party leader and chair of your colour.",
+        "replace": {
+          "turn.0": "On your turn, take 1 or 2 actions in any order, or pass. You can repeat an action where allowed. Taking just one action lets you act again next turn. Passing takes you out for the rest of this generation. Turmoil — apply the top policy during actions. The Greens pay 4 M€ per greenery placed. As a lobbying action send one delegate to any party, free from the Lobby or for 5 M€ from reserve. • The first delegate leads. To replace the leader, a colour needs strictly more delegates there, counting the leader. Neutrals count as a colour. • A party takes dominance only by exceeding the dominant party’s delegate count. • A party requirement is met if it rules or you have at least two delegates in it."
+        }
+      }
+    },
+    {
+      "id": "hellas-elysium",
+      "source": "https://fryxgames.se/wp-content/uploads/2023/07/TM_HE_WRAP_ENGi.pdf",
+      "fr": {
+        "name": "Hellas & Elysium",
+        "reference": [
+          [
+            "Hellas",
+            "Au pôle Sud, payez 6 M€ en posant la tuile et placez un océan disponible avec ses gains habituels. Les symboles Chaleur donnent du stock. Cité de Noctis et Coulées de lave peuvent se placer sur tout terrain libre non réservé.",
+            "Objectifs de Hellas (minimum requis) — 8 types de badges, 5 cartes à prérequis en jeu, 3 tuiles sur les deux rangées du bas, 6 de production d’énergie ou 3 badges Joviens. Récompenses dans l’ordre du plateau — verdures, cartes vertes, badges Espace, ressources sur les cartes, badges Bâtiment."
+          ],
+          [
+            "Elysium",
+            "Noctis peut aller sur tout terrain libre non réservé. Pour les volcans, utilisez Arsia Mons, Olympus Mons, Elysium Mons et Hecates Tholus.",
+            "Objectifs d’Elysium (minimum requis) — les 6 productions augmentées d’au moins un cran, 10 dans une production, 4 badges Plante, Animal ou Microbe cumulés, 15 projets bleus ou verts en jeu, ou 5 événements joués. Récompenses dans l’ordre du plateau — cartes en jeu coûtant au moins 20 M€, stock acier + énergie, tuiles dans les quatre rangées du bas, tuiles touchant un océan, NT avant ajout des points."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Hellas & Elysium",
+        "reference": [
+          [
+            "Hellas",
+            "When covering the South Pole, pay 6 M€ and place an available ocean for the usual gains. Heat icons give resources. Noctis City and Lava Flows may go on any open, unreserved land.",
+            "Hellas milestones (minimum requirements) — 8 different tags, 5 cards with requirements in play, 3 tiles in the bottom two rows, 6 energy production or 3 Jovian tags. Awards in board order — greeneries, green cards, Space tags, resources on cards, Building tags."
+          ],
+          [
+            "Elysium",
+            "Place Noctis on any unreserved land. Volcanic sites are Arsia Mons, Olympus Mons, Elysium Mons and Hecates Tholus.",
+            "Elysium milestones (minimum requirements) — raise all 6 productions by at least one step, reach 10 in one production, collect 4 Plant, Animal or Microbe tags combined, have 15 blue or green projects in play, or play 5 events. Awards in board order — cards in play costing at least 20 M€, steel plus energy in stock, tiles in the bottom four rows, tiles touching an ocean, TR before adding points."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "utopia-cimmeria",
+      "source": "https://fryxgames.se/wp-content/uploads/2024/09/TM_UA_WRAP_ENG.pdf",
+      "fr": {
+        "name": "Utopia & Cimmeria",
+        "reference": [
+          [
+            "Utopia Planitia",
+            "Sur Viking 2 ou Beagle 2, piochez deux cartes gratuites. Pas de région volcanique ni de site Noctis réservé. Leurs cartes autorisent tout terrain libre non réservé.",
+            "Objectifs d’Utopia Planitia (minimum requis) — 3 tuiles spéciales, 3 colonies, 3 types de ressources sur cartes, 6 de production cumulée acier + titane ou 4 badges Science. Récompenses dans l’ordre du plateau — tuiles au bord du plateau, badges Terre, production de plantes, cartes jouées de 10 M€ ou moins, cités."
+          ],
+          [
+            "Terra Cimmeria",
+            "Avec Colonies, la case Curiosity permet de placer une colonie pour 5 M€. Sinon, ignorez ce symbole. Noctis se place librement. Les volcans sont Albor Tholus, Tyrrhenus Mons, Hadriacus Mons et Apollinaris Mons.",
+            "Objectifs de Terra Cimmeria (minimum requis) — 2 badges de chacun des types Terre, Vénus et Jovien, 3 badges Cité, 3 tuiles en bord d’océan, 3 de production de plantes ou 12 de production de M€. Récompenses dans l’ordre du plateau — badges Énergie, tuiles adjacentes aux tuiles spéciales, somme des productions hors M€, animaux + microbes en stock, cartes à prérequis jouées."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Utopia & Cimmeria",
+        "reference": [
+          [
+            "Utopia Planitia",
+            "Draw two free cards when covering Viking 2 or Beagle 2. No volcanic or Noctis sites are marked. Their cards may use any open, unreserved land.",
+            "Utopia Planitia milestones (minimum requirements) — 3 special tiles, 3 colonies, 3 types of resources on cards, combined steel and titanium production of 6 or 4 Science tags. Awards in board order — edge tiles, Earth tags, plant production, played cards costing 10 M€ or less, cities."
+          ],
+          [
+            "Terra Cimmeria",
+            "With Colonies, the Curiosity space lets you place a colony for 5 M€. Otherwise ignore this symbol. Noctis has no fixed site. Use the volcanoes Albor Tholus, Tyrrhenus Mons, Hadriacus Mons and Apollinaris Mons.",
+            "Terra Cimmeria milestones (minimum requirements) — 2 each of Earth, Venus and Jovian tags, 3 City tags, 3 tiles touching an ocean, 3 plant production or 12 M€ production. Awards in board order — Power tags, tiles next to special tiles, total production excluding M€, animal and microbe resources combined, played cards with requirements."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "amazonis-vastitas",
+      "source": "https://fryxgames.se/wp-content/uploads/2024/09/TM_AV_WRAP_ENG.pdf",
+      "fr": {
+        "name": "Amazonis & Vastitas",
+        "reference": [
+          [
+            "Amazonis Planitia",
+            "Amazonis Planitia — Placez les marqueurs sur la génération 1, −30 °C et 0 % d’oxygène. Les cibles sont +14 °C, 18 % et 11 océans. Ajoutez les deux océans et les tuiles Cité/Verdure supplémentaires. Une ressource joker donne une des six ressources standard. Avec Turmoil, un symbole Délégué envoie gratuitement un délégué de la réserve. Noctis est libre, les volcans sont indiqués sur la carte.",
+            "Objectifs d’Amazonis Planitia (minimum requis) — 5 badges Terre, une tuile de chacun des types verdure, spéciale et cité, 3 unités de chacune des six ressources, 3 cartes en jeu coûtant au moins 20 M€ ou les 7 délégués en jeu hors réserve et hall. Récompenses dans l’ordre du plateau — types de ressources, cartes jouées événements compris, colonies + cités, productions acier + chaleur, badges Science + Espace.",
+            "Chaque cran d’oxygène ou de température et chaque océan posé rapporte 1 NT tant que la piste progresse. Sur Amazonis, suivez les nouveaux seuils. À 7 % d’oxygène, piochez une carte. À 11 %, gagnez un cran de température. Gagnez 1 production de chaleur à −24 °C et à −20 °C. Le symbole Plante de la piste augmente votre production de plantes de 1. À 0 °C, placez un océan disponible.",
+            "En solo, partez à 14 NT et jouez 15 générations, ou 13 avec Prélude."
+          ],
+          [
+            "Vastitas Borealis",
+            "Au pôle Nord, payez 4 M€ pour faire monter la température d’un cran en posant votre tuile. Avec Turmoil, Viking 1 et 2 offrent un délégué de la réserve. Noctis est libre. Volcans sur Hecates Tholus, Elysium Mons, Alba Mons et Uranius Tholus.",
+            "Objectifs de Vastitas Borealis (minimum requis) — 4 badges Plante, 10 de production énergie + chaleur, 4 badges Espace, 3 tuiles sur un volcan ou juste à côté, ou 5 ressources Animal + Microbe. Récompenses dans l’ordre du plateau — badges Terre + Jovien, plus grand groupe de tuiles contiguës, tuiles sans océan adjacent, événements joués, productions acier + titane."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Amazonis & Vastitas",
+        "reference": [
+          [
+            "Amazonis Planitia",
+            "Amazonis Planitia — Mark generation 1, −30°C and 0% oxygen. The targets are +14°C, 18% and 11 oceans. Add the two extra oceans and the extra city/greenery tiles. A wild resource grants any one of the six standard resources. With Turmoil, a delegate icon sends a free delegate from reserve. Noctis has no fixed site. Use the marked volcanoes.",
+            "Amazonis Planitia milestones (minimum requirements) — 5 Earth tags, a greenery plus a special tile and a city, 3 of each standard resource, 3 cards in play costing at least 20 M€ or all 7 delegates in play outside the reserve and Lobby. Awards in board order — resource types, played cards including events, colonies plus cities, steel plus heat production, Science plus Space tags.",
+            "Gain 1 TR per actual oxygen or temperature step and per ocean placed. Use the Amazonis thresholds. At 7% oxygen draw a card. At 11%, raise temperature one step. Gain 1 heat production at −24°C and again at −20°C. The plant symbol on the temperature track raises plant production by 1. At 0°C place an available ocean.",
+            "Start solo at 14 TR and play 15 generations, or 13 with Prelude."
+          ],
+          [
+            "Vastitas Borealis",
+            "When placing on the North Pole, pay 4 M€ to raise temperature one step. With Turmoil, Viking 1 and 2 each give a free delegate from reserve. Noctis has no fixed site. Volcanoes are Hecates Tholus, Elysium Mons, Alba Mons and Uranius Tholus.",
+            "Vastitas Borealis milestones (minimum requirements) — 4 Plant tags, combined energy and heat production of 10, 4 Space tags, 3 tiles on or next to volcanoes, or 5 animal and microbe resources combined. Awards in board order — Earth plus Jovian tags, largest connected tile group, tiles without an adjacent ocean, events played, steel plus titanium production."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "objectifs-recompenses",
+      "source": "https://intrafin.eu/product/terraforming-mars-objectifs-et-recompenses-vf?language=fr",
+      "fr": {
+        "name": "Objectifs et Récompenses",
+        "setup": [
+          "Avant la donne, choisissez 5 tuiles Objectif et 5 tuiles Récompense compatibles avec vos extensions. Recouvrez les catégories du plateau. Avec Venus Next, ajoutez Aéronaute et Vénuphile. Les prix, le plafond de trois objectifs et trois récompenses et les points restent ceux du jeu de base. En solo contre la montre, ignorez cette étape."
+        ]
+      },
+      "en": {
+        "name": "Milestones & Awards",
+        "setup": [
+          "Before dealing, choose 5 Milestones and 5 Awards compatible with your expansions. Cover the printed categories. With Venus Next add Hoverlord and Venuphile. Use the usual prices, three-claim and three-award limits and scoring. Skip this step in timed solo."
+        ]
+      }
+    },
+    {
+      "id": "automa",
+      "source": "https://fryxgames.se/product/terraforming-mars-automa/",
+      "fr": {
+        "name": "Automa · solo contre MarsBot",
+        "reference": [
+          [
+            "Affronter MarsBot à la place du défi solo",
+            "Vous affrontez MarsBot. Commencez tous deux à 20 NT et prenez le premier tour. Laissez les cités neutres de côté. Glissez le plateau MarsBot de la région dans son support, prenez sa fiche de référence et la carte de score. Placez un cube transparent à zéro sur chaque piste. Réservez une couleur et la tuile Instance neuronale au robot. Mélangez les bonus B01 à B08. Hors Tharsis, remplacez B08 par la carte de la région. Mélangez 3 projets face cachée et un bonus pour sa première pioche d’actions. Votre main de départ vous revient à vous seul.",
+            "Commencez par les actions. Dès la deuxième génération, alternez le premier joueur. Pour la recherche, achetez de 0 à 4 des 4 projets piochés à 3 M€ pièce. Préparez pour MarsBot une nouvelle pioche de 3 projets et 1 bonus mélangés, sans lui faire payer ses cartes. Reformez la pioche Bonus avec sa défausse, hors cartes détruites.",
+            "Alternez vos tours jusqu’à ce que vous ayez tous deux passé. Faites 1 ou 2 actions ou passez pour la génération. MarsBot retourne une seule carte par tour et passe quand sa pioche d’actions est vide. Projet — ignorez prix, texte et prérequis. De gauche à droite, avancez d’un cran chaque piste indiquée par un badge et résolvez tout symbole atteint avant le suivant. Conservez le projet dans sa pile de cartes jouées. Il gagne 5 M€ pour un projet sans badge, une piste déjà pleine ou une action de piste impossible. Ignorez les symboles d’extensions absentes. Bonus — appliquez la première option réalisable, puis défaussez ou détruisez la carte selon son texte. Un bonus impossible ne donne pas automatiquement 5 M€.",
+            "Vous seul produisez. Si vous lui retirez ou volez des ressources, utilisez ses M€ à raison d’un par ressource. Une réduction de production recule sa piste correspondante. Acier, titane, argent, énergie, chaleur et plantes correspondent à Bâtiment, Espace, Événement, Énergie, Terre et Plante. Marquez le point de départ pour éviter de réactiver les cases déjà traversées."
+          ],
+          [
+            "Placements, objectifs et score de MarsBot",
+            "Respectez les contraintes de pose de MarsBot. Une cité recherche le plus de verdures. Une verdure privilégie ses cités et évite les vôtres. Départagez par le plus de voisins océans, puis d’icônes couvertes. Si besoin, comptez le coût d’un projet révélé et défaussé parmi les cases ex æquo dans le sens de lecture, en boucle. Le robot gagne 2 M€ par océan voisin, 1 M€ par icône à la place du gain imprimé, et ses NT normalement. Une production de chaleur bonus lui rapporte 2 M€.",
+            "Reprenez les objectifs et récompenses du duel. Vous payez 8 M€ pour un objectif rempli, ou 8, 14 puis 20 M€ pour financer une récompense. Limite de trois de chaque. MarsBot utilise sa fiche et ne paie rien. Objectif — il privilégie celui que vous pourriez aussi prendre, puis celui dont vous êtes le plus proche, puis le plus à gauche. Récompense — il finance celle où il vous devance le plus, la plus à gauche à égalité. Si aucun choix n’est légal, son action de piste échoue.",
+            "Terminez la génération qui complète Mars. Atteindre la génération 20, ou 18 avec Prélude, fait perdre immédiatement. Lors des dernières verdures, MarsBot avance chaque piste dont la case suivante pose une verdure. Score de duel, 5 points par objectif et par première place de récompense. Le robot ignore les PV de ses cartes. Il ajoute 1 point par case voisine de son Instance neuronale que vous n’occupez pas. Jusqu’à la génération 12, il marque 1 point par tranche entière de 8 M€. Ensuite, réduisez le diviseur de 1 par génération, jusqu’à 1 en génération 19. Avec Prélude, commencez cette réduction dès la génération 11. Vous devez le battre strictement."
+          ],
+          [
+            "MarsBot avec les autres extensions",
+            "Prélude — ajoutez trois projets à sa toute première pioche d’actions et utilisez le barème Prélude. Écartez Récession de Prélude 2. Pour un joker, avancez la piste la moins avancée, la plus haute à égalité.",
+            "Avec Vénus, installez sa piste supplémentaire à zéro, remplacez Lobbyistes par sa version Vénus et mélangez Intervention gouvernementale à chaque pioche d’actions, première comprise. Cette carte remplace l’action du Gouvernement mondial. La partie se termine avec les trois paramètres martiens.",
+            "Avec Colonies, ignorez le retrait de 2 productions de M€ et la sélection solo. Appliquez la mise en place à deux. Activez les cinq tuiles dès le départ. Installez le plateau de transport, une flotte de chaque couleur et sa deuxième flotte sur la case 9 indiquée. Remplacez Construction accélérée par sa version Colonies, ajoutez le bonus de colonisation B17 puis, dès la deuxième génération, mélangez la carte de transport B18 à ses actions, et B19 à partir de la génération suivant le déblocage de sa seconde flotte.",
+            "Avec Turmoil, MarsBot commence à 10 NT, ses sept délégués en réserve, et reçoit B20 dans chaque pioche d’actions. Il ignore politiques, bonus de gouvernement, révision du NT et événements mondiaux. Il gagne le NT de la présidence et les points des postes à la fin.",
+            "Avec les tuiles Objectifs et Récompenses, utilisez le plateau et la fiche MarsBot Tharsis avec B14. Écartez l’objectif Terraformeur. Pour les critères du robot et les priorités régionales, le livret C fournit les tableaux par plateau et par tuile. Amazonis n’a pas de plateau MarsBot dédié."
+          ]
+        ],
+        "replace": {
+          "goal": "Vous dirigez une corporation et cherchez à marquer le plus de points. Pour rendre Mars habitable, vous posez ensemble des océans et faites monter la température et le taux d’oxygène. Chaque fois que vous faites avancer un paramètre d’un cran, vous gagnez 1 niveau de terraformation (NT). Ce niveau vaut 1 point en fin de partie et vous rapporte 1 M€ à chaque production. Prévoyez de quoi payer vos projets, puis surveillez ce qu’il reste à terraformer. Le choix de l’emplacement compte aussi. Une verdure peut vous rapporter un point et en donner un autre à la cité voisine d’un rival. En solo contre MarsBot, terminez Mars dans les temps et dépassez le score du robot. Choisissez une personne dans « Préparer ma partie » pour remplacer les consignes du défi solo par celles de MarsBot."
+        }
+      },
+      "en": {
+        "name": "Automa · solo against MarsBot",
+        "reference": [
+          [
+            "Playing against MarsBot instead of timed solo",
+            "Play against MarsBot. Start both at 20 TR and take the first turn. Leave neutral cities out. Slide the matching MarsBot board into its holder, take its reference and scoring cards and put one clear cube at zero on each track. Give the bot a colour and set aside its Neural Instance tile. Shuffle bonuses B01 to B08. Outside Tharsis, replace B08 with the matching region card. Shuffle 3 face-down projects and one bonus into its first action deck. Only you get a starting hand.",
+            "Start with actions. From generation 2 alternate the first player. In research, draw 4 projects and buy 0–4 at 3 M€ each. Make a fresh shuffled deck of 3 projects and 1 bonus for MarsBot at no cost to it. Recycle discarded bonuses when needed, excluding destroyed cards.",
+            "Alternate turns until both have passed. Take 1 or 2 actions or pass for the generation. MarsBot flips one card per turn and passes when its action deck is empty. Project — ignore cost, text and requirements. Resolve tags from left to right. Advance the matching track once per tag and resolve each icon immediately before continuing. Keep the project in its played pile. It gets 5 M€ for a project without tags, an already full track or an impossible track action. Skip icons for unused expansions. Bonus — resolve the first feasible option and discard or destroy as instructed. An impossible bonus does not automatically grant 5 M€.",
+            "Only you produce. Remove or steal from its M€ pool at one credit per resource. A production cut moves its corresponding track back. Steel, titanium, money, energy, heat and plants use Building, Space, Event, Energy, Earth and Plant respectively. Mark its old position to prevent retriggering spaces it has already passed."
+          ],
+          [
+            "MarsBot placements, milestones and scoring",
+            "Respect legal placements for MarsBot. Its cities seek the most greenery. Its greenery favours its cities and avoids yours. Break ties by most adjacent oceans, then most covered icons. If needed, reveal and discard a project and count its cost through tied spaces in reading order, looping as needed. It earns 2 M€ per neighbouring ocean, 1 M€ per icon instead of the printed bonus, and TR as usual. A heat production bonus pays it 2 M€.",
+            "Use two-player milestones and awards. You pay 8 M€ to claim a milestone or 8, 14 then 20 M€ to fund an award. Limit of three each. MarsBot uses its reference card and pays nothing. Milestone — it prefers one you can also claim, then the one you are closest to, then leftmost. Award — it funds the one where it leads by most, leftmost if tied. If no legal choice exists its track action fails.",
+            "Finish the generation that completes Mars. Reaching generation 20, or 18 with Prelude, is an immediate loss. During final greenery placement, MarsBot advances each track whose next space places greenery. Use two-player scoring, 5 points per milestone and per first place in an award. Ignore the bot’s card VP. Add 1 point for each space adjacent to its Neural Instance that you do not occupy. Through generation 12 it scores 1 point per full 8 M€. Then reduce the divisor by 1 per generation, reaching 1 in generation 19. With Prelude start decreasing at generation 11. You must beat its score outright."
+          ],
+          [
+            "MarsBot with other expansions",
+            "Prelude — add three projects to its initial action deck and use the Prelude scoring column. Remove Recession from Prelude 2. A wild tag advances the least advanced track, topmost if tied.",
+            "With Venus, add its Venus track at zero, replace Lobbyists with the Venus version and shuffle Government Intervention into every action deck including the first. This card replaces the World Government step. Only Mars needs completing.",
+            "With Colonies, skip the solo production cut and tile selection. Use two-player setup. Activate all five tiles immediately. Set out the shipping board, a fleet per colour and its second fleet on the indicated space 9. Use the Colonies version of Expedited Construction, add Outer System Foothold B17 to the bonuses, then shuffle Shipping Lines B18 into its actions from generation two and B19 from the generation after its second fleet unlocks.",
+            "With Turmoil, MarsBot starts at 10 TR with all seven delegates in reserve and B20 in each action deck. It ignores policies, ruling bonuses, TR revision and global events. It still gains the chair’s TR and points for offices at the end.",
+            "With Milestones & Awards tiles, use the Tharsis bot board and reference with B14. Omit the Terraformer milestone. Booklet C lists the bot’s regional placement priorities and its milestone and award criteria by board and tile. Amazonis has no dedicated MarsBot board."
+          ]
+        ],
+        "replace": {
+          "goal": "You run a corporation and want to score the most points. Everyone helps make Mars habitable by placing oceans and raising the temperature and oxygen level. Each time you raise a parameter by one step, you gain 1 terraform rating (TR). That’s worth 1 point at the end and 1 M€ every production phase. Set aside enough to pay for your projects and watch how close Mars is to completion. Think about where you place a greenery, too. You can score a point for it and give a rival a point for their neighbouring city. When playing solo against MarsBot, finish Mars in time and beat the bot’s score. Select one player in Set up my game to replace the timed solo instructions with MarsBot’s rules."
+        }
+      }
+    }
+  ],
+  "table": {
+    "changes": [
+      {
+        "at": "setup.3",
+        "players": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "fr": "Placez chacun un marqueur sur 20 NT. Donnez le premier tour à la dernière personne à avoir gagné à Terraforming Mars. Si tout le monde découvre le jeu, tirez au sort.",
+        "en": "Each player marks 20 TR. The most recent Terraforming Mars winner goes first. If everyone is new, pick a starting player at random."
+      },
+      {
+        "at": "setup.3",
+        "players": [
+          1
+        ],
+        "fr": "Placez votre marqueur sur 14 NT. Avant de distribuer les cartes, révélez puis défaussez 4 projets. Utilisez leurs coûts imprimés comme compteurs en sautant les cases interdites. • Premier coût — comptez les cases depuis le haut à gauche, ligne par ligne, et posez une cité neutre. • Deuxième coût — repartez du bas à droite en sens inverse pour la deuxième cité. • Troisième et quatrième coûts — autour de chaque cité, comptez depuis le voisin en haut à gauche, dans le sens horaire, en refaisant le tour si nécessaire. Placez une verdure neutre sur la case atteinte. Ces tuiles ne rapportent ni bonus de pose, ni oxygène, ni NT. La République de Tharsis gagne tout de même 2 productions de M€ pour ces cités.",
+        "en": "Start at 14 TR. Before dealing, reveal and discard 4 projects. Count their printed costs, skipping illegal spaces. • First cost — count from the top left in reading order and place a neutral city. • Second cost — count backwards from the bottom right for the other city. • Third and fourth costs — for each city, count clockwise around it from its upper-left neighbour, looping as needed. Place a neutral greenery on the indicated space. These tiles give no placement bonus, oxygen or TR. Tharsis Republic still gains 2 M€ production for the cities."
+      },
+      {
+        "at": "flow",
+        "players": [
+          1
+        ],
+        "fr": "Dès la génération 1, enchaînez vos tours jusqu’à passer, puis produisez. Au début de chaque génération suivante, avancez le marqueur, piochez 4 projets et achetez ceux de votre choix à 3 M€ pièce. Défaussez le reste face cachée.",
+        "en": "Take consecutive turns until you pass, then produce. Starting with generation 2, move the marker, draw 4 projects and buy any of them for 3 M€ each before taking your turns. Discard the rest face down."
+      },
+      {
+        "at": "turn.0",
+        "players": [
+          1
+        ],
+        "fr": "Faites une ou deux actions par tour. Vous pouvez rejouer aussitôt. Passez seulement lorsque vous voulez passer à la production.",
+        "en": "Take one or two actions per turn. Take another turn immediately if you wish. Pass only when you are ready to produce."
+      },
+      {
+        "at": "turn.7",
+        "players": [
+          1
+        ],
+        "fr": "Ignorez les objectifs et récompenses. Pour les vols et les baisses de production visant un adversaire, utilisez un rival fictif qui dispose des ressources et des productions nécessaires.",
+        "en": "Leave milestones and awards out. For theft and opposing production cuts, use a neutral opponent with the resources and production you need."
+      },
+      {
+        "at": "setup.1",
+        "players": [
+          1
+        ],
+        "fr": "Chacun prend un plateau et les cubes de sa couleur. Placez un cube sur le zéro de chacune des six productions, y compris celle des M€. Les cubes métalliques servent de monnaie et de ressources selon la case où ils sont posés. Bronze = 1, argent = 5, or = 10. Triez les tuiles à portée de tous. Votre échéance est la génération 14. Marquez-la dès le départ avec un cube doré. Jouez toutes les générations, même si vous avez déjà terminé Mars.",
+        "en": "Take a player board and the cubes of one colour. Mark zero on all six production tracks, including M€. The metallic cubes represent whatever resource box they occupy. Bronze = 1, silver = 5, gold = 10. Sort the tiles within reach. Your deadline is generation 14. Mark it with a gold cube at setup. Play all generations even if Mars is already complete."
+      },
+      {
+        "at": "end",
+        "players": [
+          1
+        ],
+        "fr": "À la fin de la dernière génération, les trois paramètres de Mars doivent être au maximum. S’il en manque un, vous perdez. Sinon, vous avez gagné. Convertissez ensuite vos plantes en verdures pour le score uniquement. Comptez votre NT, vos verdures, les verdures qui touchent vos cités et les points des cartes jouées.",
+        "en": "All three Martian parameters must be full at the end of the last generation. If one falls short, you lose. Otherwise you win. Convert leftover plants to greenery for scoring only. Count your TR, your greeneries, the greeneries next to your cities and points on played cards."
+      },
+      {
+        "at": "end",
+        "players": [
+          2
+        ],
+        "fr": "Finissez toutes les actions et la production de la génération qui complète les trois paramètres de Mars. Dans l’ordre du tour, chacun peut encore convertir ses plantes en verdures avec les bonus de pose. Partez de votre NT. Chaque récompense financée vaut 5 points au premier, ou 5 chacun à égalité. À deux, la deuxième place ne rapporte rien. Ajoutez 5 points par objectif acquis, 1 par verdure à vous, 1 par verdure adjacente à chacune de vos cités, même adverse, et les points des cartes jouées, événements et malus compris. Le meilleur total gagne. Départagez une égalité avec les M€ en stock.",
+        "en": "Finish all turns and production in the generation that completes the three Martian parameters. In turn order you may still turn plants into greeneries with placement bonuses. Start with your TR. Each funded award gives 5 points to the leader, or 5 each if tied. With two players there are no points for second place. Add 5 per claimed milestone, 1 per greenery you own, 1 per greenery next to each of your cities regardless of owner, and all played card points, including events and penalties. Highest total wins. Cash remaining breaks ties."
+      },
+      {
+        "at": "end",
+        "players": [
+          3,
+          4,
+          5
+        ],
+        "fr": "Finissez toutes les actions et la production de la génération qui complète les trois paramètres de Mars. Dans l’ordre du tour, chacun peut encore convertir ses plantes en verdures avec les bonus de pose. Partez de votre NT. Par récompense financée, chaque premier gagne 5 points. Si une seule personne arrive en tête, chaque deuxième gagne 2 points. Ajoutez 5 points par objectif acquis, 1 par verdure à vous, 1 par verdure adjacente à chacune de vos cités, même adverse, et les points des cartes jouées, événements et malus compris. Le meilleur total gagne. Départagez une égalité avec les M€ en stock.",
+        "en": "Finish all turns and production in the generation that completes the three Martian parameters. In turn order you may still turn plants into greeneries with placement bonuses. Start with your TR. For each funded award, all players tied for first gain 5. Only if there is a sole leader does each runner-up gain 2. Add 5 per claimed milestone, 1 per greenery you own, 1 per greenery next to each of your cities regardless of owner, and all played card points, including events and penalties. Highest total wins. Cash remaining breaks ties."
+      },
+      {
+        "at": "setup.1",
+        "players": [
+          1
+        ],
+        "expansion": "prelude",
+        "fr": "Chacun prend un plateau et les cubes de sa couleur. Placez un cube sur le zéro de chacune des six productions, y compris celle des M€. Les cubes métalliques servent de monnaie et de ressources selon la case où ils sont posés. Bronze = 1, argent = 5, or = 10. Triez les tuiles à portée de tous. Votre échéance est la génération 12. Marquez-la dès le départ avec un cube doré. Jouez toutes les générations, même si vous avez déjà terminé Mars.",
+        "en": "Take a player board and the cubes of one colour. Mark zero on all six production tracks, including M€. The metallic cubes represent whatever resource box they occupy. Bronze = 1, silver = 5, gold = 10. Sort the tiles within reach. Your deadline is generation 12. Mark it with a gold cube at setup. Play all generations even if Mars is already complete."
+      },
+      {
+        "at": "setup.1",
+        "players": [
+          1
+        ],
+        "expansion": "prelude-2",
+        "fr": "Chacun prend un plateau et les cubes de sa couleur. Placez un cube sur le zéro de chacune des six productions, y compris celle des M€. Les cubes métalliques servent de monnaie et de ressources selon la case où ils sont posés. Bronze = 1, argent = 5, or = 10. Triez les tuiles à portée de tous. Votre échéance est la génération 12. Marquez-la dès le départ avec un cube doré. Jouez toutes les générations, même si vous avez déjà terminé Mars.",
+        "en": "Take a player board and the cubes of one colour. Mark zero on all six production tracks, including M€. The metallic cubes represent whatever resource box they occupy. Bronze = 1, silver = 5, gold = 10. Sort the tiles within reach. Your deadline is generation 12. Mark it with a gold cube at setup. Play all generations even if Mars is already complete."
+      },
+      {
+        "at": "end",
+        "players": [
+          1
+        ],
+        "expansion": "venus-next",
+        "fr": "À la fin de la dernière génération, les trois paramètres de Mars et la piste de Vénus doivent être au maximum. S’il en manque un, vous perdez. Sinon, vous avez gagné. Convertissez ensuite vos plantes en verdures pour le score uniquement. Comptez votre NT, vos verdures, les verdures qui touchent vos cités et les points des cartes jouées.",
+        "en": "All three Martian parameters and the Venus track must be full at the end of the last generation. If one falls short, you lose. Otherwise you win. Convert leftover plants to greenery for scoring only. Count your TR, your greeneries, the greeneries next to your cities and points on played cards."
+      },
+      {
+        "at": "setup.2",
+        "players": [
+          2,
+          3
+        ],
+        "expansion": "colonies",
+        "fr": "Incluez les projets et les corporations de l’Ère des Corporations, reconnaissables au symbole rouge et blanc en bas à gauche. Rangez les corporations Débutant. Mélangez séparément les corporations et les projets. Prévoyez une défausse face cachée. Piochez 5 tuiles Colonie au hasard et disposez-les près de Mars.",
+        "en": "Include the Corporate Era projects and corporations marked with a red and white symbol at bottom left. Set the beginner corporations aside. Shuffle corporations and projects separately. Leave room for a face-down discard pile. Draw 5 random Colony tiles and set them next to Mars."
+      },
+      {
+        "at": "setup.2",
+        "players": [
+          4
+        ],
+        "expansion": "colonies",
+        "fr": "Incluez les projets et les corporations de l’Ère des Corporations, reconnaissables au symbole rouge et blanc en bas à gauche. Rangez les corporations Débutant. Mélangez séparément les corporations et les projets. Prévoyez une défausse face cachée. Piochez 6 tuiles Colonie au hasard et disposez-les près de Mars.",
+        "en": "Include the Corporate Era projects and corporations marked with a red and white symbol at bottom left. Set the beginner corporations aside. Shuffle corporations and projects separately. Leave room for a face-down discard pile. Draw 6 random Colony tiles and set them next to Mars."
+      },
+      {
+        "at": "setup.2",
+        "players": [
+          5
+        ],
+        "expansion": "colonies",
+        "fr": "Incluez les projets et les corporations de l’Ère des Corporations, reconnaissables au symbole rouge et blanc en bas à gauche. Rangez les corporations Débutant. Mélangez séparément les corporations et les projets. Prévoyez une défausse face cachée. Piochez 7 tuiles Colonie au hasard et disposez-les près de Mars.",
+        "en": "Include the Corporate Era projects and corporations marked with a red and white symbol at bottom left. Set the beginner corporations aside. Shuffle corporations and projects separately. Leave room for a face-down discard pile. Draw 7 random Colony tiles and set them next to Mars."
+      },
+      {
+        "at": "setup.2",
+        "players": [
+          1
+        ],
+        "expansion": "colonies",
+        "fr": "Incluez les projets et les corporations de l’Ère des Corporations, reconnaissables au symbole rouge et blanc en bas à gauche. Rangez les corporations Débutant. Mélangez séparément les corporations et les projets. Prévoyez une défausse face cachée. En solo contre la montre, piochez 4 tuiles Colonie et gardez-en 3 quand vous choisissez votre corporation. Commencez à −2 en production de M€ avant les effets de départ. Contre MarsBot, préparez les 5 tuiles du duel.",
+        "en": "Include the Corporate Era projects and corporations marked with a red and white symbol at bottom left. Set the beginner corporations aside. Shuffle corporations and projects separately. Leave room for a face-down discard pile. In timed solo, draw 4 Colony tiles and keep 3 when choosing your corporation. Start M€ production at −2 before starting effects. Against MarsBot, use the 5 tiles for a duel."
+      },
+      {
+        "at": "turn.8",
+        "players": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "expansion": "objectifs-recompenses",
+        "fr": "Vérifiez les conditions sur les tuiles Objectif choisies. Pour les récompenses, comparez les catégories des tuiles financées, même sur un autre plateau.",
+        "en": "Check the requirements on the chosen milestone tiles. For awards compare the categories on the funded tiles, regardless of map."
+      },
+      {
+        "at": "setup.3",
+        "players": [
+          1
+        ],
+        "expansion": "automa",
+        "fr": "Vous affrontez MarsBot. Commencez à 20 NT chacun (10 pour MarsBot avec Turmoil) et prenez le premier tour. Laissez les cités neutres de côté. • Glissez le plateau MarsBot de la région dans son support, prenez sa fiche de référence et la carte de score. Placez un cube transparent à zéro sur chaque piste. Réservez une couleur et la tuile Instance neuronale au robot. • Mélangez les bonus B01 à B08. Hors Tharsis, remplacez B08 par la carte de la région. Mélangez 3 projets face cachée et un bonus pour sa première pioche d’actions. Votre main de départ vous revient à vous seul. • Si vous combinez Automa avec d’autres extensions, modifiez ses cartes avant sa première pioche. Sur la fiche, ouvrez « Règles détaillées » puis « MarsBot avec les autres extensions » pour les cartes à ajouter ou à remplacer.",
+        "en": "Play against MarsBot. Start at 20 TR each (10 for MarsBot with Turmoil) and take the first turn. Leave neutral cities out. • Slide the matching MarsBot board into its holder, take its reference and scoring cards and put one clear cube at zero on each track. Give the bot a colour and set aside its Neural Instance tile. • Shuffle bonuses B01 to B08. Outside Tharsis, replace B08 with the matching region card. Shuffle 3 face-down projects and one bonus into its first action deck. Only you get a starting hand. • If you combine Automa with other expansions, adjust its deck before the first draw. Open MarsBot with other expansions under Rules in detail in the guide for the exact cards to add or replace."
+      },
+      {
+        "at": "flow",
+        "players": [
+          1
+        ],
+        "expansion": "automa",
+        "fr": "Commencez par les actions. Dès la deuxième génération, alternez le premier joueur. Pour la recherche, achetez de 0 à 4 des 4 projets piochés à 3 M€ pièce. Préparez pour MarsBot une nouvelle pioche de 3 projets et 1 bonus mélangés, sans lui faire payer ses cartes. Reformez la pioche Bonus avec sa défausse, hors cartes détruites.",
+        "en": "Start with actions. From generation 2 alternate the first player. In research, draw 4 projects and buy 0–4 at 3 M€ each. Make a fresh shuffled deck of 3 projects and 1 bonus for MarsBot at no cost to it. Recycle discarded bonuses when needed, excluding destroyed cards."
+      },
+      {
+        "at": "turn.0",
+        "players": [
+          1
+        ],
+        "expansion": "automa",
+        "fr": "Alternez vos tours jusqu’à ce que vous ayez tous deux passé. Faites 1 ou 2 actions ou passez pour la génération. MarsBot retourne une seule carte par tour et passe quand sa pioche d’actions est vide. • Projet — ignorez prix, texte et prérequis. De gauche à droite, avancez d’un cran chaque piste indiquée par un badge et résolvez tout symbole atteint avant le suivant. Conservez le projet dans sa pile de cartes jouées. • Il gagne 5 M€ pour un projet sans badge, une piste déjà pleine ou une action de piste impossible. Ignorez les symboles d’extensions absentes. • Bonus — appliquez la première option réalisable, puis défaussez ou détruisez la carte selon son texte. Un bonus impossible ne donne pas automatiquement 5 M€. • Avec Turmoil, vous pouvez aussi faire du lobbying. Envoyez un délégué du hall gratuitement ou de la réserve pour 5 M€. MarsBot ignore les politiques.",
+        "en": "Alternate turns until both have passed. Take 1 or 2 actions or pass for the generation. MarsBot flips one card per turn and passes when its action deck is empty. • Project — ignore cost, text and requirements. Resolve tags from left to right. Advance the matching track once per tag and resolve each icon immediately before continuing. Keep the project in its played pile. • It gets 5 M€ for a project without tags, an already full track or an impossible track action. Skip icons for unused expansions. • Bonus — resolve the first feasible option and discard or destroy as instructed. An impossible bonus does not automatically grant 5 M€. • With Turmoil, you may also lobby. Send one delegate from your Lobby for free or from reserve for 5 M€. MarsBot ignores policies."
+      },
+      {
+        "at": "turn.7",
+        "players": [
+          1
+        ],
+        "expansion": "automa",
+        "fr": "Reprenez les objectifs et récompenses du duel. Vous payez 8 M€ pour un objectif rempli, ou 8, 14 puis 20 M€ pour financer une récompense. Limite de trois de chaque. MarsBot utilise sa fiche et ne paie rien. • Objectif — il privilégie celui que vous pourriez aussi prendre, puis celui dont vous êtes le plus proche, puis le plus à gauche. • Récompense — il finance celle où il vous devance le plus, la plus à gauche à égalité. Si aucun choix n’est légal, son action de piste échoue.",
+        "en": "Use two-player milestones and awards. You pay 8 M€ to claim a milestone or 8, 14 then 20 M€ to fund an award. Limit of three each. MarsBot uses its reference card and pays nothing. • Milestone — it prefers one you can also claim, then the one you are closest to, then leftmost. • Award — it funds the one where it leads by most, leftmost if tied. If no legal choice exists its track action fails."
+      },
+      {
+        "at": "turn.8",
+        "players": [
+          1
+        ],
+        "expansion": "automa",
+        "fr": "Respectez les contraintes de pose de MarsBot. Une cité recherche le plus de verdures. Une verdure privilégie ses cités et évite les vôtres. Départagez par le plus de voisins océans, puis d’icônes couvertes. Si besoin, comptez le coût d’un projet révélé et défaussé parmi les cases ex æquo dans le sens de lecture, en boucle. Le robot gagne 2 M€ par océan voisin, 1 M€ par icône à la place du gain imprimé, et ses NT normalement. Une production de chaleur bonus lui rapporte 2 M€.",
+        "en": "Respect legal placements for MarsBot. Its cities seek the most greenery. Its greenery favours its cities and avoids yours. Break ties by most adjacent oceans, then most covered icons. If needed, reveal and discard a project and count its cost through tied spaces in reading order, looping as needed. It earns 2 M€ per neighbouring ocean, 1 M€ per icon instead of the printed bonus, and TR as usual. A heat production bonus pays it 2 M€."
+      },
+      {
+        "at": "turn.9",
+        "players": [
+          1
+        ],
+        "expansion": "automa",
+        "fr": "Quand tout le monde a passé, vous seul produisez. MarsBot ne produit rien. • Déplacez toute l’énergie restante vers la chaleur. • Encaissez votre NT actuel plus votre production de M€, même négative. • Recevez l’acier, le titane, les plantes, l’énergie et la chaleur indiqués par vos productions. L’énergie fraîche reste disponible. • Retirez les cubes qui couvrent les flèches d’action. Gardez les stocks et les ressources accumulées sur les cartes.",
+        "en": "Once everyone has passed, only you produce. MarsBot skips production. • Move all leftover energy into heat. • Collect your current TR plus your M€ production, even if negative. • Collect steel, titanium, plants, energy and heat according to production. The new energy stays available. • Clear the markers covering action arrows. Keep stored resources, including those on cards."
+      },
+      {
+        "at": "end",
+        "players": [
+          1
+        ],
+        "expansion": "automa",
+        "fr": "Terminez la génération qui complète Mars. Atteindre la génération 20, ou 18 avec Prélude, fait perdre immédiatement. Lors des dernières verdures, MarsBot avance chaque piste dont la case suivante pose une verdure. Comptez votre NT, les points de vos cartes, 1 par verdure et 1 par verdure voisine de chacune de vos cités. Chacun gagne 5 points par objectif et par première place de récompense. Le robot ignore les PV de ses cartes. Il ajoute 1 point par case voisine de son Instance neuronale que vous n’occupez pas. Jusqu’à la génération 12, il marque 1 point par tranche entière de 8 M€. Ensuite, réduisez le diviseur de 1 par génération, jusqu’à 1 en génération 19. Avec Prélude, commencez cette réduction dès la génération 11. Vous devez le battre strictement.",
+        "en": "Finish the generation that completes Mars. Reaching generation 20, or 18 with Prelude, is an immediate loss. During final greenery placement, MarsBot advances each track whose next space places greenery. Count TR, card points, 1 per greenery and 1 per greenery next to each of your cities. Each milestone and each first place in an award scores 5. Ignore the bot’s card VP. Add 1 point for each space adjacent to its Neural Instance that you do not occupy. Through generation 12 it scores 1 point per full 8 M€. Then reduce the divisor by 1 per generation, reaching 1 in generation 19. With Prelude start decreasing at generation 11. You must beat its score outright."
+      },
+      {
+        "at": "setup.1",
+        "players": [
+          1
+        ],
+        "expansion": "automa",
+        "fr": "Chacun prend un plateau et les cubes de sa couleur. Placez un cube sur le zéro de chacune des six productions, y compris celle des M€. Les cubes métalliques servent de monnaie et de ressources selon la case où ils sont posés. Bronze = 1, argent = 5, or = 10. Triez les tuiles à portée de tous.",
+        "en": "Take a player board and the cubes of one colour. Mark zero on all six production tracks, including M€. The metallic cubes represent whatever resource box they occupy. Bronze = 1, silver = 5, gold = 10. Sort the tiles within reach."
+      },
+      {
+        "at": "turn.8",
+        "players": [
+          1
+        ],
+        "fr": "Si vous avez encore des plantes et qu’il reste de l’oxygène à produire, faites vos conversions avant de passer lors de la dernière génération. Les verdures que vous posez après sa production ne feront plus monter l’oxygène.",
+        "en": "If you still need oxygen, convert your plants before passing in the last generation. Greenery placed after final production no longer raises oxygen."
+      }
+    ],
+    "choice": {
+      "fr": "Sur quel plateau jouez-vous ?",
+      "en": "Which map are you playing on?",
+      "players": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "options": [
+        {
+          "id": "tharsis",
+          "fr": "Tharsis",
+          "en": "Tharsis",
+          "changes": [
+            {
+              "at": "turn.8",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "expansion": "turmoil",
+              "fr": "Sur Tharsis, comparez votre situation à chacun des cinq objectifs. • Terraformeur — atteignez 26 NT. • Maire — possédez 3 cités. • Jardinier — possédez 3 verdures. • Constructeur — réunissez 8 badges Bâtiment en jeu. • Planificateur — ayez 16 cartes en main au moment de payer. • Les récompenses vont aux meilleurs totaux de tuiles possédées (Propriétaire), de production de M€ (Banquier), de badges Science (Scientifique), de chaleur en stock (Thermaliste) et d’acier et titane en stock, additionnés (Mineur).",
+              "en": "On Tharsis, check your progress against each of the five milestones. • Terraformer — reach 26 TR. • Mayor — own 3 cities. • Gardener — own 3 greeneries. • Builder — have 8 Building tags in play. • Planner — hold 16 cards when you pay. • Awards compare the most tiles owned (Landlord), M€ production (Banker), Science tags (Scientist), heat in stock (Thermalist), and steel and titanium in stock added together (Miner)."
+            }
+          ]
+        },
+        {
+          "id": "hellas",
+          "fr": "Hellas",
+          "en": "Hellas",
+          "expansion": "hellas-elysium",
+          "changes": [
+            {
+              "at": "setup.0",
+              "players": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Hellas — Génération 1, −30 °C, 0 % d’oxygène, 9 océans en réserve. Visez +8 °C, 14 % d’oxygène et les 9 océans posés. Au pôle Sud, payez 6 M€ en posant la tuile et placez un océan disponible avec ses gains habituels. Les symboles Chaleur donnent du stock. Cité de Noctis et Coulées de lave peuvent se placer sur tout terrain libre non réservé.",
+              "en": "Hellas — Start at generation 1, −30°C and 0% oxygen, with 9 oceans in the supply. Aim for +8°C, 14% oxygen and all 9 oceans placed. When covering the South Pole, pay 6 M€ and place an available ocean for the usual gains. Heat icons give resources. Noctis City and Lava Flows may go on any open, unreserved land."
+            },
+            {
+              "at": "turn.8",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Objectifs de Hellas (minimum requis) — 8 types de badges, 5 cartes à prérequis en jeu, 3 tuiles sur les deux rangées du bas, 6 de production d’énergie ou 3 badges Joviens. Récompenses dans l’ordre du plateau — verdures, cartes vertes, badges Espace, ressources sur les cartes, badges Bâtiment.",
+              "en": "Hellas milestones (minimum requirements) — 8 different tags, 5 cards with requirements in play, 3 tiles in the bottom two rows, 6 energy production or 3 Jovian tags. Awards in board order — greeneries, green cards, Space tags, resources on cards, Building tags."
+            }
+          ]
+        },
+        {
+          "id": "elysium",
+          "fr": "Elysium",
+          "en": "Elysium",
+          "expansion": "hellas-elysium",
+          "changes": [
+            {
+              "at": "setup.0",
+              "players": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Elysium — Génération 1, −30 °C, 0 % d’oxygène, 9 océans en réserve. Visez +8 °C, 14 % d’oxygène et les 9 océans posés. Noctis peut aller sur tout terrain libre non réservé. Pour les volcans, utilisez Arsia Mons, Olympus Mons, Elysium Mons et Hecates Tholus.",
+              "en": "Elysium — Start at generation 1, −30°C and 0% oxygen, with 9 oceans in the supply. Aim for +8°C, 14% oxygen and all 9 oceans placed. Place Noctis on any unreserved land. Volcanic sites are Arsia Mons, Olympus Mons, Elysium Mons and Hecates Tholus."
+            },
+            {
+              "at": "turn.8",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Objectifs d’Elysium (minimum requis) — les 6 productions augmentées d’au moins un cran, 10 dans une production, 4 badges Plante, Animal ou Microbe cumulés, 15 projets bleus ou verts en jeu, ou 5 événements joués. Récompenses dans l’ordre du plateau — cartes en jeu coûtant au moins 20 M€, stock acier + énergie, tuiles dans les quatre rangées du bas, tuiles touchant un océan, NT avant ajout des points.",
+              "en": "Elysium milestones (minimum requirements) — raise all 6 productions by at least one step, reach 10 in one production, collect 4 Plant, Animal or Microbe tags combined, have 15 blue or green projects in play, or play 5 events. Awards in board order — cards in play costing at least 20 M€, steel plus energy in stock, tiles in the bottom four rows, tiles touching an ocean, TR before adding points."
+            }
+          ]
+        },
+        {
+          "id": "utopia",
+          "fr": "Utopia Planitia",
+          "en": "Utopia Planitia",
+          "expansion": "utopia-cimmeria",
+          "changes": [
+            {
+              "at": "setup.0",
+              "players": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Utopia Planitia — Génération 1, −30 °C, 0 % d’oxygène, 9 océans en réserve. Visez +8 °C, 14 % d’oxygène et les 9 océans posés. Sur Viking 2 ou Beagle 2, piochez deux cartes gratuites. Pas de région volcanique ni de site Noctis réservé. Leurs cartes autorisent tout terrain libre non réservé.",
+              "en": "Utopia Planitia — Start at generation 1, −30°C and 0% oxygen, with 9 oceans in the supply. Aim for +8°C, 14% oxygen and all 9 oceans placed. Draw two free cards when covering Viking 2 or Beagle 2. No volcanic or Noctis sites are marked. Their cards may use any open, unreserved land."
+            },
+            {
+              "at": "turn.8",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Objectifs d’Utopia Planitia (minimum requis) — 3 tuiles spéciales, 3 colonies, 3 types de ressources sur cartes, 6 de production cumulée acier + titane ou 4 badges Science. Récompenses dans l’ordre du plateau — tuiles au bord du plateau, badges Terre, production de plantes, cartes jouées de 10 M€ ou moins, cités.",
+              "en": "Utopia Planitia milestones (minimum requirements) — 3 special tiles, 3 colonies, 3 types of resources on cards, combined steel and titanium production of 6 or 4 Science tags. Awards in board order — edge tiles, Earth tags, plant production, played cards costing 10 M€ or less, cities."
+            }
+          ]
+        },
+        {
+          "id": "terra-cimmeria",
+          "fr": "Terra Cimmeria",
+          "en": "Terra Cimmeria",
+          "expansion": "utopia-cimmeria",
+          "changes": [
+            {
+              "at": "setup.0",
+              "players": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Terra Cimmeria — Génération 1, −30 °C, 0 % d’oxygène, 9 océans en réserve. Visez +8 °C, 14 % d’oxygène et les 9 océans posés. Avec Colonies, la case Curiosity permet de placer une colonie pour 5 M€. Sinon, ignorez ce symbole. Noctis se place librement. Les volcans sont Albor Tholus, Tyrrhenus Mons, Hadriacus Mons et Apollinaris Mons.",
+              "en": "Terra Cimmeria — Start at generation 1, −30°C and 0% oxygen, with 9 oceans in the supply. Aim for +8°C, 14% oxygen and all 9 oceans placed. With Colonies, the Curiosity space lets you place a colony for 5 M€. Otherwise ignore this symbol. Noctis has no fixed site. Use the volcanoes Albor Tholus, Tyrrhenus Mons, Hadriacus Mons and Apollinaris Mons."
+            },
+            {
+              "at": "turn.8",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Objectifs de Terra Cimmeria (minimum requis) — 2 badges de chacun des types Terre, Vénus et Jovien, 3 badges Cité, 3 tuiles en bord d’océan, 3 de production de plantes ou 12 de production de M€. Récompenses dans l’ordre du plateau — badges Énergie, tuiles adjacentes aux tuiles spéciales, somme des productions hors M€, animaux + microbes en stock, cartes à prérequis jouées.",
+              "en": "Terra Cimmeria milestones (minimum requirements) — 2 each of Earth, Venus and Jovian tags, 3 City tags, 3 tiles touching an ocean, 3 plant production or 12 M€ production. Awards in board order — Power tags, tiles next to special tiles, total production excluding M€, animal and microbe resources combined, played cards with requirements."
+            }
+          ]
+        },
+        {
+          "id": "amazonis",
+          "fr": "Amazonis Planitia (sans MarsBot)",
+          "en": "Amazonis Planitia (no MarsBot)",
+          "expansion": "amazonis-vastitas",
+          "changes": [
+            {
+              "at": "setup.0",
+              "players": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Amazonis Planitia — Placez les marqueurs sur la génération 1, −30 °C et 0 % d’oxygène. Les cibles sont +14 °C, 18 % et 11 océans. Ajoutez les deux océans et les tuiles Cité/Verdure supplémentaires. Une ressource joker donne une des six ressources standard. Avec Turmoil, un symbole Délégué envoie gratuitement un délégué de la réserve. Noctis est libre, les volcans sont indiqués sur la carte.",
+              "en": "Amazonis Planitia — Mark generation 1, −30°C and 0% oxygen. The targets are +14°C, 18% and 11 oceans. Add the two extra oceans and the extra city/greenery tiles. A wild resource grants any one of the six standard resources. With Turmoil, a delegate icon sends a free delegate from reserve. Noctis has no fixed site. Use the marked volcanoes."
+            },
+            {
+              "at": "turn.8",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Objectifs d’Amazonis Planitia (minimum requis) — 5 badges Terre, une tuile de chacun des types verdure, spéciale et cité, 3 unités de chacune des six ressources, 3 cartes en jeu coûtant au moins 20 M€ ou les 7 délégués en jeu hors réserve et hall. Récompenses dans l’ordre du plateau — types de ressources, cartes jouées événements compris, colonies + cités, productions acier + chaleur, badges Science + Espace.",
+              "en": "Amazonis Planitia milestones (minimum requirements) — 5 Earth tags, a greenery plus a special tile and a city, 3 of each standard resource, 3 cards in play costing at least 20 M€ or all 7 delegates in play outside the reserve and Lobby. Awards in board order — resource types, played cards including events, colonies plus cities, steel plus heat production, Science plus Space tags."
+            },
+            {
+              "at": "turn.6",
+              "players": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Chaque cran d’oxygène ou de température et chaque océan posé rapporte 1 NT tant que la piste progresse. Sur Amazonis, suivez les nouveaux seuils. • À 7 % d’oxygène, piochez une carte. À 11 %, gagnez un cran de température. • Gagnez 1 production de chaleur à −24 °C et à −20 °C. Le symbole Plante de la piste augmente votre production de plantes de 1. À 0 °C, placez un océan disponible.",
+              "en": "Gain 1 TR per actual oxygen or temperature step and per ocean placed. Use the Amazonis thresholds. • At 7% oxygen draw a card. At 11%, raise temperature one step. • Gain 1 heat production at −24°C and again at −20°C. The plant symbol on the temperature track raises plant production by 1. At 0°C place an available ocean."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                1
+              ],
+              "fr": "Chacun prend un plateau et les cubes de sa couleur. Placez un cube sur le zéro de chacune des six productions, y compris celle des M€. Les cubes métalliques servent de monnaie et de ressources selon la case où ils sont posés. Bronze = 1, argent = 5, or = 10. Triez les tuiles à portée de tous. Votre échéance est la génération 15. Marquez-la dès le départ avec un cube doré. Jouez toutes les générations, même si vous avez déjà terminé Mars.",
+              "en": "Take a player board and the cubes of one colour. Mark zero on all six production tracks, including M€. The metallic cubes represent whatever resource box they occupy. Bronze = 1, silver = 5, gold = 10. Sort the tiles within reach. Your deadline is generation 15. Mark it with a gold cube at setup. Play all generations even if Mars is already complete."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                1
+              ],
+              "expansion": "prelude",
+              "fr": "Chacun prend un plateau et les cubes de sa couleur. Placez un cube sur le zéro de chacune des six productions, y compris celle des M€. Les cubes métalliques servent de monnaie et de ressources selon la case où ils sont posés. Bronze = 1, argent = 5, or = 10. Triez les tuiles à portée de tous. Votre échéance est la génération 13. Marquez-la dès le départ avec un cube doré. Jouez toutes les générations, même si vous avez déjà terminé Mars.",
+              "en": "Take a player board and the cubes of one colour. Mark zero on all six production tracks, including M€. The metallic cubes represent whatever resource box they occupy. Bronze = 1, silver = 5, gold = 10. Sort the tiles within reach. Your deadline is generation 13. Mark it with a gold cube at setup. Play all generations even if Mars is already complete."
+            },
+            {
+              "at": "setup.1",
+              "players": [
+                1
+              ],
+              "expansion": "prelude-2",
+              "fr": "Chacun prend un plateau et les cubes de sa couleur. Placez un cube sur le zéro de chacune des six productions, y compris celle des M€. Les cubes métalliques servent de monnaie et de ressources selon la case où ils sont posés. Bronze = 1, argent = 5, or = 10. Triez les tuiles à portée de tous. Votre échéance est la génération 13. Marquez-la dès le départ avec un cube doré. Jouez toutes les générations, même si vous avez déjà terminé Mars.",
+              "en": "Take a player board and the cubes of one colour. Mark zero on all six production tracks, including M€. The metallic cubes represent whatever resource box they occupy. Bronze = 1, silver = 5, gold = 10. Sort the tiles within reach. Your deadline is generation 13. Mark it with a gold cube at setup. Play all generations even if Mars is already complete."
+            },
+            {
+              "at": "setup.3",
+              "players": [
+                1
+              ],
+              "expansion": "automa",
+              "fr": "MarsBot n’a pas de plateau pour Amazonis. Revenez à « Modifier les choix » et prenez Tharsis, Hellas, Elysium, Utopia, Terra Cimmeria ou Vastitas. Pour le défi solo sur Amazonis, décochez Automa sur la fiche.",
+              "en": "There is no MarsBot board for Amazonis. Use Change choices and pick Tharsis, Hellas, Elysium, Utopia, Terra Cimmeria or Vastitas. For a timed Amazonis solo game, clear Automa in the guide."
+            },
+            {
+              "at": "turn.4",
+              "players": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expansion": "venus-next",
+              "fr": "Convertir vos stocks. Dépensez 8 plantes pour poser une verdure OU 8 chaleurs pour augmenter la température de 2 °C. Chaque conversion coûte une action. Rendez les cubes de ressources à la réserve et laissez les marqueurs de production en place. Sur la piste longue de Vénus, le projet à 15 M€ fait avancer d’une case. Piochez une carte à 8 %, posez une colonie à 16 % si vous jouez avec Colonies et gagnez 1 NT de plus à 22 %. Après 30 %, les trois derniers crans valent 1 % chacun.",
+              "en": "Convert resources. Spend 8 plants to place a greenery OR 8 heat to raise the temperature by 2°C. Each conversion costs an action. Return the resource cubes to the supply and leave the production markers in place. On the long Venus board, a 15 M€ standard project advances one space. Draw a card at 8%, place a colony at 16% if playing with Colonies and gain 1 extra TR at 22%. Above 30% the last three spaces advance by 1% each."
+            },
+            {
+              "at": "setup.0",
+              "players": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expansion": "venus-next",
+              "fr": "Amazonis Planitia — Placez les marqueurs sur la génération 1, −30 °C et 0 % d’oxygène. Les cibles sont +14 °C, 18 % et 11 océans. Ajoutez les deux océans et les tuiles Cité/Verdure supplémentaires. Une ressource joker donne une des six ressources standard. Avec Turmoil, un symbole Délégué envoie gratuitement un délégué de la réserve. Noctis est libre, les volcans sont indiqués sur la carte. Installez la piste longue de Vénus, de 0 à 33 %.",
+              "en": "Amazonis Planitia — Mark generation 1, −30°C and 0% oxygen. The targets are +14°C, 18% and 11 oceans. Add the two extra oceans and the extra city/greenery tiles. A wild resource grants any one of the six standard resources. With Turmoil, a delegate icon sends a free delegate from reserve. Noctis has no fixed site. Use the marked volcanoes. Use the long Venus board from 0 to 33%."
+            }
+          ]
+        },
+        {
+          "id": "vastitas",
+          "fr": "Vastitas Borealis",
+          "en": "Vastitas Borealis",
+          "expansion": "amazonis-vastitas",
+          "changes": [
+            {
+              "at": "setup.0",
+              "players": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Vastitas Borealis — Génération 1, −30 °C, 0 % d’oxygène, 9 océans en réserve. Visez +8 °C, 14 % d’oxygène et les 9 océans posés. Au pôle Nord, payez 4 M€ pour faire monter la température d’un cran en posant votre tuile. Avec Turmoil, Viking 1 et 2 offrent un délégué de la réserve. Noctis est libre. Volcans sur Hecates Tholus, Elysium Mons, Alba Mons et Uranius Tholus.",
+              "en": "Vastitas Borealis — Start at generation 1, −30°C and 0% oxygen, with 9 oceans in the supply. Aim for +8°C, 14% oxygen and all 9 oceans placed. When placing on the North Pole, pay 4 M€ to raise temperature one step. With Turmoil, Viking 1 and 2 each give a free delegate from reserve. Noctis has no fixed site. Volcanoes are Hecates Tholus, Elysium Mons, Alba Mons and Uranius Tholus."
+            },
+            {
+              "at": "turn.8",
+              "players": [
+                2,
+                3,
+                4,
+                5
+              ],
+              "fr": "Objectifs de Vastitas Borealis (minimum requis) — 4 badges Plante, 10 de production énergie + chaleur, 4 badges Espace, 3 tuiles sur un volcan ou juste à côté, ou 5 ressources Animal + Microbe. Récompenses dans l’ordre du plateau — badges Terre + Jovien, plus grand groupe de tuiles contiguës, tuiles sans océan adjacent, événements joués, productions acier + titane.",
+              "en": "Vastitas Borealis milestones (minimum requirements) — 4 Plant tags, combined energy and heat production of 10, 4 Space tags, 3 tiles on or next to volcanoes, or 5 animal and microbe resources combined. Awards in board order — Earth plus Jovian tags, largest connected tile group, tiles without an adjacent ocean, events played, steel plus titanium production."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

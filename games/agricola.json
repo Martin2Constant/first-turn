@@ -119,10 +119,10 @@
     "name": "Agricola",
     "type": "Placement d’ouvriers",
     "pitch": "Un champ pour demain ou du pain pour la prochaine récolte ?",
-    "goal": "Vous avez quatorze tours pour transformer une petite exploitation en ferme prospère. Chaque membre de la famille peut occuper une case d’action, mais une case prise devient indisponible pour les autres. Agrandir la famille vous donne plus de bras, et aussi plus de bouches à nourrir aux récoltes. Diversifiez cultures, élevage et bâtiments pour finir avec le plus de points.",
+    "goal": "Vous avez quatorze tours pour faire prospérer votre petite ferme. Dès que vous envoyez un membre de la famille sur une case d’action, les autres ne peuvent plus s’y installer ce tour-ci. Agrandir la famille vous donne plus de bras, mais aussi plus de bouches à nourrir aux récoltes. Pour marquer le plus de points, diversifiez vos cultures, vos élevages et vos bâtiments.",
     "setup": [
       "Prenez une ferme et placez une personne dans chacune des deux pièces en bois. À plusieurs, le premier joueur reçoit deux nourritures, les autres trois.",
-      "Posez le grand plateau au centre. En solo ou à deux, emboîtez la bande de score étroite sur son bord gauche. À trois ou quatre, emboîtez à cet endroit la rallonge large de la boîte de base, avec le nombre de joueurs de votre groupe visible.",
+      "Posez le grand plateau au centre. La pièce à emboîter sur son bord gauche dépend du nombre de joueurs. En solo ou à deux, prenez la bande de score étroite. À trois ou quatre, prenez la rallonge large de la boîte de base et tournez-la du côté qui correspond à votre groupe.",
       "Distribuez à chacun sept savoir-faire adaptés à l’effectif et sept aménagements mineurs. Gardez votre main. Préparez les réserves de ressources et d’animaux.",
       "Placez le présentoir des aménagements majeurs près du plateau. Posez les dix cartes rouges face visible à leurs emplacements. Repérez les deux foyers (2 et 3 argiles) et les deux fourneaux (4 et 5 argiles).",
       "Triez les 14 cartes Action par numéro de période au dos. Les périodes 1 à 6 comptent respectivement 4, 3, 2, 2, 2 et 1 cartes. Mélangez chaque paquet séparément. Posez la période 6 face cachée, puis empilez dessus les périodes 5, 4, 3, 2 et 1. Au début du premier tour, retournez la carte du dessus sur la case 1 du plateau. Son action est disponible dès ce tour."
@@ -148,7 +148,7 @@
       [
         "Lire les cases Action",
         "Une flèche d’accumulation fait ajouter les ressources imprimées à chaque début de tour, même s’il en reste. Qui utilise la case prend tout. Sur une case sans flèche, prenez seulement la quantité indiquée à la réserve. Une personne doit réaliser au moins une action permise. Une case occupée bloque aussi les autres membres de votre propre famille.",
-        "Le joueur avec le marqueur commence chaque tour. La case du premier joueur permet de prendre ce marqueur pour le prochain tour et, si vous le souhaitez, de jouer un aménagement mineur en payant son coût et en respectant son prérequis. Pour un savoir-faire, utilisez une case Enseignement et payez le tarif imprimé."
+        "Le marqueur indique qui commence. Sur la case Premier joueur, prenez-le pour le prochain tour. Vous pouvez aussi y jouer un aménagement mineur si vous remplissez son prérequis et payez son coût. Pour jouer un savoir-faire, choisissez une case Enseignement et payez le montant indiqué."
       ],
       [
         "Construire, rénover et agrandir la famille",
@@ -176,18 +176,18 @@
     "name": "Agricola",
     "type": "Worker placement",
     "pitch": "Plough for the future or put food aside for the next harvest?",
-    "goal": "You have fourteen rounds to turn a small holding into a thriving farm. Each family member can take one action space, blocking it for everyone else. Growing your family lets you do more, but you will need more food at harvest. Balance crops, livestock and buildings to finish with the most points.",
+    "goal": "You have fourteen rounds to make your small farm thrive. When you send a family member to an action space, nobody else can use that space for the rest of the round. With a bigger family you can take more actions, but you’ll need more food at harvest. Balance crops, livestock and buildings to finish with the most points.",
     "setup": [
       "Take a farm with one person in each of its two wooden rooms. In multiplayer the starting player gets two food and the others get three.",
-      "Lay out the main board. Solo or with two players, fit the narrow scoring strip to its left edge. With three or four, use the wider base-game extension there and turn it so your player count is showing.",
+      "Put the main board in the centre of the table. Which piece fits along its left edge? If you’re playing solo or with one other player, use the narrow scoring strip. With three or four players, take the wide extension from the base game and fit it with your player count showing.",
       "Deal each player seven occupations allowed at this player count and seven minor improvements. Keep the dealt cards. Prepare the resource and animal supplies.",
       "Place the major improvement board beside the main board. Lay the ten red cards face up in their printed spaces. Match the two Fireplaces to the 2- and 3-clay spaces and the two Cooking Hearths to the 4- and 5-clay spaces.",
       "Sort the 14 action space cards by the stage number on their backs. Stages 1 through 6 contain 4, 3, 2, 2, 2 and 1 cards respectively. Shuffle each group separately. Put stage 6 face down, then stack stages 5, 4, 3, 2 and 1 on top in that order. At the start of round 1, turn the top card face up on round space 1. You can use its action this round."
     ],
-    "flow": "Reveal one new action space each round and refill accumulation spaces even if goods remain. Take turns placing one person. Once all are done, everyone returns home. Harvest after rounds 4, 7, 9, 11, 13 and 14.",
+    "flow": "Start each round by revealing a new action space. Add the goods shown on every accumulation space, even if some goods are still there from an earlier round. Then take turns placing one person at a time. Once the last person has been placed, everyone goes home. Harvest after rounds 4, 7, 9, 11, 13 and 14.",
     "turn": [
       "Place an available person on an empty space and immediately carry out its action. For example, Forest gives all accumulated wood; Plough adds one empty field. The space stays blocked until homecoming.",
-      "To farm grain, obtain grain and then use Sow with a ploughed field. For ordinary family growth, first have a spare room. The newborn starts working next round.",
+      "If you want to sow grain, you need grain to plant and a field you’ve already ploughed. Use Sow when you have both. For ordinary family growth, you need a spare room before the baby is born. The newborn can work from the next round.",
       "At harvest, take one crop from each sown field. Pay two food per person, one per newborn from this round. Each missing food gives a −3 begging card. Then each species with at least two animals produces one offspring if you can house it."
     ],
     "end": "After the last harvest use the board’s scoring table for fields, pastures, crops, animals, house, family, fenced stables and cards. Deduct one per unused space and apply penalties. Highest total wins, with remaining building resources breaking ties. Share the rank if still tied.",
@@ -205,12 +205,12 @@
       [
         "Reading action spaces",
         "An accumulation arrow adds the printed resources every round even to leftovers. Whoever takes the space collects the whole pile. A space without an arrow gives its printed amount from supply. A person must perform at least one permitted action. Even your own occupied spaces block your remaining family members.",
-        "The starting-player marker determines who begins each round. Its action space takes the marker for the next round and optionally plays a minor improvement if you meet the prerequisite and pay its cost. To play an occupation, use a teaching space and pay its printed fee."
+        "The player with the starting-player marker goes first. If you want to start the next round, take the marker by using the starting-player space. You may also play a minor improvement there if you meet its prerequisite and pay its cost. To play an occupation, use a teaching space and pay the printed fee."
       ],
       [
         "Building, renovation and family growth",
         "Build a room on an empty space sharing an edge with an existing room. All rooms use the same material. Each new room costs five of the current material (wood, clay or stone) plus two reed. A stable costs two wood and goes on a farm space without a field or building. The building action can buy multiple rooms and/or stables if paid for separately.",
-        "Renovate the whole house together, wood to clay and later clay to stone. Pay one new material per room plus one reed in total. For ordinary family growth you need more rooms than people before the birth. Put the baby with the acting parent, then bring both home. The child works from the next round."
+        "Renovate the entire house at once, first from wood to clay and later from clay to stone. You pay one of the new material for each room, plus a single reed for the whole house. Before ordinary family growth, check that you have more rooms than people. Put the baby with the parent who took the action. Both go home together, and the child starts work next round."
       ],
       [
         "Ploughing, sowing and baking",

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 252">
+  <rect width="620" height="252" rx="18" fill="#f4efe0"/>
+  <defs>
+    <path id="hex" d="M0-48 42-24V24L0 48-42 24V-24Z" stroke="#f4efe0" stroke-width="4"/>
+    <g id="water">
+      <use href="#hex" fill="#3175a7"/>
+      <path d="M-26 0q6-7 13 0t13 0 13 0 13 0m-52 12q6-7 13 0t13 0 13 0 13 0" stroke="#dcf2ff" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g fill="#e7bd96">
+    <use href="#hex" x="100" y="54"/>
+    <use href="#hex" x="268" y="54"/>
+    <use href="#hex" x="352" y="54"/>
+    <use href="#hex" x="226" y="126"/>
+    <use href="#hex" x="310" y="126"/>
+    <use href="#hex" x="100" y="198"/>
+    <use href="#hex" x="184" y="198"/>
+    <use href="#hex" x="268" y="198"/>
+    <use href="#hex" x="352" y="198"/>
+  </g>
+  <use href="#water" x="58" y="126"/>
+  <use href="#water" x="184" y="54"/>
+  <use href="#water" x="394" y="126"/>
+  <use href="#hex" x="142" y="126" fill="#72ab68"/>
+  <path fill="#104a40" d="M138 153v-11h-20l12-17h-8l20-30 20 30h-8l12 17h-20v11Z"/>
+  <path stroke="#ffda64" stroke-width="7" stroke-linecap="round" d="M100 106v40m25-53 34-20"/>
+  <g font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" fill="#193e36">
+    <rect x="459" y="86" width="143" height="80" rx="16" fill="#ffda64"/>
+    <text x="530" y="139" font-size="35">+4 M€</text>
+    <g font-size="24">
+      <rect x="33" y="75" width="50" height="32" rx="12" fill="#ffda64"/>
+      <text x="58" y="99">+2</text>
+      <rect x="207" y="15" width="50" height="32" rx="12" fill="#ffda64"/>
+      <text x="232" y="39">+2</text>
+    </g>
+  </g>
+</svg>

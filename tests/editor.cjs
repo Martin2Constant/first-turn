@@ -356,6 +356,40 @@ test('My game adapts to the group and opens fixed games without questions', asyn
   assert.equal(await page.locator('.table-form').count(),0);
 });
 
+test('Terraforming Mars combines the selected map, player count and expansions', async t => {
+  const page = await library(t);
+  await page.goto('https://library.test/#terraforming-mars');
+  await page.locator('.expansion-menu summary').click();
+  for (const id of ['amazonis-vastitas', 'prelude', 'venus-next', 'colonies']) {
+    await page.locator('.expansions input[value="' + id + '"]').check();
+  }
+  await page.locator('.guide-actions .cta').click();
+  await page.locator('#table-count').selectOption('1');
+  const map = page.locator('#table-option');
+  assert.equal(await map.locator('option[value=hellas]').count(), 0);
+  await map.selectOption('amazonis');
+  await page.locator('form .cta').click();
+  const aid = page.locator('.table-view');
+  await aid.locator('section').first().waitFor();
+  const solo = await aid.innerText();
+  for (const rule of [/14 NT/, /génération 13/, /18 % et 11 océans/, /0 à 33 %/, /gardez-en 3/, /piste de Vénus doivent être au maximum/]) {
+    assert.match(solo, rule);
+  }
+  assert.doesNotMatch(solo, /échéance est la génération 1[245]|35 NT/);
+  await page.locator('[data-lang="en"]').click();
+  assert.match(await aid.innerText(), /deadline is generation 13/);
+  await page.goto('https://library.test/#/table/terraforming-mars?players=2&option=tharsis&play=1');
+  await page.getByText(/no points for second place/).waitFor();
+  assert.match(await aid.innerText(), /5 random Colony tiles/);
+  assert.doesNotMatch(await aid.innerText(), /11 oceans|deadline is generation/);
+  await page.goto('https://library.test/#terraforming-mars');
+  await page.locator('.expansion-menu summary').click();
+  await page.locator('.expansions input[value=automa]').check();
+  await page.goto('https://library.test/#/table/terraforming-mars?players=1&option=tharsis&play=1');
+  await page.getByText(/Start at 20 TR each/).waitFor();
+  assert.doesNotMatch(await aid.innerText(), /deadline is generation|14 TR|Venus track must be full/);
+});
+
 test('Agricola shows the board for each count and resolves both expansions at six', async t => {
   const page = await library(t);
   await page.addInitScript(()=>localStorage.setItem('expansion/agricola/cinq-six-joueurs','1'));
@@ -539,7 +573,7 @@ test('Solo games and conditional steps work without extra setup data', async t=>
   const page=await library(t);
   await page.goto('https://library.test/');
   await page.locator('[data-filter=max]').fill('1');
-  assert.deepEqual(await page.locator('.card h3').allTextContents(),['Agricola','Endeavor : Eaux profondes']);
+  assert.deepEqual(await page.locator('.card h3').allTextContents(),['Agricola','Endeavor : Eaux profondes','Terraforming Mars']);
   assert.deepEqual(await page.evaluate(()=>{
     const jungle=structuredClone(games.find(g=>g.id==='jungle-speed'));
     delete jungle.table.changes;

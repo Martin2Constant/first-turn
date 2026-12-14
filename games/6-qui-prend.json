@@ -152,15 +152,15 @@
   "fr": {
     "name": "6 qui prend !",
     "type": "Cartes et anticipation",
-    "pitch": "Vous avez choisi le 28 pour le poser après le 23. Qui pourrait bien y glisser son 25 avant vous ?",
-    "goal": "Essayez de finir avec le moins de têtes de bœuf. Tout le monde choisit une carte en secret, puis les numéros déterminent dans quel ordre et dans quelle rangée elles arrivent. Si la vôtre arrive en sixième position, vous ramassez les cinq cartes précédentes et leurs pénalités. Une rangée presque vide au moment de votre choix peut donc se remplir avant vous.",
+    "pitch": "Vous avez choisi le 28 pour le poser après le 23. Qui pourrait y glisser son 25 avant vous ?",
+    "goal": "Vous choisissez tous une carte en secret. On les pose ensuite par ordre croissant, chacune dans la rangée que son numéro impose. Entre votre choix et la pose, les cartes plus petites peuvent remplir la rangée que vous visiez. Si la vôtre est la sixième, vous ramassez les cinq précédentes. Chaque tête de bœuf sur ces cartes vaut une pénalité. À la fin, la personne qui en a le moins gagne.",
     "setup": [
       "Mélangez les 104 cartes et distribuez-en dix à chacun, face cachée. Regardez votre main en secret.",
       "Retournez quatre autres cartes, chacune débute une rangée. Écartez le reste pour cette manche et préparez une feuille de score."
     ],
     "flow": "Une manche dure dix tours. À chaque tour, tout le monde choisit une carte en secret. Révélez ensemble, puis placez les cartes de la plus petite à la plus grande. Chaque pose peut changer la destination de la suivante.",
     "turn": [
-      "Quand vient le tour de votre carte, regardez le dernier numéro de chaque rangée. Parmi ceux qui sont plus petits que votre carte, trouvez le plus grand. C’est là que vous devez la poser.",
+      "Quand vient le tour de votre carte, regardez le dernier numéro de chaque rangée. Parmi les numéros inférieurs au vôtre, repérez le plus grand. Posez votre carte dans cette rangée.",
       "Si votre carte est la sixième de cette rangée, ramassez les cinq déjà posées et gardez-les à part pour le score. Votre carte reste seule pour commencer la nouvelle rangée.",
       "Si votre numéro est plus petit que les quatre bouts de rangée, choisissez une rangée entière à ramasser, même si elle ne contient qu’une carte. Remplacez-la par votre carte."
     ],
@@ -199,7 +199,7 @@
     "name": "Take 5 (6 nimmt!)",
     "type": "Cards and prediction",
     "pitch": "You picked 28 to follow 23. Who might slip a 25 in first?",
-    "goal": "Finish with the fewest bullheads. Everyone secretly picks a card, then the numbers determine the order of play and which row each card joins. If yours lands sixth, you take the five cards already there and score their bullheads as penalties. A row that looked safe when you chose your card can fill up before your turn.",
+    "goal": "Everyone chooses a card in secret. Play the cards from lowest to highest, each in the row its number determines. By the time you play yours, lower cards may have filled the row you had in mind. If yours goes sixth, you take the five cards already there. Each bullhead on them counts against you. The player with the fewest bullheads wins.",
     "setup": [
       "Shuffle all 104 cards and deal ten face down to each player. Look at your own hand privately.",
       "Turn over four more cards to start four separate rows. Set the remaining deck aside for this round and prepare a score sheet."

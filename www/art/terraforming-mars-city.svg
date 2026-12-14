@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 252">
+  <rect width="620" height="252" rx="18" fill="#f4efe0"/>
+  <defs>
+    <path id="hex" d="M0-48 42-24V24L0 48-42 24V-24Z" stroke="#f4efe0" stroke-width="4"/>
+    <g id="greenery">
+      <use href="#hex" fill="#72ab68"/>
+      <path d="M-16 23V12h-17l11-14h-6l15-25L2-2h-6L7 12h-17v11Z" fill="#104a40"/>
+    </g>
+    <rect id="blue" x="-13" y="-13" width="26" height="26" rx="3" fill="#1346ab" stroke="#fff" stroke-width="3"/>
+    <circle id="orange" r="14" fill="#df580e" stroke="#fff" stroke-width="3"/>
+  </defs>
+  <g fill="#e7bd96">
+    <use href="#hex" x="115" y="54"/>
+    <use href="#hex" x="241" y="126"/>
+    <use href="#hex" x="199" y="198"/>
+  </g>
+  <use href="#greenery" x="73" y="126"/>
+  <use href="#blue" x="91" y="126"/>
+  <use href="#greenery" x="199" y="54"/>
+  <use href="#orange" x="217" y="54"/>
+  <use href="#greenery" x="115" y="198"/>
+  <use href="#blue" x="133" y="198"/>
+  <use href="#hex" x="157" y="126" fill="#889a9e"/>
+  <path fill="#fff" d="M125 144v-30h10v-12h15v24h9v18Z"/>
+  <use href="#blue" x="175" y="126"/>
+  <path d="M317 41v170" stroke="#d8c9ae" stroke-width="3"/>
+  <use href="#blue" x="360" y="88"/>
+  <use href="#orange" x="360" y="164"/>
+  <g font-family="Arial,sans-serif" font-size="38" font-weight="bold" fill="#193e36">
+    <text x="399" y="101">3 + 2 = 5</text>
+    <text x="399" y="177">1</text>
+  </g>
+</svg>

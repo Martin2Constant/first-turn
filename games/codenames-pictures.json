@@ -123,7 +123,7 @@
     "name": "Codenames Images",
     "type": "Association d’images",
     "pitch": "Un pingouin sur une fusée peut évoquer le froid, l’espace ou quelque chose que seul votre groupe verra.",
-    "goal": "Chaque image est un lieu de rendez-vous. En tant qu’espion, vous savez quels lieux sont de votre couleur. Un espion peut relier plusieurs images par un seul indice, même si les détails qui les rapprochent sont très différents. Découvrez tous vos lieux avant vos adversaires en évitant l’assassin.",
+    "goal": "Chaque image est un lieu de rendez-vous. L’espion connaît les lieux de son équipe. Il peut s’appuyer sur un détail d’une image et sur un tout autre détail d’une deuxième pour faire deviner les deux avec le même indice. Retrouvez tous vos lieux avant l’autre équipe en évitant l’assassin.",
     "setup": [
       "Formez deux équipes. Les deux espions s’assoient ensemble, face aux joueurs qui devinent. Disposez 20 images en quatre rangées de cinq. Orientez leurs repères dans le même sens.",
       "Placez une clé au hasard sur son support, visible uniquement des espions. L’équipe indiquée par les lumières commence et prend la tuile supplémentaire de sa couleur. Elle a huit images à trouver, l’autre sept. Quatre images sont neutres et une cache l’assassin."
@@ -148,7 +148,7 @@
     "reference": [
       [
         "Relier une image à la clé et donner un indice",
-        "Placez la clé dans l’orientation qui reproduit le rectangle des vingt images vu par les espions. Ne la tournez plus. Les enquêteurs touchent une seule image à la fois. L’espion couvre exactement l’emplacement correspondant avec l’identité de la clé, même si l’équipe visait en réalité une autre image.",
+        "Placez la clé dans l’orientation qui reproduit le rectangle des vingt images vu par les espions. Ne la tournez plus. Les enquêteurs touchent une seule image à la fois. L’espion couvre exactement l’emplacement correspondant avec l’identité de la clé, même si l’équipe visait une autre image.",
         "Imaginez un violon dont la caisse a la forme d’une poire et une image de panier de pommes. « Verger, 2 » peut viser le sujet commun même si le violon est au premier plan. « Gauche, 2 » ne peut pas désigner deux cartes du bord gauche. N’accompagnez pas l’indice de gestes ou d’approbation."
       ],
       [
@@ -166,7 +166,7 @@
     "name": "Codenames: Pictures",
     "type": "Picture association",
     "pitch": "A penguin riding a rocket could suggest ice, space or something only your team would notice.",
-    "goal": "Each picture is a meeting place. As a spymaster, you know which places belong to your team. One clue can link several pictures, even when the connection comes from a different detail in each. Find all your locations before your rivals and avoid the assassin.",
+    "goal": "Each picture is a meeting place. As spymaster, you know which places belong to your team. A detail in one picture and a completely different detail in another might suggest the same clue. Use it to help your team find all your locations before your rivals do, without picking the assassin.",
     "setup": [
       "Form two teams. The spymasters sit together facing the guessers. Deal 20 pictures in four rows of five, with their orientation marks aligned.",
       "Place a random key in the stand, visible only to the spymasters. The edge lights identify the starting team, which takes the extra tile in its colour. It has eight pictures to find and the other team seven. Four pictures hide bystanders and one hides the assassin."
@@ -177,7 +177,7 @@
       "The team must make at least one guess by touching a card. Check the key and cover the card. A friendly agent lets the team continue or stop. A bystander or enemy ends the turn, and an enemy agent stays covered for the other team.",
       "For a normal numbered clue, the team may make at most that number plus one guesses. The extra guess can revisit an earlier clue. With “zero”, the clue tells the team what to avoid. With “unlimited”, its intended number is hidden. Both allow guessing until the team stops or makes a mistake."
     ],
-    "end": "The first team with every picture covered wins, even if the other team revealed its last picture. Pointing at the assassin loses immediately.",
+    "end": "The first team with every picture covered wins, even if the other team revealed its last picture. Your team loses immediately if you point to the assassin.",
     "faq": [
       [
         "Can I check whether my clue is legal?",
@@ -191,7 +191,7 @@
     "reference": [
       [
         "Matching pictures to the key and giving a clue",
-        "Orient the key to match the rectangle of twenty pictures from the spymasters’ side. Keep it fixed. Operatives touch one picture at a time. The spymaster covers exactly that position with the identity shown, even if the team had actually been thinking of another picture.",
+        "Orient the key to match the rectangle of twenty pictures from the spymasters’ side. Keep it fixed. Operatives touch one picture at a time. The spymaster covers exactly that position with the identity shown, even if the team meant to choose another picture.",
         "Imagine a violin with a pear-shaped body and a basket of apples. ‘Orchard, 2’ can link their subjects even when the violin stands out more. ‘Left, 2’ cannot identify two cards on the left edge. No pointing or confirming the team’s reasoning."
       ],
       [

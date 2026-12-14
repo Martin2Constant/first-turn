@@ -81,7 +81,7 @@
     "name": "Faraway",
     "type": "Construction de tableau",
     "pitch": "Posez votre voyage de gauche à droite. Vous compterez ses points au retour.",
-    "goal": "Préparez une expédition de huit régions en posant vos cartes de gauche à droite. Les quêtes se résolvent au retour, de la dernière région à la première. Si votre première quête demande une corne, vous pouvez donc poser cette corne bien plus tard : elle sera déjà visible au retour. Régions et sanctuaires vous rapportent de la renommée. Le plus haut total gagne.",
+    "goal": "Planifiez votre expédition en posant huit régions de gauche à droite. Vous résoudrez leurs quêtes sur le chemin du retour, de droite à gauche. Imaginez que la première région demande une corne. Vous avez toute l’expédition pour en trouver une. Comme vous commencez le décompte par la dernière région, la corne sera déjà visible quand vous reviendrez à la première. Cumulez la renommée de vos régions et de vos sanctuaires pour obtenir le meilleur total.",
     "setup": [
       "Mélangez séparément régions et sanctuaires. Distribuez trois régions à chacun, face cachée.",
       "Révélez au centre une région de plus que le nombre de joueurs. Gardez de la place pour une rangée de huit cartes devant chacun."
@@ -91,7 +91,7 @@
       "Choisissez une région de votre main face cachée, puis révélez ensemble. Dès la deuxième pose, si son numéro dépasse celui de votre région précédente, piochez un sanctuaire plus un par indice visible chez vous, nouvelle région comprise.",
       "Du plus petit numéro joué au plus grand, prenez une région du centre, puis gardez un seul des sanctuaires proposés. Remettez les autres sous leur pioche. Quand tout le monde a choisi, écartez du jeu la région restée au centre. Pour la prochaine offre, révélez une région de plus que le nombre de joueurs. Au huitième, gardez encore votre sanctuaire éventuel mais ne reprenez pas de région."
     ],
-    "end": "Cachez les huit régions, laissez les sanctuaires visibles et retournez les régions une à une depuis la droite. À chaque quête, comptez seulement les cartes déjà visibles, région en cours comprise. Terminez par les sanctuaires. À égalité de renommée, la plus petite région des personnes à égalité départage.",
+    "end": "Retournez les huit régions face cachée en laissant les sanctuaires visibles. Révélez d’abord la région tout à droite. Pour sa quête, comptez ce que vous voyez, y compris sur cette région. Continuez vers la gauche, une région à la fois, en laissant visibles les régions déjà décomptées. Terminez par les sanctuaires. À égalité de renommée, la personne qui possède la région au plus petit numéro parmi les ex æquo l’emporte.",
     "faq": [
       [
         "Quand une ressource aide-t-elle une quête ?",
@@ -123,7 +123,7 @@
     "name": "Faraway",
     "type": "Tableau building",
     "pitch": "Lay out your journey forwards and score it on the way back.",
-    "goal": "Plan an eight-region expedition by laying cards from left to right. You score quests on the way home, from the last region back to the first. If your first quest needs a horn, you can play one much later: it will already be visible when you return. Earn the most fame from regions and sanctuaries to win.",
+    "goal": "Plan your expedition by laying out eight regions from left to right. You’ll score their quests on the way back, from right to left. Suppose your first region needs a horn. You have the whole expedition to find one. Since you score the last region first, the horn will already be visible by the time you get back to that first quest. Whoever earns the most fame from regions and sanctuaries wins.",
     "setup": [
       "Shuffle Regions and Sanctuaries separately. Deal three Regions face down to each player.",
       "Reveal one more region than there are players. Leave space for a personal row of eight."
@@ -133,7 +133,7 @@
       "Choose a region from hand face down and reveal together. From the second placement onwards, if your new number exceeds your previous one, draw one sanctuary plus one per visible clue you own, including on the new region.",
       "In ascending order of numbers just played, take one region from the common offer, then keep one of the sanctuaries you drew. Put the others under their deck. After everyone has chosen, remove the leftover region from the game. Reveal one region per player plus one for the next offer. In round eight you may still keep a sanctuary but take no new region."
     ],
-    "end": "Turn your eight regions face down and leave sanctuaries visible. Reveal regions one at a time from the right. Score each using only visible cards, including itself. Score sanctuaries last. Tied for most fame? The tied player with the lowest-numbered region wins.",
+    "end": "Turn all eight regions face down and leave your sanctuaries face up. Reveal the rightmost region. For its quest, count everything visible, including the region itself. Work your way left one card at a time. Keep each region face up once you’ve scored it. Score the sanctuaries last. If players tie for fame, whoever has the lowest numbered region among them wins.",
     "faq": [
       [
         "When does a resource count for a quest?",
