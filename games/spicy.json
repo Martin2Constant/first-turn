@@ -30,7 +30,7 @@
     "name": "Spicy",
     "type": "Bluff",
     "pitch": "« Sept, piment ! » Pour contester, il faut dire précisément ce qui est faux.",
-    "goal": "Posez vos cartes face cachée en annonçant une épice et une valeur. Vous pouvez bluffer, mais si quelqu’un vous conteste, il doit préciser sur quoi vous mentez. Une contestation bien jugée vous rapporte toute la pile, et vider votre main vous vaut un trophée. Deux trophées donnent la victoire immédiate. Sinon, les cartes gagnées et les trophées font votre score, et les cartes en main le diminuent.",
+    "goal": "Posez votre carte face cachée et annoncez une épice et une valeur. Vous avez le droit de bluffer. Pour vous contester, il faut préciser si c’est l’épice ou la valeur qui est fausse. La personne qui remporte la contestation prend toute la pile. Vider votre main vous rapporte un trophée. Avec deux trophées, vous gagnez immédiatement. Sinon, additionnez les points de vos cartes gagnées et de vos trophées, puis déduisez ceux des cartes qui vous restent en main.",
     "setup": [
       "Distribuez six cartes Épice à chacun. Dans la pioche restante, insérez Fin du monde à la hauteur indiquée pour votre nombre de joueurs.",
       "Posez les trois trophées face visible près de la pioche. Laissez les cartes Assaisonnement dans la boîte pour une première partie. La dernière personne à avoir mangé épicé commence."
@@ -41,7 +41,7 @@
       "Tant que la carte est au sommet, un autre joueur peut couvrir la pile et contester soit l’épice, soit la valeur. Révélez la carte et ne vérifiez que le critère contesté. Le gagnant prend toute la pile en points. Le perdant pioche deux cartes et entame une nouvelle pile.",
       "Avant d’annoncer votre dernière carte, dites que c’est la dernière. Si personne ne conteste ou si vous gagnez la contestation, prenez un trophée et, si la partie continue, refaites une main de six."
     ],
-    "end": "Deux trophées gagnent immédiatement. Sinon, arrêtez-vous au troisième trophée distribué ou dès que Fin du monde apparaît. Comptez 10 par trophée, +1 par carte remportée et −1 par carte en main. Les ex æquo partagent la victoire.",
+    "end": "Vous gagnez dès que vous obtenez deux trophées. Sinon, arrêtez-vous au troisième trophée distribué ou dès que Fin du monde apparaît. Comptez 10 par trophée, +1 par carte remportée et −1 par carte en main. Les ex æquo partagent la victoire.",
     "faq": [
       [
         "J’annonce « 7 piment » avec un 7 poivre. Quel défi réussit ?",
@@ -102,7 +102,7 @@
     "name": "Spicy",
     "type": "Bluffing",
     "pitch": "“Seven chilli!” To challenge, name exactly what you think is wrong.",
-    "goal": "Play cards face down and announce a spice and a number. You can bluff, but a challenger must say which part they doubt. Winning a challenge earns you the whole pile, and shedding your hand earns a trophy. Two trophies win immediately. Otherwise, won cards and trophies add to your score, and cards still in hand count against you.",
+    "goal": "Play a card face down and name a spice and a number. You can bluff. Anyone challenging you has to choose which part of the claim to dispute, the spice or the number. Whoever wins the challenge takes the whole pile. Empty your hand to earn a trophy. Two trophies win immediately. Otherwise, add up your won cards and trophies, then subtract the cards still in your hand.",
     "setup": [
       "Deal six spice cards each. Insert the end-of-game card in the remaining deck at the height marked for your player count.",
       "Put the three trophies face up beside the deck. Leave the Spice It Up cards in the box for your first game. Whoever last ate spicy food starts."
@@ -113,7 +113,7 @@
       "While that card is on top, another player may cover the pile and challenge either spice or value. Reveal the card and judge only the challenged part. The winner takes the pile for scoring. The loser draws two and starts a new pile.",
       "Before announcing your last card, say it is your last. If nobody challenges or you win the challenge, take a trophy and draw a fresh hand of six if play continues."
     ],
-    "end": "Two trophies win immediately. Otherwise stop when the third trophy is taken or the end card appears. Score 10 per trophy, +1 per card won and −1 per card in hand. Tied leaders share victory.",
+    "end": "You win as soon as you have two trophies. Otherwise stop when the third trophy is taken or the end card appears. Score 10 per trophy, +1 per card won and −1 per card in hand. Tied leaders share victory.",
     "faq": [
       [
         "I call seven chilli on a seven pepper. Which challenge wins?",

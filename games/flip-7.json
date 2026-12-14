@@ -16,8 +16,8 @@
   "fr": {
     "name": "Flip 7",
     "type": "Stop ou encore",
-    "pitch": "Votre prochain numéro peut doubler votre mise… ou annuler toute la manche.",
-    "goal": "Chaque nouveau numéro augmente votre score de manche, mais un doublon peut le ramener à zéro. À chaque passage, choisissez de vous arrêter pour garder vos points ou de tenter une carte de plus. Réunir sept numéros différents rapporte un bonus de 15 points. Dès que quelqu’un atteint 200 en fin de manche, le meilleur total gagne, avec départage si nécessaire.",
+    "pitch": "Une carte de plus pour marquer davantage, au risque de perdre tous vos points de la manche ?",
+    "goal": "À votre tour, arrêtez-vous pour garder vos points de manche ou tentez une carte de plus. Un nouveau numéro augmente votre score, mais un doublon peut le ramener à zéro. Sept numéros différents vous rapportent un bonus de 15 points. Dès qu’une personne atteint 200 points en fin de manche, celle qui a le meilleur total gagne.",
     "setup": [
       "Mélangez tout le paquet. Prévoyez de quoi noter les scores. Il y a douze 12, onze 11… mais un seul 1 et un seul 0.",
       "Désignez un donneur au hasard. Sans distribution préalable, il propose Stop ou Encore dès le premier passage, en commençant à sa gauche et en terminant par lui-même."
@@ -60,7 +60,7 @@
     "name": "Flip 7",
     "type": "Push your luck",
     "pitch": "Will the next card build your score or wipe out the round?",
-    "goal": "Every new number adds to your round score, but a duplicate can wipe it out. Each time play comes to you, bank your points or take another card. Collect seven different numbers to earn a 15-point bonus. Once someone reaches 200 at the end of a round, the highest total wins, with a tiebreak if needed.",
+    "goal": "On your turn, stop and bank your points for the round or try one more card. A new number adds to your score, but a duplicate can wipe out the whole round’s points. Seven different numbers earn you a 15-point bonus. Once anyone ends a round with 200 points or more, the highest total wins.",
     "setup": [
       "Shuffle the whole deck and prepare a scorepad. There are twelve 12s, eleven 11s and so on, but only one 1 and one 0.",
       "Choose a random dealer. Without an initial deal, ask each player to stay or hit starting on the dealer’s left and ending with the dealer."
@@ -89,7 +89,7 @@
     "reference": [
       [
         "Dealing and active players",
-        "Offer a card to each active player from the very first turn. Resolve the effect before moving on. Skip anyone who has already left the round.",
+        "Offer a card to each active player from the first turn. Resolve the effect before moving on. Skip anyone who has already left the round.",
         "An unsaved duplicate wipes out all your round points including modifiers. After a bust, turn your cards face down in front of you. They go to the discard pile at the end of the round. If the deck empties, reshuffle previous-round discards, keeping all cards from the current round on the table."
       ],
       [
@@ -119,7 +119,7 @@
         "reference": [
           [
             "Distribution et joueurs actifs",
-            "Distribuez la première carte de chacun face visible dans l’ordre, y compris au donneur. Une action s’applique avant de continuer la distribution. Une personne déjà sortie par un Stop imposé est ignorée. Une fois le premier passage terminé, chaque personne encore active décide à son tour : une carte de plus ou s’arrêter. Une carte Bonus seule suffit pour avoir le droit de s’arrêter.",
+            "Distribuez la première carte de chacun face visible dans l’ordre, y compris au donneur. Une action s’applique avant de continuer la distribution. Une personne déjà sortie par un Stop imposé est ignorée. Une fois le premier passage terminé, chaque personne encore active décide à son tour : une carte de plus ou s’arrêter. Vous pouvez vous arrêter avec une seule carte Bonus.",
             "Un doublon non sauvé annule tout votre score de la manche, bonus compris. Après un doublon non sauvé, retournez vos cartes face cachée devant vous. Elles rejoindront la défausse à la fin de la manche. Si la pioche se vide, mélangez seulement les cartes des manches précédentes, en laissant sur table celles de la manche en cours."
           ],
           [
@@ -143,12 +143,12 @@
         "reference": [
           [
             "Dealing and active players",
-            "Deal the opening card face up in order, including to the dealer. Resolve an action before continuing the deal. Skip anyone already removed by a Freeze. After the first pass each active player takes one card or stays when their turn comes. A modifier alone is enough to allow staying.",
+            "Deal the opening card face up in order, including to the dealer. Resolve an action before continuing the deal. Skip anyone already removed by a Freeze. After the first pass each active player takes one card or stays when their turn comes. You may stay with just one modifier.",
             "An unsaved duplicate wipes out all your round points including modifiers. After a bust, turn your cards face down in front of you. They go to the discard pile at the end of the round. If the deck empties, reshuffle previous-round discards, keeping all cards from the current round on the table."
           ],
           [
             "Flip Three, Second Chance and the seventh number",
-            "All draws count towards the three, even actions and modifiers. A Second Chance gained can protect the very next draw. Set any new Flip Three or Freeze aside and resolve them after the three draws if the target did not bust. A seventh distinct number immediately ends the round for everyone.",
+            "All draws count towards the three, even actions and modifiers. A Second Chance you gain can protect you on the next draw. Set any new Flip Three or Freeze aside and resolve them after the three draws if the target did not bust. A seventh distinct number immediately ends the round for everyone.",
             "If you already have a Second Chance, give the new one to another active player who lacks one if possible. Otherwise discard it. For example, drawing a second 8 with an 8 and Second Chance discards the new 8 and the protection. The original 8 still counts. Unused protections expire at round end."
           ]
         ],

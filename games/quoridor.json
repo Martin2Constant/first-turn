@@ -62,7 +62,7 @@
     "name": "Quoridor",
     "type": "Parcours",
     "pitch": "Traversez le plateau avant que les barrières ne rallongent votre chemin.",
-    "goal": "Gagnez la course en atteignant n’importe quelle case du bord opposé à votre départ. À chaque tour, il faut choisir entre avancer votre pion et consacrer le tour à poser une barrière pour allonger le trajet adverse. Tout le monde doit conserver un chemin vers son but, et une barrière peut aussi vous obliger à faire un détour.",
+    "goal": "À chaque tour, vous choisissez entre avancer votre pion et poser une barrière pour rallonger le trajet d’un adversaire. Une barrière peut aussi vous imposer un détour. Elle doit laisser à chaque pion un chemin jusqu’à son but. Pour gagner, atteignez avant les autres n’importe quelle case du bord opposé à votre départ.",
     "setup": [
       "À deux, placez vos pions au milieu de deux bords opposés du plateau de 9 × 9. Prenez dix barrières chacun.",
       "À quatre, partez chacun du milieu d’un bord différent, avec cinq barrières par personne."
@@ -100,7 +100,7 @@
     "name": "Quoridor",
     "type": "Racing",
     "pitch": "Cross the board before the fences send you on a detour.",
-    "goal": "Win the race by reaching any square on the edge opposite your start. Each turn, choose between moving your pawn and spending the turn placing a fence to lengthen an opponent’s route. Everyone must still have a path to their goal, and a fence you place can force you to take a detour too.",
+    "goal": "You can spend your turn moving your pawn or putting up a fence to slow an opponent down. The fence might send you on a detour too. It must leave every pawn a path to its goal. The first player to reach any square on the edge opposite their starting position wins.",
     "setup": [
       "With two players, start at the middle of opposite edges of the 9 × 9 board. Take ten fences each.",
       "With four, start in the middle of a different edge each and take five fences apiece."

@@ -25,7 +25,7 @@
     "name": "Othello",
     "type": "Capture",
     "pitch": "Encadrez les pions adverses pour les retourner à votre couleur.",
-    "goal": "Finissez avec plus de pions de votre couleur quand plus personne ne peut jouer. Pour poser un pion, prenez en sandwich une ligne continue de pions adverses entre ce nouveau pion et l’un des vôtres, puis retournez-la. Une avance peut ainsi disparaître en un coup. Un coin, une fois conquis, garde votre couleur jusqu’au bout.",
+    "goal": "Quand aucun des deux joueurs ne peut plus jouer, la couleur la plus présente sur le plateau l’emporte. Pour retourner une ligne de pions adverses, encadrez-la entre un pion déjà à vous et celui que vous posez. La ligne doit être continue. Tous les pions ainsi pris passent à votre couleur. Une avance peut disparaître en un coup, alors qu’un pion placé dans un coin ne changera plus de couleur.",
     "setup": [
       "Choisissez votre couleur. Sur le plateau de 8 × 8, placez quatre pions au centre.",
       "Dans ce carré central, mettez les blancs en haut à gauche et en bas à droite, et les noirs sur l’autre diagonale."
@@ -35,7 +35,7 @@
       "Choisissez une case vide qui encadre au moins une série continue de pions adverses entre votre nouveau pion et un de vos pions déjà en place.",
       "Posez votre pion, puis retournez tous les pions ainsi encadrés, dans chaque direction valable, diagonales comprises."
     ],
-    "end": "Quand aucun des deux joueurs ne peut poser, comptez les faces visibles. Le total le plus élevé gagne ; deux totaux identiques donnent une égalité.",
+    "end": "Quand plus personne ne peut poser de pion, comptez les faces visibles. Le total le plus élevé gagne. À égalité, la partie est nulle.",
     "faq": [
       [
         "Puis-je choisir de passer ?",
@@ -53,7 +53,7 @@
       ],
       [
         "Vérifier les huit directions et la fin",
-        "Depuis la case que vous venez de choisir, examinez séparément les deux directions horizontales, deux verticales et quatre diagonales. Il faut au moins un adversaire juste après votre pose puis, sans vide ni interruption, un de vos anciens pions. Si deux lignes sont fermées, retournez-les toutes les deux. Un bord seul ne ferme jamais une ligne.",
+        "Depuis la case que vous venez de choisir, examinez séparément les deux directions horizontales, deux verticales et quatre diagonales. Juste après votre pion, il faut au moins un pion adverse, puis l’un de vos anciens pions, sans interruption. Si deux lignes sont fermées, retournez-les toutes les deux. Un bord seul ne ferme jamais une ligne.",
         "Si vous n’avez aucun coup, annoncez que vous passez et laissez rejouer l’autre. Si l’autre ne peut pas jouer non plus, la partie s’arrête même avec des cases vides. Chacun compte alors uniquement les pions de sa couleur."
       ]
     ]
@@ -62,7 +62,7 @@
     "name": "Othello",
     "type": "Capture",
     "pitch": "Trap your opponent’s discs between yours to flip them to your colour.",
-    "goal": "Finish with more discs of your colour when neither player can move. Place a disc so it traps an unbroken line of opposing discs between itself and one of yours, then flip the trapped discs. A lead can disappear in a single move. A corner, once yours, keeps its colour for the rest of the game.",
+    "goal": "Once neither of you can play, the colour with more discs on the board wins. To flip a line of opposing discs, trap it between a disc of yours already on the board and the one you play. There can’t be any gaps in the line. Turn all the trapped discs to your colour. A single move can wipe out a lead, but a disc in a corner never changes colour.",
     "setup": [
       "Choose colours. Place four discs in the middle of the 8 × 8 board.",
       "In that central square, put white at top left and bottom right. Put black in the other two spaces."
@@ -72,7 +72,7 @@
       "Find an empty square where your new disc and an existing friendly disc would enclose an uninterrupted line of opposing discs.",
       "Place your disc and flip every disc you enclosed in every valid direction, including diagonals."
     ],
-    "end": "When both players are unable to move, count visible discs. The larger count wins. Equal counts mean a draw.",
+    "end": "When neither player can move, count the visible discs. The larger count wins. Equal counts mean a draw.",
     "faq": [
       [
         "Can I choose to pass?",

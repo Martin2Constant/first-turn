@@ -109,7 +109,7 @@
     "name": "Skull King",
     "type": "Plis et paris",
     "pitch": "Combien de plis gagnerez-vous avec cette main ?",
-    "goal": "Au début de chaque manche, regardez votre main et pariez sur le nombre exact de plis que vous allez gagner. Un pli réunit une carte de chaque personne. Si vous avez promis deux plis et les avez déjà gagnés, il faut maintenant éviter le troisième, même avec un pirate en main. Un pari réussi peut aussi rapporter des bonus de capture. Le meilleur total après dix manches gagne.",
+    "goal": "Regardez votre main au début de chaque manche et pariez sur le nombre exact de plis que vous allez gagner. Un pli réunit une carte de chaque personne. Si vous avez parié deux plis et que vous les avez déjà remportés, vous avez intérêt à laisser passer les suivants, même avec un pirate en main. Réussir votre pari peut aussi vous rapporter des bonus de capture. Après dix manches, le meilleur total gagne.",
     "setup": [
       "Pour débuter, mélangez les quatre couleurs de 1 à 14, les personnages et les fuites. Laissez les cartes vierges de côté. Le Kraken, la Baleine blanche et les Butins sont facultatifs. Ne jouez jamais les Butins à deux.",
       "Distribuez une carte par personne à la première manche, puis une de plus à chaque manche. À huit, distribuez huit cartes lors des trois dernières manches."
@@ -151,7 +151,7 @@
       ],
       [
         "Attribuer un pli et noter son score",
-        "Si plusieurs atouts sont joués, comparez leurs numéros. Avec un 13 jaune, un 1 noir et un 4 noir, le 4 noir gagne. Pour un bonus de capture, regardez quelle carte a effectivement remporté le pli, puis vérifiez que le gagnant a réussi son pari.",
+        "Avec plusieurs atouts dans le pli, le plus grand numéro parmi les atouts l’emporte. Prenez un 13 jaune, un 1 noir et un 4 noir. Les deux noirs sont des atouts. Le 4 noir gagne donc le pli. Pour les bonus de capture, vérifiez quelle carte a gagné et si la personne qui l’a jouée a réussi son pari.",
         "En manche 5, un pari de zéro réussi vaut +50 ; un seul pli pris le fait passer à −50. Avec un pari de deux, un seul pli pris donne −10, même si le pli contenait des 14. Deux plis exactement valent 40 avant bonus. Pour une alliance de Butin, vérifiez les deux paris avant d’ajouter 20 à chacun."
       ]
     ]
@@ -159,8 +159,8 @@
   "en": {
     "name": "Skull King",
     "type": "Trick-taking",
-    "pitch": "How many tricks can this hand actually win?",
-    "goal": "Look at your hand at the start of each round and bid exactly how many tricks you will win. Each trick consists of one card from every player. If you bid two and have already won both, your next challenge is to lose, even with a Pirate in hand. An exact bid can also earn capture bonuses. Highest score after ten rounds wins.",
+    "pitch": "How many tricks can this hand win?",
+    "goal": "Look at your hand at the start of each round and bid the exact number of tricks you think you’ll win. Everyone plays one card to a trick. Suppose you bid two and have already won both. Even with a Pirate in hand, you’ll want someone else to take the next trick. An exact bid can also earn you capture bonuses. Whoever has the most points after ten rounds wins.",
     "setup": [
       "For a first game shuffle the four suits numbered 1–14, characters and Escapes. Set blanks aside. Kraken, White Whale and Loot are optional. Never use Loot with two players.",
       "Deal one card each in round one, two in round two, and so on. With eight players deal eight cards each in rounds eight, nine and ten."
@@ -202,7 +202,7 @@
       ],
       [
         "Awarding a trick and recording points",
-        "When several trumps are played, compare their numbers. A yellow 13, a black 1 and a black 4 give the trick to the black 4. For capture bonuses, check which card actually won the trick, then check whether its owner made their bid.",
+        "If several trumps are played, the highest numbered trump wins. Suppose you see a yellow 13, a black 1 and a black 4. Both black cards are trumps, so the black 4 takes the trick. For capture bonuses, check which card won and whether its owner made their bid.",
         "In round five an exact zero is +50 and taking even one trick turns it into −50. With a bid of two, taking only one gives −10 even if it contained 14s. An exact two gives 40 before bonuses. For a Loot alliance check both bids before giving each player 20."
       ]
     ]

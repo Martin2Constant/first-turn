@@ -357,7 +357,7 @@
     "name": "Trio",
     "type": "Mémoire et déduction",
     "pitch": "Vous savez où se cachent deux 5. Comment faire apparaître le troisième ?",
-    "goal": "Retrouvez trois cartes de même numéro en mémorisant ce que chacun révèle. Les mains sont triées et vous ne pouvez en demander que le plus petit ou le plus grand numéro. Un 7 inaccessible aujourd’hui peut donc apparaître quand une autre carte quitte la main. En mode Simple, cherchez trois trios quelconques. En Picante, deux trios liés suffisent. Le trio de 7 gagne dans les deux modes.",
+    "goal": "Retenez les numéros que chacun révèle pour retrouver trois cartes identiques. Comme les mains sont triées, vous ne pouvez demander que le plus petit ou le plus grand numéro d’une main. Pour atteindre un 7 au milieu, attendez que les cartes qui le précèdent ou celles qui le suivent quittent la main. En mode Simple, réunissez trois trios quelconques. En Picante, deux trios liés suffisent. Dans les deux modes, le trio de 7 vous fait gagner immédiatement.",
     "setup": [
       "Pour jouer individuellement, mélangez les 36 cartes. À 3, 4, 5 ou 6, distribuez respectivement 9, 7, 6 ou 5 cartes par personne. Étalez le reste face cachée au centre.",
       "Variante par équipes. À quatre ou six, formez des équipes de deux. Asseyez-vous face à votre partenaire et distribuez toutes les cartes. Chacun en reçoit neuf à quatre joueurs, six à six joueurs. Le centre reste vide.",
@@ -377,7 +377,7 @@
       ],
       [
         "Je sais qu’un 8 est au milieu de ma main. Puis-je le sortir ?",
-        "Non. Il faut d’abord que le 8 devienne le plus petit ou le plus grand numéro encore en main. Chaque carte déjà révélée ce tour est sur la table et ne bloque plus la suivante."
+        "Non. Vous ne pouvez révéler le 8 que lorsqu’il est le plus petit ou le plus grand numéro de votre main. Les cartes que vous venez de montrer restent sur la table pendant ce tour. Elles ne vous empêchent donc plus de révéler la suivante."
       ],
       [
         "Puis-je jouer avec une main vide ?",
@@ -400,7 +400,7 @@
     "name": "Trio",
     "type": "Memory and deduction",
     "pitch": "You know where two 5s are hiding. How can you reveal the third?",
-    "goal": "Find three copies of a number by remembering what everyone reveals. Hands are sorted, and you can ask only for the lowest or highest number. A 7 you cannot reach now might become available once another card leaves that hand. In Simple mode collect any three trios. In Picante collect two linked trios. Three sevens win in either mode.",
+    "goal": "Remember the numbers people reveal so you can find three cards with the same number. Hands are sorted. You can ask only for the lowest or highest number in a hand. A 7 in the middle becomes available once all the lower cards or all the higher cards have left that hand. In Simple mode, collect any three trios. In Picante, two linked trios are enough. Three sevens win immediately in either mode.",
     "setup": [
       "For individual play shuffle all 36 cards. With 3, 4, 5 or 6 players deal 9, 7, 6 or 5 each respectively. Lay the rest face down in the centre.",
       "Team variant. With four or six, form teams of two and sit opposite your partner. Deal all the cards: nine each with four players or six each with six. Leave the middle empty.",
@@ -420,7 +420,7 @@
       ],
       [
         "I know there is an 8 in the middle of my hand. Can I show it?",
-        "Only once it becomes your lowest or highest remaining card. Cards already shown this turn are on the table, so they no longer block the next card."
+        "Only if it’s now the lowest or highest card in your hand. The cards you’ve already revealed this turn are on the table, so they no longer stand in the way."
       ],
       [
         "Can I play with an empty hand?",
@@ -435,7 +435,7 @@
       [
         "Misses, exchanges and linked victory",
         "If the third card above is a 6, nobody keeps the two 2s. Return every card to its hand or face down to its original central spot. In teams, a miss triggers no exchange. After an opposing trio, each eligible pair may exchange one card per partner simultaneously without discussion.",
-        "Picante · To check a win, compare the small numbers on a claimed trio to the large number of another trio your side has already claimed. Cards merely revealed or still in hand do not count. Three 7s end play immediately."
+        "Picante · Look at the small numbers on a trio your team has won. Does one of them match the large number on another trio you’ve won as a team? Cards you’ve seen or still have in hand don’t count. Three 7s end play immediately."
       ]
     ]
   }

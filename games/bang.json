@@ -139,7 +139,7 @@
     "name": "BANG! (Wanted!)",
     "type": "Cartes et rôles cachés",
     "pitch": "Le shérif porte la seule étoile visible. La personne qui vient de le sauver est-elle son adjointe, ou le renégat qui attend son heure ?",
-    "goal": "Seul le shérif révèle son rôle. Observez qui tire sur qui pour décider qui protéger et qui viser à portée de vos cartes. Le shérif et ses adjoints gagnent en éliminant les hors-la-loi et le renégat. Les hors-la-loi veulent abattre le shérif. Le renégat doit le garder en vie jusqu’au duel final, puis être le seul survivant.",
+    "goal": "Seul le shérif montre son rôle. Avec ses adjoints, il doit éliminer tous les hors-la-loi et le renégat. Les hors-la-loi veulent la mort du shérif. Le renégat a donc intérêt à protéger le shérif jusqu’au duel final, qu’il doit gagner pour rester seul en vie. Observez qui tire sur qui avant de décider qui protéger et qui viser parmi les personnages à portée.",
     "setup": [
       "À quatre, prenez un shérif, deux hors-la-loi et un renégat. À cinq, ajoutez un adjoint à ces quatre cartes. À six, ajoutez encore un hors-la-loi. À sept, ajoutez enfin un deuxième adjoint. Mélangez et distribuez un rôle secret par personne. Seul le shérif révèle le sien.",
       "Distribuez un personnage face visible à chacun. Lisez son pouvoir à la table. Chaque balle imprimée vaut un point de vie. Le shérif commence avec un point de plus, qui augmente aussi son maximum.",
@@ -196,7 +196,7 @@
     "name": "BANG!",
     "type": "Cards and hidden roles",
     "pitch": "The Sheriff wears the only visible badge. Is the player who just saved the Sheriff a Deputy, or a Renegade waiting for the right moment?",
-    "goal": "Only the Sheriff reveals their role. Watch who shoots at whom to decide who to protect and who to target within range. The Sheriff and Deputies win by eliminating the Outlaws and the Renegade. The Outlaws want the Sheriff dead. The Renegade needs the Sheriff alive until their final duel, then must be the sole survivor.",
+    "goal": "Only the Sheriff reveals a role. The Sheriff and the Deputies win by eliminating all the Outlaws and the Renegade. The Outlaws want the Sheriff dead. The Renegade needs the Sheriff alive until their final duel and must be the sole survivor. Watch who shoots at whom before deciding whom to protect and which character in range to target.",
     "setup": [
       "For four players, use one Sheriff, two Outlaws and one Renegade. For five, add a Deputy to those four cards. For six, also add an Outlaw. For seven, add a second Deputy. Shuffle and deal one secret role to each player. Only the Sheriff reveals theirs.",
       "Deal one face-up character to each player and read the abilities aloud. Each printed bullet gives one life point. The Sheriff starts with one extra life point and a correspondingly higher maximum.",
@@ -508,7 +508,7 @@
         "faq": [
           [
             "Comment sortir de Prison avec Legends ?",
-            "Avant de retourner la carte de vérification, vous pouvez choisir de défausser un cœur de votre main pour sortir à coup sûr. Il faut choisir une seule méthode."
+            "Avant de retourner la carte de vérification, vous pouvez défausser un cœur de votre main pour sortir à coup sûr. Choisissez une seule méthode."
           ]
         ]
       },
@@ -525,7 +525,7 @@
         "faq": [
           [
             "How can I get out of Jail with Legends?",
-            "Before making the usual check, you can choose to discard a heart from your hand to escape for certain. Choose only one method."
+            "Before making the usual check, you can discard a heart from your hand to escape for certain. Choose only one method."
           ]
         ]
       }

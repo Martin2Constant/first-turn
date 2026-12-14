@@ -24,9 +24,9 @@
   "featured": true,
   "fr": {
     "name": "Quarto",
-    "pitch": "Quatre pièces, un point commun. Le piège ? C’est votre adversaire qui choisit la pièce que vous allez poser.",
+    "pitch": "Quatre pièces, un point commun. Votre adversaire choisit la pièce que vous allez poser.",
     "type": "Alignement",
-    "goal": "Toutes les pièces sont communes. À votre tour, vous placez la pièce que l’adversaire a choisie pour vous, puis vous choisissez celle qu’il devra poser. Cherchez un trait partagé par quatre pièces, par exemple quatre pièces hautes de couleurs différentes. Annoncez « Quarto ! » pour gagner si elles forment une rangée, une colonne ou une grande diagonale.",
+    "goal": "Votre adversaire choisit la pièce que vous devez poser. Une fois la pièce en place, c’est vous qui choisissez la sienne parmi les pièces communes. Surveillez les rangées, les colonnes et les deux grandes diagonales. Si quatre pièces alignées ont un trait commun, annoncez « Quarto ! » pour gagner. Par exemple, quatre pièces hautes conviennent, même si certaines sont claires et d’autres foncées.",
     "setup": [
       "Posez le plateau vide entre vous. Les 16 pièces forment une réserve commune.",
       "Comparez deux pièces. Chacune est claire ou foncée, haute ou basse, ronde ou carrée, pleine ou creuse."
@@ -58,9 +58,9 @@
   },
   "en": {
     "name": "Quarto",
-    "pitch": "Four pieces with one thing in common. The catch? Your opponent picks the piece you have to place.",
+    "pitch": "Four pieces with one thing in common. Your opponent picks the piece you have to place.",
     "type": "Alignment",
-    "goal": "The pieces belong to both players. Place the piece your opponent chose for you, then pick the one they must place. Look for four pieces that have a feature in common, such as four tall pieces of different colours. Call “Quarto!” to win when they form a full row, column or main diagonal.",
+    "goal": "Your opponent chooses a piece for you to place. Once you’ve placed it, pick one for them from the shared supply. Watch the rows, columns and both main diagonals. If four pieces in a line share a feature, call “Quarto!” to win. Four tall pieces qualify even if some are light and others dark.",
     "setup": [
       "Start with an empty board. Keep all 16 pieces in a shared pool.",
       "Compare two pieces. Each is light or dark, tall or short, round or square, and solid or hollow."

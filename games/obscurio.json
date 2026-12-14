@@ -298,13 +298,13 @@
     "name": "Obscurio",
     "type": "Déduction visuelle",
     "pitch": "Un grimoire silencieux vous montre un détail. À quelle porte correspond-il ?",
-    "goal": "Échappez-vous de la bibliothèque en trouvant six portes. Le Grimoire connaît la bonne issue, mais doit vous guider sans parler : observez les détails qu’il pointe sur ses illustrations et cherchez leur écho sur les portes. Vous pouvez vous séparer pour couvrir plusieurs hypothèses, mais chaque mauvais choix coûte de la cohésion. Dès quatre joueurs, un traître cherche à l’épuiser.",
+    "goal": "Pour sortir de la bibliothèque, trouvez six portes. Le Grimoire connaît la bonne issue et doit vous guider sans parler. Regardez ce qu’il désigne avec les papillons, puis cherchez sur les portes un détail qui vous y fait penser. Si vous hésitez entre plusieurs portes, vous pouvez vous répartir. Un seul pion sur la bonne porte suffit pour avancer, mais chaque erreur coûte de la cohésion. Dès quatre joueurs, un traître cherche à l’épuiser.",
     "setup": [
       "Désignez le Grimoire. Donnez-lui le pupitre, les papillons, le sablier, les illusions mélangées et le porte-cartes. Les magiciens placent leur pion au centre et le marqueur de progression au départ.",
       "À partir de quatre, mélangez une carte Traître avec assez de cartes Loyauté pour en distribuer une face cachée à chaque magicien. Le Grimoire remplit à l’abri des regards les huit cases du porte-cartes. À deux ou trois, laissez ces cases vides et écartez les pièges violets. Placez les pièges utilisés dans le sac.",
       "Pour débuter, prenez 12, 9, 15, 18, 22, 26 ou 30 jetons de cohésion pour 2 à 8 joueurs respectivement, Grimoire compris. À 4 ou 5, réservez-en 5 dans la zone sombre. De 6 à 8, réservez-en 7. Placez les autres dans la première zone. Pour un autre niveau, utilisez « Ma partie »."
     ],
-    "flow": "Chaque tour représente une tentative pour franchir une salle. Au moins un pion sur la bonne porte suffit pour avancer ; se répartir entre plusieurs portes augmente aussi le risque de perdre de la cohésion.",
+    "flow": "À chaque tour, tentez de franchir une salle. Au moins un pion sur la bonne porte suffit pour avancer ; se répartir entre plusieurs portes augmente aussi le risque de perdre de la cohésion.",
     "turn": [
       "Piochez un piège, plus les pièges supplémentaires indiqués par le temps pris au tour précédent. Le Grimoire regarde la sortie secrète, pose deux autres images sur le pupitre et pointe un ou deux indices avec les papillons, sans parler.",
       "S’il y a un traître, les magiciens ferment les yeux et il choisit secrètement jusqu’à deux leurres dans le porte-cartes. Le Grimoire complète avec la pioche pour obtenir six portes, sortie comprise, puis les mélange.",
@@ -324,7 +324,7 @@
     "reference": [
       [
         "Donner un indice avec le pupitre",
-        "Gardez la Sortie secrète. Posez deux autres cartes face visible comme Pages. Utilisez un ou deux papillons. Pour désigner un détail, placez le marqueur dans le cercle de la Page, pointe tournée vers le détail. Pour évoquer la Page entière, posez le papillon au bas de celle-ci. Deux papillons peuvent viser deux éléments distincts de la même Page, ou chacun une Page différente.",
+        "Gardez la Sortie secrète. Posez deux autres cartes face visible pour former les Pages. Prenez un ou deux papillons. Pour montrer un détail, placez le papillon dans le cercle de la Page et dirigez sa pointe vers ce détail. Pour indiquer la Page entière, posez-le en bas de la Page. Vous pouvez placer un papillon sur chaque Page ou montrer deux détails différents sur une même Page.",
         "Exemple : la Sortie représente une serre sous la neige. Vous pouvez viser la verrière sur une Page et déposer l’autre papillon en bas d’une scène d’hiver pour évoquer le froid. Une fois posés, les marqueurs restent où ils sont. Passez le pupitre sans ajouter de geste, de bruit ou de commentaire."
       ],
       [
@@ -361,13 +361,13 @@
     "name": "Obscurio",
     "type": "Visual deduction",
     "pitch": "A silent book points to a detail. Which of the doors does it describe?",
-    "goal": "Escape the library by finding six doors. The Grimoire knows the way but must guide you without speaking. Look at the details it points to in its illustrations and find a door that echoes them. Splitting up lets you cover several guesses, but wrong choices cost cohesion. With four or more players, a hidden Traitor wants it to run out.",
+    "goal": "Find six doors to escape the library. The Grimoire knows the way and must guide you without speaking. Look at what the Butterflies point to, then look for a connection on one of the doors. If you can’t agree, you can split up. One pawn at the right door is enough to advance, but wrong choices cost cohesion. With four or more players, a hidden Traitor wants you to run out of cohesion.",
     "setup": [
       "Choose a Grimoire and give them the desk, butterflies, timer, shuffled illusions and holder. Wizards start with their pawns in the centre. Put progress on the starting space.",
       "With four or more, shuffle one Traitor card with enough Loyal cards to deal one secret role per Wizard. The Grimoire secretly fills the eight holder slots. With two or three, leave those slots empty and remove the purple traps. Put the traps being used in the bag.",
       "For your first game take 12, 9, 15, 18, 22, 26 or 30 Cohesion tokens for 2 through 8 players respectively, counting the Grimoire. Place 5 in the dark area at 4 or 5 players, 7 at 6–8. Put the rest in the first area. For other levels use My game."
     ],
-    "flow": "Each turn is an attempt to cross a room. One correct pawn advances the group. Spreading out improves the chance of advancing but risks cohesion.",
+    "flow": "Each turn, try to cross a room. One correct pawn advances the group. Spreading out improves the chance of advancing but risks cohesion.",
     "turn": [
       "Draw one trap plus any extra indicated by last turn’s time. The Grimoire secretly views the exit, lays two other pictures on the desk and points to one or two clues with butterflies, without speaking.",
       "If there is a Traitor, the Wizards shut their eyes and the Traitor secretly chooses up to two decoys from the holder. The Grimoire adds deck cards until there are six doors including the Exit, then shuffles them.",
@@ -387,7 +387,7 @@
     "reference": [
       [
         "Giving a clue with the Desk",
-        "Keep the Exit secret. Lay two other cards face up as Pages. Use one or both Butterflies. For a detail, put the marker inside the Page’s circle, pointing towards the detail. A marker at the bottom means the whole Page is a clue. Two markers may indicate different details on one Page, or one on each Page.",
+        "Keep the Exit secret and lay two other cards face up as Pages. Use one or both Butterflies. To show a particular detail, set the Butterfly inside the circle on the Page and turn its tip towards that detail. To suggest the whole Page, place it at the bottom of the Page. You can put one Butterfly on each Page or point out two different details on the same Page.",
         "Suppose the Exit shows a snowy greenhouse. Point to a glass roof on one Page, then put the other marker below a winter scene to suggest the cold. Once placed, leave the markers alone. Hand over the Desk without sounds, gestures or comments."
       ],
       [

@@ -48,12 +48,12 @@
     "name": "Château Combo",
     "type": "Tableau de cartes",
     "pitch": "Neuf recrues, neuf places. Un personnage bon marché peut faire la fortune de son voisin.",
-    "goal": "Construisez un carré de neuf personnages. Au moment du recrutement, le personnage peut vous donner des ressources. À la fin, son parchemin rapporte des points selon le tableau terminé. Choisissez donc à la fois qui recruter et où garder une place libre.",
+    "goal": "Quand vous recrutez un personnage, regardez les ressources qu’il peut vous donner tout de suite, puis lisez son parchemin. Les points du parchemin dépendent du carré de neuf personnages que vous aurez à la fin de la partie. En choisissant où poser la carte, pensez aux places qui resteront libres pour vos prochaines recrues.",
     "setup": [
       "Formez deux pioches distinctes. Révélez trois cartes Château en haut et trois cartes Village en dessous. Le Messager commence au Village.",
       "Chacun prend 15 or et 2 clés. Choisissez au hasard la première personne."
     ],
-    "flow": "Jouez dans le sens horaire. Chacun prend exactement une carte à chacun de ses neuf tours.",
+    "flow": "Jouez dans le sens horaire. À chacun de vos neuf tours, prenez exactement une carte.",
     "turn": [
       "Vous pouvez dépenser une seule clé pour déplacer le Messager vers l’autre lieu OU défausser et remplacer les trois cartes du lieu où il se trouve.",
       "Prenez une carte du lieu du Messager. Payez son prix après vos réductions, au minimum zéro. La première carte se place librement. Chaque suivante doit toucher un côté de votre tableau, rester dans un carré de 3 × 3 et ne plus bouger. Vous pouvez aussi prendre la carte gratuitement face cachée et recevoir 6 or et 2 clés.",
@@ -86,7 +86,7 @@
     "name": "Castle Combo",
     "type": "Tableau building",
     "pitch": "Nine recruits and nine spaces. A cheap character can make its neighbour much more valuable.",
-    "goal": "Build a square of nine characters. A recruit can earn resources immediately, but its scroll scores against the finished tableau. Decide whom to recruit and where to leave space for the next card.",
+    "goal": "When you recruit a character, check what resources you can get straight away, then read the scroll. You’ll score it at the end of the game, once your square of nine characters is complete. Where you put this card determines which spaces will be left for the next recruits.",
     "setup": [
       "Shuffle the Castle and Village separately. Reveal three Castle cards above three Village cards. Start the Messenger at the Village.",
       "Give each player 15 gold and 2 keys. Pick a random starting player."

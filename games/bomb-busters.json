@@ -239,7 +239,7 @@
                 5
               ],
               "fr": "Choisissez le rouge parmi 1,5 à 9,5. Tirez un équipement par joueur, en remplaçant Talkies-walkies (2) et Étiquette = (12).",
-              "en": "Draw the red from 1.5–9.5. Draw one equipment per player, replacing Walkie-Talkies (2) and Equals Label (12)."
+              "en": "Draw the red from 1.5–9.5. Draw one equipment card per player, replacing Walkie-Talkies (2) and Equals Label (12)."
             },
             {
               "at": "turn.0",
@@ -250,7 +250,7 @@
                 5
               ],
               "fr": "Les équipements se débloquent dès que deux bleus de leur numéro sont coupés. Pointez un rouge en duo et la partie est perdue. Ne révélez vos rouges qu’une fois seuls dans votre main.",
-              "en": "An equipment unlocks once two blues of its number have been cut. Pointing at a red in an ordinary dual cut loses. Reveal your reds only once they are all that you hold."
+              "en": "An equipment card unlocks once two blues of its number have been cut. You lose if you point to a red in an ordinary dual cut. Reveal your reds only once they are all that you hold."
             }
           ]
         },
@@ -437,8 +437,8 @@
                 4,
                 5
               ],
-              "fr": "Il y a un seul rouge réel. Les marqueurs signalent des possibilités et ne dispensent pas d’identifier les bleus avant de les pointer.",
-              "en": "Only one red is in play. The markers are possibilities, so still deduce the blue tiles before pointing."
+              "fr": "Un seul rouge est en jeu. Les marqueurs indiquent les emplacements possibles. Identifiez les bleus avant de les pointer.",
+              "en": "Only one red is in play. The markers show possible locations. Identify the blue tiles before pointing."
             }
           ]
         },
@@ -615,7 +615,7 @@
                 5
               ],
               "fr": "Videz tous les supports avant la sonnerie. Une tête de mort ou une coupe sur un rouge fait aussi perdre.",
-              "en": "Empty all stands before time expires. The skull or a cut on red also loses."
+              "en": "Empty all stands before time expires. You also lose if you reach the skull or cut a red."
             }
           ]
         },
@@ -659,7 +659,7 @@
                 5
               ],
               "fr": "Les quatre bleus de ce numéro se comportent comme des rouges. Toute coupe de cette valeur fait perdre. Révélez-les seulement quand il ne reste qu’eux en main.",
-              "en": "Treat all four blues of that number as reds. Cutting that value loses. Reveal them only when your hand contains nothing else."
+              "en": "Treat all four blues of that number as reds. You lose if you cut that value. Reveal them only when your hand contains nothing else."
             },
             {
               "at": "end",
@@ -716,7 +716,7 @@
                 5
               ],
               "fr": "Ajoutez un Numéro visible sur chaque équipement en laissant sa propre valeur lisible.",
-              "en": "Put a visible number card on each equipment with its own number still visible."
+              "en": "Place a number card face up on each equipment card. Leave the equipment card’s own number visible."
             },
             {
               "at": "turn.0",
@@ -727,7 +727,7 @@
                 5
               ],
               "fr": "Chaque équipement exige deux conditions : une paire du numéro ajouté pour enlever la carte et une paire de sa valeur imprimée pour l’activer.",
-              "en": "Each equipment needs both pairs: one of its extra number to remove the covering card and one of its own printed value to activate it."
+              "en": "Each equipment card needs both pairs. Match the extra number to remove the covering card and the printed number to activate the equipment."
             }
           ]
         },
@@ -767,7 +767,7 @@
                 5
               ],
               "fr": "Action spéciale : désignez ensemble les trois rouges en une seule tentative. Une erreur fait perdre. Si votre main ne contient plus que du rouge, cette action est obligatoire à la place de la révélation habituelle. À quatre ou cinq, même une personne sans fil peut la tenter.",
-              "en": "As one action identify all three reds at once. A mistake loses. With only reds you must attempt this instead of revealing them. At four or five players even someone without a wire may attempt it."
+              "en": "As one action identify all three reds at once. You lose if you make a mistake. With only reds you must attempt this instead of revealing them. At four or five players even someone without a wire may attempt it."
             },
             {
               "at": "end",
@@ -836,7 +836,7 @@
                 5
               ],
               "fr": "La recrue fait perdre l’équipe dès que sa coupe en duo échoue. Elle ne peut pas utiliser le Stabilisator (9).",
-              "en": "A failed dual cut by the rookie loses immediately. They cannot use Stabilizer (9)."
+              "en": "If the rookie fails a dual cut, the team loses immediately. They cannot use Stabilizer (9)."
             },
             {
               "at": "end",
@@ -894,7 +894,7 @@
                 5
               ],
               "fr": "Terminer les quatre fils du numéro visible débloque un équipement, utilisable immédiatement quelle que soit sa valeur. Révélez le prochain numéro ; sautez sans récompense ceux déjà terminés.",
-              "en": "Completing all four of the visible number unlocks an equipment for immediate use regardless of its value. Reveal the next number, skipping previously completed ones without reward."
+              "en": "Completing all four of the visible number unlocks an equipment card for immediate use regardless of its value. Reveal the next number, skipping previously completed ones without reward."
             }
           ]
         },
@@ -952,7 +952,7 @@
                 5
               ],
               "fr": "Videz les supports en terminant chacune des trois séries imposées avant d’entamer la suivante. Une main entièrement bloquée fait perdre.",
-              "en": "Clear the stands by completing each required set before starting the next. A completely blocked hand loses."
+              "en": "Clear the stands by completing each required set before starting the next. You lose if a hand is completely blocked."
             }
           ]
         },
@@ -1278,7 +1278,7 @@
                 5
               ],
               "fr": "En une action, désignez les quatre fils cibles ensemble sans détecteur ni équipement. Une erreur fait perdre. Jusqu’à réussite, défaussez un équipement avant chaque nouveau tour de table. À la réussite, tous les équipements restants deviennent utilisables.",
-              "en": "Identify all four targets together without a detector or equipment. A mistake loses. Until success, discard one equipment before each new round. Success activates all surviving equipment."
+              "en": "Identify all four targets together without a detector or equipment. You lose if you make a mistake. Until success, discard one equipment card before each new round. Success activates all surviving equipment."
             },
             {
               "at": "end",
@@ -1289,7 +1289,7 @@
                 5
               ],
               "fr": "Identifiez les quatre cibles en une seule action et videz tous les supports. Une erreur dans le groupe de quatre fait perdre.",
-              "en": "Identify all four targets in one action and empty the stands. A mistake in the group of four loses."
+              "en": "Identify all four targets in one action and empty the stands. You lose if you make a mistake in the group of four."
             }
           ]
         },
@@ -1517,7 +1517,7 @@
                 5
               ],
               "fr": "Le capitaine n’utilise aucun équipement commun ni personnel. Sa première coupe en duo ratée fait perdre. Il peut participer aux effets de 2 et 8 déclenchés par d’autres.",
-              "en": "The captain cannot activate shared or personal equipment. Their first failed dual cut loses. They may take part in effects of 2 and 8 triggered by others."
+              "en": "The captain cannot activate shared or personal equipment. The team loses on the captain’s first failed dual cut. They may take part in effects of 2 and 8 triggered by others."
             },
             {
               "at": "end",
@@ -1907,7 +1907,7 @@
                 5
               ],
               "fr": "Parmi ces cinq valeurs, seule celle devant la flèche est libre. Après une paire, retirez sa carte et choisissez seul l’extrémité suivante. Les valeurs hors ligne sont libres. Avoir uniquement des valeurs interdites à son tour fait perdre.",
-              "en": "Of the five numbers, only the arrow’s target is free. After cutting a pair remove its card and choose the next end without consulting. Unlisted numbers are free. Holding only forbidden values on your turn loses."
+              "en": "Of the five numbers, only the arrow’s target is free. After cutting a pair remove its card and choose the next end without consulting. Unlisted numbers are free. If you hold only forbidden values on your turn, you lose."
             },
             {
               "at": "end",
@@ -2012,7 +2012,7 @@
                 5
               ],
               "fr": "Seul le capitaine peut couper ce fil, sans équipement ni détecteur. Un échec fait perdre. Un autre joueur obligé de le viser passe et avance le cadran. Si c’est un rouge, le capitaine le révèle quand il ne lui reste que des rouges.",
-              "en": "Only the captain can cut this tile, without equipment or detector. A miss loses. Anyone else forced to target it passes and advances the dial. If red, the captain reveals it when holding only reds."
+              "en": "Only the captain can cut this tile, without equipment or detector. You lose on a miss. Anyone else forced to target it passes and advances the dial. If red, the captain reveals it when holding only reds."
             },
             {
               "at": "end",
@@ -2070,7 +2070,7 @@
                 5
               ],
               "fr": "Désignez les quatre fils cibles en une action sans équipement personnel, même si vous n’en possédez aucun. Une erreur fait perdre. Avant chaque nouveau tour de table, perdez une carte de la pioche jusqu’à réussite. Distribuez alors le reste dès le capitaine et posez les indices correspondants pour les fils que vous possédez.",
-              "en": "Identify all four targets in one action without personal equipment, even if you hold none. A miss loses. Before each new round discard a number until success. Then deal remaining cards from the captain and give matching clues for values you hold."
+              "en": "Identify all four targets in one action without personal equipment, even if you hold none. You lose on a miss. Before each new round discard a number until success. Then deal remaining cards from the captain and give matching clues for values you hold."
             },
             {
               "at": "end",
@@ -2081,7 +2081,7 @@
                 5
               ],
               "fr": "Videz les supports en repérant les quatre fils cibles d’un seul coup. Une erreur sur cette action fait perdre.",
-              "en": "Empty the stands and identify all four targets in one attempt. A mistake on this action loses."
+              "en": "Empty the stands and identify all four targets in one attempt. You lose if you make a mistake on this action."
             }
           ]
         },
@@ -2182,7 +2182,7 @@
                 5
               ],
               "fr": "Les jaunes se repèrent un à un dans la main d’un autre. Réussite : révélez le jaune, reculez le cadran. Erreur : indice et +1, ou défaite si la tuile est rouge. Avec seulement votre jaune et d’éventuels rouges, passez.",
-              "en": "Identify yellows one at a time in other hands. Success reveals the yellow and rewinds the dial. A miss gives a clue and costs one, or loses on red. Pass with only your own yellow and any reds."
+              "en": "Identify yellows one at a time in other hands. Success reveals the yellow and rewinds the dial. A miss gives a clue and costs one. If the tile is red, you lose instead. Pass with only your own yellow and any reds."
             },
             {
               "at": "end",
@@ -2193,7 +2193,7 @@
                 5
               ],
               "fr": "Pour vider tous les supports, identifiez aussi chacun des jaunes individuellement. Une désignation rouge fait perdre.",
-              "en": "To empty every stand, identify each yellow individually as well. Targeting red loses."
+              "en": "To empty every stand, identify each yellow individually as well. You lose if you target red."
             },
             {
               "at": "turn.2",
@@ -2451,7 +2451,7 @@
                 5
               ],
               "fr": "Gardez les quatre 7 pour la fin. Un 7 trouvé par erreur avant cela vaut un échec ordinaire. Si vous commencez votre tour avec uniquement des 7, désignez les quatre en une seule action. Une mauvaise désignation fait perdre.",
-              "en": "Reserve all four 7s for last. Finding one by accident earlier is an ordinary miss. Start your turn with only 7s and you must identify all four at once. A wrong identification loses."
+              "en": "Reserve all four 7s for last. Finding one by accident earlier is an ordinary miss. Start your turn with only 7s and you must identify all four at once. You lose if you identify any of them incorrectly."
             },
             {
               "at": "end",
@@ -2747,7 +2747,7 @@
                 5
               ],
               "fr": "Révélez une valeur et désignez sans concertation qui doit la couper. Une personne sans ce numéro donne un indice et coûte un cran ; la désigner alors qu’elle ne possède que des rouges fait perdre. Passez le commandement à gauche du donneur d’ordre. Retirez les numéros terminés et recyclez les autres.",
-              "en": "Reveal a value and appoint its cutter without discussion. If they lack it, they give a clue and cost one step. Appointing someone who holds only reds loses. Command passes left of the caller. Remove completed numbers and recycle the others."
+              "en": "Reveal a value and appoint its cutter without discussion. If they lack it, they give a clue and cost one step. You lose if you choose someone who holds only reds. Command passes left of the caller. Remove completed numbers and recycle the others."
             },
             {
               "at": "setup.2",
@@ -2851,7 +2851,7 @@
                 5
               ],
               "fr": "À la fin du tour, une coupe réussie fait avancer Nano de 1, sauf si son numéro actuel a été coupé : il recule alors de 1. Un échec le fait avancer de 2. Atteindre 12 fait perdre.",
-              "en": "At turn end a successful cut moves Nano forward one, except when its current number was cut: move it back one instead. A miss moves it forward two. Reaching 12 loses."
+              "en": "At turn end a successful cut moves Nano forward one, except when its current number was cut: move it back one instead. A miss moves it forward two. You lose if Nano reaches 12."
             },
             {
               "at": "end",
@@ -2862,7 +2862,7 @@
                 5
               ],
               "fr": "Videz les supports avant que Nano arrive sur 12. Nano remplace le cadran ; viser un rouge fait toujours perdre.",
-              "en": "Empty all stands before Nano reaches 12. Nano replaces the dial. Hitting red still loses."
+              "en": "Empty all stands before Nano reaches 12. Nano replaces the dial. You still lose if you hit red."
             },
             {
               "at": "turn.1",
@@ -2873,7 +2873,7 @@
                 5
               ],
               "fr": "Duo : désignez un fil adverse correspondant à un des vôtres. Révélez les deux en cas de réussite ; en cas d’erreur sur un bleu, posez le vrai indice et déplacez Nano selon la règle ci-dessus. Un rouge fait perdre.",
-              "en": "Dual cut: target a teammate’s tile matching one you hold. Reveal both on success. On a blue miss give the true clue and move Nano as above. A red loses."
+              "en": "Dual cut: target a teammate’s tile matching one you hold. Reveal both on success. On a blue miss give the true clue and move Nano as above. You lose on red."
             }
           ]
         },
@@ -2991,7 +2991,7 @@
                 4,
                 5
               ],
-              "fr": "Vérifiez les conditions individuelles et collectives des défis visibles. Chaque défi réalisé est défaussé et fait reculer le cadran d’un cran. Ces défis vous rendent une marge d’erreur.",
+              "fr": "Vérifiez les conditions individuelles et collectives des défis visibles. Chaque fois que vous réussissez un défi, défaussez-le et reculez le cadran d’un cran pour retrouver une marge d’erreur.",
               "en": "Watch the individual and group conditions on the visible challenges. Discard each completed challenge and rewind the dial one step to regain room for error."
             }
           ]
@@ -3086,7 +3086,7 @@
                 5
               ],
               "fr": "À chaque validation, la contrainte du numéro validé remplace la précédente pour tous. Si bloqué, passez sans pénalité. Un tour de table entier sans pouvoir jouer fait perdre. La révélation de rouges reste libre.",
-              "en": "Each validation activates its paired constraint for everyone, replacing the previous one. Pass freely if blocked. A full round with nobody able to play loses. Revealing reds is exempt."
+              "en": "Each validation activates its paired constraint for everyone, replacing the previous one. Pass freely if blocked. You lose if nobody can play for a full round. Revealing reds is exempt."
             },
             {
               "at": "end",
@@ -3097,7 +3097,7 @@
                 5
               ],
               "fr": "Videz les mains sous la contrainte courante. Si personne ne peut jouer pendant un tour de table entier, perdez immédiatement.",
-              "en": "Empty all hands under the current constraint. A whole round with nobody able to play immediately loses."
+              "en": "Empty all hands under the current constraint. If nobody can play for a whole round, you lose immediately."
             }
           ]
         },
@@ -3296,7 +3296,7 @@
                 5
               ],
               "fr": "Avant le tour du capitaine, décidez ensemble si toutes les contraintes tournent d’une place, et dans quel sens. Vous pouvez payer un cran pour échanger la vôtre contre une F–L aléatoire. Bloqué, passez gratuitement. Une ronde entièrement bloquée fait perdre. Révéler les rouges reste permis.",
-              "en": "Before the captain plays, decide together whether to rotate all constraints one place in either direction. You may pay one step to replace yours with a random F–L card. Pass freely if blocked. A fully blocked round loses. Revealing reds is exempt."
+              "en": "Before the captain plays, decide together whether to rotate all constraints one place in either direction. You may pay one step to replace yours with a random F–L card. Pass freely if blocked. You lose if nobody can play for the entire round. Revealing reds is exempt."
             },
             {
               "at": "end",
@@ -3307,7 +3307,7 @@
                 5
               ],
               "fr": "Videz les supports. Une ronde entière sans action possible fait perdre même si le cadran est loin de la tête de mort.",
-              "en": "Empty the stands. A whole round without a possible action loses regardless of the dial."
+              "en": "Empty the stands. You lose if no action is possible for a whole round, whatever the dial shows."
             }
           ]
         },
@@ -3511,7 +3511,7 @@
                 5
               ],
               "fr": "Ne tentez qu’une de vos valeurs visibles. Si vous n’en avez aucune, passez et avancez le cadran. À la fin de chaque tour, donnez une de vos cartes à un coéquipier. Retournez les numéros terminés. Après votre dernière tuile et ce dernier don, toute carte encore visible devant vous fait perdre.",
-              "en": "Attempt only a number you have face up. With none, pass and advance the dial. After every turn give one card to a teammate. Flip completed numbers. After your last tile and that final gift, any face-up card still in front of you loses the mission."
+              "en": "Attempt only a number you have face up. With none, pass and advance the dial. After every turn give one card to a teammate. Flip completed numbers. After your last tile and final gift, you lose the mission if any card is still face up in front of you."
             },
             {
               "at": "end",
@@ -3521,7 +3521,7 @@
                 5
               ],
               "fr": "Videz chaque support et transmettez les valeurs actives à temps. Après sa dernière tuile et son dernier don, un joueur avec un numéro encore visible fait perdre l’équipe.",
-              "en": "Empty every stand and hand off active numbers in time. A player left with a visible number after their last tile and final gift loses for everyone."
+              "en": "Empty every stand and hand off active numbers in time. Everyone loses if any player still has a visible number after their last tile and final gift."
             }
           ]
         },
@@ -3572,7 +3572,7 @@
                 5
               ],
               "fr": "Sur le plan du Bunker, accomplissez aux signaux les étapes de la clé, du garde, de l’escalier, du levier et de l’arrestation. Terminez ensuite les fils avant le dernier signal. Rater une échéance de la bande-son fait perdre.",
-              "en": "On the bunker board, meet the cues for the key, guard, stairs, lever and arrest, then clear the remaining tiles before the final signal. Missing an audio deadline loses."
+              "en": "On the bunker board, meet the cues for the key, guard, stairs, lever and arrest, then clear the remaining tiles before the final signal. You lose if you miss an audio deadline."
             }
           ]
         }
@@ -3585,7 +3585,7 @@
           2
         ],
         "fr": "Choisissez un capitaine au hasard pour la première partie, puis passez ce rôle à gauche à la suivante. Chacun prend deux supports. Sauf consigne de mission, mettez le cadran sur 2 joueurs. Distribuez les personnages. Sauf consigne contraire, piochez un équipement commun par joueur et placez-les face visible en position verrouillée.",
-        "en": "Pick a random captain for the first game, then pass the role left next game. Take two stands each. Unless overridden below, set the dial to 2 players. Deal the characters. Unless the mission says otherwise, draw one shared equipment per player and display them face up in their locked position."
+        "en": "Pick a random captain for the first game, then pass the role left next game. Take two stands each. Unless overridden below, set the dial to 2 players. Deal the characters. Unless the mission says otherwise, draw one shared equipment card per player. Display the cards face up in their locked position."
       },
       {
         "at": "setup.0",
@@ -3593,7 +3593,7 @@
           3
         ],
         "fr": "Choisissez un capitaine au hasard pour la première partie, puis passez ce rôle à gauche à la suivante. Le capitaine prend deux supports et les autres un chacun. Sauf consigne de mission, mettez le cadran sur 3 joueurs. Distribuez les personnages. Sauf consigne contraire, piochez un équipement commun par joueur et placez-les face visible en position verrouillée.",
-        "en": "Pick a random captain for the first game, then pass the role left next game. The captain takes two stands and everyone else one. Unless overridden below, set the dial to 3 players. Deal the characters. Unless the mission says otherwise, draw one shared equipment per player and display them face up in their locked position."
+        "en": "Pick a random captain for the first game, then pass the role left next game. The captain takes two stands and everyone else one. Unless overridden below, set the dial to 3 players. Deal the characters. Unless the mission says otherwise, draw one shared equipment card per player. Display the cards face up in their locked position."
       },
       {
         "at": "setup.0",
@@ -3601,7 +3601,7 @@
           4
         ],
         "fr": "Choisissez un capitaine au hasard pour la première partie, puis passez ce rôle à gauche à la suivante. Chacun prend un support. Sauf consigne de mission, mettez le cadran sur 4 joueurs. Distribuez les personnages. Sauf consigne contraire, piochez un équipement commun par joueur et placez-les face visible en position verrouillée.",
-        "en": "Pick a random captain for the first game, then pass the role left next game. Take one stand each. Unless overridden below, set the dial to 4 players. Deal the characters. Unless the mission says otherwise, draw one shared equipment per player and display them face up in their locked position."
+        "en": "Pick a random captain for the first game, then pass the role left next game. Take one stand each. Unless overridden below, set the dial to 4 players. Deal the characters. Unless the mission says otherwise, draw one shared equipment card per player. Display the cards face up in their locked position."
       },
       {
         "at": "setup.0",
@@ -3609,7 +3609,7 @@
           5
         ],
         "fr": "Choisissez un capitaine au hasard pour la première partie, puis passez ce rôle à gauche à la suivante. Chacun prend un support. Sauf consigne de mission, mettez le cadran sur 5 joueurs. Distribuez les personnages. Sauf consigne contraire, piochez un équipement commun par joueur et placez-les face visible en position verrouillée.",
-        "en": "Pick a random captain for the first game, then pass the role left next game. Take one stand each. Unless overridden below, set the dial to 5 players. Deal the characters. Unless the mission says otherwise, draw one shared equipment per player and display them face up in their locked position."
+        "en": "Pick a random captain for the first game, then pass the role left next game. Take one stand each. Unless overridden below, set the dial to 5 players. Deal the characters. Unless the mission says otherwise, draw one shared equipment card per player. Display the cards face up in their locked position."
       }
     ]
   },
@@ -3617,15 +3617,15 @@
   "fr": {
     "name": "Bomb Busters",
     "type": "Déduction coopérative",
-    "pitch": "Vous voyez vos tuiles. Pour trouver leurs jumelles chez les autres, vous ne voyez que leur dos et quelques indices.",
-    "goal": "Chaque numéro bleu existe quatre fois. Déduisez ce qui reste chez vos coéquipiers grâce aux tuiles déjà révélées et à l’ordre des supports. Faites les bonnes paires pour vider les mains ensemble. À chaque mission, la distribution et parfois même la façon de gagner changent. Commencez avec la mission 1.",
+    "pitch": "Vous voyez vos tuiles. Pour repérer leurs jumelles chez les autres, vous n’avez que le dos des tuiles et quelques indices.",
+    "goal": "Commencez par la mission 1. Chaque numéro bleu existe en quatre exemplaires. Regardez lesquels sont déjà sortis et dans quel ordre les tuiles sont rangées sur les supports. Vous pouvez ainsi déduire où se trouvent les tuiles qui vont avec les vôtres. Formez des paires pour vider tous les supports ensemble. D’une mission à l’autre, la distribution change et parfois aussi la façon de gagner.",
     "setup": [
       "Prenez un personnage par personne. À deux, chacun prend deux supports. À trois, seul le capitaine en prend deux. À quatre ou cinq, chacun en prend un. Réglez le cadran sur le nombre de joueurs.",
-      "Pour la première mission, prenez les 24 tuiles bleues de 1 à 6. Pour les suivantes, sélectionnez le numéro dans Ma partie afin de préparer les bonnes tuiles.",
+      "Pour la première mission, prenez les 24 tuiles bleues de 1 à 6. Pour les suivantes, choisissez le numéro dans Ma partie pour savoir quelles tuiles préparer.",
       "Appliquez la préparation de la carte Mission. Les premières missions n’utilisent pas d’équipement commun. À partir de la troisième, piochez normalement un équipement par joueur, initialement verrouillé.",
       "Marquez publiquement les positions colorées tirées. Pour « 2 parmi 3 », marquez les trois positions avec « ? », mélangez les trois tuiles cachées et gardez-en deux sans regarder. Distribuez les tuiles cachées entre les supports aussi également que possible, sauf distribution spéciale ci-dessus. Triez chaque support de gauche à droite, face à son propriétaire. Dès le capitaine, chacun indique un bleu avec un jeton de sa valeur, sauf consigne différente de la mission."
     ],
-    "flow": "Le capitaine commence, puis jouez dans le sens horaire sauf ordre spécial. Une action par tour. Un support vide n’élimine pas quelqu’un qui en possède un second. Passez les personnes sorties. Vous pouvez parler des règles et des équipements, mais pas communiquer les valeurs cachées ni vos déductions. Pendant la mission, ses consignes remplacent toute action ordinaire incompatible.",
+    "flow": "Le capitaine commence, puis jouez dans le sens horaire sauf ordre spécial. Une action par tour. Un support vide n’élimine pas quelqu’un qui en possède un second. Passez les personnes sorties. Vous pouvez parler des règles et des équipements, mais pas communiquer les valeurs cachées ni vos déductions. Les consignes de la mission priment sur toute action ordinaire incompatible.",
     "turn": [
       "La consigne spéciale de votre mission a priorité sur les actions ordinaires ci-dessous.",
       "Coupe en duo : pointez une tuile chez un coéquipier et annoncez la valeur que vous avez aussi en main. Si vous avez raison, révélez les deux devant leurs emplacements. Sinon, sur bleu ou jaune, avancez le cadran et indiquez la vraie valeur sur la tuile visée. Sur rouge, défaite immédiate sauf protection.",
@@ -3651,22 +3651,22 @@
   "en": {
     "name": "Bomb Busters",
     "type": "Cooperative deduction",
-    "pitch": "You see your tiles. To find their partners across the table, all you see are tile backs and a handful of clues.",
-    "goal": "Each blue number occurs four times. Use revealed tiles and the order on each stand to deduce what your teammates have left. Match pairs to clear the hands together. Each mission changes the deal and can even change how you win. Start with mission 1.",
+    "pitch": "You can see your own tiles. To find their matches across the table, you have only tile backs and a few clues.",
+    "goal": "Start with mission 1. There are four copies of each blue number. Look at the tiles already revealed and the order of the tiles on each stand. Together those clues can tell you where to find a match for one of your own tiles. Make pairs to clear everyone’s stands. Each mission changes the deal and sometimes the way you win.",
     "setup": [
       "Take one character per player. At two, take two stands each. At three, only the captain takes two. At four or five, take one each. Set the dial to the player count.",
       "For mission one take the 24 blue tiles numbered 1–6. For later missions select the number in My game for the exact deal.",
-      "Follow mission setup. The first two missions use no shared equipment. From mission three normally draw one initially locked equipment per player.",
+      "Follow mission setup. The first two missions use no shared equipment. From mission three, normally draw one equipment card per player. These cards start locked.",
       "Mark the drawn colour positions publicly. For “2 of 3”, mark all three with question marks, shuffle them face down and keep two unseen. Unless directed otherwise above, deal tiles face down as evenly as possible among stands. Sort each stand ascending left to right, facing its owner. Starting with the captain, each player marks a blue with its matching clue unless the mission changes clues."
     ],
-    "flow": "The captain starts, then play clockwise unless the mission changes turn order. Take one action per turn. An empty stand does not eliminate a player who has another. Skip players with empty hands. You may discuss rules and equipment, but cannot share hidden values or deductions. During a mission its instructions override any conflicting ordinary action.",
+    "flow": "The captain starts, then play clockwise unless the mission changes turn order. Take one action per turn. An empty stand does not eliminate a player who has another. Skip players with empty hands. You may discuss rules and equipment, but cannot share hidden values or deductions. Mission instructions override any conflicting ordinary action.",
     "turn": [
       "Your mission’s special instruction takes priority over the ordinary actions below.",
-      "Dual cut: point to a teammate’s tile and call a value you also hold. On a match reveal both at their positions. A blue or yellow miss advances the dial and marks the target’s true value. Red loses immediately unless protected.",
+      "Dual cut: point to a teammate’s tile and call a value you also hold. On a match reveal both at their positions. A blue or yellow miss advances the dial and marks the target’s true value. On red, you lose immediately unless protected.",
       "Solo cut: reveal two or four matching tiles if you hold all remaining copies, even across both your stands. Yellow is one value. If your hand contains only reds on your turn, reveal all of them unless the mission substitutes another action.",
       "Mark a validation when all four blues of a number are out. Unless specified otherwise, shared equipment unlocks after its first two matching blues and works once. Your character also has a personal power: the Double Detector tests two tiles on the same stand for one blue number."
     ],
-    "end": "Empty every stand. Clear blue and yellow pairs and reveal reds when they alone remain. A miss reaching the skull or an ordinary cut targeting red immediately loses.",
+    "end": "Empty every stand. Clear blue and yellow pairs and reveal reds when they alone remain. You lose immediately if a miss takes the dial to the skull or an ordinary cut targets red.",
     "faq": [
       [
         "Can I solo cut if I hold three copies?",

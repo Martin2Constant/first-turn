@@ -114,14 +114,14 @@
     "name": "Endeavor : Eaux profondes",
     "type": "Exploration et gestion",
     "pitch": "Quel spécialiste envoyer, et où placer votre submersible pour qu’il puisse agir ?",
-    "goal": "Vous dirigez un institut océanographique pendant six manches à plusieurs ou sept en solo. Envoyez vos submersibles sur les sites où vous voulez plonger, publier des recherches ou protéger les fonds marins. Recruter des spécialistes vous donne de nouvelles actions, mais il faut encore des disques disponibles pour les activer. En compétition, choisissez vos expéditions selon les objectifs de la mission pour finir avec le plus de points. En coopération ou en solo, atteignez le nombre d’objectifs demandé par votre niveau de difficulté.",
+    "goal": "Vous dirigez un institut océanographique pendant six manches à plusieurs ou sept en solo. Choisissez vos sites de plongée en fonction de la mission. Vous y enverrez vos submersibles pour plonger, publier des recherches ou protéger les fonds marins. En recrutant un spécialiste, vous accédez à de nouvelles actions. Encore faut-il avoir un disque disponible pour l’activer. En compétition, cherchez à marquer le plus de points. En coopération ou en solo, votre niveau de difficulté fixe le nombre d’objectifs à atteindre.",
     "setup": [
       "Pour une première partie, prenez L’Appel de l’océan (mission 1). Reproduisez le plan imprimé sur la fiche et préparez L’Étoile des Mers comme zone de lancement. Triez les tuiles par profondeur.",
       "Chacun prend son plateau, un chef d’équipe, 30 disques, 5 cubes, 20 pions Impact et 3 submersibles de sa couleur. Placez les cinq cubes sur les cases 0 et un disque sur le chef. Gardez les autres disques en réserve, à distance de la zone de transit. Seuls les disques du transit sont disponibles.",
       "Tirez le premier joueur au sort et donnez-lui la Vague. Placez un submersible par joueur dans la zone de lancement indiquée. Sur L’Étoile des Mers, chacun déplace aussitôt un disque de sa réserve vers son transit. Gardez les deux autres submersibles près du plateau individuel.",
       "Pour la mission 1, mettez quatre jetons Plongée face cachée sur L’Étoile des Mers. Exposez quatre revues de départ et rangez les autres revues de départ. Les revues standard forment la pioche. Dans le casier, empilez les spécialistes identiques des rangs 1 à 4 côté Junior visible. Garnissez chaque emplacement du rang 5 de trois tuiles tirées au hasard, côté Junior visible."
     ],
-    "flow": "En compétition, jouez six manches. À la préparation, recrutez un spécialiste accessible par votre réputation, gagnez les disques indiqués par votre inspiration, puis récupérez depuis vos spécialistes les disques permis par votre coordination. Viennent ensuite les tours d’activation en sens horaire.",
+    "flow": "En compétition, jouez six manches. Pour préparer chaque manche, regardez vos pistes. La Réputation détermine quel spécialiste vous pouvez recruter. L’Inspiration indique combien de disques vous gagnez. La Coordination indique combien vous pouvez en récupérer sur vos spécialistes. Passez ensuite aux activations, à tour de rôle dans le sens horaire.",
     "turn": [
       "À votre tour, placez un disque du transit sur le cercle libre d’un spécialiste et utilisez ses actions. Les symboles indiquent les choix. Vous pouvez aussi passer : la manche est alors terminée pour vous.",
       "Le voyage déplace un submersible selon vos capacités. Pour agir sur un site, un de vos submersibles doit se trouver dans sa zone. Par exemple, pour un sonar, activez le spécialiste puis posez un deuxième disque sur la première case libre de la piste locale ; gagnez le bonus indiqué.",
@@ -131,7 +131,7 @@
     "faq": [
       [
         "Un disque sur mon spécialiste suffit-il pour le sonar ?",
-        "Non. Il paie l’activation. Il faut encore un disque disponible en transit pour la piste Sonar, même si la réserve générale en contient beaucoup."
+        "Non. Le disque que vous posez sur le spécialiste sert à l’activer. Pour le Sonar, prenez un autre disque dans votre zone de transit. Si vous n’en avez plus en transit, vous ne pouvez pas en prendre dans la réserve générale."
       ],
       [
         "Comment déterminer ma victoire en solo ?",
@@ -141,7 +141,7 @@
     "reference": [
       [
         "Préparer la première mission · L’Appel de l’océan",
-        "Posez la fiche Mission 1 côté compétition. Elle sert à la fois de plan de l’océan, de plateau Impact et de feuille d’objectifs. Reproduisez ses tuiles visibles en laissant les rangées profondes libres. Formez cinq piles de tuiles restantes par profondeur. Écartez les tuiles réservées à d’autres missions. Sur chaque site de plongée, mettez autant de jetons face cachée qu’indiqué (quatre sur L’Étoile des Mers).",
+        "Posez la fiche Mission 1 côté compétition. Vous y trouverez le plan de l’océan, le plateau Impact et les objectifs. Placez les tuiles visibles comme sur le plan. Laissez les rangées profondes libres. Mettez de côté les tuiles réservées à d’autres missions, puis faites cinq piles avec les tuiles restantes, une par profondeur. Mélangez chaque pile séparément. Sur chaque site de plongée, posez le nombre indiqué de jetons face cachée (quatre sur L’Étoile des Mers).",
         "Séparez les revues de départ des revues standard. Offrez quatre revues de départ face visible, rangez le surplus et gardez les standard pour renouveler l’offre. Dans le casier, faites une pile par spécialiste identique des rangs 1 à 4, côté Junior visible. Distribuez les rangs 5 au hasard, trois par emplacement de leur colonne.",
         "À votre couleur, prenez trente disques, cinq cubes, vingt pions Impact et trois submersibles. Posez le premier sur L’Étoile des Mers. Son bonus transfère un disque de la réserve au transit. Les deux autres submersibles attendent près de votre plateau."
       ],
@@ -191,14 +191,14 @@
     "name": "Endeavor: Deep Sea",
     "type": "Exploration and management",
     "pitch": "Which specialist can work here, and where does your vessel need to be?",
-    "goal": "Run an ocean research institute over six rounds with others or seven rounds solo. Send submersibles to the sites where you want to dive, publish research or conserve marine habitats. Recruiting specialists gives you new actions, but you still need available discs to activate them. In competitive play, choose expeditions that fit the mission objectives and finish with the most points. In cooperative or solo play, meet the number of goals required by your difficulty level.",
+    "goal": "You run an ocean research institute for six rounds with other players or seven on your own. Look at the mission objectives before deciding where to send your submersibles to dive, publish research or protect marine habitats. A new specialist gives you more actions to choose from, provided you have a disc available to activate them. In competitive play, the highest score wins. In cooperative or solo play, your difficulty level sets the number of objectives you need to meet.",
     "setup": [
       "For your first game take Mission 1. Copy the map on its sheet and use The Sea Star as the launch zone. Sort tiles by depth.",
       "Each player takes a board, a Team Leader, 30 discs, 5 cubes, 20 Impact markers and 3 vessels in their colour. Put the five cubes on the zero spaces and one disc on the leader. Keep the remaining discs in supply, separate from staging. Only staged discs are available to spend.",
       "Choose the first player at random and give them the Wave. Launch one vessel per player in the scenario’s starting zone. On The Sea Star, each player immediately moves one disc from supply to staging. Keep the other two vessels beside your board.",
       "For Mission 1, put four face-down dive tokens on The Sea Star. Display four starter journals and return the other starters to the box. Use regular journals as the draw pile. In the tray, stack matching tier 1–4 specialists junior side up. Fill each tier-5 slot with three random tiles, also junior side up."
     ],
-    "flow": "Play six competitive rounds. During preparation, recruit within your Reputation limit, gain discs according to Inspiration, then use Coordination to reclaim discs from specialists. Follow with clockwise activation turns.",
+    "flow": "Play six rounds in a competitive game. Start each one by checking your tracks. Reputation tells you which specialist you can recruit. Inspiration tells you how many discs you gain. Then check Coordination to see how many discs you can take back from your specialists. Take turns activating specialists in clockwise order.",
     "turn": [
       "On your turn put a staged disc on an empty specialist circle and take the actions shown. Alternatively pass and sit out the rest of this round.",
       "Travel moves a vessel within its capabilities. To use a site you need a vessel in that zone. For example, activate a specialist for Sonar, then place a second disc on the first empty space of the local sonar track and take its reward.",
@@ -208,7 +208,7 @@
     "faq": [
       [
         "Does the disc on my specialist pay for Sonar?",
-        "It pays for activation. You also need a staged disc for the sonar track. Discs still in supply cannot pay for it."
+        "No. The disc on the specialist pays for the activation. You need another disc in your staging area for the sonar track. If you’re out of staged discs, you can’t take one from the general supply."
       ],
       [
         "How do I determine a solo victory?",
@@ -218,7 +218,7 @@
     "reference": [
       [
         "Setting up Mission 1 · the opening ocean",
-        "Use the competitive side of Mission 1. Its sheet is your map, Impact board and set of scoring objectives. Copy its visible tiles, leaving space for deeper rows. Make five separate shuffled depth stacks and set aside tiles reserved for other missions. Stock each dive site with its printed number of face-down tokens (four on The Sea Star).",
+        "Lay out Mission 1 with the competitive side up. The sheet shows the ocean map, the Impact board and your scoring objectives. Set out the visible tiles as shown on the map. Leave the deeper rows empty. Set aside tiles reserved for other missions, then sort the rest by depth into five piles and shuffle each pile separately. Put the indicated number of face-down tokens on each dive site (four on The Sea Star).",
         "Separate starter and regular journals. Reveal four starters, put the remaining starters away and use regular journals to refill the display. In the specialist tray, stack identical rank 1–4 tiles junior side up. Randomly deal three rank-5 tiles into each slot in their column.",
         "Take thirty discs, five cubes, twenty Impact markers and three vessels in your colour. Launch one vessel on The Sea Star and use its arrival bonus to move one disc from supply to staging. Keep the other two vessels by your player board."
       ],
